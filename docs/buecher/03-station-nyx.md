@@ -41,5 +41,106 @@ Farben, Symbole und Sternbilder statt Wörtern. Kein Binärcode mit Buchstaben.
 Cover: Station im Orbit vor dem Gasriesen, ein einziges erleuchtetes Fenster.
 Finale: Crew in der Kryo-Bucht, Kapseln offen, MIRAs Licht warm statt kalt.
 
+## Konzept (Entwurf v1 – wartet auf Freigabe)
+
+### Figuren
+- **Du: Noa** – Systemtechnikerin. Hat MIRA vor Jahren programmiert (erfährst du erst in Kapitel 5).
+- **MIRA** – Stations-KI. Spricht anfangs nur in Silben („N…oa?“), wird von Kapitel zu Kapitel klarer.
+- **Crew in den Kapseln:** Kommandantin **Sela Okafor** (Brücke), Biologe **Teo Marin** (Garten),
+  Ärztin **Dr. Yuki Han** (Labor), Funker **Rafa Lindqvist** (Technik/Funk).
+- Symbolsystem der Station (überall gleich): **◯ △ □ ◇ ☆** – sprachneutral, kehrt in Kapitel 5 wieder.
+
+### Rote Faden: Gedächtniskristalle
+Am Ende jedes Kapitels 1–4 wirft MIRAs Wandpanel einen **Gedächtniskristall** aus (Nahansicht = Erinnerungsbild
++ MIRA-Satz). Der fünfte liegt im Kern. Chronologie (wird in Kap. 5 gebraucht):
+Tag 0 Noa schreibt MIRAs erste Zeile (Kap. 5) → Tag 3 Andocken der Crew (Kap. 4) → Tag 41 erste Ernte (Kap. 2)
+→ Tag 208 Strahlungswarnung (Kap. 3) → Tag 212 MIRA friert die Crew ein (Kap. 1).
+Mitgenommen bis Kap. 5: **Armband**, **Multitool** (ab Kap. 1), **Isolierband** (ab Kap. 4), Kristalle.
+
+### Kapitel 1 – Die Kryo-Bucht (leichter, ~10 Schritte)
+Raum: 5 Kapseln (deine offen), 5 Spinde mit Symbolen, Sicherungskasten, Kabelschacht, Medizinfach,
+verriegelte Schott-Tür, dunkler Spalt unter der Kapselkonsole, Bernstein-Notlicht.
+1. Eigene Kapsel → **ID-Armband**.
+2. Armband am eigenen Spind (andere: „Zugang verweigert“) → **Taschenlampe**.
+3. Taschenlampe am dunklen Spalt unter der Konsole → **Multitool**.
+4. Medizinfach → **UV-Filterkappe** (für Wunddiagnose).
+5. Kombi Taschenlampe + Filterkappe → **UV-Lampe**.
+6. Multitool am Sicherungskasten → **5 Sicherungen** (rot, blau, grün, gelb, weiß) + **Schaltplan** (im Deckel).
+7. UV-Lampe am Kabelschacht → Farbmarken leuchten auf (welches Kabel zu welchem System).
+8. **Spezialrätsel Sicherungskasten**: 5 Farben in 5 Symbol-Fächer. Prüfung erst, wenn alle 5 stecken; falsch →
+   alle springen raus + 4 s Sperre. Hinweis A: Schaltplan (Symbol → System-Piktogramm, keine Farben).
+   Hinweis B: UV-Farbmarken (System → Farbe). Nur zusammen lösbar (120 Möglichkeiten).
+9. Strom da → Licht an, MIRA flackert auf. Tür: „Identifizieren“ → Armband an Tür-Panel.
+Ende: MIRA: „N…oa?“ Kristall 1 (Tag 212: die Kapseln schließen sich im Sturm).
+
+### Kapitel 2 – Der Hydrogarten (~11 Schritte)
+Raum: 4 Pflanzenbecken mit Symbolschildern, Pumpe, Rohrwand mit Hauptventil (Rad fehlt), wuchernde Ranken,
+Algenreaktor (dunkel), Teos Werkbank, Kittel am Haken, Saatgut-Schublade mit Zifferntastatur, O₂-Anzeige 16 %.
+1. Werkbank → **Gartenschere** + **Teos Notiz** (Gießplan mit Pflanzen-Piktogrammen + „Schubladencode = Blütenblätter,
+   in der Farbreihenfolge des Etiketts“).
+2. Pumpe: „Kein Durchfluss“ → Multitool öffnet Filtergehäuse → Filter voller Wurzeln.
+3. Gartenschere an Filter → frei.
+4. Gartenschere an Ranken → **Ventilrad** fällt herunter.
+5. Ventilrad am Hauptventil → Wasser im Verteiler.
+6. **Spezialrätsel Rohrwand**: Rohrstücke drehen, dann „Pumpe starten“ (Wasser fließt erst dann, keine Teil-Rückmeldung).
+   Ziel: genau die Becken laut Gießplan (Notiz + Becken-Schilder); der **Glaskaktus** darf nicht nass werden.
+7. Pflanzen blühen auf (Zustandsbild), O₂ steigt auf 19 %. Der Kaktus blühte schon vorher.
+8. Kittel → **Saatgut-Etikett** (4 Farbpunkte in Reihenfolge).
+9. Blüten antippen → Nahansicht, Blütenblätter zählbar (als SVG, nicht KI-gemalt).
+10. Code (4 Ziffern) an Saatgut-Schublade → **Algenstarter**. Hinweise: Etikett (Reihenfolge) + Blüten (Zahlen) + Notiz (Regel);
+    3 von 4 Blüten erst nach dem Gießen sichtbar.
+11. Algenstarter in Reaktor → grünes Leuchten, O₂ 21 % → Schleuse öffnet.
+Ende: MIRA: „Luft… danke.“ Kristall 2 (Tag 41: Teo hält die erste Tomate hoch).
+
+### Kapitel 3 – Das Labor (~12 Schritte)
+Raum: Kühlschrank, Thermoblock, Zentrifuge, Spüle, Mikroskop, Whiteboard, Yukis Tablet, Färbe-Regal,
+Schublade mit Objektträgern, Tür mit Symbol-Tastatur (6 Symbole, 4 Eingaben).
+1. Kühlschrank → **Probe (gefroren)** mit Yukis Aufkleber.
+2. Probe in Thermoblock → aufgetaut.
+3. Probe in Zentrifuge → „Unwucht! Gegengewicht nötig.“
+4. Schublade → **leeres Röhrchen** + **Objektträger**.
+5. Röhrchen an Spüle → **Wasser-Röhrchen**.
+6. Wasser-Röhrchen in Zentrifuge → läuft → **Probe (zentrifugiert)**.
+7. Regal → **Färbelösung**.
+8. Kombi Objektträger + Probe → **Präparat**. 9. Kombi Präparat + Färbelösung → **gefärbtes Präparat**.
+10. **Spezialrätsel Mikroskop**: Präparat einlegen, Fokus drehen → Zelle mit 4 Symbolen oben/rechts/unten/links.
+11. Whiteboard: Zellskizze mit Lese-Reihenfolge (Pfeile, keine Wörter). Yukis Tablet: „Das Mikroskop zeigt alles
+    auf dem Kopf.“ (stimmt auch in echt).
+12. Tür-Tastatur: 4 Symbole (Mikroskop-Bild **um 180° gedreht** in Whiteboard-Reihenfolge). Prüfung erst nach 4 Eingaben.
+Ende: MIRA: „Ich… habe sie eingefroren. Um sie zu retten.“ Kristall 3 (Tag 208: Yuki vor der Strahlungsanzeige).
+
+### Kapitel 4 – Die Brücke (~10 Schritte)
+Raum: Panoramafenster (Gasriese, Sterne), Holo-Sternkarte (aus), Funkpult mit 3 Drehreglern, Kapitänssessel,
+Navigationspult, Lichtschalter, Orbit-Anzeige (sinkt).
+1. Sessel-Armlehne → **Kapitänslogbuch** (Regel: „Frequenz zur Erde = Sektoren der Sternbilder, die gerade im Fenster
+   stehen, von links nach rechts“).
+2. Navigationspult → **Sternkarten-Chip**. 3. Chip in Holo-Tisch → Karte mit 6 Sternbildern und Sektorziffern.
+4. Lichtschalter → Brücke dunkel. 5. Fenster: erst jetzt sind die schwachen Sterne sichtbar → 3 Sternbilder.
+6. Rafas Platz → **Headset** (Kabel gerissen). 7. Werkzeugfach → **Isolierband**. 8. Kombi → Headset repariert
+   (Isolierband bleibt).
+9. Headset am Funkpult. 10. **Spezialrätsel Funk**: 3 Drehregler, „Senden“ prüft erst am Ende.
+    Hinweise: Logbuch (Regel) + Fenster (welche, Reihenfolge) + Holo-Karte (Ziffern).
+Ende: Rauschen, dann eine Stimme: „Station Nyx, hier Erde. Wir hören euch.“ Kristall 4 (Tag 3: Andocken).
+
+### Kapitel 5 – MIRAs Kern (Finale, ~8 Schritte)
+Raum: Serverraum, leuchtende Kernkugel, Ring mit 5 Symbol-Fächern, Terminal, beschädigtes Rack, leckende
+Kühlleitung (Nebel), Neustart-Hebel.
+1. Kühlleitung leckt → Kern zu heiß, Ring gesperrt. Isolierband an Leck → Kühlung läuft.
+2. Armband am Terminal → Admin-Zugang → **Chronik**: 5 Tage mit Ereignis-Piktogrammen, je einem Ring-Symbol zugeordnet.
+3. Multitool am Rack → **Kristall 5** (Noa schreibt MIRAs erste Zeile – „Für meine Station. Pass auf sie auf.“).
+4. Kristalle ansehen (Erinnerungsbilder).
+5. **Spezialrätsel Ring**: 5 Kristalle in 5 Symbol-Fächer, Prüfung erst wenn alle stecken.
+   Hinweise: Kristall-Bilder (welches Ereignis) + Chronik (Ereignis → Symbol). Ring-Symbole nicht in Reihenfolge.
+6. Neustart-Hebel → MIRA erinnert sich, spricht in ganzen Sätzen, korrigiert den Orbit → Finale: Kapseln öffnen sich.
+
+### Prüfung der Regeln
+- Jede Lösung ≥ 2 Hinweise: K1 Plan+UV · K2 Gießplan+Schilder, Etikett+Blüten · K3 Mikroskop+Whiteboard+Tablet ·
+  K4 Logbuch+Fenster+Karte · K5 Kristalle+Chronik.
+- Keine Teil-Rückmeldung: alle Eingaben werden erst komplett geprüft; Fehlversuch → kurze Sperre.
+- Jeder Gegenstand gebraucht (Kette oben); Mitnahme-Gegenstände werden in Kap. 5 erneut gebraucht.
+- Abwechslung: K1 Kombi+Dunkel+Sicherungs-Oberfläche · K2 Rohr-Oberfläche+Zahlencode · K3 Kombi-Kette+Mikroskop+Symbolcode ·
+  K4 Licht aus+Holo+Drehregler · K5 Erinnerungs-Ring.
+
 ## Stand
-Noch nicht begonnen.
+- Konzept v1 geschrieben, **wartet auf Freigabe** des Nutzers.
+- Noch kein Code, keine Bilder.
