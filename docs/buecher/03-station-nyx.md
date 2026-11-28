@@ -41,7 +41,7 @@ Farben, Symbole und Sternbilder statt Wörtern. Kein Binärcode mit Buchstaben.
 Cover: Station im Orbit vor dem Gasriesen, ein einziges erleuchtetes Fenster.
 Finale: Crew in der Kryo-Bucht, Kapseln offen, MIRAs Licht warm statt kalt.
 
-## Konzept (Entwurf v1 – wartet auf Freigabe)
+## Konzept (v1 – freigegeben 29.11.2026)
 
 ### Figuren
 - **Du: Noa** – Systemtechnikerin. Hat MIRA vor Jahren programmiert (erfährst du erst in Kapitel 5).
@@ -142,5 +142,6 @@ Kühlleitung (Nebel), Neustart-Hebel.
   K4 Licht aus+Holo+Drehregler · K5 Erinnerungs-Ring.
 
 ## Stand
-- Konzept v1 geschrieben, **wartet auf Freigabe** des Nutzers.
-- Noch kein Code, keine Bilder.
+- Konzept v1 freigegeben (29.11.2026).
+- Kapitel 1: Bild-Prompts geliefert (Raum Notlicht, Strom an, 2× „erledigt“-Varianten, Intro, Sicherungskasten-Nahansicht,
+  Sicherungs-Bogen, Icons Armband/Taschenlampe/Multitool/Filterkappe/UV-Lampe/Schaltplan/Kristall, Erinnerung Tag 212). Warte auf Bilder.
