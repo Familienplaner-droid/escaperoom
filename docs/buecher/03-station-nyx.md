@@ -143,5 +143,15 @@ Kühlleitung (Nebel), Neustart-Hebel.
 
 ## Stand
 - Konzept v1 freigegeben (29.11.2026).
-- Kapitel 1: Bild-Prompts geliefert (Raum Notlicht, Strom an, 2× „erledigt“-Varianten, Intro, Sicherungskasten-Nahansicht,
-  Sicherungs-Bogen, Icons Armband/Taschenlampe/Multitool/Filterkappe/UV-Lampe/Schaltplan/Kristall, Erinnerung Tag 212). Warte auf Bilder.
+- **Kapitel 1 (Kryo-Bucht) eingebaut** und im Regal angemeldet (`www/books/index.js`). Durchspiel-Test: `tools/playtest_nyx.py`
+  (spielt Kap. 1 inkl. Fehlversuchen durch, Bildschirmfotos `n_*.png`). Bildaufbereitung: `tools/nyx_bilder1.py` (Quellen = Uploads des Nutzers).
+  - Bilder: kryo.jpg (Notlicht) / kryo_hell.jpg (`f.power`). Patches aus den „erledigt“-Varianten: p_med, p_spind, p_kasten (+ `_h`), p_tuer_h.
+    p_kasten_h ist nur dort aus der hellen Variante genommen, wo sich auch im Dunkeln etwas geändert hat (sonst sieht man die offene Tür).
+  - Sicherungs-Oberfläche `openFuse` auf sicherungskasten.jpg (1254²), Sicherungen fuse_<farbe>.webp. Symbole/Piktogramme als SVG (`SYM`, `SYS`).
+  - Lösung: Fächer ◯△□◇☆ = gelb, weiß, grün, blau, rot (`PLAN` × `UV`). Fehlversuch → alle raus, 4 s Sperre.
+  - UV-Marken als SVG (`UV_MARKS`), zusätzlich nennt jedes Gerät beim Antippen seine Farbe (gut für Farbenblinde).
+  - Ende: Armband an der Tür → Kristall 1 (`kristall1`, Erinnerung erinnerung1.jpg) öffnet sich, nach dem Schließen `win()`.
+  - Cover vorläufig = kryo_hell.jpg (echtes Cover kommt am Schluss).
+- Für Kapitel 2 `keep:['armband','multitool','kristall1']` setzen (Armband/Multitool werden in Kap. 2 bzw. 5 gebraucht).
+- Nächster Schritt: Rückmeldung des Nutzers zu Kapitel 1, dann Bild-Prompts für Kapitel 2 (Hydrogarten).
+- Übersetzungen: noch keine (leere i18n-Dateien angelegt).
