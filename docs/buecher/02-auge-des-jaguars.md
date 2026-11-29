@@ -152,6 +152,10 @@ Jeder mitgebrachte Gegenstand kommt hier ein letztes Mal vor (Waage, Hebel, Lins
   Linse ins Auge + Machete am Spalt → `sonne()` → Sonnenstrahl, Sternkarte an der Wand (`openKarte`, sternwand.jpg):
   Sterne der Schildkröte antippen + „Zeichnen“. Sieg, wenn Karte gezeichnet UND Gitter offen (egal in welcher Reihenfolge).
   Endbild = cover.jpg (`endImg`). Cover des Buchs: cover.jpg.
-- Nächster Schritt: Rückmeldung des Nutzers zum ganzen Buch; danach Übersetzungen (en, fr, es, pt) – siehe docs/NEUES-BUCH.md.
-- Übersetzungen: noch keine (leere i18n-Dateien angelegt).
+- **Übersetzungen fertig** (30.11.2026): en, fr, es, pt (pt-BR) in `tools/tr/auge-des-jaguars/<lang>.txt`, gebaut mit
+  `python3 tools/buch_i18n.py build auge-des-jaguars en fr es pt`. Durchspiel-Test in allen 5 Sprachen ohne deutsche Reste
+  (pt meldet „das“ fälschlich als Deutsch). Gewichtseinheit übersetzt als ounces/onces/onzas/onças, Westen als W bzw. O.
+  Texte aus Template-Literalen, die der Extraktor nicht findet, stehen in `i18n_extra.json` (genauer Wortlaut nötig!).
+  Bei Textänderungen: `keys` neu laufen lassen, neue Nummern in allen vier .txt ergänzen, `build`.
+- Nächster Schritt: Rückmeldung des Nutzers.
 - Test-APK wird seit 28.11. immer mit demselben Schlüssel (`ci/debug.keystore`) signiert, Versionsnummer = Laufnummer → Updates behalten den Spielstand.

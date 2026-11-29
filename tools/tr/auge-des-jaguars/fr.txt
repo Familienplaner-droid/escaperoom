@@ -1,0 +1,544 @@
+0|Tortue
+1|<b>Sur la couverture, de l’écriture pressée d’Amalia :</b><br><br>Lou, l’Œil ne s’ouvre qu’une fois par an. <b>Demain au lever du soleil.</b> Je ne peux pas attendre la fin de la tempête.<br><br>Suis mes dessins, Lou.<br><br>– A.
+2|<b>Liste de chargement des mules de Mateo</b> (poids en onces)<div style="display:grid;grid-template-columns:1fr auto;gap:0 14px;font-style:normal;margin-top:6px">
+3|Poste radio
+4|Calebasse (vide)
+5|Canif de Lou
+6|max-width:260px;margin:0 auto 10px
+7|<b>Mon temple.</b> Trois degrés, le jaguar tout en haut. C’est là que l’Œil attend.<br><br>La caisse connaît le chemin, Lou. Tu n’as qu’à le trouver sur la carte.
+8|<b>Lou !</b> La tempête a arraché le pont juste après mon passage. Tu trouveras un moyen de traverser, j’en suis sûre.<br><br>La porte de pierre ne s’ouvre que si ses quatre <b>têtes d’animaux</b> sont dans le bon ordre.<br><br>• Au-dessus de la porte, il y a quatre <b>signes</b>. Les <b>points</b> en dessous comptent : un point = le premier animal, deux points = le deuxième, et ainsi de suite.<br>• Quel animal va avec quel signe, le <b>relief</b> à côté de la porte le révèle : sous chaque animal, son signe est gravé.<br>• Ensuite, règle les têtes sur la porte de gauche à droite.<br><br>La pluie a couvert le relief de boue – mais dessous, tout est encore là.
+9|<b>Lou,</b> la porte ne s’ouvre que pour le <b>Jour de l’Œil</b>. Les prêtres ne l’ont pas écrit avec des mots, mais avec le ciel :<br><br>Le <b>signe</b> du jour est la constellation qui se trouve <b>à l’est</b> au-dessus des arbres avant le lever du soleil. Son <b>nombre</b> est sur la stèle, juste à côté de la constellation.<br><br>Les Mayas écrivent les nombres avec des points et des barres :<div style="display:grid;grid-template-columns:repeat(3,auto);gap:4px 10px;justify-content:center;align-items:center;font-style:normal;margin:8px 0">
+10|</div>Un point vaut un, une barre vaut cinq.
+11|<b>Ton propre dessin :</b> la constellation qui se trouvait à l’est avant le lever du soleil.<div style="text-align:center"><svg viewBox="0 0 100 100" style="width:150px;height:150px">
+12|</svg></div>Pour la première fois, tu as dessiné quelque chose que tu as découvert toi-même.
+13|<b>Lou,</b> dans cette salle, les prêtres ont capturé la lumière de la lune. Quatre miroirs d’obsidienne la guident à travers la pièce – s’ils sont propres et bien orientés.<br><br><b>La lumière doit réveiller le jaguar.</b> Pas le soleil, pas la lune. Seul le jaguar ouvre le chemin.<br><br>Observe bien le rayon avant de tourner les miroirs. On ne le voit que s’il y a de la poussière dans l’air.
+14|<b>Liste des trouvailles, 21 mars 1926</b><br><br>Figurine de jaguar en jade vert, sur la balance près de la grille : <b>15 onces</b>.<br><br><i>En dessous, griffonné :</i> Lou ! J’ai pris la figurine sur le plateau de la balance – et la grille s’est abattue. Elle ne passe pas entre les barreaux. Mets exactement <b>15 onces</b> dans le plateau et tire le levier. Ce que pèsent tes affaires est dans ma liste de chargement.
+15|Carnet de terrain d’Amalia
+16|Ton petit couteau pour tailler les crayons. La lame est courte mais solide.
+17|Lampe à carbure (vide)
+18|Une lampe à carbure en laiton. Le carbure va en bas, l’eau en haut – cela produit du gaz, et la molette l’allume. Elle est vide.
+19|Lampe avec du carbure
+20|Il y a maintenant du carbure en bas. Il ne manque que de l’eau dans le compartiment du haut.
+21|Lampe à carbure allumée
+22|La lampe à carbure siffle doucement et brûle d’une flamme blanche et vive. Assez pour la main, pas pour toute la tente.
+23|Une petite boîte en fer. Sur le couvercle, de l’écriture d’Amalia : « Carbure ». Le couvercle est rouillé.
+24|Des morceaux gris et crayeux de carbure. Avec de l’eau, ils produisent un gaz inflammable.
+25|Un gobelet émaillé cabossé. Vide.
+26|Gobelet d’eau de pluie
+27|Rempli à ras bord d’eau de pluie.
+28|Croquis d’Amalia
+29|Une page volante
+30|Lampe radio
+31|Une lampe de rechange pour le poste radio. Intacte !
+32|La boussole de poche en laiton d’Amalia. L’aiguille indique fidèlement le nord.
+33|Message d’Amalia
+34|Une lourde machette. La lame est assez tranchante pour les lianes et les plantes grimpantes.
+35|Une longue liane coriace. Plus solide que bien des cordes.
+36|Trois vieilles planches de bois, mais solides.
+37|Une gourde séchée. Vide.
+38|Calebasse d’eau
+39|Remplie à ras bord d’eau claire du cénote.
+40|Page d’Amalia sur le calendrier
+41|Une torche, la tête enveloppée de tissu huilé. Elle est restée sèche.
+42|Torche allumée
+43|La torche brûle, vive et chaude. Elle tiendra un moment.
+44|Page d’Amalia sur les miroirs
+45|Une plaque d’obsidienne noire dans un cadre de pierre. Intacte !
+46|Une poignée de fine cendre grise. Elle s’envole au moindre mouvement.
+47|Une lentille de cristal parfaitement claire, grande comme ta paume. Une douce lumière y brille. L’Œil du Jaguar.
+48|Liste des trouvailles d’Amalia
+49|Une poignée en jade vert avec un tenon carré au bout. On dirait qu’elle doit s’emboîter quelque part.
+50|La carte
+51|Le poste radio
+52|La tente de l’expédition
+53|Chapitre 1
+54|Yucatán, 1926. Un orage secoue le camp de l’expédition comme s’il voulait emporter les tentes dans la jungle.
+55|Un coup de tonnerre te réveille. La lanterne est éteinte. Le lit de camp d’Amalia est vide, ses bottes ont disparu.
+56|Son carnet de terrain est posé sur ton oreiller. La professeure Amalia Ortiz est partie seule dans la tempête.
+57|Nuit noire. Seuls les éclairs illuminent la tente. À côté de toi se trouve <b>le carnet de terrain d’Amalia</b> – touche-le deux fois en bas pour le lire.
+58|Du carbure directement dans l’eau ? Ça pétille et ça pue – et le gaz serait perdu. Ça va dans la lampe.
+59|D’abord le carbure en bas de la lampe, puis l’eau en haut.
+60|La boîte est encore fermée. Le couvercle est rouillé.
+61|Le gobelet est vide.
+62|Le gobelet est vide. Où trouver de l’eau cette nuit ?
+63|Il n’y a rien à couper sur la lampe.
+64|Attention ! Tu ne veux pas mettre le feu au carnet d’Amalia.
+65|Une boussole et une lampe radio. Joli, mais inutile ensemble.
+66|Tu glisses le canif sous le bord et tu fais levier. Crac – le couvercle saute. Dedans : des morceaux gris et crayeux de <b>carbure</b>.
+67|Tu dévisses la lampe et remplis le bas de carbure. Il manque encore l’<b>eau</b>.
+68|Tu verses l’eau de pluie dans le compartiment du haut. Ça siffle, le gaz sort de la buse – tu fais tourner la molette, et une vive <b>flamme</b> blanche jaillit !
+69|Clac ! Le cadenas s’ouvre, le couvercle se soulève. Dans la paille se trouvent une <b>lampe radio</b> et une <b>boussole</b>.
+70|La lanterne-tempête brûle, calme et chaude.
+71|La grande lanterne-tempête. Il reste du pétrole – mais les allumettes à côté sont <b>complètement trempées</b> par la pluie.
+72|La lampe à carbure est froide et vide. Tu n’allumeras rien avec.
+73|La lampe à carbure ne brûle pas encore. Il manque de l’eau.
+74|De l’eau dans la lanterne ? Elle ne brûlerait plus jamais.
+75|Tailler la mèche ne sert à rien. Il lui faut une flamme.
+76|Elle brûle déjà.
+77|Tu approches la flamme de la lampe à carbure de la mèche. La lanterne-tempête s’allume en vacillant – une lumière chaude remplit toute la tente !
+78|De l’eau de pluie goutte par une déchirure du toit de la tente. Plic. Plic. Dangereusement près du poste radio.
+79|Du carbure sous la pluie ? Il pétillerait aussitôt – et serait perdu.
+80|La boîte est fermée. Et le carbure ne doit pas être mouillé – en tout cas pas ici.
+81|Tenir la lampe sous la fuite ? Il lui faut d’abord du carbure en bas, et tu ferais mieux de recueillir l’eau dans un récipient.
+82|Laisser goutter directement prendrait une éternité. Recueille plutôt l’eau dans quelque chose.
+83|Le gobelet est déjà plein.
+84|Tu tiens le gobelet sous la fuite. Plic, plic, plic … cette nuit, ça ne prend pas longtemps. Un <b>gobelet plein d’eau de pluie</b>.
+85|Entre les conserves se trouve une petite <b>boîte en fer</b>. Sur le couvercle, de l’écriture d’Amalia : « Carbure ».
+86|Haricots, pêches, café. Rien de tout ça ne t’aide maintenant.
+87|Des bocaux de haricots secs et de piments marinés. Mateo ne jure que par eux.
+88|Dans la caisse métallique verte se trouve une <b>lampe à carbure</b> en laiton. Vide, mais intacte.
+89|La caisse métallique verte est vide – à part quelques buses de rechange.
+90|La pioche d’Amalia. Sur le manche, elle a gravé chaque trouvaille à la pointe du couteau – il y a beaucoup d’encoches.
+91|Des jumelles. Sous cette pluie, tu ne verrais que de l’eau.
+92|Une corde enroulée. Bien trop lourde à traîner – Amalia l’a laissée ici aussi.
+93|Le lit de camp d’Amalia. La moustiquaire pend mollement. Elle a rejeté la couverture et elle est simplement partie.
+94|Tu tâtonnes sur la couverture. Dans le noir, tu ne distingues rien – juste du tissu et la moustiquaire.
+95|Sous l’oreiller d’Amalia dépasse une <b>page volante</b>. Un dessin – laissé pour toi.
+96|L’oreiller sent la fumée et le café. Il sent Amalia.
+97|Tu prends le <b>gobelet en fer</b> cabossé sur la table. Vide.
+98|Une grande carte est posée sur la table. Dans le noir, ce n’est qu’une tache claire.
+99|La carte d’Amalia, pleine de ruines.
+100|Dans le petit halo de lumière, tu ne vois que des bribes de la carte. Il te faut une vraie lumière dans la tente.
+101|De l’eau sur la carte ? Elle serait fichue.
+102|Tu poses la boussole sur la carte. Le nord est en haut – comme sur toute carte qui se respecte.
+103|Dehors, la tempête fait rage. Quelque part là-bas, dans la jungle, se trouve Amalia. Seule.
+104|Le mât de la tente grince à chaque rafale. Pourvu qu’il tienne.
+105|Le poste radio grésille.
+106|Le poste radio de l’expédition. L’arrière est ouvert : dans un culot, <b>il manque une lampe</b>. Sans elle, il reste muet.
+107|Le feu et l’électricité – mieux vaut pas.
+108|De l’eau dans le poste radio ? Ce serait sa fin.
+109|L’aiguille de la boussole tremble près des bobines. Rien d’autre ne se passe.
+110|Fouiller dans les fils avec un couteau ? Il serait vraiment cassé.
+111|Tu enfonces la lampe dans le culot. Elle se met à rougeoyer en orange …
+112|Caisses de provisions : farine, haricots, café. Mateo a emmené les mules au village avant la tempête.
+113|Ton carton à dessin. Des croquis de tessons, de colonnes et de glyphes – tout recopié, rien découvert toi-même. Dessus : ton <b>canif</b>.
+114|Tes dessins. Un jour, a dit Amalia, tu dessineras quelque chose que personne n’a jamais vu.
+115|Ton hamac. Tu as à peine dormi cette nuit.
+116|Tu sors la <b>lampe radio</b> et la <b>boussole</b> de la paille.
+117|Il ne reste que de la paille.
+118|Une lourde caisse avec un cadenas à chiffres. Il fait trop sombre pour distinguer les chiffres.
+119|La caisse d’Amalia. Quatre chiffres. Gravé au fer sur le couvercle : <b>N 20° __′ · O 88° __′</b>
+120|Un petit couteau contre un cadenas en laiton ? Aucune chance.
+121|Dans le halo de lumière, tu vois quatre petites molettes. Mais quel nombre ?
+122|La boussole indique le nord. La caisse reste fermée.
+123|Tu as toujours de quoi dessiner sur toi, non ?
+124|Ton carton à dessin est dans le hamac à droite.
+125|Sans lumière, tu n’iras pas loin. Il y a une lampe sur l’étagère.
+126|Regarde dans la caisse métallique verte sur l’étagère à gauche.
+127|Une lampe à carbure a besoin de carbure.
+128|En haut de l’étagère, il y a des boîtes en fer.
+129|Le couvercle de la boîte est rouillé.
+130|Fais levier avec quelque chose de fin et de solide.
+131|Combine la boîte en fer avec le canif.
+132|Le carbure va dans la lampe.
+133|Combine le carbure et la lampe à carbure.
+134|Le carbure seul ne brûle pas. Il lui faut de l’eau.
+135|Il y a un gobelet sur la table à cartes.
+136|De l’eau, il y en a plus qu’assez cette nuit.
+137|Tiens le gobelet sous la fuite du toit de la tente.
+138|Il ne manque plus que de l’eau dans la lampe.
+139|Combine la lampe avec le gobelet plein d’eau.
+140|La petite flamme ne suffit pas pour toute la tente.
+141|La grande lanterne-tempête a encore du pétrole – seules les allumettes sont mouillées.
+142|Utilise la lampe à carbure allumée sur la lanterne-tempête.
+143|Amalia t’a laissé quelque chose. Où a-t-elle dormi ?
+144|Regarde sous l’oreiller sur le lit de camp d’Amalia.
+145|La caisse veut des coordonnées : les minutes après N 20° et O 88°.
+146|Le croquis d’Amalia montre quelle ruine de la carte est son temple : trois degrés, le jaguar en haut. Lis sur le bord de la carte où elle se trouve.
+147|Le temple se trouve à N 20° 43′ et O 88° 17′. Le code est 4317.
+148|La caisse est ouverte.
+149|Prends ce qu’il y a dedans.
+150|Le poste radio a un culot vide.
+151|Mets la lampe radio dans le poste radio.
+152|Chapitre 1 réussi
+153|Le grésillement se tait. Mais tu en as assez entendu : Amalia est au temple, et elle a besoin de toi avant le lever du soleil.<br><br>Tu emportes son carnet, la boussole, ton canif et la lampe à carbure. Puis tu sors sous la pluie. Pour la première fois, tu ne te contentes pas de suivre – tu ouvres la voie.
+154|Le linteau
+155|<p><i>Les mêmes signes que sous les animaux du relief !</i></p>
+156|<p><i>Où as-tu déjà vu ces signes ?</i></p>
+157|Le relief
+158|<p><i>Quatre de ces signes sont aussi au-dessus de la porte !</i></p>
+159|La porte de pierre
+160|<p><i>Au-dessus de la porte, sur le linteau, des signes sont gravés. Tu devrais les regarder de plus près.</i></p>
+161|Un profond grincement. Les disques s’enclenchent – et la porte de pierre pivote vers l’intérieur. Derrière : un couloir sombre.
+162|Tu pousses la porte de toutes tes forces. Rien ne bouge. L’ordre n’est sans doute pas le bon.
+163|Le sentier du cénote
+164|Chapitre 2
+165|La pluie s’est calmée. Une pleine lune flotte au-dessus de la jungle, et le sentier brille d’argent.
+166|Au bout du sentier, la terre s’ouvre : un cénote, un puits sacré des Mayas, profond et silencieux.
+167|De l’autre côté se dresse un mur de temple. Et le pont suspendu qui y mène … est arraché.
+168|Le cénote. En face, la porte du temple – mais le pont est arraché. Contre le poteau du pont est appuyé <b>le sac à dos d’Amalia</b>.
+169|Découper la calebasse ? Tu n’aurais plus aucun récipient.
+170|Les planches vont sur le pont, pas les unes sur les autres.
+171|La liane est assez longue. Ne la raccourcis pas !
+172|Laisse la flamme brûler. Tu as besoin de l’eau ailleurs.
+173|La pleine lune. Si claire que tu pourrais presque lire.
+174|Il manque maintenant une liane – bientôt elle pendra au pont.
+175|D’épaisses lianes coriaces pendent de l’arbre. Solides comme des cordes.
+176|Avec le petit canif ? Tu scierais jusqu’au lever du soleil.
+177|Une liane suffit.
+178|Deux coups vigoureux – et une longue <b>liane</b> tombe à tes pieds.
+179|Une <b>machette</b> est plantée dans la souche. Tu la secoues – et tu l’arraches.
+180|Une vieille souche avec une entaille fraîche.
+181|Le sac à dos d’Amalia ! Tout en haut se trouve une <b>page de son carnet</b> – pour toi.
+182|Le sac à dos d’Amalia. Elle l’a laissé ici pour aller plus vite.
+183|Le pont oscille, les planches grincent – mais il tient. Pas à pas, tu traverses en équilibre <b>jusqu’à</b> la porte du temple. Maintenant, tu distingues aussi les <b>signes au-dessus de la porte</b> et le relief boueux à côté.
+184|Le pont tient. Tu peux aller et venir à tout moment.
+185|Une main courante est arrachée et pend dans l’eau, et au milieu il manque des planches. Impossible de traverser ainsi.
+186|Les trous sont bouchés, mais la main courante manque encore. Sans rien pour te tenir, tu n’oses pas traverser.
+187|La main courante est neuve. Mais au milieu, il y a encore des trous entre les planches.
+188|Casser encore plus ? Mieux vaut pas.
+189|D’ici, tu n’atteins pas l’eau. Elle est tout en bas.
+190|Tu noues la liane comme nouvelle main courante. Le pont est <b>de nouveau entier</b> !
+191|Tu noues la liane aux poteaux comme nouvelle <b>main courante</b>. Il manque encore des planches.
+192|Tu poses les planches dans les trous. Le pont est <b>de nouveau entier</b> !
+193|Tu glisses les planches dans les trous et tu les coinces. Il manque encore une main courante.
+194|Tout en bas scintille l’eau du cénote. D’ici, tu ne l’atteins pas.
+195|Trop profond pour puiser d’ici. Y a-t-il un chemin pour descendre quelque part ?
+196|Tu as besoin de la liane pour le pont.
+197|Des marches de pierre descendent le long de la paroi du cénote jusqu’à l’eau.
+198|Tu descends les marches et remplis la calebasse <b>d’eau</b>.
+199|La calebasse est déjà pleine.
+200|Un petit autel d’offrandes. Des fèves de cacao, trois gourdes vides. Tu prends une <b>calebasse</b> – en t’excusant silencieusement auprès des dieux.
+201|Des fèves de cacao et deux calebasses. Tu préfères laisser le reste.
+202|Une pile de vieilles planches. Des plantes grimpantes vertes l’enserrent étroitement.
+203|Les tiges sont coriaces. Avec le canif, il faudrait des heures.
+204|Quelques coups, et les tiges tombent. Tu en tires trois <b>planches</b> solides.
+205|Il y a des signes au-dessus de la porte. D’ici, c’est bien trop loin pour distinguer les détails.
+206|Le linteau.
+207|La porte est ouverte.
+208|La porte de pierre est de l’autre côté. Il faut d’abord traverser.
+209|La porte de pierre.
+210|À côté de la porte : une dalle de pierre pleine de boue. Trop loin.
+211|Le relief est couvert d’une épaisse couche de boue séchée. Dessous, tu devines des formes.
+212|Le relief.
+213|La calebasse est vide.
+214|Gratter avec la machette ? Tu détruirais le relief.
+215|Gratter abîmerait les figures.
+216|Trop loin. Il faut d’abord traverser.
+217|Tu verses l’eau sur le relief. La boue se dissout en ruisseaux bruns – et dessous apparaissent <b>des animaux et des signes</b> !
+218|Amalia est passée par ici. Elle a peut-être laissé quelque chose.
+219|Regarde dans le sac à dos près du poteau du pont.
+220|Tout est envahi par la végétation ici. Il te faut un outil.
+221|Une machette est plantée dans la souche à gauche.
+222|Le pont a besoin d’une nouvelle main courante.
+223|Les lianes de l’arbre sont solides comme des cordes.
+224|Utilise la machette sur les lianes.
+225|Il manque des planches au pont.
+226|En bas à droite se trouve une pile de planches, retenue par des plantes grimpantes.
+227|Utilise la machette sur la pile de planches.
+228|Maintenant, tu peux réparer le pont.
+229|Utilise la liane et les planches sur le pont.
+230|Le pont est de nouveau entier.
+231|Touche le pont pour traverser.
+232|Le relief est couvert de boue. Avec de l’eau, elle partirait.
+233|Il te faut un récipient. Il y a des calebasses dans l’autel d’offrandes.
+234|De l’eau, il y en a assez dans le cénote.
+235|Les marches de pierre à droite descendent jusqu’à l’eau. Utilise la calebasse sur les marches.
+236|Maintenant, le relief.
+237|Verse l’eau sur le relief à côté de la porte.
+238|Au-dessus de la porte se trouvent les mêmes signes que sous les animaux du relief.
+239|Prends le signe avec un point et cherche-le dans le relief : l’animal au-dessus va tout à gauche. Puis deux points, trois, quatre.
+240|De gauche à droite : chauve-souris, jaguar, grenouille, singe.
+241|Chapitre 2 réussi
+242|Le couloir derrière la porte sent la pierre et les siècles. Tu montes la flamme de la lampe à carbure et tu entres.<br><br>Au bout du couloir : des escaliers qui montent vers le temple. Et dans le ciel, les étoiles commencent à pâlir.
+243|La stèle
+244|Le ciel
+245|<p><i>Tu sors ton crayon et tu la recopies, étoile par étoile, dans le carnet d’Amalia.</i></p>
+246|La roue du calendrier
+247|Tu tournes la poignée de jade. Un profond grondement traverse la pierre – la roue se sépare, et la porte s’ouvre. Derrière, un escalier mène à l’intérieur du temple.
+248|Tu tournes la poignée de jade. Ça grince – puis la roue se bloque. Ce n’est pas ce jour-là.
+249|La porte du calendrier
+250|Chapitre 3
+251|L’escalier derrière la porte de pierre monte, à travers racines et brume, jusqu’au pied du temple.
+252|La lune s’est couchée. Les étoiles brillent au-dessus des arbres, et tout à l’est, le ciel devient déjà violet.
+253|Devant toi : une porte immense avec une roue de pierre. Et ta lampe à carbure commence à vaciller.
+254|La porte du calendrier. Ta lampe à carbure crachote – le carbure est presque épuisé. Elle ne tiendra plus longtemps.
+255|La torche est déjà assez maniable.
+256|Attention au carnet !
+257|Le jade est dur, mais la machette ne ferait que le rayer.
+258|Un tissu mouillé ne brûle pas.
+259|Tu approches le tissu huilé de la dernière flamme de la lampe à carbure. Fouff – la <b>torche s’enflamme</b> ! Au même moment, la lampe à carbure s’éteint. Elle a fait son travail.
+260|La constellation à l’est.
+261|D’innombrables étoiles scintillent au-dessus des arbres. Mais où est l’est exactement ? Sans le savoir, ce n’est qu’un scintillement.
+262|La torche t’éblouit. Tu vois encore moins le ciel.
+263|La lampe ne fait que t’éblouir.
+264|L’est – c’est là que se trouve la constellation.
+265|L’est est à droite. Est-ce important ?
+266|Bien au-dessus de la porte se dresse la pyramide. Quelque part là-haut, l’Œil attend.
+267|Une grimace de pierre au-dessus de la porte. Elle sourit comme si elle connaissait la solution.
+268|Derrière d’épaisses racines se cache une stèle. Tu distingues des lignes gravées, mais les racines recouvrent presque tout.
+269|La stèle est dans l’ombre profonde des arbres. Les signes ne sont que des taches sombres – il te faut de la lumière.
+270|La stèle.
+271|Les racines sont grosses comme des bras. Le canif ne sert à rien ici.
+272|La stèle n’est pas sale – juste envahie par la végétation.
+273|La lampe à carbure vacille trop faiblement. Pour la stèle, il te faut une lumière plus vive.
+274|La torche n’est pas encore allumée.
+275|Les racines ont déjà disparu.
+276|Coup après coup, tu tranches les racines. Derrière apparaît une <b>stèle</b>, couverte de signes de haut en bas. Mais à l’ombre des arbres, ils sont presque illisibles.
+277|À la lueur de la torche, tu vois : derrière les racines se trouve une stèle. Mais elle est complètement envahie.
+278|La stèle à la lueur de la torche.
+279|Dans le support mural en fer se trouve une <b>torche</b>. Le tissu huilé est resté sec.
+280|Un support de torche vide.
+281|La porte est ouverte.
+282|Une <b>roue du calendrier</b> en pierre avec deux anneaux. Au milieu, un trou carré vide – il manque une poignée.
+283|La roue du calendrier.
+284|Forcer la roue avec la machette ? C’est de la pierre. Et vieille de plusieurs millénaires.
+285|Le canif n’entre pas dans le trou carré.
+286|À la lueur de la torche, tu vois mieux les anneaux. Mais tu ne peux pas les tourner ainsi.
+287|Le tenon carré s’emboîte parfaitement. Avec un clic, la <b>poignée de jade</b> est en place au centre de la roue.
+288|Un serpent à plumes de pierre garde l’escalier.
+289|La gueule du serpent est vide.
+290|Tu plonges la main au fond de la gueule – et tu en sors une <b>poignée de jade</b>.
+291|La gueule du serpent est noire comme de l’encre. Y mettre la main sans voir ce qu’il y a dedans ? Mieux vaut pas.
+292|La lampe à carbure ne fait plus que vaciller – la gueule reste sombre.
+293|Fouiller à l’aveugle avec la machette ? Tu risquerais de casser quelque chose.
+294|La gueule est vide.
+295|Tu éclaires la gueule. Tout au fond, entre les dents de pierre, <b>quelque chose de vert luit</b>.
+296|Tu soulèves le couvercle de la jarre en terre. Dedans, au sec et en sécurité : une <b>page du carnet d’Amalia</b>.
+297|La jarre est vide.
+298|Les marches sont glissantes de rosée.
+299|Ta lampe va bientôt s’éteindre. Il te faut une nouvelle lumière.
+300|À côté de la porte, une torche est fixée dans le support mural.
+301|La torche a besoin d’une flamme.
+302|Combine la torche avec la lampe à carbure tant qu’elle brûle encore.
+303|Amalia t’a sûrement encore laissé quelque chose.
+304|Regarde dans la jarre en terre sur l’escalier.
+305|La roue du calendrier n’a pas de poignée. Elle doit être quelque part par ici.
+306|La gueule du serpent de pierre est si sombre …
+307|Éclaire la gueule du serpent avec la torche allumée.
+308|Quelque chose luit dans la gueule.
+309|Mets la main dedans : touche la gueule.
+310|La poignée de jade a un tenon carré.
+311|Mets la poignée de jade au centre de la roue du calendrier.
+312|Amalia écrit : le nombre est sur la stèle.
+313|La stèle à gauche est envahie par les racines.
+314|Utilise la machette sur les racines.
+315|Le signe du jour est la constellation à l’est. Mais où est l’est ?
+316|Tu as une boussole sur toi.
+317|Utilise la boussole sur le ciel.
+318|Règle sur la roue la constellation de l’est – et le nombre qui figure à côté d’elle sur la stèle.
+319|La constellation à l’est est la tortue. Sur la stèle, à côté d’elle : deux barres et un point.
+320|Anneau extérieur : tortue. Anneau intérieur : 11 (deux barres, un point).
+321|Chapitre 3 réussi
+322|L’escalier derrière la porte descend, il ne monte pas. L’air se rafraîchit, la torche vacille.<br><br>En bas s’ouvre une salle, si sombre que la lumière de la torche s’y perd. Quelque part au-dessus de toi, un mince rayon de lune passe à travers la pierre.<br><br>Tu emportes la torche en bas.
+323|Les miroirs
+324|Le rayon de lune bondit de miroir en miroir – et frappe le jaguar de pierre. Il s’illumine d’argent ! Un grincement : dans l’autel du jaguar s’ouvre un petit <b>compartiment</b>, et la lourde porte glisse sur le côté.
+325|Le rayon frappe l’autel du soleil. Il brille un instant – puis plus rien.
+326|Le rayon frappe l’autel de la lune. Il luit d’argent – mais rien ne se passe.
+327|Le rayon frappe la porte. La pierre reste de la pierre.
+328|Un miroir est placé en travers et avale la lumière.
+329|Le rayon se perd contre le mur.
+330|La salle des miroirs
+331|Chapitre 4
+332|L’escalier débouche sur une salle si grande que la lumière de ta torche s’y perd.
+333|Tout là-haut, un mince rayon de lune tombe par un puits dans le plafond.
+334|Quelque part dans cette obscurité, le chemin doit continuer. Amalia est passée par ici.
+335|Nuit noire. Ta torche n’éclaire que quelques pas. Sur le mur de gauche, tu sens un <b>support de torche</b> vide.
+336|De la cendre dans la calebasse ? Elle serait sale – et la cendre mouillée.
+337|La cendre mouillée ne fait plus de poussière.
+338|Attention ! L’obsidienne éclate.
+339|D’abord la plaque doit être à sa place. Ensuite, tu les nettoies toutes ensemble.
+340|La torche brûle tranquillement dans le support et éclaire toute la salle.
+341|Un support de torche en fer sur le mur. Vide.
+342|Elle y est déjà.
+343|Tu places la torche dans le support. Tout en haut du mur, sa lumière se répand – maintenant tu vois <b>toute la salle</b>.
+344|La torche n’est pas allumée.
+345|Un puits dans le plafond. La dernière lumière de lune de la nuit le traverse.
+346|Le rayon de lune flotte comme un fil d’argent dans l’air poussiéreux. Maintenant, tu vois où il entre.
+347|Un rayon de lune – si mince que tu le vois à peine. Où il tombe, tu ne peux que le deviner.
+348|De l’eau dans le rayon ? Ça scintille un instant, mais il ne devient pas visible pour autant.
+349|La torche ne fait qu’éclipser la lumière de la lune.
+350|On ne peut pas couper la lumière.
+351|Tu lances la cendre en l’air. Une fine poussière tourbillonne – et soudain le <b>rayon de lune est visible</b> : un fil d’argent qui traverse la salle en biais.
+352|Un autel avec un <b>soleil</b> de pierre.
+353|Un autel. Dans le noir, tu ne distingues qu’une forme ronde.
+354|La porte est ouverte. Derrière, un couloir mène plus profondément dans le temple.
+355|Une lourde porte de pierre. Pas de poignée, pas de serrure. Elle doit s’ouvrir autrement.
+356|Il y a là quelque chose de grand et de sombre. Une porte ?
+357|La machette ne ferait que se briser.
+358|Un autel avec un <b>croissant de lune</b> de pierre.
+359|Un autel. Dans le noir, tu ne distingues qu’un croissant.
+360|Dans le compartiment, sur un tissu rouge, repose une <b>lentille de cristal</b>. Elle brille de l’intérieur. L’Œil du Jaguar !
+361|Le compartiment est vide.
+362|Un autel avec une <b>tête de jaguar</b> qui feule. Ses yeux sont des orbites vides.
+363|Un autel. Dans le noir, tu crois voir des dents.
+364|De grandes plaques sombres sur des socles de pierre. Dans le noir, tu n’en distingues pas plus.
+365|Trois miroirs d’obsidienne sur des socles pivotants – le quatrième socle à droite est <b>vide</b>.
+366| Et ils sont tous ternis par la poussière.
+367|Quatre miroirs d’obsidienne. Mais ils sont <b>ternis par la poussière</b> – ainsi, ils ne reflètent rien.
+368|Les miroirs sont propres. Mais comment les orienter si tu vois à peine le rayon de lune ?
+369|Les miroirs sont bien orientés.
+370|Les miroirs.
+371|Gratter rayerait l’obsidienne.
+372|De la cendre sur les miroirs ? Ils seraient encore plus ternes.
+373|Dans le noir, tu ne vois pas ce que tu nettoies.
+374|Tu verses de l’eau sur les miroirs et tu les essuies avec ta manche. L’obsidienne devient <b>brillante</b> et reflète la lumière de la torche.
+375| Il faut encore garnir le quatrième socle.
+376|La plaque de miroir est bien fixée.
+377|Un socle vide. Il manque une plaque de miroir.
+378|Un socle de pierre.
+379|La plaque s’enclenche dans le socle avec un clic satisfaisant. <b>Quatre miroirs</b>.
+380| Mais celle-ci aussi est poussiéreuse.
+381|Il n’y a pas encore de miroir ici.
+382|Un bassin de pierre peu profond, rempli à ras bord d’eau de pluie.
+383|Tu remplis la calebasse d’eau de pluie.
+384|Une grande vasque de pierre. Elle sent le vieux feu.
+385|Un brasero de pierre plein de <b>cendre</b> froide. Tu en prends une poignée.
+386|Il ne reste qu’un peu de cendre.
+387|La cendre est froide depuis longtemps. Plus rien n’y brûlera.
+388|Quelque chose de clair est posé par terre.
+389|Par terre se trouve une <b>page du carnet d’Amalia</b>, lestée d’un petit caillou.
+390|Un tas de pierres. Dans le noir, tu trébuches presque dessus.
+391|Un tas de décombres. En dessous dépasse le <b>bord d’une plaque noire</b>. Les pierres sont bien trop lourdes pour les déplacer à mains nues.
+392|Il ne reste que des décombres.
+393|Le canif casserait tout de suite.
+394|Tu ne peux pas faire levier avec ça.
+395|Dans le noir, tu ne vois pas où placer l’outil.
+396|Il n’y a plus rien ici.
+397|Tu utilises la machette comme levier. Une pierre roule sur le côté – et tu tires une <b>plaque de miroir</b> en obsidienne. Intacte !
+398|Avec la torche à la main, tu ne vois qu’à quelques pas.
+399|Il y a un support de torche sur le mur de gauche.
+400|Place la torche allumée dans le support.
+401|Amalia est passée par ici.
+402|Une page de son carnet est posée par terre.
+403|Il manque son miroir à un socle.
+404|Sous les décombres à droite dépasse une plaque noire.
+405|Utilise la machette comme levier sur le tas de décombres.
+406|La plaque va sur le socle vide.
+407|Utilise la plaque de miroir sur le socle vide à droite.
+408|Les miroirs sont ternis par la poussière.
+409|Avec de l’eau, ils redeviendraient brillants. Il y a de l’eau de pluie dans le bassin sous le puits.
+410|Remplis la calebasse au bassin et verse-la sur les miroirs.
+411|Maintenant, nettoie les miroirs.
+412|Utilise la calebasse d’eau sur les miroirs.
+413|Amalia écrit : on ne voit le rayon que s’il y a de la poussière dans l’air.
+414|Il y a de la vieille cendre dans le brasero à gauche.
+415|Maintenant, rends le rayon visible.
+416|Lance la cendre dans le rayon de lune sous le puits.
+417|Le rayon doit frapper le jaguar – pas le soleil, pas la lune.
+418|Le rayon entre en bas à gauche et monte. Chaque miroir le fait tourner d’un angle. Les miroirs placés en travers l’avalent.
+419|D’en bas à gauche jusqu’en haut à droite : le rayon va à droite, puis vers le bas, puis à droite, puis monte vers le jaguar. Les miroirs sont placés : / \ \ /
+420|L’autel du jaguar s’est ouvert.
+421|Touche le compartiment de l’autel du jaguar.
+422|Chapitre 4 réussi
+423|Tu tiens l’Œil du Jaguar dans ta main. Il est chaud, comme s’il t’avait attendue.<br><br>Tu reprends la torche dans son support. Derrière la porte ouverte, un couloir monte – et de là-haut, tu entends une voix. « Lou ? Lou, c’est toi ? »
+424|« Lou ! C’est vraiment toi ! » Amalia rit et tousse en même temps. « Je vais bien, juste une cheville foulée. J’ai été trop avide, Lou. J’ai pris la figurine de jaguar sur la balance – et boum, la grille est tombée. »<br><br>Elle te glisse une page entre les barreaux. « Tiens. J’ai pesé la figurine. Mets exactement autant dans le plateau de la balance, et la grille se lèvera. L’Œil – tu as l’Œil ? Le soleil va bientôt se lever ! »
+425|« Exactement 15 onces, Lou. Ce que pèsent tes affaires est dans ma liste de chargement – au début du carnet. »
+426|« L’Œil va dans l’orbite vide du jaguar. Vite ! »
+427|« La fente dans le mur est ! Une pierre la bouche. Le soleil doit pouvoir entrer. »
+428|« Regarde, Lou ! Une carte du ciel ! Dessine-la – trouve la constellation qui se trouvait à l’est cette nuit. »
+429|« C’est toi qui l’as dessinée. Toi, Lou. »
+430|La balance
+431|Dans le plateau se trouve : {0}. Touche un objet pour le reprendre.
+432|Le plateau de la balance est vide. Mets-y des objets de ton sac (choisis un objet, puis touche le plateau).
+433|La carte du ciel
+434|La tortue. Elle se trouve juste au milieu de la lumière – et autour d’elle, des étoiles qui ne figurent sur aucune carte au monde. Amalia pose la main sur ton épaule.
+435|La tortue ! Derrière la grille, Amalia presse son visage contre les barreaux. « Lou … c’est magnifique. Et maintenant, sors-moi d’ici, s’il te plaît ! »
+436|Tu dessines – mais les lignes ne forment aucune constellation que tu connais. Laquelle se trouvait à l’est cette nuit ?
+437|La chambre du jaguar
+438|Chapitre 5
+439|Le couloir monte en pente raide. Au bout : une lumière chaude – et une voix.
+440|« Lou ? Lou, c’est toi ? »
+441|Tu trébuches dans une petite chambre. Un jaguar de pierre regarde vers l’est. Et derrière une grille de pierre se tient Amalia.
+442|Amalia ! Elle est derrière une grille de pierre et te fait signe. Touche-la pour lui parler.
+443|Attention à l’Œil !
+444|L’Œil a besoin de la lumière du soleil, pas du feu.
+445|Amalia est libre.
+446|Amalia derrière la grille.
+447|« Garde l’Œil, Lou. Il va dans le jaguar, pas chez moi. »
+448|« Les barreaux sont en pierre, Lou. Une machette n’y fera rien. La balance ! »
+449|« Merci, j’ai ma lanterne. »
+450|« Garde-le. C’est aussi ton carnet maintenant. »
+451|Une torche sur le mur. Amalia a dû l’allumer.
+452|Un fléau de balance en pierre. À gauche pend le plateau, à droite une chaîne monte jusqu’à la grille.
+453|Le plateau de la balance pend bas maintenant. La grille est verrouillée en haut.
+454|Le plateau de la balance.
+455|La grille est déjà levée.
+456|Tu poses {0} dans le plateau.
+457|L’Œil sur la balance ? Jamais – il va dans le jaguar.
+458|Tu ne lâches pas le carnet d’Amalia.
+459|Une feuille de papier ne pèse presque rien.
+460|Le levier a été tiré.
+461|Tu tires le levier. Le plateau vide remonte – rien ne se passe.
+462|Tu tires le levier. Le plateau descend, la chaîne se tend – et dans un grondement sourd, la <b>grille</b> se lève ! Elle se verrouille en haut. Amalia sort en boitant et te serre dans ses bras. Tu reprends tes affaires dans le plateau.
+463|Tu tires le levier. La balance oscille, la chaîne tressaute – puis tout retombe. La grille reste baissée.
+464|Un immense jaguar de pierre. Il regarde vers l’est, vers la fente dans le mur.
+465|L’Œil est dans l’orbite et scintille.
+466|La tête du jaguar. L’une de ses orbites est <b>vide</b> – ronde et lisse, comme si elle attendait quelque chose.
+467|Tu places la lentille de cristal dans l’orbite. Elle s’ajuste parfaitement – l’<b>Œil du Jaguar</b> est de retour.
+468|Gratter le jaguar ? Mieux vaut pas.
+469|Le feu ne réveille pas l’Œil.
+470|La première lumière du soleil entre par la fente.
+471|Une fente étroite dans le mur est. Un bouchon de pierre y est coincé ; sur les bords luit une lumière rose du matin.
+472|Le bouchon est bien trop serré pour le petit couteau.
+473|La pierre ne brûle pas.
+474|Oui, c’est l’est. Mais la pierre doit sortir.
+475|La fente est dégagée.
+476|Tu utilises la machette comme levier. Un coup sec – le bouchon de pierre tombe dehors, et une <b>lumière du matin</b> rose et dorée entre dans la chambre.
+477|La carte du ciel.
+478|Un mur lisse et sombre. Complètement vide.
+479|Amalia est derrière la grille.
+480|Parle-lui : touche Amalia.
+481|La grille se lève quand il y a exactement 15 onces dans le plateau.
+482|Les poids de tes affaires sont dans la liste de chargement du carnet. Lesquels font 15 ensemble ?
+483|(Il y a en ce moment {0} onces dans le plateau.)
+484|Mets la machette (8), la torche (5) et la boussole (2) dans le plateau – rien d’autre – et tire le levier.
+485|L’Œil du Jaguar doit retrouver sa place.
+486|Mets la lentille de cristal dans l’orbite vide de la statue.
+487|Le soleil doit atteindre le jaguar.
+488|Un bouchon de pierre est coincé dans la fente du mur est. Fais-le sauter avec la machette.
+489|L’Œil projette une carte du ciel sur le mur.
+490|Touche le mur et marque la constellation qui se trouvait à l’est au chapitre 3. Ton dessin est dans le carnet.
+491|C’est la tortue : six étoiles en cercle, une au-dessus, une au milieu.
+492|L’Œil du Jaguar
+493|Le soleil se lève sur la jungle, et la carte du ciel pâlit lentement sur le mur. Mais elle n’est pas perdue : elle est dans le carnet d’Amalia – dessinée par toi.<br><br>« Tu sais ce que ça veut dire, Lou ? » dit doucement Amalia. « Cette découverte porte ton nom. Pas le mien. »<br><br><b>Fin.</b>
+494|<br><br>Un rayon de soleil passe par la fente et frappe l’Œil. Il s’embrase – et des <b>points lumineux</b> apparaissent sur le mur. Une carte du ciel !
+495|Une tempête dans la jungle. Une archéologue disparue. Et un temple qui ne livre son secret qu’une fois par an.
+496|Touche les objets de la tente pour les examiner.
+497|Scorpion
+498|Serpent
+499|Oiseau
+500|Chauve-souris
+501|Cerf
+502|Canif
+503|Boîte en fer
+504|Carbure
+505|Gobelet en fer
+506|Boussole
+507|Machette
+508|Liane
+509|Planches
+510|Calebasse
+511|Torche
+512|Plaque de miroir
+513|Cendre
+514|Lentille de cristal
+515|Poignée de jade
+516|Aventure
+517|E (Est)
+518|O (Ouest)
+519|Tente
+520|Théodolite
+521|Marmite
+522|Singe
+523|Toucan
+524|Grenouille
+525|Jaguar
+526|Amalia
+527|N 20° · O 88°
+528|La carte d’expédition d’Amalia. Sur les bords : les minutes de latitude (à gauche) et de longitude (en haut). Elle a marqué des ruines partout dans la jungle. La petite tente au drapeau rouge, c’est votre camp.
+529|Touche la carte pour l’agrandir.
+530|Krrrch … <b>Lou ?</b> … Lou, tu m’entends ? … krrr … suis au temple … le pont est … krrrch … <b>avant le lever du soleil</b> … suis mes dessins … krrrrrr …
+531|Puis plus que des grésillements. Mais Amalia est vivante – et elle a besoin de toi.
+532|Six animaux défilent sur la pierre – et sous chacun d’eux, un signe est gravé.
+533|Au-dessus de la porte : quatre signes, profondément taillés dans la pierre. Sous chacun, une rangée de points – un, deux, trois, quatre.
+534|Quatre disques de pierre ornés de têtes d’animaux. Touche un disque pour le tourner. Le premier animal va à gauche.
+535|Pousser la porte
+536|À la lueur de la torche : six rangées. À gauche, une constellation chacune ; à droite, un nombre fait de points et de barres.
+537|La boussole l’indique : <b>l’est est à droite</b>, là où le ciel luit déjà de violet. Et juste là se trouve une constellation.
+538|Deux anneaux de pierre. Touche l’anneau extérieur ou intérieur pour le tourner. Ce qui se trouve dans les cercles dorés en haut est sélectionné.
+539|Tourner la poignée de jade
+540|Vu d’en haut : quatre miroirs sur leurs socles. Le rayon de lune entre en bas ; en haut se trouvent les trois autels et la porte. Touche un miroir pour le tourner.
+541|Laisser passer la lumière
+542|L’Œil projette des points lumineux sur le mur – toute une carte du ciel. Touche les étoiles de la constellation qui se trouvait à l’est cette nuit. Puis dessine.
+543|Dessiner

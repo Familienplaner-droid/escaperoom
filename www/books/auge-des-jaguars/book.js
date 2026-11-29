@@ -113,7 +113,7 @@ function openMap(){
  const labels=COLS.map(([x,m])=>`<text x="${x}" y="7.5" text-anchor="middle" style="${lab}">${m}′</text>`).join('')
   +ROWS.map(([y,m])=>`<text x="5.2" y="${y+1.1}" text-anchor="middle" style="${lab}">${m}′</text>`).join('');
  const camp=`<g stroke="#3d240c" stroke-width=".4" fill="#efe1bf"><path d="M33 68l3.2-4.4 3.2 4.4z"/><path d="M36.2 63.6v-2.4l1.8.7-1.8.6" fill="#a3221a"/></g>`;
- const body=dialog('Die Karte',`<div class="jMap" style="position:relative;width:min(340px,84vw);aspect-ratio:1;margin:0 auto;border-radius:6px;overflow:hidden;box-shadow:0 8px 24px #000a"><div class="jMapIn" style="position:absolute;inset:0;transition:transform .35s"><img src="${A('karte.jpg')}" alt="" style="display:block;width:100%;height:100%"><svg viewBox="0 0 100 100" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3d240c" stroke-width=".25" opacity=".55">${grid}</g>${labels}<text x="50" y="97.6" text-anchor="middle" style="${lab};font-size:2.8px">N 20° · W 88°</text>${camp}${RUINS.map(r=>pyr(...r)).join('')}</svg></div></div><p class="small" style="margin:6px 0 0;opacity:.75">Tippe auf die Karte, um sie zu vergrößern.</p><p>Amalias Expeditionskarte. Am Rand: die Minuten der Breite (links) und der Länge (oben). Überall im Dschungel hat sie Ruinen eingezeichnet. Das kleine Zelt mit der roten Fahne ist euer Lager.</p>`);
+ const body=dialog('Die Karte',`<div class="jMap" style="position:relative;width:min(340px,84vw);aspect-ratio:1;margin:0 auto;border-radius:6px;overflow:hidden;box-shadow:0 8px 24px #000a"><div class="jMapIn" style="position:absolute;inset:0;transition:transform .35s"><img src="${A('karte.jpg')}" alt="" style="display:block;width:100%;height:100%"><svg viewBox="0 0 100 100" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3d240c" stroke-width=".25" opacity=".55">${grid}</g>${labels}<text x="50" y="97.6" text-anchor="middle" style="${lab};font-size:2.8px">${tr('N 20° · W 88°')}</text>${camp}${RUINS.map(r=>pyr(...r)).join('')}</svg></div></div><p class="small" style="margin:6px 0 0;opacity:.75">Tippe auf die Karte, um sie zu vergrößern.</p><p>Amalias Expeditionskarte. Am Rand: die Minuten der Breite (links) und der Länge (oben). Überall im Dschungel hat sie Ruinen eingezeichnet. Das kleine Zelt mit der roten Fahne ist euer Lager.</p>`);
  const wrap=body.querySelector('.jMap'), inner=body.querySelector('.jMapIn'); let z=false;
  wrap.addEventListener('click',e=>{ const r=wrap.getBoundingClientRect(); z=!z;
   inner.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`; inner.style.transform=z?'scale(2.4)':'none'; });
@@ -313,7 +313,7 @@ function openStele(){
 function openHimmel(){
  const first=!S.f.sternbild; S.f.sternbild=1;
  dialog('Der Himmel',`<div style="position:relative;width:100%;aspect-ratio:1;margin:0 auto;border-radius:6px;overflow:hidden"><img src="${A('himmel.jpg')}" alt="" style="display:block;width:100%;height:100%"><svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%">${stern('schlange',260,470,260)}${stern('vogel',640,250,250)}${stern('schildkroete',990,520,270)}
-  <g transform="translate(627 1080)"><circle r="92" fill="#1a1408" fill-opacity=".55" stroke="#c9a46a" stroke-width="5"/><path d="M0-70L12 0L0 70L-12 0z" fill="#c9a46a" opacity=".5"/><path d="M-70 0L0 13L70 0L0-13z" fill="#c9a46a"/><path d="M70 0L44 -16L44 16z" fill="#e05a3a"/><text x="112" y="14" font-size="44" fill="#ffd27a" font-family="Georgia,serif" font-weight="bold">O</text><text x="-148" y="14" font-size="44" fill="#c9a46a" font-family="Georgia,serif">W</text></g>
+  <g transform="translate(627 1080)"><circle r="92" fill="#1a1408" fill-opacity=".55" stroke="#c9a46a" stroke-width="5"/><path d="M0-70L12 0L0 70L-12 0z" fill="#c9a46a" opacity=".5"/><path d="M-70 0L0 13L70 0L0-13z" fill="#c9a46a"/><path d="M70 0L44 -16L44 16z" fill="#e05a3a"/><text x="112" y="14" font-size="44" fill="#ffd27a" font-family="Georgia,serif" font-weight="bold">${tr('O (Osten, Kompass)').slice(0,1)}</text><text x="-148" y="14" font-size="44" fill="#c9a46a" font-family="Georgia,serif">${tr('W (Westen, Kompass)').slice(0,1)}</text></g>
   <circle cx="990" cy="520" r="175" fill="none" stroke="#ffd27a" stroke-width="5" stroke-dasharray="14 12" opacity=".8"/></svg></div>
   <p>Der Kompass zeigt: <b>Osten liegt rechts</b>, dort, wo der Himmel schon violett schimmert. Und genau dort steht ein Sternbild.</p>${first?'<p><i>Du ziehst den Bleistift hervor und zeichnest es ab, Stern für Stern, in Amalias Feldbuch.</i></p>':''}`);
  sfx('chime');
@@ -548,7 +548,7 @@ function openWaage(){
  const f=S.f; if(!f.schale) f.schale=[];
  const draw=()=>{ const n=f.schale.length;
   return f.schale.map((k,i)=>`<img class="jPan" data-k="${k}" src="${A(ITEMS[k].i)}" alt="${tr(ITEMS[k].n)}" style="position:absolute;width:15%;left:${18+(i-(n-1)/2)*11}%;top:54%;cursor:pointer;filter:drop-shadow(0 3px 4px #000)">`).join(''); };
- const body=dialog('Die Waage',`<div class="jW" style="position:relative;width:100%;aspect-ratio:1"><img src="${A('waage.jpg')}" alt="" style="display:block;width:100%;border-radius:6px">${draw()}</div><p>${f.schale.length?'In der Schale liegt: '+f.schale.map(k=>tr(ITEMS[k].n)).join(', ')+'. Tippe einen Gegenstand an, um ihn zurückzunehmen.':'Die Waagschale ist leer. Leg Gegenstände aus deinem Gepäck hinein (Gegenstand wählen, dann auf die Schale tippen).'}</p>`);
+ const body=dialog('Die Waage',`<div class="jW" style="position:relative;width:100%;aspect-ratio:1"><img src="${A('waage.jpg')}" alt="" style="display:block;width:100%;border-radius:6px">${draw()}</div><p>${f.schale.length?tf('In der Schale liegt: {0}. Tippe einen Gegenstand an, um ihn zurückzunehmen.',f.schale.map(k=>tr(ITEMS[k].n)).join(', ')):'Die Waagschale ist leer. Leg Gegenstände aus deinem Gepäck hinein (Gegenstand wählen, dann auf die Schale tippen).'}</p>`);
  body.querySelector('.jW').addEventListener('click',e=>{ const im=e.target.closest('.jPan'); if(!im) return; const k=im.dataset.k; f.schale.splice(f.schale.indexOf(k),1); give(k); sfx('pick'); closeDialog(); render(); openWaage(); });
 }
 function openKarte(){
@@ -584,7 +584,7 @@ const R5={
   {id:'fackelwand',r:[0,30,135,340],act:()=>'Eine Fackel an der Wand. Amalia muss sie angezündet haben.'},
   {id:'balken',r:[40,520,475,120],act:()=>'Ein steinerner Waagbalken. Links hängt die Schale, rechts führt eine Kette hinauf zum Gitter.'},
   {id:'schale',r:[0,880,285,180],act(){ if(S.f.frei) return 'Die Waagschale hängt jetzt tief. Das Gitter ist eingerastet.'; openWaage(); return 'Die Waagschale.'; },
-   use:Object.fromEntries(Object.keys(GEWICHT).map(k=>[k,()=>{ if(S.f.frei) return 'Das Gitter ist schon oben.'; take(k); (S.f.schale||(S.f.schale=[])).push(k); sfx('click'); return `Du legst ${tr(ITEMS[k].n)} in die Schale.`; }])),
+   use:Object.fromEntries(Object.keys(GEWICHT).map(k=>[k,()=>{ if(S.f.frei) return 'Das Gitter ist schon oben.'; take(k); (S.f.schale||(S.f.schale=[])).push(k); sfx('click'); return tf('Du legst {0} in die Schale.',tr(ITEMS[k].n)); }])),
    no:{linse:'Das Auge auf die Waage? Niemals – das gehört in den Jaguar.',feldbuch:'Amalias Feldbuch gibst du nicht aus der Hand.',seite5:'Ein Blatt Papier wiegt so gut wie nichts.'}},
   {id:'hebel',r:[90,1070,330,220],act(){ const f=S.f;
     if(f.frei) return 'Der Hebel ist umgelegt.';
@@ -607,7 +607,7 @@ const R5={
   if(!f.seite5) return ['Amalia steht hinter dem Gitter.','Sprich mit ihr: Tippe Amalia an.'];
   if(!f.frei){
    const sum=(f.schale||[]).reduce((a,k)=>a+GEWICHT[k],0);
-   return ['Das Gitter hebt sich, wenn genau 15 Lot in der Waagschale liegen.','Die Gewichte deiner Sachen stehen in der Packliste im Feldbuch. Welche ergeben zusammen 15?'+(sum?` (In der Schale liegen gerade ${sum} Lot.)`:''),'Leg Machete (8), Fackel (5) und Kompass (2) in die Schale – sonst nichts – und zieh den Hebel.']; }
+   return ['Das Gitter hebt sich, wenn genau 15 Lot in der Waagschale liegen.','Die Gewichte deiner Sachen stehen in der Packliste im Feldbuch. Welche ergeben zusammen 15?'+(sum?' '+tf('(In der Schale liegen gerade {0} Lot.)',sum):''),'Leg Machete (8), Fackel (5) und Kompass (2) in die Schale – sonst nichts – und zieh den Hebel.']; }
   if(!f.auge) return ['Das Auge des Jaguars gehört zurück.','Setz die Kristalllinse in die leere Augenhöhle der Statue.'];
   if(!f.spalt) return ['Die Sonne muss den Jaguar erreichen.','Im Spalt der Ostwand steckt ein Steinpfropfen. Hebel ihn mit der Machete heraus.'];
   if(!f.karte) return ['Das Auge wirft eine Sternkarte an die Wand.','Tippe auf die Wand und markiere das Sternbild, das in Kapitel 3 im Osten stand. Deine Zeichnung ist im Feldbuch.','Es ist die Schildkröte: sechs Sterne im Kreis, einer darüber, einer in der Mitte.'];

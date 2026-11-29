@@ -1,0 +1,544 @@
+0|Turtle
+1|<b>On the cover, in Amalia’s hurried hand:</b><br><br>Lou, the Eye opens only once a year. <b>Tomorrow at sunrise.</b> I can’t wait until the storm is over.<br><br>Follow my drawings, Lou.<br><br>– A.
+2|<b>Packing list for Mateo’s mules</b> (weight in ounces)<div style="display:grid;grid-template-columns:1fr auto;gap:0 14px;font-style:normal;margin-top:6px">
+3|Radio set
+4|Calabash (empty)
+5|Lou’s penknife
+6|max-width:260px;margin:0 auto 10px
+7|<b>My temple.</b> Three tiers, the jaguar at the very top. That is where the Eye waits.<br><br>The crate knows the way there, Lou. You just have to find it on the map.
+8|<b>Lou!</b> The storm tore the bridge apart right after I got across. You’ll find a way over, I’m sure of it.<br><br>The stone door only opens when its four <b>animal heads</b> are in the right order.<br><br>• Above the door there are four <b>signs</b>. The <b>dots</b> beneath them count: one dot = the first animal, two dots = the second, and so on.<br>• Which animal belongs to which sign is revealed by the <b>relief</b> next to the door: beneath each animal its sign is carved.<br>• Then set the heads on the door from left to right.<br><br>The rain has washed mud over the relief – but underneath, everything is still there.
+9|<b>Lou,</b> the gate opens only for the <b>Day of the Eye</b>. The priests did not write it down in words, but with the sky:<br><br>The <b>sign</b> of the day is the constellation that stands <b>in the east</b> above the trees before sunrise. Its <b>number</b> is on the stele, right next to the constellation.<br><br>The Maya write numbers with dots and bars:<div style="display:grid;grid-template-columns:repeat(3,auto);gap:4px 10px;justify-content:center;align-items:center;font-style:normal;margin:8px 0">
+10|</div>A dot is one, a bar is five.
+11|<b>Your own drawing:</b> the constellation that stood in the east before sunrise.<div style="text-align:center"><svg viewBox="0 0 100 100" style="width:150px;height:150px">
+12|</svg></div>For the first time, you have drawn something you discovered yourself.
+13|<b>Lou,</b> in this hall the priests captured the moonlight. Four obsidian mirrors guide it through the room – if they are clean and positioned correctly.<br><br><b>The light must wake the jaguar.</b> Not the sun, not the moon. Only the jaguar opens the way.<br><br>Look closely at the beam before you turn the mirrors. You can only see it when there is dust in the air.
+14|<b>List of finds, 21 March 1926</b><br><br>Jaguar figurine of green jade, from the scale by the grille: <b>15 ounces</b>.<br><br><i>Below, in a scrawl:</i> Lou! I took the figurine off the scale pan – and the grille came crashing down. It won’t fit through the bars. Put exactly <b>15 ounces</b> in the pan and pull the lever. What your things weigh is in my packing list.
+15|Amalia’s field notebook
+16|Your little knife for sharpening pencils. The blade is short but sturdy.
+17|Carbide lamp (empty)
+18|A brass carbide lamp. Carbide goes in the bottom, water in the top – that makes gas, and the flint wheel lights it. It’s empty.
+19|Carbide lamp with carbide
+20|There’s carbide in the bottom now. It just needs water in the top chamber.
+21|Burning carbide lamp
+22|The carbide lamp hisses softly and burns with a bright white flame. Enough for your hand, not for the whole tent.
+23|A small tin. On the lid, in Amalia’s writing: “Carbide”. The lid is rusted shut.
+24|Grey, chalky lumps of carbide. With water they produce flammable gas.
+25|A dented enamel cup. Empty.
+26|Cup of rainwater
+27|Filled to the brim with rainwater.
+28|Amalia’s sketch
+29|A loose page
+30|Radio tube
+31|A spare tube for the radio set. Intact!
+32|Amalia’s brass pocket compass. The needle reliably points north.
+33|Amalia’s message
+34|A heavy machete. The blade is sharp enough for lianas and vines.
+35|A long, tough liana. Stronger than many a rope.
+36|Three old but sturdy wooden planks.
+37|A dried gourd bowl. Empty.
+38|Calabash of water
+39|Filled to the brim with clear water from the cenote.
+40|Amalia’s page about the calendar
+41|A torch, its head wrapped in oily cloth. It has stayed dry.
+42|Burning torch
+43|The torch burns bright and warm. It will last a while.
+44|Amalia’s page about the mirrors
+45|A plate of black obsidian in a stone frame. Undamaged!
+46|A handful of fine grey ash. It puffs up with every movement.
+47|A perfectly clear crystal lens, as big as your palm. A soft light glows inside it. The Eye of the Jaguar.
+48|Amalia’s list of finds
+49|A green jade handle with a square peg at one end. It looks as if it belongs somewhere.
+50|The map
+51|The radio set
+52|The Expedition Tent
+53|Chapter 1
+54|Yucatán, 1926. A thunderstorm shakes the expedition camp as if it wanted to tear the tents into the jungle.
+55|A clap of thunder wakes you. The lantern is out. Amalia’s cot is empty, her boots are gone.
+56|Her field notebook lies on your pillow. Professor Amalia Ortiz has gone out into the storm alone.
+57|Pitch dark. Only the lightning lights up the tent. Next to you lies <b>Amalia’s field notebook</b> – tap it twice below to read it.
+58|Carbide straight into the water? It fizzes and stinks – and the gas would be lost. That belongs in the lamp.
+59|First the carbide goes into the bottom of the lamp, then water into the top.
+60|The tin is still closed. The lid is rusted shut.
+61|The cup is empty.
+62|The cup is empty. Where will you get water tonight?
+63|There’s nothing to cut on the lamp.
+64|Careful! You don’t want to set Amalia’s notebook on fire.
+65|A compass and a tube. Nice, but useless together.
+66|You slide the penknife under the rim and lever. Crack – the lid pops off. Inside: grey, chalky lumps of <b>carbide</b>.
+67|You unscrew the lamp and fill the bottom with carbide. Now it needs <b>water</b>.
+68|You pour the rainwater into the top chamber. It hisses, gas streams from the nozzle – you spin the flint wheel, and a bright white <b>flame</b> leaps up!
+69|Click! The lock springs open, the lid lifts. In the straw lie a <b>radio tube</b> and a <b>compass</b>.
+70|The storm lantern burns calm and warm.
+71|The big storm lantern. There’s still kerosene in it – but the matches next to it are <b>completely soaked</b> by the rain.
+72|The carbide lamp is cold and empty. You won’t light anything with it.
+73|The carbide lamp isn’t burning yet. It needs water.
+74|Water in the lantern? Then it will never burn again.
+75|Whittling at the wick won’t help. It needs a flame.
+76|It’s already burning.
+77|You hold the flame of the carbide lamp to the wick. The storm lantern flickers to life – warm light fills the whole tent!
+78|Rainwater drips through a tear in the tent roof. Drip. Drip. Dangerously close to the radio set.
+79|Carbide in the rain? It would fizz at once – and be lost.
+80|The tin is closed. And carbide shouldn’t get wet anyway – at least not here.
+81|Hold the lamp under the leak? First it needs carbide in the bottom, and you’d better catch the water in a container.
+82|Letting it drip straight in would take forever. Better catch the water in something.
+83|The cup is already full.
+84|You hold the cup under the leak. Drip, drip, drip … tonight it doesn’t take long. A <b>cup full of rainwater</b>.
+85|Between food tins stands a small <b>tin</b>. On the lid, in Amalia’s writing: “Carbide”.
+86|Beans, peaches, coffee. None of it helps you now.
+87|Jars of dried beans and pickled chilies. Mateo swears by them.
+88|In the green metal box lies a brass <b>carbide lamp</b>. Empty, but undamaged.
+89|The green metal box is empty – except for a few spare nozzles.
+90|Amalia’s pickaxe. She has scratched every find into the handle with a knife tip – there are many notches.
+91|Binoculars. In this rain, all you’d see is water.
+92|A coiled rope. Far too heavy to drag along – Amalia left it here too.
+93|Amalia’s cot. The mosquito net hangs limply. She threw back the blanket and simply left.
+94|You feel your way across the blanket. In the dark you can’t make out anything – just fabric and mosquito net.
+95|A <b>loose page</b> peeks out from under Amalia’s pillow. A drawing – left for you.
+96|The pillow smells of smoke and coffee. Of Amalia.
+97|You take the dented <b>tin cup</b> from the table. Empty.
+98|A large map lies on the table. In the dark it’s just a pale patch.
+99|Amalia’s map, full of ruins.
+100|In the small circle of light you only see scraps of the map. You need proper light in the tent.
+101|Water on the map? Then it’s ruined.
+102|You place the compass on the map. North is at the top – like on any decent map.
+103|Outside the storm rages. Somewhere out there in the jungle is Amalia. Alone.
+104|The tent pole creaks with every gust. Hopefully it holds.
+105|The radio set crackles.
+106|The expedition’s radio set. The back is open: in one socket <b>a tube is missing</b>. Without it, it stays silent.
+107|Fire and electrics – better not.
+108|Water in the radio? That would be the end of it.
+109|The compass needle trembles next to the coils. Nothing else happens.
+110|Poke around in the wires with a knife? Then it really will be broken.
+111|You push the tube into the socket. It begins to glow orange …
+112|Supply crates: flour, beans, coffee. Mateo took the mules to the village before the storm.
+113|Your drawing folder. Sketches of shards, columns and glyphs – all copied, nothing discovered yourself. On top: your <b>penknife</b>.
+114|Your drawings. One day, Amalia said, you’ll draw something no one has ever seen.
+115|Your hammock. You hardly slept tonight.
+116|You take the <b>radio tube</b> and the <b>compass</b> out of the straw.
+117|Only straw left.
+118|A heavy crate with a combination lock. It’s too dark to make out the digits.
+119|Amalia’s crate. Four digits. Burned into the lid: <b>N 20° __′ · W 88° __′</b>
+120|A little knife against a brass lock? No chance.
+121|In the beam of light you see four little digit wheels. But which number?
+122|The compass points north. The crate stays shut.
+123|You always have something to draw with, don’t you?
+124|Your drawing folder is in the hammock on the right.
+125|Without light you won’t get far here. There’s a lamp on the shelf.
+126|Look in the green metal box on the shelf on the left.
+127|A carbide lamp needs carbide.
+128|There are tins at the top of the shelf.
+129|The lid of the tin is rusted shut.
+130|Lever it open with something thin and sturdy.
+131|Combine the tin with the penknife.
+132|The carbide belongs in the lamp.
+133|Combine the carbide and the carbide lamp.
+134|Carbide alone doesn’t burn. It needs water.
+135|There’s a cup on the map table.
+136|There’s more than enough water tonight.
+137|Hold the cup under the leak in the tent roof.
+138|Now the lamp just needs water.
+139|Combine the carbide lamp with the cup of water.
+140|The small flame isn’t enough for the whole tent.
+141|The big storm lantern still has kerosene – only the matches are wet.
+142|Use the burning carbide lamp on the storm lantern.
+143|Amalia left you something. Where did she sleep?
+144|Look under the pillow on Amalia’s cot.
+145|The crate wants coordinates: the minutes after N 20° and W 88°.
+146|Amalia’s sketch shows which ruin on the map is her temple: three tiers, the jaguar on top. Read off at the edge of the map where it lies.
+147|The temple lies at N 20° 43′ and W 88° 17′. The code is 4317.
+148|The crate is open.
+149|Take what’s inside.
+150|The radio set has an empty socket.
+151|Put the radio tube into the radio set.
+152|Chapter 1 complete
+153|The crackling falls silent. But you’ve heard enough: Amalia is at the temple, and she needs you before sunrise.<br><br>You pack her notebook, the compass, your penknife and the carbide lamp. Then you step out into the rain. For the first time you aren’t just following – you’re leading the way.
+154|The lintel
+155|<p><i>The same signs as under the animals in the relief!</i></p>
+156|<p><i>Where have you seen these signs before?</i></p>
+157|The relief
+158|<p><i>Four of these signs are also above the door!</i></p>
+159|The stone door
+160|<p><i>Above the door, on the lintel, signs are carved. You should take a closer look at them.</i></p>
+161|A deep grinding. The discs click into place – and the stone door swings inward. Behind it: a dark passage.
+162|You push against the door. Nothing moves. The order must be wrong.
+163|The Path by the Cenote
+164|Chapter 2
+165|The rain has eased. A full moon hangs over the jungle, and the path gleams silver.
+166|At the end of the path the earth opens up: a cenote, a sacred Maya well, deep and still.
+167|On the other side stands a temple wall. And the rope bridge leading there … is torn.
+168|The cenote. Across it the temple door – but the bridge is torn. <b>Amalia’s rucksack</b> leans against the bridge post.
+169|Hack up the calabash? Then you’d have no container at all.
+170|The planks belong on the bridge, not on each other.
+171|The liana is long enough. Don’t shorten it!
+172|Let the flame burn. You need the water elsewhere.
+173|The full moon. So bright you could almost read.
+174|One liana is missing now – soon it will hang on the bridge.
+175|Thick, tough lianas hang down from the tree. Strong as ropes.
+176|With the little penknife? You’d be sawing until sunrise.
+177|One liana is enough.
+178|Two powerful strokes – and a long <b>liana</b> falls at your feet.
+179|A <b>machete</b> is stuck in the tree stump. You wiggle it – and pull it out.
+180|An old tree stump with a fresh notch.
+181|Amalia’s rucksack! Right on top lies a <b>page from her notebook</b> – for you.
+182|Amalia’s rucksack. She left it here to be faster.
+183|The bridge sways, the planks creak – but it holds. Step by step you balance <b>across</b> to the temple door. Now you can also make out the <b>signs above the door</b> and the muddy relief next to it.
+184|The bridge holds. You can go back and forth any time.
+185|One hand rope is torn and hangs in the water, and planks are missing in the middle. You can’t get across like this.
+186|The gaps are filled, but the hand rope is still missing. You don’t dare cross without something to hold on to.
+187|The hand rope is new. But there are still gaps between the boards in the middle.
+188|Break even more? Better not.
+189|You can’t reach the water from here. It’s far below.
+190|You knot the liana on as a new hand rope. The bridge is <b>whole again</b>!
+191|You knot the liana to the posts as a new <b>hand rope</b>. Boards are still missing.
+192|You lay the planks into the gaps. The bridge is <b>whole again</b>!
+193|You push the planks into the gaps and wedge them tight. A hand rope is still missing.
+194|Far below, the water of the cenote glitters. You can’t reach it from up here.
+195|Too deep to scoop from up here. Is there a way down somewhere?
+196|You need the liana for the bridge.
+197|Stone steps lead down the wall of the cenote to the water.
+198|You climb down the steps and fill the calabash <b>with water</b>.
+199|The calabash is already full.
+200|A small offering shrine. Cacao beans, three empty gourd bowls. You take a <b>calabash</b> – with a silent apology to the gods.
+201|Cacao beans and two calabashes. You’d better leave the rest.
+202|A pile of old planks. Green vines hold it tightly wrapped.
+203|The vines are tough. With the penknife it would take hours.
+204|A few strokes and the vines fall. You pull out three sturdy <b>planks</b>.
+205|There are signs above the door. From here it’s much too far to make out any details.
+206|The lintel.
+207|The door is open.
+208|The stone door is on the other side. First you have to get across.
+209|The stone door.
+210|Next to the door: a stone slab full of mud. Too far away.
+211|The relief is thickly coated with dried mud. Underneath you can make out shapes.
+212|The relief.
+213|The calabash is empty.
+214|Scrape with the machete? Then you’ll destroy the relief.
+215|Scraping would damage the figures.
+216|Too far away. First you have to get across.
+217|You pour the water over the relief. The mud dissolves in brown streams – and <b>animals and signs</b> appear underneath!
+218|Amalia was here. Maybe she left something behind.
+219|Look in the rucksack by the bridge post.
+220|Everything is overgrown here. You need a tool.
+221|There’s a machete stuck in the tree stump on the left.
+222|The bridge needs a new hand rope.
+223|The lianas on the tree are as tough as ropes.
+224|Use the machete on the lianas.
+225|Boards are missing from the bridge.
+226|At the bottom right lies a pile of planks, held down by vines.
+227|Use the machete on the pile of planks.
+228|Now you can repair the bridge.
+229|Use the liana and the planks on the bridge.
+230|The bridge is whole again.
+231|Tap the bridge to cross it.
+232|The relief is covered in mud. Water would wash it off.
+233|You need a container. There are calabashes in the offering shrine.
+234|There’s plenty of water in the cenote.
+235|The stone steps on the right lead down to the water. Use the calabash on the steps.
+236|Now the relief.
+237|Pour the water over the relief next to the door.
+238|Above the door are the same signs as under the animals in the relief.
+239|Take the sign with one dot and find it in the relief: the animal above it goes on the far left. Then two dots, three, four.
+240|From left to right: bat, jaguar, frog, monkey.
+241|Chapter 2 complete
+242|The passage behind the door smells of stone and centuries. You turn up the carbide lamp and step inside.<br><br>At the end of the passage: stairs leading up to the temple. And in the sky the stars are beginning to fade.
+243|The stele
+244|The sky
+245|<p><i>You pull out your pencil and copy it, star by star, into Amalia’s notebook.</i></p>
+246|The calendar wheel
+247|You turn the jade handle. A deep grinding runs through the stone – the wheel splits apart, and the gate swings open. Behind it, a staircase leads into the temple.
+248|You turn the jade handle. It grinds – then the wheel jams. This isn’t the day.
+249|The Gate of the Calendar
+250|Chapter 3
+251|The stairs behind the stone door lead upward, through roots and mist, to the foot of the temple.
+252|The moon has set. Stars stand above the trees, and far in the east the sky is already turning violet.
+253|Before you: a mighty gate with a stone wheel. And your carbide lamp begins to flicker.
+254|The Gate of the Calendar. Your carbide lamp sputters – the carbide is almost used up. It won’t last much longer.
+255|The torch is handy enough already.
+256|Careful with the notebook!
+257|Jade is hard, but the machete would only scratch it.
+258|Wet cloth won’t burn.
+259|You hold the oily cloth to the last flame of the carbide lamp. Whoosh – the <b>torch is burning</b>! At the same moment the carbide lamp goes out. It has done its job.
+260|The constellation in the east.
+261|Countless stars twinkle above the trees. But where exactly is east? Without knowing that, it’s just glitter.
+262|The torch dazzles you. You see even less in the sky now.
+263|The lamp only dazzles you.
+264|East – that’s where the constellation is.
+265|East is to the right. Could that be important?
+266|High above the gate rises the pyramid. Somewhere up there the Eye is waiting.
+267|A stone grimace above the gate. It grins as if it knew the answer.
+268|A stele hides behind thick roots. You can make out carved lines, but the roots cover almost everything.
+269|The stele lies in the deep shadow of the trees. The signs are just dark smudges – you need light.
+270|The stele.
+271|The roots are as thick as arms. The penknife won’t help here.
+272|The stele isn’t dirty – just overgrown.
+273|The carbide lamp flickers too weakly. For the stele you need brighter light.
+274|The torch isn’t burning yet.
+275|The roots are already gone.
+276|Stroke by stroke you cut through the roots. Behind them a <b>stele</b> appears, covered all over with signs. But in the shadow of the trees they’re hard to read.
+277|In the torchlight you see: behind the roots there is a stele. But it’s completely overgrown.
+278|The stele in the torchlight.
+279|In the iron wall sconce sits a <b>torch</b>. The oily cloth has stayed dry.
+280|An empty torch sconce.
+281|The gate is open.
+282|A stone <b>calendar wheel</b> with two rings. In the middle an empty square hole – a handle is missing here.
+283|The calendar wheel.
+284|Pry the wheel open with the machete? That’s stone. And thousands of years old.
+285|The penknife doesn’t fit the square hole.
+286|In the torchlight you see the rings more clearly. But you can’t turn them like this.
+287|The square peg fits perfectly. With a click the <b>jade handle</b> sits in the middle of the wheel.
+288|A feathered serpent of stone guards the stairs.
+289|The serpent’s mouth is empty.
+290|You reach deep into the mouth – and pull out a <b>jade handle</b>.
+291|The serpent’s mouth is pitch black. Reach in without seeing what’s inside? Better not.
+292|The carbide lamp is barely flickering – the mouth stays dark.
+293|Poke around blindly with the machete? You might break something.
+294|The mouth is empty.
+295|You shine the light into the mouth. Far back, between the stone teeth, <b>something green gleams</b>.
+296|You lift the lid off the clay jar. Inside, dry and safe: a <b>page from Amalia’s notebook</b>.
+297|The jar is empty.
+298|The steps are slippery with dew.
+299|Your lamp is about to go out. You need a new light.
+300|There’s a torch in the wall sconce next to the gate.
+301|The torch needs a flame.
+302|Combine the torch with the carbide lamp while it’s still burning.
+303|Amalia surely left you something again.
+304|Look in the clay jar on the stairs.
+305|The calendar wheel is missing its handle. It must be somewhere around here.
+306|The mouth of the stone serpent is so dark …
+307|Shine the burning torch into the serpent’s mouth.
+308|Something is gleaming in the mouth.
+309|Reach in: tap the mouth.
+310|The jade handle has a square peg.
+311|Put the jade handle into the middle of the calendar wheel.
+312|Amalia writes: the number is on the stele.
+313|The stele on the left is overgrown with roots.
+314|Use the machete on the roots.
+315|The sign of the day is the constellation in the east. But where is east?
+316|You have a compass with you.
+317|Use the compass on the sky.
+318|Set the constellation from the east on the wheel – and the number that stands next to it on the stele.
+319|The constellation in the east is the turtle. On the stele next to it: two bars and one dot.
+320|Outer ring: turtle. Inner ring: 11 (two bars, one dot).
+321|Chapter 3 complete
+322|The stairs behind the gate lead down, not up. The air grows cool, the torch flickers.<br><br>Below, a hall opens up, so dark that the torchlight is lost in it. Somewhere above you a narrow beam of moonlight falls through the stone.<br><br>You take the torch with you down below.
+323|The mirrors
+324|The moonbeam leaps from mirror to mirror – and strikes the stone jaguar. It glows silver! A grinding: a small <b>compartment</b> opens in the jaguar altar, and the heavy door slides aside.
+325|The beam hits the sun altar. It shines briefly – then nothing.
+326|The beam hits the moon altar. It shimmers silver – but nothing happens.
+327|The beam hits the door. Stone stays stone.
+328|A mirror stands crosswise and swallows the light.
+329|The beam fades away against the wall.
+330|The Hall of Mirrors
+331|Chapter 4
+332|The stairs end in a hall so vast that the light of your torch is lost in it.
+333|From high above, a thin beam of moonlight falls through a shaft in the ceiling.
+334|Somewhere in this darkness the way must go on. Amalia came through here.
+335|Pitch dark. Your torch lights only a few steps. On the wall to the left you feel an empty <b>torch sconce</b>.
+336|Ash in the calabash? Then it gets dirty – and the ash gets wet.
+337|Wet ash doesn’t make dust anymore.
+338|Careful! Obsidian splinters.
+339|First the plate has to go in its place. Then you clean them all together.
+340|The torch burns steadily in the sconce and lights up the whole hall.
+341|An iron torch sconce on the wall. Empty.
+342|It’s already in place.
+343|You put the torch into the sconce. High up on the wall its light spreads – now you can see the <b>whole hall</b>.
+344|The torch isn’t burning.
+345|A shaft in the ceiling. The last moonlight of the night falls through it.
+346|The moonbeam hangs like a silver thread in the dusty air. Now you can see where it falls in.
+347|A beam of moonlight – so thin you can barely see it. Where it falls, you can only guess.
+348|Water in the beam? It glitters briefly, but that doesn’t make it visible.
+349|The torch just outshines the moonlight.
+350|You can’t cut light.
+351|You throw the ash into the air. Fine dust swirls up – and suddenly the <b>moonbeam is visible</b>: a silver thread falling slantwise through the hall.
+352|An altar with a stone <b>sun</b>.
+353|An altar. In the dark you can only make out a round shape.
+354|The door is open. Behind it a passage leads deeper into the temple.
+355|A heavy stone door. No handle, no lock. It must open some other way.
+356|There’s something big and dark there. A door?
+357|The machete would only break.
+358|An altar with a stone <b>crescent moon</b>.
+359|An altar. In the dark you can only make out a crescent.
+360|In the compartment, on red cloth, lies a <b>crystal lens</b>. It glows from within. The Eye of the Jaguar!
+361|The compartment is empty.
+362|An altar with a snarling <b>jaguar head</b>. Its eyes are empty hollows.
+363|An altar. In the dark you think you see teeth.
+364|Large dark plates on stone pedestals. In the dark you can’t make out more.
+365|Three obsidian mirrors on rotating pedestals – the fourth pedestal on the right is <b>empty</b>.
+366| And they’re all dull with dust.
+367|Four obsidian mirrors. But they’re <b>dull with dust</b> – like this they reflect nothing.
+368|The mirrors are clean. But how are you supposed to align them when you can barely see the moonbeam?
+369|The mirrors are positioned correctly.
+370|The mirrors.
+371|Scraping would scratch the obsidian.
+372|Ash on the mirrors? Then they’ll be even duller.
+373|In the dark you can’t see what you’re cleaning.
+374|You pour water over the mirrors and wipe them with your sleeve. The obsidian becomes <b>clean</b> and reflects the torchlight.
+375| You still have to fill the fourth pedestal.
+376|The mirror plate sits firmly.
+377|An empty pedestal. A mirror plate is missing here.
+378|A stone pedestal.
+379|The plate snaps into the pedestal with a satisfying click. <b>Four mirrors</b>.
+380| But this one is dusty too.
+381|There’s no mirror here yet.
+382|A shallow stone basin, filled to the brim with rainwater.
+383|You fill the calabash with rainwater.
+384|A large stone bowl. It smells of old fire.
+385|A stone brazier full of cold <b>ash</b>. You take a handful.
+386|Only a little ash left.
+387|The ash has long gone cold. Nothing will burn there anymore.
+388|Something pale lies on the floor.
+389|On the floor lies a <b>page from Amalia’s notebook</b>, weighed down with a small stone.
+390|A heap of stones. In the dark you almost trip over it.
+391|A pile of rubble. Beneath it sticks out the <b>edge of a black plate</b>. The stones are far too heavy to move with bare hands.
+392|Only rubble left.
+393|The penknife would snap at once.
+394|You can’t lever with that.
+395|In the dark you can’t see where to set it.
+396|There’s nothing left here.
+397|You use the machete as a lever. A stone rolls aside – and you pull out an obsidian <b>mirror plate</b>. Intact!
+398|With the torch in your hand you can only see a few steps.
+399|There’s a torch sconce on the wall to the left.
+400|Put the burning torch into the sconce.
+401|Amalia was here.
+402|A page from her notebook lies on the floor.
+403|One pedestal is missing its mirror.
+404|A black plate sticks out from under the rubble on the right.
+405|Use the machete as a lever on the pile of rubble.
+406|The plate belongs on the empty pedestal.
+407|Use the mirror plate on the empty pedestal on the right.
+408|The mirrors are dull with dust.
+409|Water would make them clean. There’s rainwater in the basin under the shaft.
+410|Fill the calabash at the basin and pour it over the mirrors.
+411|Now clean the mirrors.
+412|Use the calabash of water on the mirrors.
+413|Amalia writes: you can only see the beam when there is dust in the air.
+414|There’s old ash in the brazier on the left.
+415|Now make the beam visible.
+416|Throw the ash into the moonbeam under the shaft.
+417|The beam must hit the jaguar – not the sun, not the moon.
+418|The beam comes in at the bottom left and travels upward. Each mirror turns it around a corner. Mirrors standing crosswise swallow it.
+419|From bottom left to top right: beam to the right, then down, then right, then up to the jaguar. The mirrors are set: / \ \ /
+420|The jaguar altar has opened.
+421|Tap the compartment in the jaguar altar.
+422|Chapter 4 complete
+423|You hold the Eye of the Jaguar in your hand. It is warm, as if it had been waiting for you.<br><br>You take the torch back out of the sconce. Beyond the open door a passage leads upward – and from there you hear a voice. “Lou? Lou, is that you?”
+424|“Lou! It really is you!” Amalia laughs and coughs at the same time. “I’m fine, just a sprained ankle. I was too greedy, Lou. I took the jaguar figurine off the scale – and bang, the grille came down.”<br><br>She pushes a page through the bars. “Here. I weighed the figurine. Put exactly that much in the scale pan and the grille will rise. The Eye – do you have the Eye? The sun is about to rise!”
+425|“Exactly 15 ounces, Lou. What your things weigh is in my packing list – at the front of the notebook.”
+426|“The Eye belongs in the jaguar’s empty eye socket. Quickly!”
+427|“The slit in the east wall! There’s a stone stuck in it. The sun has to get in.”
+428|“Look, Lou! A star map! Draw it – find the constellation that stood in the east tonight.”
+429|“You drew it. You, Lou.”
+430|The scale
+431|In the pan lies: {0}. Tap an item to take it back.
+432|The scale pan is empty. Put items from your pack into it (select an item, then tap the pan).
+433|The star map
+434|The turtle. It stands right in the middle of the light – and around it stars that are on no map in the world. Amalia lays her hand on your shoulder.
+435|The turtle! Behind the grille, Amalia presses her face to the bars. “Lou … it’s beautiful. And now please get me out of here!”
+436|You draw – but the lines don’t form any constellation you know. Which one stood in the east tonight?
+437|The Chamber of the Jaguar
+438|Chapter 5
+439|The passage climbs steeply. At the end: warm light – and a voice.
+440|“Lou? Lou, is that you?”
+441|You stumble into a small chamber. A stone jaguar gazes east. And behind a grille of stone stands Amalia.
+442|Amalia! She stands behind a stone grille and waves to you. Tap her to talk to her.
+443|Careful with the Eye!
+444|The Eye needs sunlight, not fire.
+445|Amalia is free.
+446|Amalia behind the grille.
+447|“Keep the Eye, Lou. It belongs in the jaguar, not with me.”
+448|“The bars are made of stone, Lou. A machete won’t help. The scale!”
+449|“Thanks, I have my lantern.”
+450|“Keep it. It’s your notebook now too.”
+451|A torch on the wall. Amalia must have lit it.
+452|A stone scale beam. The pan hangs on the left, on the right a chain leads up to the grille.
+453|The scale pan hangs low now. The grille has locked in place.
+454|The scale pan.
+455|The grille is already up.
+456|You put {0} in the pan.
+457|The Eye on the scale? Never – it belongs in the jaguar.
+458|You won’t let go of Amalia’s notebook.
+459|A sheet of paper weighs next to nothing.
+460|The lever has been pulled.
+461|You pull the lever. The empty pan swings up – nothing happens.
+462|You pull the lever. The pan sinks, the chain tightens – and with a deep rumble the <b>grille</b> rises! It locks into place at the top. Amalia limps out and hugs you. You take your things back out of the pan.
+463|You pull the lever. The scale wobbles, the chain jerks – then everything sags back. The grille stays down.
+464|A mighty jaguar of stone. It gazes east, toward the slit in the wall.
+465|The Eye sits in the eye socket and shimmers.
+466|The jaguar’s head. One of its eye sockets is <b>empty</b> – round and smooth, as if waiting for something.
+467|You set the crystal lens into the eye socket. It fits perfectly – the <b>Eye of the Jaguar</b> is back.
+468|Scratch at the jaguar? Better not.
+469|The Eye isn’t woken by fire.
+470|The first sunlight falls through the slit.
+471|A narrow slit in the east wall. A stone plug is stuck fast in it; pink morning light glimmers around its edges.
+472|The plug is stuck far too tight for the little knife.
+473|Stone doesn’t burn.
+474|Yes, that’s east. But the stone has to come out.
+475|The slit is clear.
+476|You use the machete as a lever. One jolt – the stone plug tumbles out, and pink-golden <b>morning light</b> falls into the chamber.
+477|The star map.
+478|A smooth, dark wall. Completely empty.
+479|Amalia is standing behind the grille.
+480|Talk to her: tap Amalia.
+481|The grille rises when exactly 15 ounces lie in the scale pan.
+482|The weights of your things are in the packing list in the notebook. Which ones add up to 15?
+483|(There are {0} ounces in the pan right now.)
+484|Put the machete (8), the torch (5) and the compass (2) in the pan – nothing else – and pull the lever.
+485|The Eye of the Jaguar must go back.
+486|Put the crystal lens into the statue’s empty eye socket.
+487|The sun has to reach the jaguar.
+488|A stone plug is stuck in the slit in the east wall. Lever it out with the machete.
+489|The Eye casts a star map onto the wall.
+490|Tap the wall and mark the constellation that stood in the east in chapter 3. Your drawing is in the notebook.
+491|It’s the turtle: six stars in a circle, one above, one in the middle.
+492|The Eye of the Jaguar
+493|The sun rises over the jungle, and the star map slowly fades on the wall. But it isn’t lost: it is in Amalia’s notebook – drawn by you.<br><br>“Do you know what this means, Lou?” Amalia says quietly. “This discovery bears your name. Not mine.”<br><br><b>The End.</b>
+494|<br><br>A sunbeam falls through the slit and strikes the Eye. It flares up – and <b>points of light</b> appear on the wall. A star map!
+495|A storm in the jungle. A missing archaeologist. And a temple that reveals its secret only once a year.
+496|Tap things in the tent to examine them.
+497|Scorpion
+498|Snake
+499|Bird
+500|Bat
+501|Deer
+502|Penknife
+503|Tin
+504|Carbide
+505|Tin cup
+506|Compass
+507|Machete
+508|Liana
+509|Planks
+510|Calabash
+511|Torch
+512|Mirror plate
+513|Ash
+514|Crystal lens
+515|Jade handle
+516|Adventure
+517|E (East)
+518|W (West)
+519|Tent
+520|Theodolite
+521|Cooking pot
+522|Monkey
+523|Toucan
+524|Frog
+525|Jaguar
+526|Amalia
+527|N 20° · W 88°
+528|Amalia’s expedition map. Along the edges: the minutes of latitude (left) and longitude (top). She has marked ruins all over the jungle. The little tent with the red flag is your camp.
+529|Tap the map to zoom in.
+530|Krrrsch … <b>Lou?</b> … Lou, can you hear me? … krrr … at the temple … the bridge is … krrrsch … <b>before sunrise</b> … follow my drawings … krrrrrr …
+531|Then only static. But Amalia is alive – and she needs you.
+532|Six animals walk across the stone – and beneath each one a sign is carved.
+533|Above the door: four signs, cut deep into the stone. Beneath each a row of dots – one, two, three, four.
+534|Four stone discs with animal heads. Tap a disc to turn it. The first animal goes on the left.
+535|Push against the door
+536|In the torchlight: six rows. On the left a constellation each, on the right a number made of dots and bars.
+537|The compass shows: <b>east is to the right</b>, where the sky is already shimmering violet. And right there stands a constellation.
+538|Two stone rings. Tap the outer or inner ring to turn it. Whatever is in the golden circles at the top is selected.
+539|Turn the jade handle
+540|Seen from above: four mirrors on their pedestals. The moonbeam comes in at the bottom; at the top stand the three altars and the door. Tap a mirror to turn it.
+541|Let the light through
+542|The Eye casts points of light onto the wall – a whole star map. Tap the stars of the constellation that stood in the east tonight. Then draw.
+543|Draw

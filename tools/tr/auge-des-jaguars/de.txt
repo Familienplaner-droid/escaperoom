@@ -1,0 +1,544 @@
+0|Schildkröte
+1|<b>Auf dem Umschlag, in Amalias eiliger Schrift:</b><br><br>Lou, das Auge öffnet sich nur einmal im Jahr. <b>Morgen bei Sonnenaufgang.</b> Ich kann nicht warten, bis der Sturm vorbei ist.<br><br>Folge meinen Zeichnungen, Lou.<br><br>– A.
+2|<b>Packliste für Mateos Maultiere</b> (Gewicht in Lot)<div style="display:grid;grid-template-columns:1fr auto;gap:0 14px;font-style:normal;margin-top:6px">
+3|Funkgerät
+4|Kalebasse (leer)
+5|Lous Federmesser
+6|max-width:260px;margin:0 auto 10px
+7|<b>Mein Tempel.</b> Drei Stufen, ganz oben der Jaguar. Dort wartet das Auge.<br><br>Die Kiste kennt den Weg dorthin, Lou. Du musst ihn nur auf der Karte finden.
+8|<b>Lou!</b> Der Sturm hat die Brücke zerrissen, gleich nachdem ich drüben war. Du findest einen Weg hinüber, da bin ich sicher.<br><br>Die Steintür öffnet sich nur, wenn ihre vier <b>Tierköpfe</b> in der richtigen Reihenfolge stehen.<br><br>• Über der Tür stehen vier <b>Zeichen</b>. Die <b>Punkte</b> darunter zählen: ein Punkt = das erste Tier, zwei Punkte = das zweite, und so weiter.<br>• Welches Tier zu welchem Zeichen gehört, verrät das <b>Relief</b> neben der Tür: Unter jedem Tier ist sein Zeichen eingemeißelt.<br>• Dann die Köpfe auf der Tür von links nach rechts einstellen.<br><br>Der Regen hat Schlamm über das Relief gespült – aber darunter ist alles noch da.
+9|<b>Lou,</b> das Tor öffnet sich nur für den <b>Tag des Auges</b>. Die Priester haben ihn nicht mit Worten aufgeschrieben, sondern mit dem Himmel:<br><br>Das <b>Zeichen</b> des Tages ist das Sternbild, das vor Sonnenaufgang <b>im Osten</b> über den Bäumen steht. Seine <b>Zahl</b> steht auf der Stele, gleich neben dem Sternbild.<br><br>Die Maya schreiben Zahlen mit Punkten und Strichen:<div style="display:grid;grid-template-columns:repeat(3,auto);gap:4px 10px;justify-content:center;align-items:center;font-style:normal;margin:8px 0">
+10|</div>Ein Punkt ist eins, ein Strich ist fünf.
+11|<b>Deine eigene Zeichnung:</b> das Sternbild, das vor Sonnenaufgang im Osten stand.<div style="text-align:center"><svg viewBox="0 0 100 100" style="width:150px;height:150px">
+12|</svg></div>Zum ersten Mal hast du etwas gezeichnet, das du selbst entdeckt hast.
+13|<b>Lou,</b> in dieser Halle haben die Priester das Mondlicht eingefangen. Vier Spiegel aus Obsidian lenken es durch den Raum – wenn sie blank sind und richtig stehen.<br><br><b>Das Licht muss den Jaguar wecken.</b> Nicht die Sonne, nicht den Mond. Nur der Jaguar öffnet den Weg.<br><br>Sieh dir den Strahl genau an, bevor du die Spiegel drehst. Man sieht ihn nur, wenn Staub in der Luft liegt.
+14|<b>Fundliste, 21. März 1926</b><br><br>Jaguarfigur aus grüner Jade, von der Waage am Gitter: <b>15 Lot</b>.<br><br><i>Darunter, krakelig:</i> Lou! Ich habe die Figur von der Waagschale genommen – und das Gitter ist heruntergekracht. Durch die Stäbe passt sie nicht. Leg genau <b>15 Lot</b> in die Schale und zieh den Hebel. Was deine Sachen wiegen, steht in meiner Packliste.
+15|Amalias Feldbuch
+16|Dein kleines Messer zum Bleistiftspitzen. Die Klinge ist kurz, aber fest.
+17|Karbidlampe (leer)
+18|Eine Karbidlampe aus Messing. Unten gehört Karbid hinein, oben Wasser – dann entsteht Gas, und das Funkenrad zündet es. Sie ist leer.
+19|Karbidlampe mit Karbid
+20|Unten steckt jetzt Karbid. Fehlt nur noch Wasser im oberen Fach.
+21|Brennende Karbidlampe
+22|Die Karbidlampe zischt leise und brennt mit heller, weißer Flamme. Für die Hand reicht das, für das ganze Zelt nicht.
+23|Eine kleine Blechdose. Auf dem Deckel steht in Amalias Schrift: „Karbid“. Der Deckel ist festgerostet.
+24|Graue, kreidige Brocken Karbid. Mit Wasser entsteht daraus brennbares Gas.
+25|Ein verbeulter Emaillebecher. Leer.
+26|Becher mit Regenwasser
+27|Randvoll mit Regenwasser.
+28|Amalias Skizze
+29|Eine lose Seite
+30|Funkröhre
+31|Eine Ersatzröhre für das Funkgerät. Heil!
+32|Amalias Taschenkompass aus Messing. Die Nadel zeigt zuverlässig nach Norden.
+33|Amalias Nachricht
+34|Eine schwere Machete. Die Klinge ist scharf genug für Lianen und Ranken.
+35|Eine lange, zähe Liane. Hält mehr aus als manches Seil.
+36|Drei alte, aber feste Holzplanken.
+37|Eine getrocknete Kürbisschale. Leer.
+38|Kalebasse mit Wasser
+39|Randvoll mit klarem Wasser aus dem Cenote.
+40|Amalias Seite über den Kalender
+41|Eine Fackel, der Kopf mit öligem Tuch umwickelt. Sie ist trocken geblieben.
+42|Brennende Fackel
+43|Die Fackel brennt hell und warm. Sie wird eine Weile halten.
+44|Amalias Seite über die Spiegel
+45|Eine Platte aus schwarzem Obsidian in einem Steinrahmen. Unbeschädigt!
+46|Eine Handvoll feiner, grauer Asche. Sie staubt bei jeder Bewegung.
+47|Eine vollkommen klare Linse aus Kristall, so groß wie deine Handfläche. In ihr glimmt ein weiches Licht. Das Auge des Jaguars.
+48|Amalias Fundliste
+49|Ein Griff aus grüner Jade mit einem eckigen Zapfen am Ende. Er sieht aus, als gehöre er irgendwo hinein.
+50|Die Karte
+51|Das Funkgerät
+52|Das Expeditionszelt
+53|Kapitel 1
+54|Yucatán, 1926. Ein Gewitter rüttelt am Expeditionslager, als wollte es die Zelte in den Dschungel reißen.
+55|Ein Donnerschlag weckt dich. Die Laterne ist aus. Amalias Feldbett ist leer, ihre Stiefel sind weg.
+56|Auf deinem Kissen liegt ihr Feldbuch. Professorin Amalia Ortiz ist allein in den Sturm hinausgegangen.
+57|Stockdunkel. Nur die Blitze erhellen das Zelt. Neben dir liegt <b>Amalias Feldbuch</b> – tippe es unten zweimal an, um es zu lesen.
+58|Karbid direkt ins Wasser? Es zischt und stinkt – und das Gas wäre verloren. Das gehört in die Lampe.
+59|Erst muss unten Karbid in die Lampe, dann oben Wasser.
+60|Die Dose ist noch zu. Der Deckel ist festgerostet.
+61|Der Becher ist leer.
+62|Der Becher ist leer. Woher bekommst du heute Nacht Wasser?
+63|An der Lampe ist nichts zu schneiden.
+64|Vorsicht! Amalias Feldbuch willst du nicht anzünden.
+65|Ein Kompass und eine Röhre. Hübsch, aber nutzlos zusammen.
+66|Du setzt das Federmesser unter den Rand und hebelst. Knack – der Deckel springt ab. Darin: graue, kreidige Brocken <b>Karbid</b>.
+67|Du schraubst die Lampe auf und füllst unten Karbid ein. Fehlt noch das <b>Wasser</b>.
+68|Du gießt das Regenwasser ins obere Fach. Es zischt, Gas strömt aus der Düse – du drehst am Funkenrad, und eine helle, weiße <b>Flamme</b> springt auf!
+69|Klack! Das Schloss springt auf, der Deckel hebt sich. Im Stroh liegen eine <b>Funkröhre</b> und ein <b>Kompass</b>.
+70|Die Sturmlaterne brennt ruhig und warm.
+71|Die große Sturmlaterne. Petroleum ist noch drin – aber die Streichhölzer daneben sind im Regen <b>völlig aufgeweicht</b>.
+72|Die Karbidlampe ist kalt und leer. Damit zündest du nichts an.
+73|Die Karbidlampe brennt noch nicht. Es fehlt Wasser.
+74|Wasser in die Laterne? Dann brennt sie nie wieder.
+75|Am Docht herumschnitzen hilft nicht. Er braucht eine Flamme.
+76|Sie brennt schon.
+77|Du hältst die Flamme der Karbidlampe an den Docht. Die Sturmlaterne flackert auf – warmes Licht füllt das ganze Zelt!
+78|Durch einen Riss im Zeltdach tropft Regenwasser. Tropf. Tropf. Gefährlich nahe am Funkgerät.
+79|Karbid in den Regen? Es würde sofort zischen – und wäre verloren.
+80|Die Dose ist zu. Und Karbid sollte ohnehin nicht nass werden – jedenfalls nicht hier.
+81|Die Lampe unter das Leck halten? Erst braucht sie unten Karbid, und Wasser fängst du besser in einem Gefäß auf.
+82|Direkt hineintropfen lassen dauert ewig. Fang das Wasser lieber in etwas auf.
+83|Der Becher ist schon voll.
+84|Du hältst den Becher unter das Leck. Tropf, tropf, tropf … in dieser Nacht dauert es nicht lange. Ein <b>Becher voll Regenwasser</b>.
+85|Zwischen Konservendosen steht eine kleine <b>Blechdose</b>. Auf dem Deckel, in Amalias Schrift: „Karbid“.
+86|Bohnen, Pfirsiche, Kaffee. Nichts davon hilft dir jetzt.
+87|Einmachgläser mit getrockneten Bohnen und eingelegten Chilis. Mateo schwört darauf.
+88|In der grünen Blechkiste liegt eine <b>Karbidlampe</b> aus Messing. Leer, aber unbeschädigt.
+89|Die grüne Blechkiste ist leer – bis auf ein paar Ersatzdüsen.
+90|Amalias Spitzhacke. Am Stiel hat sie mit Messerspitze jeden Fund eingeritzt – es sind viele Kerben.
+91|Ein Feldstecher. Bei diesem Regen siehst du damit nur Wasser.
+92|Ein aufgerolltes Seil. Viel zu schwer zum Mitschleppen – Amalia hat es auch dagelassen.
+93|Amalias Feldbett. Das Moskitonetz hängt schlaff herab. Sie hat die Decke zurückgeschlagen und ist einfach gegangen.
+94|Du tastest über die Decke. Im Dunkeln erkennst du nichts – nur Stoff und Moskitonetz.
+95|Unter Amalias Kissen schaut eine <b>lose Seite</b> hervor. Eine Zeichnung – für dich hinterlassen.
+96|Das Kissen riecht nach Rauch und Kaffee. Nach Amalia.
+97|Du nimmst den verbeulten <b>Blechbecher</b> vom Tisch. Leer.
+98|Auf dem Tisch liegt eine große Karte. Im Dunkeln ist sie nur ein heller Fleck.
+99|Amalias Karte, voller Ruinen.
+100|Im kleinen Lichtkegel siehst du nur Fetzen der Karte. Du brauchst richtig Licht im Zelt.
+101|Wasser auf die Karte? Dann ist sie ruiniert.
+102|Du legst den Kompass auf die Karte. Norden ist oben – wie bei jeder ordentlichen Karte.
+103|Draußen tobt der Sturm. Irgendwo dort, im Dschungel, ist Amalia. Allein.
+104|Der Zeltmast knarrt bei jeder Böe. Hoffentlich hält er.
+105|Das Funkgerät rauscht.
+106|Das Funkgerät der Expedition. Die Rückwand ist offen: In einem Sockel <b>fehlt eine Röhre</b>. Ohne sie bleibt es stumm.
+107|Feuer und Elektrik – lieber nicht.
+108|Wasser ins Funkgerät? Das wäre sein Ende.
+109|Die Kompassnadel zittert neben den Spulen. Sonst passiert nichts.
+110|Mit dem Messer in den Drähten herumstochern? Dann ist es wirklich kaputt.
+111|Du drückst die Röhre in den Sockel. Sie beginnt orange zu glühen …
+112|Vorratskisten: Mehl, Bohnen, Kaffee. Mateo hat die Maultiere vor dem Sturm ins Dorf gebracht.
+113|Deine Zeichenmappe. Skizzen von Scherben, Säulen und Glyphen – alles abgezeichnet, nichts selbst entdeckt. Obendrauf: dein <b>Federmesser</b>.
+114|Deine Zeichnungen. Eines Tages, hat Amalia gesagt, zeichnest du etwas, das noch niemand gesehen hat.
+115|Deine Hängematte. Geschlafen hast du heute Nacht kaum.
+116|Du nimmst die <b>Funkröhre</b> und den <b>Kompass</b> aus dem Stroh.
+117|Nur noch Stroh.
+118|Eine schwere Kiste mit einem Zahlenschloss. Es ist zu dunkel, um die Ziffern zu erkennen.
+119|Amalias Kiste. Vier Ziffern. In den Deckel ist eingebrannt: <b>N 20° __′ · W 88° __′</b>
+120|Mit dem kleinen Messer gegen ein Messingschloss? Keine Chance.
+121|Im Lichtkegel siehst du vier Ziffernrädchen. Aber welche Zahl?
+122|Der Kompass zeigt Norden. Die Kiste bleibt zu.
+123|Du hast doch immer etwas zum Zeichnen dabei.
+124|Deine Zeichenmappe liegt in der Hängematte rechts.
+125|Ohne Licht kommst du hier nicht weit. Im Regal liegt eine Lampe.
+126|Schau in die grüne Blechkiste im Regal links.
+127|Eine Karbidlampe braucht Karbid.
+128|Oben im Regal stehen Blechdosen.
+129|Der Deckel der Dose ist festgerostet.
+130|Hebel ihn mit etwas Schmalem, Festem auf.
+131|Kombiniere die Blechdose mit dem Federmesser.
+132|Das Karbid gehört in die Lampe.
+133|Kombiniere Karbid und Karbidlampe.
+134|Karbid allein brennt nicht. Es braucht Wasser.
+135|Auf dem Kartentisch steht ein Becher.
+136|Wasser gibt es heute Nacht mehr als genug.
+137|Halte den Becher unter das Leck im Zeltdach.
+138|Jetzt fehlt nur noch Wasser in der Lampe.
+139|Kombiniere die Karbidlampe mit dem Becher voll Wasser.
+140|Die kleine Flamme reicht nicht für das ganze Zelt.
+141|Die große Sturmlaterne hat noch Petroleum – nur die Streichhölzer sind nass.
+142|Benutze die brennende Karbidlampe an der Sturmlaterne.
+143|Amalia hat dir etwas dagelassen. Wo hat sie geschlafen?
+144|Schau unter das Kissen auf Amalias Feldbett.
+145|Die Kiste will Koordinaten: die Minuten hinter N 20° und W 88°.
+146|Amalias Skizze zeigt, welche Ruine auf der Karte ihr Tempel ist: drei Stufen, oben der Jaguar. Lies am Kartenrand ab, wo sie liegt.
+147|Der Tempel liegt bei N 20° 43′ und W 88° 17′. Der Code ist 4317.
+148|Die Kiste ist offen.
+149|Nimm, was darin liegt.
+150|Das Funkgerät hat einen leeren Sockel.
+151|Setz die Funkröhre ins Funkgerät.
+152|Kapitel 1 geschafft
+153|Das Rauschen verstummt. Aber du hast genug gehört: Amalia ist am Tempel, und sie braucht dich vor Sonnenaufgang.<br><br>Du steckst ihr Feldbuch ein, den Kompass, dein Federmesser und die Karbidlampe. Dann trittst du hinaus in den Regen. Zum ersten Mal folgst du nicht nur – du gehst voran.
+154|Der Türsturz
+155|<p><i>Dieselben Zeichen wie unter den Tieren im Relief!</i></p>
+156|<p><i>Wo hast du diese Zeichen schon einmal gesehen?</i></p>
+157|Das Relief
+158|<p><i>Vier dieser Zeichen stehen auch über der Tür!</i></p>
+159|Die Steintür
+160|<p><i>Über der Tür, im Türsturz, sind Zeichen eingemeißelt. Die solltest du dir genauer ansehen.</i></p>
+161|Ein tiefes Knirschen. Die Scheiben rasten ein – und die Steintür schwingt nach innen auf. Dahinter: ein dunkler Gang.
+162|Du stemmst dich gegen die Tür. Nichts rührt sich. Die Reihenfolge stimmt wohl nicht.
+163|Der Pfad am Cenote
+164|Kapitel 2
+165|Der Regen hat nachgelassen. Ein voller Mond hängt über dem Dschungel, und der Pfad glänzt silbern.
+166|Am Ende des Pfades öffnet sich die Erde: ein Cenote, ein heiliger Brunnen der Maya, tief und still.
+167|Auf der anderen Seite liegt eine Tempelmauer. Und die Hängebrücke dorthin … ist zerrissen.
+168|Der Cenote. Drüben die Tempeltür – aber die Brücke ist zerrissen. Neben dem Brückenpfosten lehnt <b>Amalias Rucksack</b>.
+169|Die Kalebasse zerhacken? Dann hast du gar kein Gefäß mehr.
+170|Die Planken müssen auf die Brücke, nicht aneinander.
+171|Die Liane ist lang genug. Nicht kürzen!
+172|Lass die Flamme brennen. Du brauchst das Wasser woanders.
+173|Der Vollmond. So hell, dass du fast lesen könntest.
+174|Eine Liane fehlt jetzt – sie hängt bald an der Brücke.
+175|Dicke, zähe Lianen hängen vom Baum herab. Fest wie Seile.
+176|Mit dem kleinen Federmesser? Da säbelst du bis Sonnenaufgang.
+177|Eine Liane reicht.
+178|Zwei kräftige Hiebe – und eine lange <b>Liane</b> fällt dir vor die Füße.
+179|In dem Baumstumpf steckt eine <b>Machete</b>. Du ruckelst – und ziehst sie heraus.
+180|Ein alter Baumstumpf mit einer frischen Kerbe.
+181|Amalias Rucksack! Ganz oben liegt eine <b>Seite aus ihrem Feldbuch</b> – für dich.
+182|Amalias Rucksack. Sie hat ihn hiergelassen, um schneller zu sein.
+183|Die Brücke schwankt, die Planken knarren – aber sie hält. Schritt für Schritt balancierst du <b>hinüber</b> zur Tempeltür. Jetzt erkennst du auch die <b>Zeichen über der Tür</b> und das verschlammte Relief daneben.
+184|Die Brücke hält. Du kannst jederzeit hin und her.
+185|Ein Halteseil ist gerissen und hängt ins Wasser, und mittendrin fehlen Planken. So kommst du nicht hinüber.
+186|Die Lücken sind gestopft, aber das Halteseil fehlt noch. Ohne festhalten wagst du dich nicht hinüber.
+187|Das Halteseil ist neu. Aber in der Mitte klaffen noch Lücken zwischen den Brettern.
+188|Noch mehr kaputt machen? Lieber nicht.
+189|Hier kommst du nicht ans Wasser. Es liegt tief unten.
+190|Du knotest die Liane als neues Halteseil fest. Die Brücke ist <b>wieder ganz</b>!
+191|Du knotest die Liane als neues <b>Halteseil</b> an die Pfosten. Fehlen noch Bretter.
+192|Du legst die Planken in die Lücken. Die Brücke ist <b>wieder ganz</b>!
+193|Du schiebst die Planken in die Lücken und klemmst sie fest. Fehlt noch ein Halteseil.
+194|Tief unten glitzert das Wasser des Cenote. Von hier oben kommst du nicht heran.
+195|Zu tief, um von hier oben zu schöpfen. Gibt es irgendwo einen Weg hinunter?
+196|Die Liane brauchst du für die Brücke.
+197|Steinstufen führen an der Wand des Cenote hinab bis zum Wasser.
+198|Du steigst die Stufen hinab und schöpfst die Kalebasse <b>voll Wasser</b>.
+199|Die Kalebasse ist schon voll.
+200|Ein kleiner Opferschrein. Kakaobohnen, drei leere Kürbisschalen. Du nimmst dir eine <b>Kalebasse</b> – mit einer stillen Entschuldigung an die Götter.
+201|Kakaobohnen und zwei Kalebassen. Den Rest lässt du lieber liegen.
+202|Ein Stapel alter Planken. Grüne Ranken halten ihn fest umschlungen.
+203|Die Ranken sind zäh. Mit dem Federmesser dauert das Stunden.
+204|Ein paar Hiebe, die Ranken fallen. Du ziehst drei feste <b>Planken</b> heraus.
+205|Über der Tür sind Zeichen. Von hier aus viel zu weit weg, um Einzelheiten zu erkennen.
+206|Der Türsturz.
+207|Die Tür steht offen.
+208|Die Steintür liegt auf der anderen Seite. Erst musst du hinüber.
+209|Die Steintür.
+210|Neben der Tür: eine Steinplatte voller Schlamm. Zu weit weg.
+211|Das Relief ist dick mit getrocknetem Schlamm überzogen. Darunter erahnst du Formen.
+212|Das Relief.
+213|Die Kalebasse ist leer.
+214|Mit der Machete kratzen? Dann zerstörst du das Relief.
+215|Kratzen würde die Figuren beschädigen.
+216|Zu weit weg. Erst musst du hinüber.
+217|Du gießt das Wasser über das Relief. Der Schlamm löst sich in braunen Bächen – darunter kommen <b>Tiere und Zeichen</b> zum Vorschein!
+218|Amalia war hier. Vielleicht hat sie etwas zurückgelassen.
+219|Schau in den Rucksack am Brückenpfosten.
+220|Hier wächst alles zu. Du brauchst Werkzeug.
+221|Im Baumstumpf links steckt eine Machete.
+222|Die Brücke braucht ein neues Halteseil.
+223|Die Lianen am Baum sind zäh wie Seile.
+224|Benutze die Machete an den Lianen.
+225|In der Brücke fehlen Bretter.
+226|Rechts unten liegt ein Stapel Planken, von Ranken festgehalten.
+227|Benutze die Machete am Plankenstapel.
+228|Jetzt kannst du die Brücke reparieren.
+229|Benutze Liane und Planken an der Brücke.
+230|Die Brücke ist wieder ganz.
+231|Tippe auf die Brücke, um hinüberzugehen.
+232|Das Relief ist voller Schlamm. Mit Wasser ginge er ab.
+233|Du brauchst ein Gefäß. Im Opferschrein stehen Kalebassen.
+234|Wasser gibt es im Cenote genug.
+235|Die Steinstufen rechts führen hinunter zum Wasser. Benutze die Kalebasse an der Treppe.
+236|Jetzt das Relief.
+237|Gieß das Wasser über das Relief neben der Tür.
+238|Über der Tür stehen dieselben Zeichen wie unter den Tieren im Relief.
+239|Nimm das Zeichen mit einem Punkt, such es im Relief: Das Tier darüber kommt nach ganz links. Dann zwei Punkte, drei, vier.
+240|Von links nach rechts: Fledermaus, Jaguar, Frosch, Affe.
+241|Kapitel 2 geschafft
+242|Der Gang hinter der Tür riecht nach Stein und Jahrhunderten. Du entzündest die Karbidlampe höher und gehst hinein.<br><br>Am Ende des Ganges: Treppen, die hinauf zum Tempel führen. Und am Himmel beginnen die Sterne zu verblassen.
+243|Die Stele
+244|Der Himmel
+245|<p><i>Du ziehst den Bleistift hervor und zeichnest es ab, Stern für Stern, in Amalias Feldbuch.</i></p>
+246|Das Kalenderrad
+247|Du drehst am Jadegriff. Ein tiefes Mahlen geht durch den Stein – das Rad teilt sich, und das Tor schwingt auf. Dahinter führt eine Treppe ins Innere des Tempels.
+248|Du drehst am Jadegriff. Es knirscht – dann blockiert das Rad. Dieser Tag ist es nicht.
+249|Das Tor des Kalenders
+250|Kapitel 3
+251|Die Treppe hinter der Steintür führt hinauf, durch Wurzeln und Nebel, bis an den Fuß des Tempels.
+252|Der Mond ist untergegangen. Über den Bäumen stehen die Sterne, und ganz im Osten wird der Himmel schon violett.
+253|Vor dir: ein gewaltiges Tor mit einem steinernen Rad. Und deine Karbidlampe beginnt zu flackern.
+254|Das Tor des Kalenders. Deine Karbidlampe sputtert – das Karbid ist fast verbraucht. Lange hält sie nicht mehr.
+255|Die Fackel ist schon handlich genug.
+256|Vorsicht mit dem Feldbuch!
+257|Jade ist hart, aber die Machete würde sie nur zerkratzen.
+258|Nasses Tuch brennt nicht.
+259|Du hältst das ölige Tuch an die letzte Flamme der Karbidlampe. Wusch – die <b>Fackel brennt</b>! Im selben Moment erlischt die Karbidlampe. Sie hat ihren Dienst getan.
+260|Das Sternbild im Osten.
+261|Über den Bäumen funkeln unzählige Sterne. Aber wo genau ist Osten? Ohne das zu wissen, ist es nur Glitzern.
+262|Die Fackel blendet. Am Himmel siehst du jetzt noch weniger.
+263|Die Lampe blendet nur.
+264|Osten – dort steht das Sternbild.
+265|Osten liegt rechts. Ob das wichtig ist?
+266|Hoch über dem Tor ragt die Pyramide auf. Irgendwo dort oben wartet das Auge.
+267|Eine steinerne Fratze über dem Tor. Sie grinst, als kenne sie die Lösung.
+268|Hinter dicken Wurzeln verbirgt sich eine Stele. Du erkennst eingeritzte Linien, aber die Wurzeln verdecken fast alles.
+269|Die Stele liegt im tiefen Schatten der Bäume. Die Zeichen sind nur dunkle Flecken – du brauchst Licht.
+270|Die Stele.
+271|Die Wurzeln sind dick wie Arme. Da hilft das Federmesser nicht.
+272|Die Stele ist nicht schmutzig – nur zugewachsen.
+273|Die Karbidlampe flackert zu schwach. Für die Stele brauchst du helleres Licht.
+274|Die Fackel brennt ja noch nicht.
+275|Die Wurzeln sind schon weg.
+276|Hieb um Hieb kappst du die Wurzeln. Dahinter kommt eine <b>Stele</b> zum Vorschein, über und über mit Zeichen bedeckt. Im Schatten der Bäume sind sie aber kaum zu lesen.
+277|Im Fackelschein siehst du: Hinter den Wurzeln ist eine Stele. Aber sie ist völlig zugewachsen.
+278|Die Stele im Fackelschein.
+279|In dem eisernen Wandhalter steckt eine <b>Fackel</b>. Das ölige Tuch ist trocken geblieben.
+280|Ein leerer Fackelhalter.
+281|Das Tor steht offen.
+282|Ein steinernes <b>Kalenderrad</b> mit zwei Ringen. In der Mitte ein leeres, eckiges Loch – hier fehlt ein Griff.
+283|Das Kalenderrad.
+284|Mit der Machete das Rad aufhebeln? Das ist Stein. Und Jahrtausende alt.
+285|Das Federmesser passt nicht in das eckige Loch.
+286|Im Fackelschein siehst du die Ringe genauer. Drehen lassen sie sich so nicht.
+287|Der eckige Zapfen passt genau. Mit einem Klicken sitzt der <b>Jadegriff</b> in der Mitte des Rades.
+288|Eine gefiederte Schlange aus Stein bewacht die Treppe.
+289|Das Maul der Schlange ist leer.
+290|Du greifst tief in das Maul – und ziehst einen <b>Jadegriff</b> heraus.
+291|Das Maul der Schlange ist pechschwarz. Hineingreifen, ohne zu sehen, was darin ist? Lieber nicht.
+292|Die Karbidlampe flackert nur noch – im Maul bleibt es dunkel.
+293|Blind mit der Machete herumstochern? Dann zerbricht vielleicht etwas.
+294|Das Maul ist leer.
+295|Du leuchtest in das Maul. Ganz hinten, zwischen den steinernen Zähnen, <b>schimmert etwas Grünes</b>.
+296|Du hebst den Deckel vom Tonkrug. Darin, trocken und sicher: eine <b>Seite aus Amalias Feldbuch</b>.
+297|Der Krug ist leer.
+298|Die Stufen sind glatt vom Tau.
+299|Deine Lampe geht gleich aus. Du brauchst ein neues Licht.
+300|Neben dem Tor steckt eine Fackel im Wandhalter.
+301|Die Fackel braucht eine Flamme.
+302|Kombiniere die Fackel mit der Karbidlampe, solange sie noch brennt.
+303|Amalia hat dir sicher wieder etwas hinterlassen.
+304|Schau in den Tonkrug auf der Treppe.
+305|Dem Kalenderrad fehlt der Griff. Irgendwo hier muss er sein.
+306|Das Maul der Steinschlange ist so dunkel …
+307|Leuchte mit der brennenden Fackel in das Maul der Schlange.
+308|Im Maul schimmert etwas.
+309|Greif hinein: Tippe auf das Maul.
+310|Der Jadegriff hat einen eckigen Zapfen.
+311|Setz den Jadegriff in die Mitte des Kalenderrads.
+312|Amalia schreibt: Die Zahl steht auf der Stele.
+313|Die Stele links ist von Wurzeln überwuchert.
+314|Benutze die Machete an den Wurzeln.
+315|Das Zeichen des Tages ist das Sternbild im Osten. Aber wo ist Osten?
+316|Du hast einen Kompass dabei.
+317|Benutze den Kompass am Himmel.
+318|Stell auf dem Rad das Sternbild aus dem Osten ein – und die Zahl, die auf der Stele daneben steht.
+319|Das Sternbild im Osten ist die Schildkröte. Auf der Stele steht neben ihr: zwei Striche und ein Punkt.
+320|Äußerer Ring: Schildkröte. Innerer Ring: 11 (zwei Striche, ein Punkt).
+321|Kapitel 3 geschafft
+322|Die Treppe hinter dem Tor führt hinab, nicht hinauf. Die Luft wird kühl, die Fackel flackert.<br><br>Unten öffnet sich eine Halle, so dunkel, dass das Licht der Fackel sich darin verliert. Irgendwo über dir fällt ein schmaler Strahl Mondlicht durch den Stein.<br><br>Du nimmst die Fackel mit hinab.
+323|Die Spiegel
+324|Der Mondstrahl springt von Spiegel zu Spiegel – und trifft den steinernen Jaguar. Er glüht silbern auf! Ein Knirschen: Am Jaguar-Altar öffnet sich ein kleines <b>Fach</b>, und die schwere Tür gleitet zur Seite.
+325|Der Strahl trifft den Sonnen-Altar. Er leuchtet kurz – dann nichts.
+326|Der Strahl trifft den Mond-Altar. Er schimmert silbern – aber nichts geschieht.
+327|Der Strahl trifft die Tür. Stein bleibt Stein.
+328|Ein Spiegel steht quer und schluckt das Licht.
+329|Der Strahl verliert sich an der Wand.
+330|Die Halle der Spiegel
+331|Kapitel 4
+332|Die Treppe endet in einer Halle, so groß, dass das Licht deiner Fackel sich darin verliert.
+333|Von hoch oben fällt ein dünner Strahl Mondlicht durch einen Schacht in der Decke.
+334|Irgendwo in dieser Dunkelheit muss der Weg weitergehen. Amalia ist hier durchgekommen.
+335|Stockdunkel. Deine Fackel erhellt nur ein paar Schritte. Links an der Wand ertastest du einen leeren <b>Fackelhalter</b>.
+336|Asche in die Kalebasse? Dann wird sie schmutzig – und die Asche nass.
+337|Nasse Asche staubt nicht mehr.
+338|Vorsicht! Obsidian splittert.
+339|Erst muss die Platte an ihren Platz. Dann putzt du alle zusammen.
+340|Die Fackel brennt ruhig im Halter und erhellt die ganze Halle.
+341|Ein eiserner Fackelhalter an der Wand. Leer.
+342|Sie steckt schon.
+343|Du steckst die Fackel in den Halter. Hoch oben an der Wand verteilt sich ihr Licht – jetzt siehst du die <b>ganze Halle</b>.
+344|Die Fackel brennt ja nicht.
+345|Ein Schacht in der Decke. Durch ihn fällt das letzte Mondlicht der Nacht.
+346|Der Mondstrahl hängt wie ein silberner Faden in der staubigen Luft. Jetzt siehst du, wo er einfällt.
+347|Ein Strahl Mondlicht – so dünn, dass du ihn kaum siehst. Wohin er fällt, kannst du nur ahnen.
+348|Wasser in den Strahl? Das glitzert kurz, aber sichtbar wird er davon nicht.
+349|Die Fackel überstrahlt das Mondlicht nur.
+350|Licht kann man nicht zerschneiden.
+351|Du wirfst die Asche in die Luft. Feiner Staub wirbelt hoch – und plötzlich ist der <b>Mondstrahl sichtbar</b>: ein silberner Faden, der schräg durch die Halle fällt.
+352|Ein Altar mit einer steinernen <b>Sonne</b>.
+353|Ein Altar. Im Dunkeln erkennst du nur eine runde Form.
+354|Die Tür steht offen. Dahinter führt ein Gang tiefer in den Tempel.
+355|Eine schwere Steintür. Kein Griff, kein Schloss. Sie muss sich anders öffnen lassen.
+356|Dort ist etwas Großes, Dunkles. Eine Tür?
+357|Die Machete würde nur abbrechen.
+358|Ein Altar mit einer steinernen <b>Mondsichel</b>.
+359|Ein Altar. Im Dunkeln erkennst du nur eine Sichel.
+360|In dem Fach liegt, auf rotem Stoff, eine <b>Kristalllinse</b>. Sie glimmt von innen. Das Auge des Jaguars!
+361|Das Fach ist leer.
+362|Ein Altar mit einem fauchenden <b>Jaguarkopf</b>. Seine Augen sind leere Höhlen.
+363|Ein Altar. Im Dunkeln glaubst du, Zähne zu sehen.
+364|Große, dunkle Platten auf steinernen Sockeln. Im Dunkeln erkennst du nicht mehr.
+365|Drei Spiegel aus Obsidian auf drehbaren Sockeln – der vierte Sockel rechts ist <b>leer</b>.
+366| Und alle sind stumpf vor Staub.
+367|Vier Spiegel aus Obsidian. Aber sie sind <b>stumpf vor Staub</b> – so spiegeln sie nichts.
+368|Die Spiegel sind blank. Aber wie sollst du sie ausrichten, wenn du den Mondstrahl kaum siehst?
+369|Die Spiegel stehen richtig.
+370|Die Spiegel.
+371|Kratzen würde den Obsidian zerkratzen.
+372|Asche auf die Spiegel? Dann sind sie noch stumpfer.
+373|Im Dunkeln siehst du nicht, was du putzt.
+374|Du gießt Wasser über die Spiegel und wischst mit dem Ärmel nach. Der Obsidian wird <b>blank</b> und spiegelt das Fackellicht.
+375| Den vierten Sockel musst du noch bestücken.
+376|Die Spiegelplatte sitzt fest.
+377|Ein leerer Sockel. Hier fehlt eine Spiegelplatte.
+378|Ein steinerner Sockel.
+379|Die Platte rastet mit einem satten Klacken in den Sockel ein. <b>Vier Spiegel</b>.
+380| Aber auch diese ist staubig.
+381|Hier ist noch gar kein Spiegel.
+382|Ein flaches Steinbecken, randvoll mit Regenwasser.
+383|Du füllst die Kalebasse mit Regenwasser.
+384|Eine große steinerne Schale. Riecht nach altem Feuer.
+385|Ein steinernes Kohlebecken voller kalter <b>Asche</b>. Du nimmst eine Handvoll.
+386|Nur noch ein Rest Asche.
+387|Die Asche ist längst kalt. Da brennt nichts mehr.
+388|Etwas Helles liegt auf dem Boden.
+389|Auf dem Boden liegt eine <b>Seite aus Amalias Feldbuch</b>, mit einem Steinchen beschwert.
+390|Ein Haufen Steine. Im Dunkeln stolperst du fast darüber.
+391|Ein Schutthaufen. Darunter ragt die <b>Kante einer schwarzen Platte</b> hervor. Die Steine sind viel zu schwer, um sie mit bloßen Händen zu bewegen.
+392|Nur noch Schutt.
+393|Das Federmesser würde sofort abbrechen.
+394|Damit kannst du nicht hebeln.
+395|Im Dunkeln siehst du nicht, wo du ansetzen sollst.
+396|Hier liegt nichts mehr.
+397|Du setzt die Machete als Hebel an. Ein Stein rollt zur Seite – und du ziehst eine <b>Spiegelplatte</b> aus Obsidian hervor. Heil!
+398|Mit der Fackel in der Hand siehst du nur ein paar Schritte weit.
+399|Links an der Wand ist ein Fackelhalter.
+400|Steck die brennende Fackel in den Halter.
+401|Amalia war hier.
+402|Auf dem Boden liegt eine Seite aus ihrem Feldbuch.
+403|Einem Sockel fehlt sein Spiegel.
+404|Unter dem Schutt rechts ragt eine schwarze Platte hervor.
+405|Benutze die Machete als Hebel am Schutthaufen.
+406|Die Platte gehört auf den leeren Sockel.
+407|Benutze die Spiegelplatte am leeren Sockel rechts.
+408|Die Spiegel sind stumpf vor Staub.
+409|Mit Wasser würden sie blank. Im Becken unter dem Schacht ist Regenwasser.
+410|Fülle die Kalebasse am Becken und gieß sie über die Spiegel.
+411|Jetzt die Spiegel putzen.
+412|Benutze die Kalebasse mit Wasser an den Spiegeln.
+413|Amalia schreibt: Den Strahl sieht man nur, wenn Staub in der Luft liegt.
+414|Im Kohlebecken links liegt alte Asche.
+415|Jetzt den Strahl sichtbar machen.
+416|Wirf die Asche in den Mondstrahl unter dem Schacht.
+417|Der Strahl muss den Jaguar treffen – nicht Sonne, nicht Mond.
+418|Der Strahl kommt unten links herein und geht nach oben. Jeder Spiegel lenkt ihn um eine Ecke. Quer stehende Spiegel schlucken ihn.
+419|Von unten links nach oben rechts: Strahl nach rechts, dann nach unten, dann nach rechts, dann hinauf zum Jaguar. Die Spiegel stehen: / \ \ /
+420|Der Jaguar-Altar hat sich geöffnet.
+421|Tippe auf das Fach am Jaguar-Altar.
+422|Kapitel 4 geschafft
+423|Du hältst das Auge des Jaguars in der Hand. Es ist warm, als hätte es auf dich gewartet.<br><br>Du nimmst die Fackel wieder aus dem Halter. Hinter der offenen Tür führt ein Gang nach oben – und von dort hörst du eine Stimme. „Lou? Lou, bist du das?“
+424|„Lou! Du bist es wirklich!“ Amalia lacht und hustet zugleich. „Mir geht es gut, nur der Knöchel ist verstaucht. Ich war zu gierig, Lou. Ich habe die Jaguarfigur von der Waage genommen – und rums, das Gitter fiel.“<br><br>Sie schiebt dir eine Seite durch die Stäbe. „Hier. Ich habe die Figur gewogen. Leg genau so viel in die Waagschale, dann hebt sich das Gitter. Das Auge – hast du das Auge? Gleich geht die Sonne auf!“
+425|„Genau 15 Lot, Lou. Was deine Sachen wiegen, steht in meiner Packliste – vorne im Feldbuch.“
+426|„Das Auge gehört in die leere Augenhöhle des Jaguars. Schnell!“
+427|„Der Spalt in der Ostwand! Ein Stein steckt darin. Die Sonne muss hereinkönnen.“
+428|„Sieh nur, Lou! Eine Sternkarte! Zeichne sie – find das Sternbild, das heute Nacht im Osten stand.“
+429|„Du hast es gezeichnet. Du, Lou.“
+430|Die Waage
+431|In der Schale liegt: {0}. Tippe einen Gegenstand an, um ihn zurückzunehmen.
+432|Die Waagschale ist leer. Leg Gegenstände aus deinem Gepäck hinein (Gegenstand wählen, dann auf die Schale tippen).
+433|Die Sternkarte
+434|Die Schildkröte. Sie steht genau in der Mitte des Lichts – und um sie herum Sterne, die auf keiner Karte der Welt verzeichnet sind. Amalia legt dir die Hand auf die Schulter.
+435|Die Schildkröte! Hinter dem Gitter drückt Amalia das Gesicht an die Stäbe. „Lou … es ist wunderschön. Und jetzt hol mich bitte hier raus!“
+436|Du zeichnest – aber die Linien ergeben kein Sternbild, das du kennst. Welches stand heute Nacht im Osten?
+437|Die Kammer des Jaguars
+438|Kapitel 5
+439|Der Gang führt steil hinauf. Am Ende: warmes Licht – und eine Stimme.
+440|„Lou? Lou, bist du das?“
+441|Du stolperst in eine kleine Kammer. Ein steinerner Jaguar blickt nach Osten. Und hinter einem Gitter aus Stein steht Amalia.
+442|Amalia! Sie steht hinter einem steinernen Gitter und winkt dir zu. Tippe sie an, um mit ihr zu sprechen.
+443|Vorsicht mit dem Auge!
+444|Das Auge braucht Sonnenlicht, nicht Feuer.
+445|Amalia ist frei.
+446|Amalia hinter dem Gitter.
+447|„Behalte das Auge, Lou. Es gehört in den Jaguar, nicht zu mir.“
+448|„Die Stäbe sind aus Stein, Lou. Da hilft keine Machete. Die Waage!“
+449|„Danke, ich habe meine Laterne.“
+450|„Behalte es. Es ist jetzt auch dein Feldbuch.“
+451|Eine Fackel an der Wand. Amalia muss sie angezündet haben.
+452|Ein steinerner Waagbalken. Links hängt die Schale, rechts führt eine Kette hinauf zum Gitter.
+453|Die Waagschale hängt jetzt tief. Das Gitter ist eingerastet.
+454|Die Waagschale.
+455|Das Gitter ist schon oben.
+456|Du legst {0} in die Schale.
+457|Das Auge auf die Waage? Niemals – das gehört in den Jaguar.
+458|Amalias Feldbuch gibst du nicht aus der Hand.
+459|Ein Blatt Papier wiegt so gut wie nichts.
+460|Der Hebel ist umgelegt.
+461|Du ziehst am Hebel. Die leere Schale schwingt hoch – nichts geschieht.
+462|Du ziehst am Hebel. Die Schale senkt sich, die Kette spannt sich – und mit einem tiefen Grollen hebt sich das <b>Gitter</b>! Es rastet oben ein. Amalia humpelt heraus und schließt dich in die Arme. Du nimmst deine Sachen wieder aus der Schale.
+463|Du ziehst am Hebel. Die Waage schwankt, die Kette ruckt – dann sackt alles zurück. Das Gitter bleibt unten.
+464|Ein gewaltiger Jaguar aus Stein. Er blickt nach Osten, zum Spalt in der Wand.
+465|Das Auge sitzt in der Augenhöhle und schimmert.
+466|Der Kopf des Jaguars. Eine seiner Augenhöhlen ist <b>leer</b> – rund und glatt, als warte sie auf etwas.
+467|Du setzt die Kristalllinse in die Augenhöhle. Sie passt genau – das <b>Auge des Jaguars</b> ist zurück.
+468|Am Jaguar kratzen? Lieber nicht.
+469|Das Auge erwacht nicht durch Feuer.
+470|Durch den Spalt fällt das erste Sonnenlicht.
+471|Ein schmaler Spalt in der Ostwand. Ein Steinpfropfen steckt fest darin, an den Rändern schimmert rosa Morgenlicht.
+472|Der Pfropfen sitzt viel zu fest für das kleine Messer.
+473|Brennen kann Stein nicht.
+474|Ja, das ist Osten. Aber der Stein muss raus.
+475|Der Spalt ist frei.
+476|Du setzt die Machete als Hebel an. Ein Ruck – der Steinpfropfen poltert hinaus, und rosa-goldenes <b>Morgenlicht</b> fällt in die Kammer.
+477|Die Sternkarte.
+478|Eine glatte, dunkle Wand. Völlig leer.
+479|Amalia steht hinter dem Gitter.
+480|Sprich mit ihr: Tippe Amalia an.
+481|Das Gitter hebt sich, wenn genau 15 Lot in der Waagschale liegen.
+482|Die Gewichte deiner Sachen stehen in der Packliste im Feldbuch. Welche ergeben zusammen 15?
+483|(In der Schale liegen gerade {0} Lot.)
+484|Leg Machete (8), Fackel (5) und Kompass (2) in die Schale – sonst nichts – und zieh den Hebel.
+485|Das Auge des Jaguars gehört zurück.
+486|Setz die Kristalllinse in die leere Augenhöhle der Statue.
+487|Die Sonne muss den Jaguar erreichen.
+488|Im Spalt der Ostwand steckt ein Steinpfropfen. Hebel ihn mit der Machete heraus.
+489|Das Auge wirft eine Sternkarte an die Wand.
+490|Tippe auf die Wand und markiere das Sternbild, das in Kapitel 3 im Osten stand. Deine Zeichnung ist im Feldbuch.
+491|Es ist die Schildkröte: sechs Sterne im Kreis, einer darüber, einer in der Mitte.
+492|Das Auge des Jaguars
+493|Die Sonne steigt über den Dschungel, und die Sternkarte verblasst langsam an der Wand. Aber sie ist nicht verloren: Sie steht in Amalias Feldbuch – gezeichnet von dir.<br><br>„Weißt du, was das bedeutet, Lou?“, sagt Amalia leise. „Diese Entdeckung trägt deinen Namen. Nicht meinen.“<br><br><b>Ende.</b>
+494|<br><br>Ein Sonnenstrahl fällt durch den Spalt und trifft das Auge. Es glüht auf – und an der Wand erscheinen <b>Lichtpunkte</b>. Eine Sternkarte!
+495|Ein Sturm im Dschungel. Eine verschwundene Archäologin. Und ein Tempel, der sein Geheimnis nur einmal im Jahr preisgibt.
+496|Tippe auf Dinge im Zelt, um sie zu untersuchen.
+497|Skorpion
+498|Schlange
+499|Vogel
+500|Fledermaus
+501|Hirsch
+502|Federmesser
+503|Blechdose
+504|Karbid
+505|Blechbecher
+506|Kompass
+507|Machete
+508|Liane
+509|Planken
+510|Kalebasse
+511|Fackel
+512|Spiegelplatte
+513|Asche
+514|Kristalllinse
+515|Jadegriff
+516|Abenteuer
+517|O (Osten, Kompass)
+518|W (Westen, Kompass)
+519|Zelt
+520|Theodolit
+521|Kochtopf
+522|Affe
+523|Tukan
+524|Frosch
+525|Jaguar
+526|Amalia
+527|N 20° · W 88°
+528|Amalias Expeditionskarte. Am Rand: die Minuten der Breite (links) und der Länge (oben). Überall im Dschungel hat sie Ruinen eingezeichnet. Das kleine Zelt mit der roten Fahne ist euer Lager.
+529|Tippe auf die Karte, um sie zu vergrößern.
+530|Krrrsch … <b>Lou?</b> … Lou, hörst du mich? … krrr … bin am Tempel … Brücke ist … krrrsch … <b>vor Sonnenaufgang</b> … folge meinen Zeichnungen … krrrrrr …
+531|Dann nur noch Rauschen. Aber Amalia lebt – und sie braucht dich.
+532|Sechs Tiere ziehen über den Stein – und unter jedem ist ein Zeichen eingemeißelt.
+533|Über der Tür: vier Zeichen, tief in den Stein geschnitten. Unter jedem eine Reihe Punkte – einer, zwei, drei, vier.
+534|Vier steinerne Scheiben mit Tierköpfen. Tippe auf eine Scheibe, um sie weiterzudrehen. Das erste Tier gehört nach links.
+535|Gegen die Tür drücken
+536|Im Fackelschein: sechs Reihen. Links je ein Sternbild, rechts je eine Zahl aus Punkten und Strichen.
+537|Der Kompass zeigt: <b>Osten liegt rechts</b>, dort, wo der Himmel schon violett schimmert. Und genau dort steht ein Sternbild.
+538|Zwei steinerne Ringe. Tippe auf den äußeren oder inneren Ring, um ihn weiterzudrehen. Was oben in den goldenen Kreisen steht, ist eingestellt.
+539|Am Jadegriff drehen
+540|Von oben gesehen: vier Spiegel auf ihren Sockeln. Unten fällt der Mondstrahl herein, oben stehen die drei Altäre und die Tür. Tippe auf einen Spiegel, um ihn zu drehen.
+541|Licht durchlassen
+542|Das Auge wirft Lichtpunkte an die Wand – eine ganze Sternkarte. Tippe die Sterne des Sternbilds an, das heute Nacht im Osten stand. Dann zeichne.
+543|Zeichnen

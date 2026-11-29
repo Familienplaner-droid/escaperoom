@@ -1,0 +1,544 @@
+0|Tartaruga
+1|<b>Na capa, com a letra apressada de Amalia:</b><br><br>Lou, o Olho só se abre uma vez por ano. <b>Amanhã ao nascer do sol.</b> Não posso esperar a tempestade passar.<br><br>Siga meus desenhos, Lou.<br><br>– A.
+2|<b>Lista de carga das mulas de Mateo</b> (peso em onças)<div style="display:grid;grid-template-columns:1fr auto;gap:0 14px;font-style:normal;margin-top:6px">
+3|Rádio
+4|Cabaça (vazia)
+5|Canivete da Lou
+6|max-width:260px;margin:0 auto 10px
+7|<b>Meu templo.</b> Três degraus, o jaguar lá no alto. É lá que o Olho espera.<br><br>A caixa conhece o caminho, Lou. Você só precisa encontrá-lo no mapa.
+8|<b>Lou!</b> A tempestade destruiu a ponte logo depois que eu atravessei. Você vai achar um jeito de passar, tenho certeza.<br><br>A porta de pedra só se abre quando suas quatro <b>cabeças de animais</b> estão na ordem certa.<br><br>• Acima da porta há quatro <b>sinais</b>. Os <b>pontos</b> embaixo deles contam: um ponto = o primeiro animal, dois pontos = o segundo, e assim por diante.<br>• Qual animal combina com qual sinal, o <b>relevo</b> ao lado da porta revela: embaixo de cada animal está gravado o seu sinal.<br>• Depois, ajuste as cabeças na porta da esquerda para a direita.<br><br>A chuva cobriu o relevo de lama – mas por baixo está tudo lá.
+9|<b>Lou,</b> o portão só se abre no <b>Dia do Olho</b>. Os sacerdotes não o escreveram com palavras, mas com o céu:<br><br>O <b>sinal</b> do dia é a constelação que fica <b>a leste</b> sobre as árvores antes do nascer do sol. Seu <b>número</b> está na estela, bem ao lado da constelação.<br><br>Os maias escrevem números com pontos e barras:<div style="display:grid;grid-template-columns:repeat(3,auto);gap:4px 10px;justify-content:center;align-items:center;font-style:normal;margin:8px 0">
+10|</div>Um ponto vale um, uma barra vale cinco.
+11|<b>Seu próprio desenho:</b> a constelação que estava a leste antes do nascer do sol.<div style="text-align:center"><svg viewBox="0 0 100 100" style="width:150px;height:150px">
+12|</svg></div>Pela primeira vez, você desenhou algo que você mesma descobriu.
+13|<b>Lou,</b> nesta sala os sacerdotes capturaram a luz da lua. Quatro espelhos de obsidiana a guiam pela sala – se estiverem limpos e bem posicionados.<br><br><b>A luz precisa acordar o jaguar.</b> Nem o sol, nem a lua. Só o jaguar abre o caminho.<br><br>Observe bem o raio antes de girar os espelhos. Só dá para vê-lo quando há poeira no ar.
+14|<b>Lista de achados, 21 de março de 1926</b><br><br>Estatueta de jaguar de jade verde, da balança junto à grade: <b>15 onças</b>.<br><br><i>Embaixo, rabiscado:</i> Lou! Tirei a estatueta do prato da balança – e a grade despencou. Ela não passa entre as barras. Coloque exatamente <b>15 onças</b> no prato e puxe a alavanca. O que suas coisas pesam está na minha lista de carga.
+15|Caderno de campo de Amalia
+16|Sua pequena faca para apontar lápis. A lâmina é curta, mas firme.
+17|Lanterna de carbureto (vazia)
+18|Uma lanterna de carbureto de latão. Embaixo vai o carbureto, em cima a água – isso gera gás, e a rodinha de faísca o acende. Está vazia.
+19|Lanterna com carbureto
+20|Agora há carbureto embaixo. Só falta água no compartimento de cima.
+21|Lanterna de carbureto acesa
+22|A lanterna de carbureto chia baixinho e queima com uma chama branca e forte. Dá para a mão, não para a barraca inteira.
+23|Uma pequena lata. Na tampa, com a letra de Amalia: “Carbureto”. A tampa está enferrujada.
+24|Pedaços cinzentos e calcários de carbureto. Com água, produzem um gás inflamável.
+25|Uma caneca esmaltada amassada. Vazia.
+26|Caneca com água da chuva
+27|Cheia até a borda de água da chuva.
+28|Esboço de Amalia
+29|Uma folha solta
+30|Válvula de rádio
+31|Uma válvula reserva para o rádio. Inteira!
+32|A bússola de bolso de latão de Amalia. A agulha aponta fielmente para o norte.
+33|Mensagem de Amalia
+34|Um facão pesado. A lâmina é afiada o bastante para cipós e trepadeiras.
+35|Um cipó longo e resistente. Aguenta mais do que muita corda.
+36|Três tábuas de madeira velhas, mas firmes.
+37|Uma cabaça seca. Vazia.
+38|Cabaça com água
+39|Cheia até a borda de água limpa do cenote.
+40|Página de Amalia sobre o calendário
+41|Uma tocha com a ponta enrolada em pano oleado. Continua seca.
+42|Tocha acesa
+43|A tocha queima clara e quente. Vai durar um bom tempo.
+44|Página de Amalia sobre os espelhos
+45|Uma placa de obsidiana negra numa moldura de pedra. Intacta!
+46|Um punhado de cinza fina e cinzenta. Levanta poeira a cada movimento.
+47|Uma lente de cristal perfeitamente transparente, do tamanho da sua palma. Dentro dela brilha uma luz suave. O Olho do Jaguar.
+48|Lista de achados de Amalia
+49|Um cabo de jade verde com um pino quadrado na ponta. Parece que se encaixa em algum lugar.
+50|O mapa
+51|O rádio
+52|A barraca da expedição
+53|Capítulo 1
+54|Yucatán, 1926. Uma tempestade sacode o acampamento da expedição como se quisesse arrastar as barracas para a selva.
+55|Um trovão acorda você. O lampião está apagado. A cama de campanha de Amalia está vazia, as botas dela sumiram.
+56|O caderno de campo dela está no seu travesseiro. A professora Amalia Ortiz saiu sozinha para a tempestade.
+57|Escuridão total. Só os relâmpagos iluminam a barraca. Ao seu lado está o <b>caderno de campo de Amalia</b> – toque nele duas vezes lá embaixo para lê-lo.
+58|Carbureto direto na água? Borbulha e fede – e o gás se perderia. Isso vai na lanterna.
+59|Primeiro o carbureto embaixo da lanterna, depois a água em cima.
+60|A lata ainda está fechada. A tampa está enferrujada.
+61|A caneca está vazia.
+62|A caneca está vazia. Onde você vai conseguir água esta noite?
+63|Não há nada para cortar na lanterna.
+64|Cuidado! Você não quer pôr fogo no caderno de Amalia.
+65|Uma bússola e uma válvula. Bonitas, mas inúteis juntas.
+66|Você enfia o canivete por baixo da borda e faz alavanca. Crac – a tampa salta. Dentro: pedaços cinzentos e calcários de <b>carbureto</b>.
+67|Você desenrosca a lanterna e enche a parte de baixo com carbureto. Ainda falta a <b>água</b>.
+68|Você despeja a água da chuva no compartimento de cima. Chia, o gás sai pelo bico – você gira a rodinha de faísca e uma <b>chama</b> branca e forte se acende!
+69|Clac! O cadeado se abre, a tampa se levanta. Na palha estão uma <b>válvula de rádio</b> e uma <b>bússola</b>.
+70|O lampião queima calmo e quente.
+71|O grande lampião. Ainda tem querosene – mas os fósforos ao lado estão <b>completamente encharcados</b> pela chuva.
+72|A lanterna de carbureto está fria e vazia. Com ela você não acende nada.
+73|A lanterna de carbureto ainda não está acesa. Falta água.
+74|Água no lampião? Aí ele nunca mais acende.
+75|Mexer no pavio não adianta. Ele precisa de uma chama.
+76|Já está aceso.
+77|Você aproxima a chama da lanterna de carbureto do pavio. O lampião se acende tremulando – uma luz quente enche a barraca inteira!
+78|Por um rasgo no teto da barraca pinga água da chuva. Ploc. Ploc. Perigosamente perto do rádio.
+79|Carbureto na chuva? Borbulharia na hora – e se perderia.
+80|A lata está fechada. E o carbureto não deve se molhar – pelo menos não aqui.
+81|Segurar a lanterna embaixo da goteira? Primeiro ela precisa de carbureto embaixo, e é melhor recolher a água num recipiente.
+82|Deixar pingar direto levaria uma eternidade. Melhor recolher a água em alguma coisa.
+83|A caneca já está cheia.
+84|Você segura a caneca embaixo da goteira. Ploc, ploc, ploc … esta noite não demora. Uma <b>caneca cheia de água da chuva</b>.
+85|Entre as latas de conserva há uma pequena <b>lata</b>. Na tampa, com a letra de Amalia: “Carbureto”.
+86|Feijão, pêssego, café. Nada disso ajuda agora.
+87|Potes de feijão seco e pimenta em conserva. Mateo jura que são os melhores.
+88|Na caixa de metal verde há uma <b>lanterna de carbureto</b> de latão. Vazia, mas inteira.
+89|A caixa de metal verde está vazia – a não ser por alguns bicos de reserva.
+90|A picareta de Amalia. No cabo, ela gravou cada achado com a ponta de uma faca – são muitos entalhes.
+91|Um binóculo. Com essa chuva, você só veria água.
+92|Uma corda enrolada. Pesada demais para carregar – Amalia também a deixou aqui.
+93|A cama de campanha de Amalia. O mosquiteiro pende frouxo. Ela jogou o cobertor para trás e simplesmente foi embora.
+94|Você tateia o cobertor. No escuro não dá para ver nada – só tecido e mosquiteiro.
+95|Debaixo do travesseiro de Amalia aparece uma <b>folha solta</b>. Um desenho – deixado para você.
+96|O travesseiro cheira a fumaça e café. Cheira a Amalia.
+97|Você pega a <b>caneca de lata</b> amassada da mesa. Vazia.
+98|Há um mapa grande sobre a mesa. No escuro, é só uma mancha clara.
+99|O mapa de Amalia, cheio de ruínas.
+100|No pequeno círculo de luz você só vê pedaços do mapa. Você precisa de luz de verdade na barraca.
+101|Água no mapa? Ele ficaria arruinado.
+102|Você coloca a bússola no mapa. O norte fica em cima – como em qualquer mapa decente.
+103|Lá fora a tempestade ruge. Em algum lugar na selva está Amalia. Sozinha.
+104|O mastro da barraca range a cada rajada. Tomara que aguente.
+105|O rádio chia.
+106|O rádio da expedição. A parte de trás está aberta: num soquete <b>falta uma válvula</b>. Sem ela, ele fica mudo.
+107|Fogo e eletricidade – melhor não.
+108|Água no rádio? Seria o fim dele.
+109|A agulha da bússola treme perto das bobinas. Nada mais acontece.
+110|Cutucar os fios com uma faca? Aí ele quebra de vez.
+111|Você encaixa a válvula no soquete. Ela começa a brilhar em laranja …
+112|Caixas de mantimentos: farinha, feijão, café. Mateo levou as mulas para a aldeia antes da tempestade.
+113|Sua pasta de desenho. Esboços de cacos, colunas e glifos – tudo copiado, nada descoberto por você mesma. Por cima: seu <b>canivete</b>.
+114|Seus desenhos. Um dia, disse Amalia, você vai desenhar algo que ninguém jamais viu.
+115|Sua rede. Você mal dormiu esta noite.
+116|Você tira a <b>válvula de rádio</b> e a <b>bússola</b> da palha.
+117|Só sobrou palha.
+118|Uma caixa pesada com um cadeado de segredo. Está escuro demais para ver os números.
+119|A caixa de Amalia. Quatro dígitos. Gravado a fogo na tampa: <b>N 20° __′ · O 88° __′</b>
+120|Uma faquinha contra um cadeado de latão? Sem chance.
+121|No círculo de luz você vê quatro rodinhas com números. Mas qual número?
+122|A bússola aponta para o norte. A caixa continua fechada.
+123|Você sempre tem algo para desenhar, não é?
+124|Sua pasta de desenho está na rede, à direita.
+125|Sem luz você não vai longe. Há uma lanterna na estante.
+126|Olhe na caixa de metal verde na estante à esquerda.
+127|Uma lanterna de carbureto precisa de carbureto.
+128|No alto da estante há latas.
+129|A tampa da lata está enferrujada.
+130|Faça alavanca com algo fino e firme.
+131|Combine a lata com o canivete.
+132|O carbureto vai na lanterna.
+133|Combine o carbureto com a lanterna de carbureto.
+134|Carbureto sozinho não queima. Precisa de água.
+135|Há uma caneca na mesa dos mapas.
+136|Água é o que não falta esta noite.
+137|Segure a caneca embaixo da goteira no teto da barraca.
+138|Agora só falta água na lanterna.
+139|Combine a lanterna com a caneca cheia de água.
+140|A chaminha não basta para a barraca inteira.
+141|O grande lampião ainda tem querosene – só os fósforos estão molhados.
+142|Use a lanterna de carbureto acesa no lampião.
+143|Amalia deixou algo para você. Onde ela dormiu?
+144|Olhe debaixo do travesseiro na cama de campanha de Amalia.
+145|A caixa quer coordenadas: os minutos depois de N 20° e O 88°.
+146|O esboço de Amalia mostra qual ruína do mapa é o templo dela: três degraus, o jaguar no alto. Leia na borda do mapa onde ela fica.
+147|O templo fica em N 20° 43′ e O 88° 17′. O código é 4317.
+148|A caixa está aberta.
+149|Pegue o que está dentro.
+150|O rádio tem um soquete vazio.
+151|Coloque a válvula no rádio.
+152|Capítulo 1 concluído
+153|O chiado se cala. Mas você ouviu o suficiente: Amalia está no templo e precisa de você antes do nascer do sol.<br><br>Você guarda o caderno dela, a bússola, seu canivete e a lanterna de carbureto. Depois sai para a chuva. Pela primeira vez, você não apenas segue – você vai na frente.
+154|O lintel
+155|<p><i>Os mesmos sinais que estão embaixo dos animais no relevo!</i></p>
+156|<p><i>Onde você já viu esses sinais?</i></p>
+157|O relevo
+158|<p><i>Quatro desses sinais também estão acima da porta!</i></p>
+159|A porta de pedra
+160|<p><i>Acima da porta, no lintel, há sinais gravados. Vale a pena olhá-los mais de perto.</i></p>
+161|Um rangido profundo. Os discos se encaixam – e a porta de pedra se abre para dentro. Atrás dela: um corredor escuro.
+162|Você empurra a porta com força. Nada se mexe. A ordem deve estar errada.
+163|A trilha do cenote
+164|Capítulo 2
+165|A chuva diminuiu. Uma lua cheia paira sobre a selva, e a trilha brilha prateada.
+166|No fim da trilha a terra se abre: um cenote, um poço sagrado dos maias, fundo e silencioso.
+167|Do outro lado há um muro de templo. E a ponte suspensa que leva até lá … está rompida.
+168|O cenote. Do outro lado, a porta do templo – mas a ponte está rompida. Encostada no poste da ponte está a <b>mochila de Amalia</b>.
+169|Picar a cabaça? Aí você ficaria sem recipiente nenhum.
+170|As tábuas vão na ponte, não umas nas outras.
+171|O cipó é comprido o bastante. Não o encurte!
+172|Deixe a chama queimar. Você precisa da água em outro lugar.
+173|A lua cheia. Tão clara que você quase poderia ler.
+174|Agora falta um cipó – logo ele estará pendurado na ponte.
+175|Cipós grossos e resistentes pendem da árvore. Fortes como cordas.
+176|Com o canivete pequeno? Você ficaria serrando até o nascer do sol.
+177|Um cipó basta.
+178|Dois golpes fortes – e um longo <b>cipó</b> cai aos seus pés.
+179|Há um <b>facão</b> cravado no toco. Você o sacode – e o puxa para fora.
+180|Um toco velho com um corte recente.
+181|A mochila de Amalia! Bem em cima está uma <b>página do caderno dela</b> – para você.
+182|A mochila de Amalia. Ela a deixou aqui para ir mais rápido.
+183|A ponte balança, as tábuas rangem – mas ela aguenta. Passo a passo você se equilibra <b>até</b> a porta do templo. Agora você também distingue os <b>sinais acima da porta</b> e o relevo enlameado ao lado.
+184|A ponte aguenta. Você pode ir e voltar quando quiser.
+185|Um corrimão está rompido e pende na água, e no meio faltam tábuas. Assim você não consegue atravessar.
+186|Os buracos estão tapados, mas ainda falta o corrimão. Sem ter onde se segurar, você não ousa atravessar.
+187|O corrimão é novo. Mas no meio ainda há buracos entre as tábuas.
+188|Quebrar ainda mais? Melhor não.
+189|Daqui você não alcança a água. Ela está lá embaixo.
+190|Você amarra o cipó como novo corrimão. A ponte está <b>inteira de novo</b>!
+191|Você amarra o cipó nos postes como novo <b>corrimão</b>. Ainda faltam tábuas.
+192|Você coloca as tábuas nos buracos. A ponte está <b>inteira de novo</b>!
+193|Você encaixa as tábuas nos buracos e as prende bem. Ainda falta um corrimão.
+194|Lá embaixo brilha a água do cenote. Daqui de cima você não alcança.
+195|Fundo demais para pegar água daqui. Existe algum caminho para descer?
+196|Você precisa do cipó para a ponte.
+197|Degraus de pedra descem pela parede do cenote até a água.
+198|Você desce os degraus e enche a cabaça <b>de água</b>.
+199|A cabaça já está cheia.
+200|Um pequeno altar de oferendas. Grãos de cacau, três cabaças vazias. Você pega uma <b>cabaça</b> – com um pedido silencioso de desculpas aos deuses.
+201|Grãos de cacau e duas cabaças. Melhor deixar o resto.
+202|Uma pilha de tábuas velhas. Trepadeiras verdes a envolvem com força.
+203|As trepadeiras são duras. Com o canivete levaria horas.
+204|Alguns golpes, e as trepadeiras caem. Você puxa três <b>tábuas</b> firmes.
+205|Há sinais acima da porta. Daqui está longe demais para ver os detalhes.
+206|O lintel.
+207|A porta está aberta.
+208|A porta de pedra fica do outro lado. Primeiro você precisa atravessar.
+209|A porta de pedra.
+210|Ao lado da porta: uma laje de pedra cheia de lama. Longe demais.
+211|O relevo está coberto por uma grossa camada de lama seca. Por baixo, você adivinha formas.
+212|O relevo.
+213|A cabaça está vazia.
+214|Raspar com o facão? Você destruiria o relevo.
+215|Raspar danificaria as figuras.
+216|Longe demais. Primeiro você precisa atravessar.
+217|Você despeja a água sobre o relevo. A lama se desfaz em riachos marrons – e por baixo aparecem <b>animais e sinais</b>!
+218|Amalia esteve aqui. Talvez tenha deixado algo.
+219|Olhe na mochila junto ao poste da ponte.
+220|Aqui tudo está coberto de mato. Você precisa de uma ferramenta.
+221|No toco à esquerda há um facão cravado.
+222|A ponte precisa de um corrimão novo.
+223|Os cipós da árvore são fortes como cordas.
+224|Use o facão nos cipós.
+225|Faltam tábuas na ponte.
+226|Embaixo à direita há uma pilha de tábuas, presa por trepadeiras.
+227|Use o facão na pilha de tábuas.
+228|Agora você pode consertar a ponte.
+229|Use o cipó e as tábuas na ponte.
+230|A ponte está inteira de novo.
+231|Toque na ponte para atravessar.
+232|O relevo está cheio de lama. Com água ela sairia.
+233|Você precisa de um recipiente. No altar de oferendas há cabaças.
+234|Água não falta no cenote.
+235|Os degraus de pedra à direita descem até a água. Use a cabaça nos degraus.
+236|Agora o relevo.
+237|Despeje a água sobre o relevo ao lado da porta.
+238|Acima da porta estão os mesmos sinais que embaixo dos animais no relevo.
+239|Pegue o sinal com um ponto e procure-o no relevo: o animal acima dele vai bem à esquerda. Depois dois pontos, três, quatro.
+240|Da esquerda para a direita: morcego, jaguar, sapo, macaco.
+241|Capítulo 2 concluído
+242|O corredor atrás da porta cheira a pedra e a séculos. Você aumenta a chama da lanterna de carbureto e entra.<br><br>No fim do corredor: escadas que sobem até o templo. E no céu as estrelas começam a empalidecer.
+243|A estela
+244|O céu
+245|<p><i>Você pega o lápis e a copia, estrela por estrela, no caderno de Amalia.</i></p>
+246|A roda do calendário
+247|Você gira o cabo de jade. Um ronco profundo atravessa a pedra – a roda se divide, e o portão se abre. Atrás dele, uma escada leva ao interior do templo.
+248|Você gira o cabo de jade. Range – e a roda trava. Não é este o dia.
+249|O portão do calendário
+250|Capítulo 3
+251|A escada atrás da porta de pedra sobe por raízes e névoa até o pé do templo.
+252|A lua já se pôs. Sobre as árvores brilham as estrelas, e bem a leste o céu já fica violeta.
+253|À sua frente: um portão enorme com uma roda de pedra. E sua lanterna de carbureto começa a piscar.
+254|O portão do calendário. Sua lanterna de carbureto crepita – o carbureto está quase no fim. Ela não vai durar muito.
+255|A tocha já é prática o bastante.
+256|Cuidado com o caderno!
+257|O jade é duro, mas o facão só o arranharia.
+258|Pano molhado não queima.
+259|Você aproxima o pano oleado da última chama da lanterna de carbureto. Vush – a <b>tocha acende</b>! No mesmo instante, a lanterna de carbureto se apaga. Ela cumpriu sua missão.
+260|A constelação a leste.
+261|Incontáveis estrelas cintilam sobre as árvores. Mas onde fica exatamente o leste? Sem saber isso, é só brilho.
+262|A tocha ofusca você. Agora você vê ainda menos o céu.
+263|A lanterna só ofusca.
+264|O leste – é lá que está a constelação.
+265|O leste fica à direita. Será que isso é importante?
+266|Bem acima do portão ergue-se a pirâmide. Em algum lugar lá em cima, o Olho espera.
+267|Uma careta de pedra acima do portão. Ela sorri como se soubesse a resposta.
+268|Atrás de raízes grossas se esconde uma estela. Você distingue linhas gravadas, mas as raízes cobrem quase tudo.
+269|A estela está na sombra profunda das árvores. Os sinais são só manchas escuras – você precisa de luz.
+270|A estela.
+271|As raízes são grossas como braços. O canivete não ajuda aqui.
+272|A estela não está suja – só coberta de mato.
+273|A lanterna de carbureto pisca fraca demais. Para a estela você precisa de uma luz mais forte.
+274|A tocha ainda não está acesa.
+275|As raízes já foram cortadas.
+276|Golpe a golpe você corta as raízes. Atrás delas aparece uma <b>estela</b>, coberta de sinais de cima a baixo. Mas à sombra das árvores mal dá para lê-los.
+277|À luz da tocha você vê: atrás das raízes há uma estela. Mas ela está completamente coberta.
+278|A estela à luz da tocha.
+279|No suporte de ferro da parede há uma <b>tocha</b>. O pano oleado continua seco.
+280|Um suporte de tocha vazio.
+281|O portão está aberto.
+282|Uma <b>roda do calendário</b> de pedra com dois anéis. No meio, um buraco quadrado vazio – aqui falta um cabo.
+283|A roda do calendário.
+284|Forçar a roda com o facão? Isso é pedra. E tem milhares de anos.
+285|O canivete não cabe no buraco quadrado.
+286|À luz da tocha você vê os anéis melhor. Mas assim não dá para girá-los.
+287|O pino quadrado se encaixa perfeitamente. Com um clique, o <b>cabo de jade</b> fica no centro da roda.
+288|Uma serpente emplumada de pedra guarda a escada.
+289|A boca da serpente está vazia.
+290|Você enfia a mão no fundo da boca – e tira um <b>cabo de jade</b>.
+291|A boca da serpente está escura como breu. Enfiar a mão sem ver o que tem lá dentro? Melhor não.
+292|A lanterna de carbureto só pisca – a boca continua escura.
+293|Cutucar às cegas com o facão? Você poderia quebrar algo.
+294|A boca está vazia.
+295|Você ilumina a boca. Lá no fundo, entre os dentes de pedra, <b>algo verde brilha</b>.
+296|Você levanta a tampa do pote de barro. Dentro, seca e protegida: uma <b>página do caderno de Amalia</b>.
+297|O pote está vazio.
+298|Os degraus estão escorregadios de orvalho.
+299|Sua lanterna está quase apagando. Você precisa de uma nova luz.
+300|Ao lado do portão há uma tocha no suporte da parede.
+301|A tocha precisa de uma chama.
+302|Combine a tocha com a lanterna de carbureto enquanto ela ainda queima.
+303|Amalia com certeza deixou algo para você de novo.
+304|Olhe no pote de barro na escada.
+305|Falta o cabo da roda do calendário. Ele deve estar por aqui.
+306|A boca da serpente de pedra é tão escura …
+307|Ilumine a boca da serpente com a tocha acesa.
+308|Algo brilha na boca.
+309|Enfie a mão: toque na boca.
+310|O cabo de jade tem um pino quadrado.
+311|Coloque o cabo de jade no centro da roda do calendário.
+312|Amalia escreve: o número está na estela.
+313|A estela à esquerda está coberta de raízes.
+314|Use o facão nas raízes.
+315|O sinal do dia é a constelação a leste. Mas onde fica o leste?
+316|Você tem uma bússola.
+317|Use a bússola no céu.
+318|Ajuste na roda a constelação do leste – e o número que está ao lado dela na estela.
+319|A constelação a leste é a tartaruga. Na estela, ao lado dela: duas barras e um ponto.
+320|Anel externo: tartaruga. Anel interno: 11 (duas barras, um ponto).
+321|Capítulo 3 concluído
+322|A escada atrás do portão desce, não sobe. O ar fica frio, a tocha tremula.<br><br>Lá embaixo se abre um salão tão escuro que a luz da tocha se perde nele. Em algum lugar acima de você, um raio fino de luar atravessa a pedra.<br><br>Você leva a tocha consigo para baixo.
+323|Os espelhos
+324|O raio de luar salta de espelho em espelho – e atinge o jaguar de pedra. Ele brilha prateado! Um rangido: no altar do jaguar se abre um pequeno <b>compartimento</b>, e a porta pesada desliza para o lado.
+325|O raio atinge o altar do sol. Ele brilha por um instante – depois nada.
+326|O raio atinge o altar da lua. Ele cintila prateado – mas nada acontece.
+327|O raio atinge a porta. Pedra continua pedra.
+328|Um espelho está atravessado e engole a luz.
+329|O raio se perde na parede.
+330|O salão dos espelhos
+331|Capítulo 4
+332|A escada termina num salão tão grande que a luz da sua tocha se perde nele.
+333|Lá do alto, um raio fino de luar cai por um poço no teto.
+334|Em algum lugar nesta escuridão o caminho precisa continuar. Amalia passou por aqui.
+335|Escuridão total. Sua tocha ilumina só alguns passos. Na parede da esquerda você sente um <b>suporte de tocha</b> vazio.
+336|Cinza na cabaça? Ela ficaria suja – e a cinza molhada.
+337|Cinza molhada não levanta mais poeira.
+338|Cuidado! Obsidiana estilhaça.
+339|Primeiro a placa precisa ir para o lugar dela. Depois você limpa todas juntas.
+340|A tocha queima tranquila no suporte e ilumina o salão inteiro.
+341|Um suporte de tocha de ferro na parede. Vazio.
+342|Ela já está lá.
+343|Você coloca a tocha no suporte. No alto da parede, sua luz se espalha – agora você vê o <b>salão inteiro</b>.
+344|A tocha não está acesa.
+345|Um poço no teto. Por ele cai o último luar da noite.
+346|O raio de luar paira como um fio de prata no ar empoeirado. Agora você vê por onde ele entra.
+347|Um raio de luar – tão fino que você mal o vê. Onde ele cai, você só pode adivinhar.
+348|Água no raio? Brilha por um instante, mas isso não o torna visível.
+349|A tocha só ofusca o luar.
+350|Não dá para cortar a luz.
+351|Você joga a cinza no ar. Uma poeira fina rodopia – e de repente o <b>raio de luar fica visível</b>: um fio de prata que atravessa o salão na diagonal.
+352|Um altar com um <b>sol</b> de pedra.
+353|Um altar. No escuro você só distingue uma forma redonda.
+354|A porta está aberta. Atrás dela, um corredor leva mais fundo no templo.
+355|Uma porta de pedra pesada. Sem maçaneta, sem fechadura. Ela deve se abrir de outro jeito.
+356|Há algo grande e escuro ali. Uma porta?
+357|O facão só quebraria.
+358|Um altar com uma <b>lua crescente</b> de pedra.
+359|Um altar. No escuro você só distingue uma meia-lua.
+360|No compartimento, sobre um pano vermelho, está uma <b>lente de cristal</b>. Ela brilha por dentro. O Olho do Jaguar!
+361|O compartimento está vazio.
+362|Um altar com uma <b>cabeça de jaguar</b> rosnando. Seus olhos são órbitas vazias.
+363|Um altar. No escuro você acha que vê dentes.
+364|Grandes placas escuras sobre pedestais de pedra. No escuro você não distingue mais nada.
+365|Três espelhos de obsidiana sobre pedestais giratórios – o quarto pedestal, à direita, está <b>vazio</b>.
+366| E todos estão foscos de poeira.
+367|Quatro espelhos de obsidiana. Mas estão <b>foscos de poeira</b> – assim não refletem nada.
+368|Os espelhos estão limpos. Mas como posicioná-los se você mal vê o raio de luar?
+369|Os espelhos estão na posição certa.
+370|Os espelhos.
+371|Raspar arranharia a obsidiana.
+372|Cinza nos espelhos? Eles ficariam ainda mais foscos.
+373|No escuro você não vê o que está limpando.
+374|Você despeja água sobre os espelhos e os esfrega com a manga. A obsidiana fica <b>brilhante</b> e reflete a luz da tocha.
+375| Você ainda precisa completar o quarto pedestal.
+376|A placa de espelho está bem presa.
+377|Um pedestal vazio. Aqui falta uma placa de espelho.
+378|Um pedestal de pedra.
+379|A placa se encaixa no pedestal com um clique satisfatório. <b>Quatro espelhos</b>.
+380| Mas esta também está empoeirada.
+381|Aqui ainda não há espelho.
+382|Uma bacia de pedra rasa, cheia até a borda de água da chuva.
+383|Você enche a cabaça com água da chuva.
+384|Uma grande tigela de pedra. Cheira a fogo antigo.
+385|Um braseiro de pedra cheio de <b>cinza</b> fria. Você pega um punhado.
+386|Só sobrou um pouco de cinza.
+387|A cinza está fria há muito tempo. Nada mais vai queimar ali.
+388|Algo claro está no chão.
+389|No chão está uma <b>página do caderno de Amalia</b>, presa por uma pedrinha.
+390|Um monte de pedras. No escuro você quase tropeça nele.
+391|Um monte de entulho. Por baixo aparece a <b>borda de uma placa preta</b>. As pedras são pesadas demais para mover com as mãos.
+392|Só sobrou entulho.
+393|O canivete quebraria na hora.
+394|Com isso você não consegue fazer alavanca.
+395|No escuro você não vê onde apoiar.
+396|Não sobrou nada aqui.
+397|Você usa o facão como alavanca. Uma pedra rola para o lado – e você puxa uma <b>placa de espelho</b> de obsidiana. Intacta!
+398|Com a tocha na mão você só enxerga alguns passos.
+399|Na parede da esquerda há um suporte de tocha.
+400|Coloque a tocha acesa no suporte.
+401|Amalia esteve aqui.
+402|No chão está uma página do caderno dela.
+403|Falta o espelho em um dos pedestais.
+404|Debaixo do entulho à direita aparece uma placa preta.
+405|Use o facão como alavanca no monte de entulho.
+406|A placa vai no pedestal vazio.
+407|Use a placa de espelho no pedestal vazio à direita.
+408|Os espelhos estão foscos de poeira.
+409|Com água eles ficariam brilhantes. Na bacia embaixo do poço há água da chuva.
+410|Encha a cabaça na bacia e despeje sobre os espelhos.
+411|Agora limpe os espelhos.
+412|Use a cabaça com água nos espelhos.
+413|Amalia escreve: o raio só aparece quando há poeira no ar.
+414|No braseiro à esquerda há cinza antiga.
+415|Agora torne o raio visível.
+416|Jogue a cinza no raio de luar embaixo do poço.
+417|O raio precisa atingir o jaguar – não o sol, não a lua.
+418|O raio entra embaixo à esquerda e sobe. Cada espelho o desvia numa esquina. Espelhos atravessados o engolem.
+419|De baixo à esquerda até em cima à direita: raio para a direita, depois para baixo, depois para a direita, depois para cima até o jaguar. Os espelhos ficam assim: / \ \ /
+420|O altar do jaguar se abriu.
+421|Toque no compartimento do altar do jaguar.
+422|Capítulo 4 concluído
+423|Você segura o Olho do Jaguar na mão. Ele está quente, como se estivesse esperando por você.<br><br>Você tira a tocha do suporte de novo. Atrás da porta aberta, um corredor sobe – e de lá você ouve uma voz. “Lou? Lou, é você?”
+424|“Lou! É você mesmo!” Amalia ri e tosse ao mesmo tempo. “Estou bem, só torci o tornozelo. Fui gananciosa demais, Lou. Tirei a estatueta do jaguar da balança – e pum, a grade caiu.”<br><br>Ela passa uma página entre as barras. “Tome. Eu pesei a estatueta. Coloque exatamente isso no prato da balança, e a grade sobe. O Olho – você está com o Olho? O sol já vai nascer!”
+425|“Exatamente 15 onças, Lou. O que suas coisas pesam está na minha lista de carga – no começo do caderno.”
+426|“O Olho vai na órbita vazia do jaguar. Rápido!”
+427|“A fenda na parede leste! Tem uma pedra entalada nela. O sol precisa entrar.”
+428|“Olhe, Lou! Um mapa estelar! Desenhe-o – encontre a constelação que estava a leste esta noite.”
+429|“Foi você que desenhou. Você, Lou.”
+430|A balança
+431|No prato está: {0}. Toque num objeto para pegá-lo de volta.
+432|O prato da balança está vazio. Coloque objetos da sua bagagem nele (escolha um objeto e depois toque no prato).
+433|O mapa estelar
+434|A tartaruga. Ela está bem no meio da luz – e ao redor dela há estrelas que não constam em nenhum mapa do mundo. Amalia põe a mão no seu ombro.
+435|A tartaruga! Atrás da grade, Amalia encosta o rosto nas barras. “Lou … é lindo. E agora, por favor, me tire daqui!”
+436|Você desenha – mas as linhas não formam nenhuma constelação que você conheça. Qual estava a leste esta noite?
+437|A câmara do jaguar
+438|Capítulo 5
+439|O corredor sobe íngreme. No fim: uma luz quente – e uma voz.
+440|“Lou? Lou, é você?”
+441|Você entra tropeçando numa pequena câmara. Um jaguar de pedra olha para o leste. E atrás de uma grade de pedra está Amalia.
+442|Amalia! Ela está atrás de uma grade de pedra e acena para você. Toque nela para conversar.
+443|Cuidado com o Olho!
+444|O Olho precisa de luz do sol, não de fogo.
+445|Amalia está livre.
+446|Amalia atrás da grade.
+447|“Fique com o Olho, Lou. Ele vai no jaguar, não comigo.”
+448|“As barras são de pedra, Lou. Um facão não resolve. A balança!”
+449|“Obrigada, eu tenho meu lampião.”
+450|“Fique com ele. Agora ele também é o seu caderno.”
+451|Uma tocha na parede. Amalia deve tê-la acendido.
+452|Um travessão de balança de pedra. À esquerda pende o prato; à direita, uma corrente sobe até a grade.
+453|O prato da balança está baixo agora. A grade ficou travada no alto.
+454|O prato da balança.
+455|A grade já está em cima.
+456|Você coloca {0} no prato.
+457|O Olho na balança? Nunca – ele vai no jaguar.
+458|Você não larga o caderno de Amalia.
+459|Uma folha de papel não pesa quase nada.
+460|A alavanca já foi puxada.
+461|Você puxa a alavanca. O prato vazio sobe – nada acontece.
+462|Você puxa a alavanca. O prato desce, a corrente se estica – e com um estrondo profundo a <b>grade</b> se levanta! Ela trava no alto. Amalia sai mancando e abraça você. Você tira suas coisas do prato.
+463|Você puxa a alavanca. A balança oscila, a corrente dá um tranco – e tudo volta a cair. A grade continua embaixo.
+464|Um enorme jaguar de pedra. Ele olha para o leste, para a fenda na parede.
+465|O Olho está na órbita e cintila.
+466|A cabeça do jaguar. Uma de suas órbitas está <b>vazia</b> – redonda e lisa, como se esperasse algo.
+467|Você coloca a lente de cristal na órbita. Ela se encaixa perfeitamente – o <b>Olho do Jaguar</b> está de volta.
+468|Raspar o jaguar? Melhor não.
+469|O fogo não desperta o Olho.
+470|A primeira luz do sol entra pela fenda.
+471|Uma fenda estreita na parede leste. Uma rolha de pedra está entalada nela; pelas bordas brilha uma luz rosada da manhã.
+472|A rolha está apertada demais para a faquinha.
+473|Pedra não queima.
+474|Sim, ali é o leste. Mas a pedra precisa sair.
+475|A fenda está livre.
+476|Você usa o facão como alavanca. Um tranco – a rolha de pedra cai para fora, e uma <b>luz da manhã</b> rosada e dourada entra na câmara.
+477|O mapa estelar.
+478|Uma parede lisa e escura. Completamente vazia.
+479|Amalia está atrás da grade.
+480|Converse com ela: toque em Amalia.
+481|A grade sobe quando há exatamente 15 onças no prato da balança.
+482|Os pesos das suas coisas estão na lista de carga do caderno. Quais somam 15?
+483|(Agora há {0} onças no prato.)
+484|Coloque o facão (8), a tocha (5) e a bússola (2) no prato – nada mais – e puxe a alavanca.
+485|O Olho do Jaguar precisa voltar ao lugar.
+486|Coloque a lente de cristal na órbita vazia da estátua.
+487|O sol precisa alcançar o jaguar.
+488|Há uma rolha de pedra entalada na fenda da parede leste. Tire-a com o facão como alavanca.
+489|O Olho projeta um mapa estelar na parede.
+490|Toque na parede e marque a constelação que estava a leste no capítulo 3. Seu desenho está no caderno.
+491|É a tartaruga: seis estrelas em círculo, uma em cima, uma no meio.
+492|O Olho do Jaguar
+493|O sol nasce sobre a selva, e o mapa estelar se apaga lentamente na parede. Mas ele não se perdeu: está no caderno de Amalia – desenhado por você.<br><br>“Sabe o que isso significa, Lou?”, diz Amalia baixinho. “Esta descoberta leva o seu nome. Não o meu.”<br><br><b>Fim.</b>
+494|<br><br>Um raio de sol entra pela fenda e atinge o Olho. Ele se acende – e na parede aparecem <b>pontos de luz</b>. Um mapa estelar!
+495|Uma tempestade na selva. Uma arqueóloga desaparecida. E um templo que só revela seu segredo uma vez por ano.
+496|Toque nas coisas da barraca para examiná-las.
+497|Escorpião
+498|Serpente
+499|Pássaro
+500|Morcego
+501|Veado
+502|Canivete
+503|Lata
+504|Carbureto
+505|Caneca de lata
+506|Bússola
+507|Facão
+508|Cipó
+509|Tábuas
+510|Cabaça
+511|Tocha
+512|Placa de espelho
+513|Cinza
+514|Lente de cristal
+515|Cabo de jade
+516|Aventura
+517|L (Leste)
+518|O (Oeste)
+519|Barraca
+520|Teodolito
+521|Panela
+522|Macaco
+523|Tucano
+524|Sapo
+525|Jaguar
+526|Amalia
+527|N 20° · O 88°
+528|O mapa da expedição de Amalia. Nas bordas: os minutos de latitude (à esquerda) e de longitude (em cima). Ela marcou ruínas por toda a selva. A barraquinha com a bandeira vermelha é o acampamento de vocês.
+529|Toque no mapa para ampliá-lo.
+530|Krrrsch … <b>Lou?</b> … Lou, está me ouvindo? … krrr … estou no templo … a ponte está … krrrsch … <b>antes do nascer do sol</b> … siga meus desenhos … krrrrrr …
+531|Depois, só chiado. Mas Amalia está viva – e precisa de você.
+532|Seis animais desfilam pela pedra – e embaixo de cada um há um sinal gravado.
+533|Acima da porta: quatro sinais, talhados fundo na pedra. Embaixo de cada um, uma fileira de pontos – um, dois, três, quatro.
+534|Quatro discos de pedra com cabeças de animais. Toque num disco para girá-lo. O primeiro animal vai à esquerda.
+535|Empurrar a porta
+536|À luz da tocha: seis fileiras. À esquerda, uma constelação em cada; à direita, um número feito de pontos e barras.
+537|A bússola mostra: <b>o leste fica à direita</b>, onde o céu já brilha violeta. E bem ali está uma constelação.
+538|Dois anéis de pedra. Toque no anel externo ou interno para girá-lo. O que estiver nos círculos dourados no alto é o selecionado.
+539|Girar o cabo de jade
+540|Vista de cima: quatro espelhos sobre seus pedestais. O raio de luar entra por baixo; em cima ficam os três altares e a porta. Toque num espelho para girá-lo.
+541|Deixar a luz passar
+542|O Olho projeta pontos de luz na parede – um mapa estelar inteiro. Toque nas estrelas da constelação que estava a leste esta noite. Depois desenhe.
+543|Desenhar

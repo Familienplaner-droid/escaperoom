@@ -1,4 +1,5 @@
 # Spielt „Das Auge des Jaguars“ durch und macht Bildschirmfotos.
+import re
 # Aufruf: im Zielordner  python3 tools/playtest_jaguar.py http://localhost:8765/ [de|en|fr|es|pt] [breite höhe]
 from playwright.sync_api import sync_playwright
 import sys
@@ -148,5 +149,5 @@ with sync_playwright() as p:
     pg.screenshot(path='j_karte5.png'); pg.click('#jDraw'); pg.wait_for_timeout(1300); pg.screenshot(path='j_karte5_ok.png'); pg.wait_for_timeout(800); msg('Karte:')
     pg.wait_for_timeout(3500)
     print('ENDE5:', pg.inner_text('#endTitle'), '| next:', pg.is_visible('#bNext')); pg.screenshot(path='j_end5.png')
-    miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss[:20]]
+    miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print("  ",re.findall(r".{40}(?:[äöüß]|\b(?:der|die|das|und|nicht|ist)\b).{40}",re.sub(r"<[^>]*>"," ",m))[:3]) for m in miss[:20]]
     print('ERR',errs); b.close()
