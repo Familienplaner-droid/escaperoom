@@ -58,6 +58,12 @@ const ITEMS={
  uvlampe:{n:'UV-Lampe',i:'uvlampe.png',d:'Die Taschenlampe mit der violetten Filterkappe. UV-Licht macht Dinge sichtbar, die man sonst nicht sieht.'},
  sicherungen:{n:'Sicherungen',i:'sicherungen.png',d:'Fünf Sicherungen: rot, blau, grün, gelb und weiß. Aber welche gehört in welches Fach?'},
  schaltplan:{n:'Schaltplan',i:'schaltplan.png',paper:['Schaltplan',`<b>Notabschaltung – Wiederanlauf</b><br>Jedes Fach im Sicherungskasten versorgt ein System der Kryo-Bucht:${planSVG()}<i>Und die Farben? Hab ich an die Kabel geschrieben. Wer sie nicht sieht, hat das falsche Licht dabei. – Rafa</i>`]},
+ gartenschere:{n:'Gartenschere',i:'gartenschere.png',d:'Teos Gartenschere. Scharf und gut geölt.'},
+ notiz:{n:'Teos Notizbuch',i:'notiz.png',paper:null},
+ ventilrad:{n:'Ventilrad',i:'ventilrad.png',d:'Ein Handrad mit viereckigem Loch in der Mitte. Ein paar Blätter kleben noch daran.'},
+ etikett:{n:'Saatgut-Etikett',i:'etikett.png',paper:null},
+ algenstarter:{n:'Algenstarter',i:'algenstarter.png',d:'Eine Kartusche mit leuchtend grüner Algenkultur. Darauf ein kleines Symbol: eine Blase.'},
+ kristall2:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung2.jpg')+'<i>Goldenes Licht, alles grün. Teo hält die erste reife Tomate in die Höhe, als wäre sie ein Pokal. Die anderen klatschen.</i><br><br>MIRA, ganz nah:<br><b>„Erste Ernte. Teo hat geweint. Er sagt, es war der Staub.“</b>']},
  kristall1:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung1.jpg')+'<i>Rotes Alarmlicht. Draußen zuckt ein violetter Sturm. Die Deckel der Kapseln schließen sich, einer nach dem anderen. Hinter dem Glas: ruhige, schlafende Gesichter.</i><br><br>Eine Stimme, ganz ruhig. MIRAs Stimme – aber ohne Aussetzer:<br><b>„Schlaft. Ich passe auf euch auf. Auch wenn ich dafür vergessen muss.“</b>']}
 };
 
@@ -68,7 +74,6 @@ const kapselHot=(id,r)=>({id,r,act(){ const [n,job]=CREW[id];
   return tf('Die Anzeige der Kapsel leuchtet: Puls ruhig, Temperatur stabil. <b>{0}</b> schläft tief und fest.',n); }});
 const R1={
  title:'Die Kryo-Bucht', chapter:'Kapitel 1', img:A('kryo.jpg'), imgFor:f=>A(f.power?'kryo_hell.jpg':'kryo.jpg'), introImg:A('intro1.jpg'),
- soon:'Kapitel 2: Der Hydrogarten – bald verfügbar',
  intro:['Ein Zischen. Kalte Luft. Frost auf dem Glas über deinem Gesicht.','Der Deckel deiner Kapsel hebt sich. Du stolperst hinaus auf einen gefrorenen Boden.','Notlicht. Stille. Vier weitere Kapseln – alle verschlossen, alle vereist.','Irgendwo knackt ein Lautsprecher. Eine Stimme, nur ein Fetzen: „…wach… gut…“ Dann nichts mehr.'],
  firstMsg:'Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.',
  combos:[
@@ -201,6 +206,161 @@ function openFuse(){
  });
 }
 
+/* ================= KAPITEL 2: DER HYDROGARTEN ================= */
+// Beete: hinten links, hinten rechts, vorne links, vorne rechts (Kaktus)
+const PFL={
+ sternwurz:{n:'Sternwurz',farbe:'blau',fname:'blau',blaetter:4,ico:'<path d="M20 5l4.4 9.4 10.3 1.2-7.6 7 2 10.2L20 27.7l-9.1 5.1 2-10.2-7.6-7 10.3-1.2z"/>'},
+ sonnenbohne:{n:'Sonnenbohne',farbe:'orange',fname:'orange',blaetter:6,ico:'<circle cx="20" cy="20" r="7"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6M8.7 8.7l4.2 4.2M27.1 27.1l4.2 4.2M8.7 31.3l4.2-4.2M27.1 12.9l4.2-4.2"/>'},
+ mondbohne:{n:'Mondbohne',farbe:'weiss',fname:'weiß',blaetter:9,ico:'<path d="M26 6a14 14 0 1 0 8 22A12 12 0 1 1 26 6z"/>'},
+ glaskaktus:{n:'Glaskaktus',farbe:'pink',fname:'rosa',blaetter:3,ico:'<path d="M17 36V10a3 3 0 0 1 6 0v26M17 24h-5a3 3 0 0 1-3-3v-5M23 20h5a3 3 0 0 0 3-3v-4M12 36h16"/>'}
+};
+const BEET={b_bl:'sternwurz',b_br:'sonnenbohne',b_fl:'mondbohne',b_fr:'glaskaktus'};
+// Schilder an den Beeten (Mitte, Breite) – Piktogramme als SVG
+const SCHILD={b_bl:[392,702,50],b_br:[727,702,50],b_fl:[372,1035,80],b_fr:[852,1035,80]};
+const ETIKETT=['blau','pink','orange','weiss'];       // Reihenfolge der Farbpunkte
+const FARB2={blau:'#3d7bff',pink:'#ff8fc8',orange:'#ff9a2e',weiss:'#f4f4f4'};
+const FARB2NAME={blau:'blau',pink:'rosa',orange:'orange',weiss:'weiß'};
+const CODE2=ETIKETT.map(f=>Object.values(PFL).find(p=>p.farbe===f).blaetter).join('');   // 4369
+const o2=()=>S.f.algen?21:S.f.wasser?19:16;
+const pflIco=(k,sz,col='#2c2418',sw=2.6)=>ico(PFL[k].ico,sz,col,sw);
+const P_NOTIZ=`<b>Gießplan Hydrogarten</b> (falls ich mal nicht da bin)<div style="display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;margin:8px 0;font-style:normal">`
+ +['sternwurz','sonnenbohne','mondbohne'].map(k=>`${pflIco(k,30)}<span><b>${PFL[k].n}</b> – durstig. Jeden Tag gießen.</span>`).join('')
+ +`${pflIco('glaskaktus',30)}<span><b>Glaskaktus</b> – <b>NIEMALS gießen!</b> Er saugt sich voll, bis er springt. Er blüht auch so.</span></div>`
+ +'Das Saatgut-Fach öffnet sich mit meinen vier Schätzen: <b>Zähl ihre Blütenblätter</b> – in der Reihenfolge der Farbpunkte auf dem Etikett. Das Etikett trage ich immer bei mir. Also irgendwo in meinem Kittel.<br><br>– Teo';
+ITEMS.notiz.paper=['Teos Notizbuch',P_NOTIZ];
+const P_ETIKETT=`<div style="text-align:center"><svg viewBox="0 0 120 230" style="width:120px;height:230px"><path d="M20 30q0-14 14-14h52q14 0 14 14v150l-40 40-40-40z" fill="#f3eee2" stroke="#b9ad92" stroke-width="2"/><circle cx="60" cy="34" r="7" fill="#d8cfbb" stroke="#a89b7f"/>${ETIKETT.map((f,k)=>`<circle cx="60" cy="${72+k*34}" r="12" fill="${FARB2[f]}" stroke="#0004" stroke-width="1.5"/>`).join('')}</svg></div>`+'In Teos Schrift: „Meine vier Schätze“. Darunter vier Farbpunkte, von oben nach unten.';
+ITEMS.etikett.paper=['Saatgut-Etikett',P_ETIKETT];
+// Rohrwand: 3 Reihen × 4 Spalten. Öffnungen: 0 oben, 1 rechts, 2 unten, 3 links (Drehung im Uhrzeigersinn)
+const ROHR={I:[0,2],L:[0,1],T:[0,1,2]};
+const GRID=[['I','I','I','I'],['I','L','T','L'],['L','T','L','T']];
+const ROT_START=[[1,1,0,1],[1,2,0,1],[2,0,1,2]];
+const AUSGANG=['b_fl','b_br','b_fr','b_bl'];          // welcher Ausgang (Spalte) zu welchem Beet führt
+const RW_X=[210,488,765,1043], RW_Y=[352,612,875], RW_OUT=[182,460,740,1015];
+function fluss(rot){
+ const offen=(r,c)=>ROHR[GRID[r][c]].map(d=>(d+rot[r][c])%4), nass=new Set(), aus=new Set(), DR=[[-1,0],[0,1],[1,0],[0,-1]];
+ if(!offen(2,1).includes(2)) return {nass,aus};
+ const q=[[2,1]]; nass.add('2,1');
+ while(q.length){ const [r,c]=q.shift();
+  for(const d of offen(r,c)){ const nr=r+DR[d][0], nc=c+DR[d][1];
+   if(nr<0){ aus.add(c); continue; }
+   if(nr>2||nc<0||nc>3||nass.has(nr+','+nc)) continue;
+   if(offen(nr,nc).includes((d+2)%4)){ nass.add(nr+','+nc); q.push([nr,nc]); } } }
+ return {nass,aus};
+}
+const bettPlan=b=>{ const pos={b_bl:[0,0],b_br:[1,0],b_fl:[0,1],b_fr:[1,1]}[b];
+ return `<path d="M-16 -20a16 6 0 0 1 32 0" fill="none" stroke="#4a4058" stroke-width="3"/>`+[[0,0],[1,0],[0,1],[1,1]].map(([x,y])=>`<rect x="${-17+x*18}" y="${-14+y*16}" width="15" height="13" rx="2" fill="${x===pos[0]&&y===pos[1]?'#38b6ff':'#cfc8da'}" stroke="#4a4058" stroke-width="1.5"/>`).join(''); };
+let pipeLock=0;
+function openPipes(){
+ if(!Array.isArray(S.f.rot)) S.f.rot=ROT_START.map(r=>r.slice());
+ const rot=S.f.rot, pc=v=>v/1254*100, T=172;
+ const zu=`<path d="M627 1254V1012H488V960" fill="none" stroke="#3a3149" stroke-width="40"/><path d="M627 1254V1012H488V960" fill="none" stroke="#8d82a3" stroke-width="28"/><path d="M621 1254V1006H482V960" fill="none" stroke="#cfc6e0" stroke-width="5" opacity=".5"/>`;
+ const badges=RW_OUT.map((x,c)=>`<g transform="translate(${x} 92)"><circle r="78" fill="#ece8f2" stroke="#3d3550" stroke-width="6"/><g transform="scale(2.5) translate(0 3)">${bettPlan(AUSGANG[c])}</g></g>`).join('');
+ const body=dialog('Der Wasserverteiler',`<div class="nyxWrap"><div class="nyxRW" style="position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1;border-radius:10px;overflow:hidden">${img('rohrwand.jpg','width:100%;display:block')}
+  <svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">${zu}<g class="nyxOut"></g>${badges}</svg><div class="nyxTiles"></div></div>
+  <p class="nyxMsg small" style="min-height:3em;margin:8px 0"></p><button class="btn pri" id="nyxPump"></button></div>`,'Zurück').querySelector('.nyxWrap');
+ const tiles=body.querySelector('.nyxTiles'), msg=body.querySelector('.nyxMsg'), out=body.querySelector('.nyxOut');
+ body.querySelector('#nyxPump').textContent=tr('Pumpe starten');
+ msg.textContent=tr('Tippe ein Rohrstück an, um es zu drehen. Die kleinen Pläne über den Ausgängen zeigen, zu welchem Beet ein Ausgang führt.');
+ const draw=(nass=new Set())=>{ tiles.innerHTML=GRID.map((row,r)=>row.map((t,c)=>`<button class="nyxTile" data-r="${r}" data-c="${c}" aria-label="${r+1}-${c+1}" style="position:absolute;left:${pc(RW_X[c]-T/2)}%;top:${pc(RW_Y[r]-T/2)}%;width:${pc(T)}%;height:${pc(T)}%;border:0;padding:0;border-radius:50%;overflow:hidden;background:#2a2433;cursor:pointer;${nass.has(r+','+c)?'box-shadow:0 0 14px 4px #5ff0ff;':''}">${img('rohr_'+t+'.webp',`width:100%;height:100%;display:block;transform:rotate(${rot[r][c]*90}deg);transition:transform .2s;${nass.has(r+','+c)?'filter:brightness(1.2) sepia(.4) hue-rotate(150deg) saturate(2.5)':''}`)}</button>`).join('')).join(''); };
+ draw();
+ body.addEventListener('click',e=>{
+  const tb=e.target.closest('.nyxTile');
+  if(tb){ const r=+tb.dataset.r, c=+tb.dataset.c; rot[r][c]=(rot[r][c]+1)%4; out.innerHTML=''; sfx('click'); draw(); return; }
+  if(e.target.id!=='nyxPump') return;
+  if(Date.now()<pipeLock){ msg.textContent=tr('Die Pumpe läuft gerade noch aus …'); return; }
+  if(!S.f.ventil){ sfx('no'); msg.textContent=tr('Nichts passiert. Das Hauptventil ist zu – und ohne Handrad lässt es sich nicht öffnen.'); return; }
+  if(!S.f.filter){ sfx('no'); tone(90,.8,'sawtooth',.05); msg.textContent=tr('Die Pumpe heult auf, aber es kommt kein Tropfen. Irgendetwas verstopft sie.'); return; }
+  const {nass,aus}=fluss(rot); draw(nass); sfx('slide'); tone(200,.6,'sine',.06);
+  out.innerHTML=[...aus].map(c=>`<circle cx="${RW_OUT[c]}" cy="92" r="84" fill="#5ff0ff" opacity=".55"/>`).join('');
+  const ok=aus.has(0)&&aus.has(1)&&aus.has(3)&&!aus.has(2);
+  if(ok){ setTimeout(()=>{ closeDialog(); S.f.wasser=1; sfx('chime'); say('Wasser rauscht durch die Rohre und sprudelt in die drei Beete. Die Erde wird dunkel und feucht – und vor deinen Augen richten sich die Pflanzen auf. Blüten öffnen sich! Die Anzeige neben der Schleuse klettert: <b>O₂ 19 %</b>. Der Glaskaktus bleibt schön trocken.'); render(); },1400); return; }
+  pipeLock=Date.now()+2500;
+  const namen=[...aus].map(c=>tr(PFL[BEET[AUSGANG[c]]].n));
+  if(aus.has(2)){ sfx('no'); msg.textContent=tr('Wasser schießt in Richtung Glaskaktus! MIRA stoppt die Pumpe gerade noch: „Kak–tus. Nein.“'); }
+  else if(!aus.size) msg.textContent=tr('Die Pumpe brummt, aber das Wasser kommt in keinem Beet an.');
+  else msg.textContent=tf('Wasser fließt – aber nur zu: {0}. Teos Gießplan verlangt mehr.',namen.join(', '));
+  setTimeout(()=>{ draw(); out.innerHTML=''; },1800);
+ });
+}
+// Blüte in Nahansicht: Blütenblätter einzeln gesetzt (die Anzahl ist Teil des Codes)
+function openBluete(k){ const p=PFL[k], n=p.blaetter;
+ const petals=[...Array(n)].map((_,i)=>img('blatt_'+p.farbe+'.webp',`position:absolute;left:50%;bottom:50%;height:42%;transform-origin:50% 100%;transform:translateX(-50%) rotate(${i*360/n}deg)${n>6?' scaleX(.6)':''};filter:drop-shadow(0 2px 3px #0006)`)).join('');
+ dialog(p.n,`<div style="position:relative;width:min(250px,70vw);aspect-ratio:1;margin:0 auto 10px;border-radius:50%;background:radial-gradient(closest-side,#2f4a2c,#14241a 70%,#0000)">${petals}${img('bluete_mitte.webp','position:absolute;left:50%;top:50%;width:24%;transform:translate(-50%,-50%)')}</div><p>${tr(k==='glaskaktus'?'Die Blüte des Glaskaktus. Zart rosa, fast durchsichtig.':'Die Blüte hat sich geöffnet.')}</p>`);
+ sfx('slide');
+}
+const beetHot=(id,r)=>({id,r,act(){ const k=BEET[id], p=PFL[k];
+  if(k==='glaskaktus'){ openBluete(k); return 'Der Glaskaktus. Er glitzert wie Eis und blüht – ganz ohne Wasser.'; }
+  if(!S.f.wasser) return tf('Auf dem Schild: das Zeichen der <b>{0}</b>. Die Pflanzen sind verdorrt, die Erde ist rissig und staubtrocken.',tr(p.n));
+  openBluete(k); return tf('Die {0} blüht!',tr(p.n)); },
+ no:{ventilrad:'Das Handrad gehört nicht ins Beet.',gartenschere:'Jetzt etwas abschneiden? Die Pflanzen haben genug gelitten.',algenstarter:'Algen gehören in den Reaktor, nicht ins Beet.',multitool:'Im Beet gibt es nichts zu schrauben.'}});
+const R2={
+ title:'Der Hydrogarten', chapter:'Kapitel 2', img:A('garten.jpg'), introImg:A('intro2.jpg'), keep:['armband','multitool','kristall1'],
+ soon:'Kapitel 3: Das Labor – bald verfügbar',
+ intro:['Der Gang ist lang und still. Unter deinen Schritten knirscht schmelzender Frost.','Am Ende eine runde Schleuse. Dahinter violettes Licht – und Blätter.','Der Hydrogarten. Hier wächst, was die Crew atmet und isst. Doch alles ist verdorrt.','Neben der nächsten Schleuse leuchtet eine Anzeige: 16 Prozent Sauerstoff. Zu wenig. Viel zu wenig.'],
+ firstMsg:'Die Luft ist dünn. Tippe auf Dinge im Raum, um sie zu untersuchen.',
+ combos:[],
+ comboNo:{'etikett+notiz':'Notiz und Etikett gehören zusammen – aber nur im Kopf. Den Code musst du dir aus den Blüten zusammenzählen.',
+  'gartenschere+ventilrad':'Die paar Blätter am Handrad stören nicht.','multitool+ventilrad':'Das Handrad ist in Ordnung. Es fehlt nur am richtigen Ort.',
+  'algenstarter+multitool':'Die Kartusche ist dicht verschlossen. Sie kommt als Ganzes in den Reaktor.','gartenschere+multitool':'Zwei Werkzeuge, null Ergebnis.'},
+ code:CODE2,
+ onCode(){ S.f.lade=1; give('algenstarter'); return 'Klick! Die Schublade gleitet auf. Darin, in Kühlgel gebettet: ein <b>Algenstarter</b>.'; },
+ cuts:[],
+ hot:[
+  {id:'licht',r:[220,40,310,210],act:()=>'Pflanzenlicht. Violett, weil Pflanzen vor allem rotes und blaues Licht brauchen – das grüne werfen sie zurück. Darum sind Blätter grün.'},
+  {id:'ranken',r:[500,0,586,330],act:()=>S.f.ranken?'Saubere Schnitte. Die Ranken wachsen schon wieder nach.':'Dicke Ranken haben das Rankgitter überwuchert. Mittendrin, hoch oben, hängt ein <b>Handrad</b>. Mit bloßen Händen kommst du nicht durch.',
+   use:{gartenschere(){ if(S.f.ranken) return 'Das reicht. Mehr musst du nicht schneiden.'; S.f.ranken=1; give('ventilrad'); sfx('slide'); return 'Schnipp, schnapp – Ranke um Ranke fällt. Mit einem Klonk landet das <b>Ventilrad</b> vor deinen Füßen.'; }},
+   no:{multitool:'Mit der kleinen Säge des Multitools sägst du hier bis morgen.',armband:'Die Ranken interessieren sich nicht für deinen Ausweis.'}},
+  {id:'verteiler',r:[20,60,280,330],act(){ openPipes(); return 'Der Wasserverteiler. Zwölf Rohrstücke, die sich drehen lassen.'; },
+   no:{ventilrad:'Das Handrad gehört auf das Hauptventil darunter.',multitool:'Die Rohrstücke lassen sich von Hand drehen. Werkzeug brauchst du nicht.'}},
+  {id:'ventil',r:[110,398,150,115],act:()=>S.f.ventil?'Das Hauptventil ist offen.':'Das Hauptventil. Das Handrad fehlt – nur der kahle Vierkant ragt heraus.',
+   use:{ventilrad(){ S.f.ventil=1; take('ventilrad'); sfx('unlock'); return 'Das Handrad passt genau auf den Vierkant. Du drehst – in den Rohren gurgelt es.'+(S.f.filter?' Die Pumpe ist bereit.':' Aber die Pumpe bleibt still.'); }},
+   no:{multitool:'Mit der Zange des Multitools bekommst du den Vierkant keinen Millimeter gedreht.',gartenschere:'Die Schere ist für Pflanzen, nicht für Ventile.'}},
+  {id:'mantel',r:[5,390,95,400],act(){ if(S.f.etikett) return 'Teos Kittel. Er riecht nach Erde und Basilikum.'; S.f.etikett=1; give('etikett'); return 'Teos Laborkittel. In der Brusttasche steckt ein <b>Saatgut-Etikett</b> mit vier Farbpunkten. Und ein Bonbonpapier.'; }},
+  {id:'pumpe',r:[55,590,225,300],act:()=>S.f.filter?'Die Pumpe ist sauber und bereit.':S.f.filterAuf?'Das Filtergehäuse ist offen – vollgestopft mit einem dicken Wurzelknoten.':'Eine Wasserpumpe. Aus dem Filtergehäuse quellen dicke, trockene Wurzeln. Das Gehäuse ist verschraubt.',
+   use:{multitool(){ if(S.f.filterAuf) return 'Das Gehäuse ist schon offen.'; S.f.filterAuf=1; sfx('slide'); return 'Du schraubst das Filtergehäuse auf. Innen: ein einziger Wurzelknoten. Da kommt kein Tropfen durch.'; },
+    gartenschere(){ if(S.f.filter) return 'Der Filter ist frei.'; if(!S.f.filterAuf) return 'Du schneidest die Wurzeln außen ab – aber im Gehäuse wuchern sie weiter. Du musst es erst öffnen.'; S.f.filter=1; sfx('slide'); return 'Schnipp, schnipp … Du schneidest den Wurzelknoten heraus. Der Filter ist frei!'; }},
+   no:{ventilrad:'Das Handrad passt nicht an die Pumpe. Es gehört auf ein Ventil.',armband:'Die Pumpe braucht keinen Ausweis. Sie braucht freie Bahn.'}},
+  {id:'luke',r:[425,340,230,240],act:lukeAct,use:{armband:()=>S.f.algen?lukeAct():'Die Schleuse erkennt dein Armband – aber solange die Luft zu dünn ist, bleibt sie zu.'},no:{multitool:'Die Verriegelung ist elektronisch. Mit Schrauben kommst du nicht weiter.'}},
+  {id:'anzeige',r:[672,398,52,64],act:()=>tf('Die Anzeige: <b>O₂ {0} %</b>.',o2())+(o2()<21?' Die Schleuse öffnet erst ab 21 %.':' Genug zum Atmen.')},
+  {id:'reaktor',r:[825,285,125,360],act:()=>S.f.algen?'Der Algenreaktor blubbert grün. Jede Blase ist ein bisschen Sauerstoff.':'Ein Algenreaktor. Das Wasser darin ist trüb und still – die Algenkultur ist abgestorben. Ohne frische Algen kein Sauerstoff.',
+   use:{algenstarter(){ S.f.algen=1; take('algenstarter'); sfx('chime'); return 'Du setzt die Kartusche in den Einlass. Grünes Leuchten breitet sich im Zylinder aus, Blasen steigen auf. Die Anzeige neben der Schleuse springt auf <b>O₂ 21 %</b>.'; }},
+   no:{multitool:'Am Reaktor ist nichts kaputt. Es fehlt nur Leben darin.',gartenschere:'Im Reaktor gibt es nichts zu schneiden.'}},
+  {id:'schrank',r:[945,455,125,415],act:()=>'Saatgut in Tütchen, Dünger, Ersatzschläuche. Nichts davon hilft dir gerade.'},
+  {id:'lade',r:[945,555,125,92],act(){ if(S.f.lade) return 'Die Schublade ist leer.'; openSafe(); return 'Die mittlere Schublade hat eine Zifferntastatur. Darüber eingeprägt: ein kleines Samenkorn.'; },
+   no:{multitool:'Aufbrechen? Darin liegt vielleicht etwas Empfindliches.',etikett:'Das Etikett ist kein Schlüssel. Aber es hilft dir, den Code zu finden.',notiz:'Teos Notiz sagt dir, wie der Code entsteht. Die Ziffern musst du selbst finden.'}},
+  {id:'tisch',r:[0,1085,380,363],act:()=>'Handschuhe, Töpfe, Erde in allen Ritzen. Hier hat Teo gearbeitet.'},
+  {id:'schere',r:[188,1118,170,64],vis:()=>!S.f.schere,act(){ S.f.schere=1; give('gartenschere'); return 'Du nimmst die <b>Gartenschere</b>.'; }},
+  {id:'notiz',r:[160,1190,172,122],vis:()=>!S.f.notiz,act(){ S.f.notiz=1; give('notiz'); return 'Teos <b>Notizbuch</b>. Tippe es unten zweimal an, um es zu lesen.'; }},
+  beetHot('b_bl',[265,520,255,240]), beetHot('b_br',[575,520,280,240]), beetHot('b_fl',[175,720,380,385]), beetHot('b_fr',[600,690,440,460])
+ ],
+ hint(){ const f=S.f;
+  if(!f.schere||!f.notiz) return ['Auf der Werkbank vorne liegen Teos Sachen.','Nimm die Gartenschere und das Notizbuch von der Werkbank.'];
+  if(!f.ranken) return ['Hoch oben in den Ranken hängt etwas Rundes aus Metall.','Schneide die Ranken mit der Gartenschere.'];
+  if(!f.ventil) return ['Das Handrad gehört zu einem Ventil, dem der Griff fehlt.','Benutze das Ventilrad am Hauptventil links an der Rohrwand.'];
+  if(!f.filterAuf) return ['Die Pumpe läuft nicht. Etwas wächst aus ihrem Filtergehäuse.','Das Gehäuse ist verschraubt. Benutze das Multitool an der Pumpe.'];
+  if(!f.filter) return ['Das Filtergehäuse ist offen, aber voller Wurzeln.','Schneide den Wurzelknoten mit der Gartenschere heraus.'];
+  if(!f.wasser) return ['Das Wasser muss zu den richtigen Beeten. Wer verträgt kein Wasser?','Teos Gießplan: alle Beete außer dem Glaskaktus. Über jedem Ausgang der Rohrwand zeigt ein kleiner Plan, zu welchem Beet er führt.','Dreh die Rohre so, dass Wasser aus den Ausgängen 1, 2 und 4 (von links) kommt, aber nicht aus Ausgang 3 – der führt zum Kaktus. Dann Pumpe starten.'];
+  if(!f.etikett) return ['Teo schreibt, wo er das Etikett aufbewahrt.','Schau in die Tasche des Kittels links an der Wand.'];
+  if(!f.lade) return ['Die Schublade will vier Ziffern: Blütenblätter, in der Reihenfolge der Punkte auf dem Etikett.','Tippe die vier Beete an und zähle die Blütenblätter. Das Etikett zeigt von oben nach unten: blau, rosa, orange, weiß.','Sternwurz 4, Glaskaktus 3, Sonnenbohne 6, Mondbohne 9. Der Code ist '+CODE2+'.'];
+  if(!f.algen) return ['Der Algenstarter gehört dorthin, wo Algen wachsen.','Benutze den Algenstarter am großen Glaszylinder rechts.'];
+  return ['Die Luft ist wieder gut.','Öffne die Schleuse in der Mitte.']; },
+ end:['Kapitel 2 geschafft','Die Schleuse rollt zur Seite. Warme, feuchte Luft strömt mit dir hinaus – sie riecht nach Erde und Grün. Aus dem Lautsprecher, klarer als zuvor:<br><br><b>„Luft… gut. Danke, Noa.“</b><br><br>Dahinter liegt das Labor. Auf einem Bildschirm blinkt ein Name: <b>Yuki Han</b>. Und darunter ein Wort, das dir nicht gefällt: <b>Strahlung</b>.'],
+ ov(f){ const pi=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`${f.ranken?pi('p_ranken',495,0,591,545):''}${f.ventil?pi('p_ventil',115,395,147,120):''}${f.filter?pi('p_pumpe',55,585,230,315):''}
+  ${f.wasser?pi('p_beete',165,470,700,695):''}${f.algen?pi('p_reaktor',818,278,134,374):''}${f.lade?pi('p_lade',893,548,185,164):''}${f.luke?pi('p_luke',415,318,357,282):''}
+  ${f.schere?pi('p_schere',180,1115,185,75):''}${f.notiz?pi('p_notiz',150,1185,190,140):''}
+  ${Object.entries(SCHILD).map(([b,[x,y,w]])=>`<g transform="translate(${x-w*.2} ${y-w*.2}) scale(${w*.4/40})" opacity=".8">${ico(PFL[BEET[b]].ico,40,'#2b2530',2.8).replace('<svg','<svg x="0" y="0"')}</g>`).join('')}
+  ${f.luke?'':`<text x="698" y="425" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="${o2()<21?'#ffb347':'#6ff6a0'}">O₂</text><text x="698" y="445" text-anchor="middle" font-family="ui-monospace,monospace" font-weight="700" font-size="15" fill="${o2()<21?'#ffb347':'#6ff6a0'}" class="glint">${o2()}%</text>`}`,
+  `<defs><radialGradient id="nyxAlg"><stop offset="0" stop-color="#7dff6a" stop-opacity=".45"/><stop offset="1" stop-color="#7dff6a" stop-opacity="0"/></radialGradient></defs>
+  ${f.algen?`<ellipse cx="885" cy="470" rx="170" ry="230" fill="url(#nyxAlg)" class="flicker"/>`:''}`]; }
+};
+function lukeAct(){ const f=S.f;
+ if(f.luke){ setTimeout(win,300); return 'Der Weg ist frei.'; }
+ if(!f.algen) return tf('Die Schleuse ist verriegelt. Auf der Anzeige daneben: <b>O₂ {0} %</b>. Unter 21 % öffnet sie nicht – Sicherheitssperre.',o2());
+ f.luke=1; give('kristall2'); sfx('door');
+ setTimeout(()=>{ openPaper('kristall2'); $('mPaper').querySelector('[data-close]').addEventListener('click',()=>setTimeout(win,400),{once:true}); },1600);
+ return 'Mit einem Zischen entriegelt die Schleuse und rollt zur Seite. Aus dem Lautsprecher daneben: „Kri–stall.“ Eine kleine Klappe öffnet sich – darin ein zweiter <b>Gedächtniskristall</b>.'; }
+
 return {
  id:'station-nyx',
  title:'Station Nyx',
@@ -210,7 +370,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1],
+ rooms:[R1,R2],
  firstMsg:'Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

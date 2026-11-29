@@ -56,5 +56,42 @@ with sync_playwright() as p:
     item('armband'); hot('panel'); msg('Armband:'); pg.wait_for_timeout(2200); pg.screenshot(path='n_kristall.png')
     close(); pg.wait_for_timeout(900)
     print('ENDE1:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end1.png')
+    pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro2.png')
+    for _ in range(8):
+        try: pg.click('#bIntro',timeout=1500)
+        except Exception: pass
+        pg.wait_for_timeout(400)
+        if pg.is_visible('#sGame'): break
+    # ===== Kapitel 2 =====
+    pg.screenshot(path='n_k2_start.png')
+    hot('luke'); msg('Luke:'); hot('b_bl'); msg('Beet:'); hot('b_fr'); pg.wait_for_timeout(300); pg.screenshot(path='n_kaktus.png'); close()
+    hot('pumpe'); msg('Pumpe:'); hot('ranken'); msg('Ranken:'); hot('ventil'); msg('Ventil:')
+    hot('verteiler'); pg.wait_for_timeout(300); pg.screenshot(path='n_rohr_start.png'); pg.click('#nyxPump'); pg.wait_for_timeout(200); print('Pumpe ohne Ventil:', pg.inner_text('.nyxMsg')[:80]); close()
+    hot('schere'); hot('notiz'); item('notiz'); item('notiz'); pg.wait_for_timeout(300); pg.screenshot(path='n_notiz.png'); close()
+    item('gartenschere'); hot('pumpe'); msg('Schere Pumpe zu:')
+    item('gartenschere'); hot('ranken'); msg('Ranken:'); item('ventilrad'); hot('pumpe'); msg('Rad Pumpe:')
+    item('ventilrad'); hot('ventil'); msg('Ventil:')
+    hot('verteiler'); pg.wait_for_timeout(200); pg.click('#nyxPump'); pg.wait_for_timeout(200); print('Pumpe verstopft:', pg.inner_text('.nyxMsg')[:80]); close()
+    item('multitool'); hot('pumpe'); msg('Pumpe auf:'); item('gartenschere'); hot('pumpe'); msg('Filter:')
+    hot('verteiler'); pg.wait_for_timeout(200); pg.click('#nyxPump'); pg.wait_for_timeout(500); pg.screenshot(path='n_rohr_falsch.png'); print('Rohr falsch:', pg.inner_text('.nyxMsg')[:100])
+    pg.wait_for_timeout(2600)
+    rot=pg.evaluate("(async()=>{const e=await import('./js/engine.js'); return e.state.f.rot})()")
+    ziel=[[0,0,0,0],[0,0,1,3],[0,1,3,rot[2][3]]]
+    for r in range(3):
+        for c in range(4):
+            for _ in range((ziel[r][c]-rot[r][c])%4): pg.click(f'.nyxTile[data-r="{r}"][data-c="{c}"]'); pg.wait_for_timeout(30)
+    pg.click('#nyxPump'); pg.wait_for_timeout(600); pg.screenshot(path='n_rohr_ok.png'); pg.wait_for_timeout(1300); msg('Wasser:'); pg.screenshot(path='n_k2_wasser.png')
+    hot('mantel'); msg('Mantel:'); item('etikett'); item('etikett'); pg.wait_for_timeout(300); pg.screenshot(path='n_etikett.png'); close()
+    for bt in ['b_bl','b_br','b_fl']:
+        hot(bt); pg.wait_for_timeout(300); pg.screenshot(path=f'n_bluete_{bt}.png'); close()
+    hot('lade'); pg.wait_for_timeout(200)
+    for k in '1234': pg.click(f'#pad [data-k="{k}"]')
+    pg.click('#pad [data-k="OK"]'); pg.wait_for_timeout(300); print('falscher Code, offen?', pg.is_visible('#mSafe.on'))
+    for k in '4369': pg.click(f'#pad [data-k="{k}"]')
+    pg.click('#pad [data-k="OK"]'); pg.wait_for_timeout(400); msg('Code:')
+    hot('luke'); msg('Luke:'); item('algenstarter'); hot('reaktor'); msg('Reaktor:'); pg.wait_for_timeout(300); pg.screenshot(path='n_k2_algen.png')
+    pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint2.png'); pg.click('#bNo')
+    hot('luke'); msg('Luke:'); pg.wait_for_timeout(2000); pg.screenshot(path='n_kristall2.png'); close(); pg.wait_for_timeout(900)
+    print('ENDE2:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end2.png')
     miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss[:20]]
     print('ERR',errs); b.close()

@@ -152,6 +152,15 @@ Kühlleitung (Nebel), Neustart-Hebel.
   - UV-Marken als SVG (`UV_MARKS`), zusätzlich nennt jedes Gerät beim Antippen seine Farbe (gut für Farbenblinde).
   - Ende: Armband an der Tür → Kristall 1 (`kristall1`, Erinnerung erinnerung1.jpg) öffnet sich, nach dem Schließen `win()`.
   - Cover vorläufig = kryo_hell.jpg (echtes Cover kommt am Schluss).
-- Für Kapitel 2 `keep:['armband','multitool','kristall1']` setzen (Armband/Multitool werden in Kap. 2 bzw. 5 gebraucht).
-- Nächster Schritt: Rückmeldung des Nutzers zu Kapitel 1, dann Bild-Prompts für Kapitel 2 (Hydrogarten).
+- **Kapitel 2 (Hydrogarten) eingebaut** (29.11.2026), `keep:['armband','multitool','kristall1']`. Bildaufbereitung `tools/nyx_bilder2.py`.
+  - garten.jpg; Patches aus der „erledigt“-Variante: p_ranken (hängende Ranken per Inpainting entfernt, Fenster aus der Variante),
+    p_ventil, p_pumpe, p_beete (nur Pflanzen-Pixel, damit die offene Luke nicht durchscheint), p_reaktor, p_lade, p_luke; p_schere/p_notiz = Tisch retuschiert.
+  - Blüten in der Variante umgefärbt: hinten links blau (Sternwurz), vorne links weiß (Mondbohne), hinten rechts orange (Sonnenbohne), Kaktus rosa.
+  - Rohrwand `openPipes` auf rohrwand.jpg (1254²), Rohrstücke rohr_I/L/T.webp, Raster `GRID`/`ROT_START`, Fluss `fluss()`.
+    Ausgänge (Spalten) → Beete `AUSGANG` = vorne links, hinten rechts, Kaktus, hinten links; Plan-Plaketten über den Ausgängen (SVG).
+    Lösung: Ausgänge 1, 2, 4 nass, 3 (Kaktus) trocken; z. B. Drehungen Reihe 1: 0,0,0,0 · Reihe 2: 0,0,1,3 · Reihe 3: 0,1,3,beliebig.
+  - Blüten-Nahansicht `openBluete`: Blütenblätter blatt_<farbe>.webp einzeln gesetzt (Zahl = Code). Etikett: blau, rosa, orange, weiß → Code 4369 (`CODE2`).
+  - O₂-Anzeige als SVG-Text neben der Luke (16 → 19 → 21 %). Ende: Luke → kristall2 (erinnerung2.jpg) → `win()`.
+- Für Kapitel 3 `keep:['armband','multitool','kristall1','kristall2']`.
+- Nächster Schritt: Rückmeldung zu Kapitel 2, dann Bild-Prompts für Kapitel 3 (Labor).
 - Übersetzungen: noch keine (leere i18n-Dateien angelegt).
