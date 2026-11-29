@@ -184,4 +184,8 @@ Kühlleitung (Nebel), Neustart-Hebel.
     · Multitool am Rack → kristall5 · `openRing`: Kristalle (Tray zeigt Erinnerungsbild als Kreis) in 5 Symbolfächer,
     Lösung `RING_LOES`, Fehlversuch → alle raus + 4 s Sperre · Hebel → `neustart()` → Finale-Bild finale.jpg → `win()`.
   - `last:true`, `endImg: cover.jpg`; Buch-Cover = cover.jpg.
-- Offen: Übersetzungen (en/fr/es/pt) – i18n-Dateien sind noch leer.
+- **Übersetzungen fertig** (30.11.2026): en, fr, es, pt (brasilianisch) – je 543 Texte, 0 fehlend, 0 Tag-Abweichungen.
+  Quellen: `tools/tr/station-nyx/<sprache>.txt`, Zusatztexte (Farbwörter, Crew-Berufe, Chronik, Teile von Schaltplan/Gießplan)
+  in `www/books/station-nyx/i18n_extra.json`. Alle Sprachen mit `tools/playtest_nyx.py <url> <sprache>` komplett durchgespielt.
+  (In pt meldet `__trMiss` einen Fehlalarm: das portugiesische Wort „das“.) Keine sprachabhängigen Rätsel.
+- **Buch fertig.** Nach Textänderungen: `python3 tools/buch_i18n.py keys station-nyx`, neue Nummern in allen vier Sprachen ergänzen, `build`.

@@ -1,0 +1,543 @@
+0|green
+1|white
+2|green
+3|white
+4| On the cable leading there, a <b>{0}</b> mark glows under UV.
+5|Your ID wristband. The little display reads: <b>Noa</b> – Systems Engineering.
+6|A small, powerful flashlight from your locker.
+7|A multitool. The Phillips screwdriver is already folded out.
+8|A violet filter cap from the medical cabinet. Put it in front of a lamp and you get UV light – used to examine wounds.
+9|The flashlight with the violet filter cap. UV light makes things visible that you can’t normally see.
+10|Five fuses: red, blue, green, yellow and white. But which one goes in which slot?
+11|Teo’s pruning shears. Sharp and well oiled.
+12|Teo’s notebook
+13|A handwheel with a square hole in the middle. A few leaves are still stuck to it.
+14|A cartridge of glowing green algae culture. On it, a small symbol: a bubble.
+15|Memory crystal
+16|A memory from MIRA
+17|<i>Golden light, everything green. Teo holds the first ripe tomato up high as if it were a trophy. The others applaud.</i><br><br>MIRA, very close:<br><b>“First harvest. Teo cried. He says it was the dust.”</b>
+18|Sample (frozen)
+19|Yuki’s blood sample. Frozen rock-hard. On the sticker: “Day 209 – MY sample”.
+20|Sample (thawed)
+21|The thawed sample. Dark red and cloudy.
+22|Sample (spun)
+23|The spun sample. A dark red sediment has settled at the bottom.
+24|Empty tube
+25|An empty tube, exactly the same size as the one with the sample.
+26|Water tube
+27|A tube full of water. Just as heavy as the sample.
+28|Microscope slide
+29|A clean glass slide for the microscope.
+30|Specimen
+31|A drop of sediment on the slide. Almost transparent.
+32|Stained specimen
+33|The specimen, stained violet. Now you can see something.
+34|Staining solution
+35|A dropper bottle of violet staining solution. It makes cells visible under the microscope.
+36|<i>Orange light. Yuki stares at a curve that keeps getting steeper. Her hand is over her mouth.</i><br><br>MIRA:<br><b>“I ran the numbers. Awake, you would survive the storm for three days. In cryosleep, all of you survive it. I had to decide.”</b>
+37|Captain’s logbook
+38|A data chip with a glowing star pattern. It fits into a slot.
+39|Headset (broken)
+40|Rafa’s radio headset. The cable is torn right through, the copper wires are sticking out.
+41|Rafa’s headset, its cable neatly patched with electrical tape.
+42|A roll of black electrical tape. There’s still plenty on it.
+43|<i>Bright light. Five people float weightlessly through the docking hatch into the station. A young woman turns around and laughs – straight into the camera.</i><br><br>MIRA, very softly:<br><b>“Day 3. Noa turned around and said: Welcome home, MIRA. Nobody had ever said that to me before.”</b>
+44|<i>Night. A young woman alone in front of a screen. She smiles and lays her hand on the glass as if greeting someone. You know that face. It is yours.</i><br><br>MIRA:<br><b>“Day 0. The first line Noa ever wrote for me: <i>Take care of them.</i> And I did. Now I remember why again.”</b>
+45|<i>Red alarm light. Outside, a violet storm flashes. The capsule lids close, one after another. Behind the glass: calm, sleeping faces.</i><br><br>A voice, very calm. MIRA’s voice – but without the glitches:<br><b>“Sleep. I’ll watch over you. Even if I have to forget to do it.”</b>
+46|Sela Okafor
+47|Teo Marin
+48|Yuki Han
+49|Rafa Lindqvist
+50|Engineering and Communications
+51|The capsule is frozen over. Behind the ice, only a shadow. On the name plate: <b>{0}</b> – {1}.
+52|The capsule display glows: pulse calm, temperature stable. <b>{0}</b> is fast asleep.
+53|The Cryo Bay
+54|Chapter 1
+55|A hiss. Cold air. Frost on the glass above your face.
+56|The lid of your capsule lifts. You stumble out onto a frozen floor.
+57|Emergency light. Silence. Four more capsules – all sealed, all iced over.
+58|Somewhere a speaker crackles. A voice, just a fragment: “…awake… good…” Then nothing.
+59|Where am I? Tap things in the room to examine them.
+60|You snap the filter cap onto the flashlight. Click – now it glows <b>violet</b>: a <b>UV lamp</b>.
+61|The wristband already glows on its own. A little.
+62|The fuses don’t need tools – just the right slot.
+63|Under UV light the wiring diagram shows nothing new. The colors must be somewhere else.
+64|In the beam you can see the diagram clearly. There just aren’t any colors on it.
+65|The cap is fine. There’s nothing to unscrew.
+66|The fuses glow a little under UV. But they don’t reveal which goes where.
+67|The flashlight works perfectly. No reason to take it apart.
+68|Force open {0}’s capsule now? Without the wake-up program that could be deadly.
+69|The fan hums. Slowly the air is getting warmer.
+70|The fan is still. The air tastes stale and ice-cold.
+71|The emergency lamp is off. Instead, the ceiling panels shine bright and white.
+72|The emergency lamp. It flickers amber, as if it is about to give up.
+73|In the beam: grey cables. Grey, grey, grey. In normal light there is no color to be seen here.
+74|Open up the cables? You’d only knock out even more.
+75|A violet gas giant fills the window, with swirling storms as big as continents. Station Nyx orbits it. Isn’t it … a little too close?
+76|MIRA’s eye glows cyan. “N… N…” The voice falters, as if searching for a word.
+77|A round lens above the door – MIRA’s eye, the station AI. It is dark.
+78|MIRA’s eye doesn’t scan wristbands. That’s what the panel by the door is for.
+79|You shine into the lens. Nothing stirs.
+80|Bandages, heat patches, a thermometer. Nothing else you need.
+81|The medical cabinet. Bandages, heat patches, a thermometer … and a small <b>violet filter cap</b> for the wound lamp.
+82|Five narrow lockers, one for each crew member. Each has a scanner. The doors are locked.
+83|The scanner beeps reluctantly and glows red: <b>Access denied.</b> This is not your locker.
+84|The lockers are private. And you’re not going through other people’s things.
+85|Your locker. A photo of the crew is stuck to the door. Five people in blue overalls, laughing.
+86|A locker with a scanner. A tiny light blinks – it is waiting for an ID.
+87|The locker is already open.
+88|Beep – green! The locker springs open. Inside: a <b>flashlight</b>. And on the inside of the door is a photo: five people in blue overalls, laughing, in front of the big window. One of them is you.
+89|Break it open? It’s your own locker. There must be a better way.
+90|In the tray of your capsule lies an <b>ID wristband</b>. The display shows a name: <b>Noa</b>. Your name. It feels strange – and yet right.
+91|Your capsule. The padding is still cold and has the shape of your body.
+92|There is only hoarfrost under the console now.
+93|Under the console of your capsule there is a narrow gap. <b>Pitch black</b> – the emergency light doesn’t reach it. Reach in blindly? Better not.
+94|Poking around in the dark with the multitool won’t help. First see what’s there.
+95|All five fuses are in place. Power is flowing.
+96|A fuse box. The cover is screwed tight with four Phillips screws.
+97|Five empty slots, each with a symbol above it.
+98|The cover is already off.
+99|You undo the four screws and take off the cover. The five slots are empty – all fuses were pulled during the emergency shutdown. They sit in a strip inside the cover: <b>five fuses</b>. A <b>wiring diagram</b> is stuck to the inside of the cover.
+100|Five slots, five fuses.
+101|The fuse box has no scanner.
+102|In the light you can clearly see the symbols above the slots.
+103|In the light you see: Phillips screws. You can’t open them with your fingers.
+104|Nothing glows on the box under UV. The color marks are somewhere else.
+105|The diagram tells you which slot belongs to which device. Now you only need the colors.
+106|Your own capsule is open. Maybe there’s still something of yours inside.
+107|Tap the open capsule in the middle.
+108|The wristband is an ID. Where in the room is a scanner waiting for it?
+109|The lockers on the left have scanners. One of them is yours.
+110|Use the wristband on the second locker from the left.
+111|It is so dark under your capsule that you can’t make anything out.
+112|Shine the flashlight into the gap under the capsule console.
+113|To the right of the door hangs a screwed-shut box.
+114|Use the multitool on the fuse box.
+115|Above the lockers hangs a small cabinet with a cross.
+116|Tap the medical cabinet.
+117|On the wiring diagram, Rafa writes about the “wrong light”. Which light would be the right one?
+118|The filter cap turns an ordinary lamp into a UV lamp.
+119|Combine the flashlight and the filter cap in your inventory.
+120|The cables all look grey. But some colors can only be seen under UV light.
+121|Shine the UV lamp at the cables under the ceiling.
+122|The wiring diagram and the color marks belong together.
+123|The wiring diagram shows: slot symbol → device. The UV marks show: device → color. Put the two together.
+124|Circle yellow, triangle white, square green, diamond blue, star red.
+125|The door wants to know who you are.
+126|Use your wristband on the panel next to the door.
+127|Chapter 1 complete
+128|The bulkhead slides aside. A long corridor in pale cyan. Behind you MIRA’s eye hums – and then, for the first time, a whole word:<br><br><b>“N… Noa?”</b><br><br>She knows you. But how? And why did she wake you first?
+129|The cables hum softly. Power!
+130|Under UV light, <b>color marks</b> glow on the cables – a different color at every branch leading to a device. Tap the devices to take a close look at the colors.
+131|Thick cable bundles run along the ceiling and branch off: to the door, to the emergency lamp, to the fan, to the capsules and to MIRA’s eye. All grey. You can’t tell which goes where.
+132|In the bright light the UV marks can no longer be seen.
+133|The color marks glow. Fan, lamp, capsules, MIRA’s eye, door – every device has its color.
+134|You switch on the UV lamp. Suddenly <b>color marks</b> light up on the cables – technician’s paint that is only visible under UV light! Every branch leading to a device has its own color.
+135|There’s nothing left down there.
+136|Something metallic flashes in the beam: a <b>multitool</b> that slipped under the console. You fish it out.
+137|The corridor lies ahead of you.
+138|The bulkhead is locked. The panel next to it is dead – no power.
+139|The panel lights up. MIRA’s voice, choppy: <b>“I–den–ti–fy.”</b>
+140|The panel stays black. Without power it recognizes no one.
+141|The door is open.
+142|Beep. “No… a.” The bulkhead slides aside. And from a hatch beneath MIRA’s eye, something glowing slides into your hand: a <b>memory crystal</b>.
+143|The bulkhead is solid steel. A screwdriver won’t help here.
+144|You shine into the gap of the door. Behind it: only darkness.
+145|The fuses belong in the fuse box, not in the door.
+146|The Fuse Box
+147|Back
+148|Throw the main switch
+149|position:absolute;left:50%;top:5%;height:88%;transform:translateX(-50%);filter:drop-shadow(0 4px 6px #000a)
+150|Tap a fuse and then a slot. Tapping a fuse that is plugged in takes it out again.
+151|First choose a fuse below.
+152|The box is still hot from the sparks. Wait a moment …
+153|All five slots have to be filled first.
+154|Clunk. A deep hum runs through the station. The ceiling lights flicker on, the fan starts to whir – and above the door <b>MIRA’s eye</b> opens.
+155|A bang, sparks! The emergency shutdown ejects all five fuses again. MIRA, distorted: “Er–ror. Re–start.”
+156|The seed drawer opens with my four treasures: <b>count their petals</b> – in the order of the colored dots on the tag. I always keep the tag on me. So somewhere in my lab coat.<br><br>– Teo
+157|In Teo’s handwriting: “My four treasures”. Below, four colored dots, from top to bottom.
+158|The Water Distributor
+159|Start the pump
+160|Tap a pipe piece to turn it. The small plans above the outlets show which bed each outlet leads to.
+161|box-shadow:0 0 14px 4px #5ff0ff;
+162|The pump is still running down …
+163|Nothing happens. The main valve is closed – and without a handwheel it can’t be opened.
+164|The pump howls, but not a drop comes out. Something is clogging it.
+165|Water rushes through the pipes and bubbles into the three beds. The soil turns dark and moist – and before your eyes the plants straighten up. Blossoms open! The display next to the airlock climbs: <b>O₂ 19 %</b>. The glass cactus stays nice and dry.
+166|Water shoots toward the glass cactus! MIRA stops the pump just in time: “Cac–tus. No.”
+167|The pump hums, but the water doesn’t reach any bed.
+168|Water flows – but only to: {0}. Teo’s watering plan asks for more.
+169|The blossom of the glass cactus. Delicate pink, almost transparent.
+170|The blossom has opened.
+171|The glass cactus. It glitters like ice and blooms – without any water at all.
+172|On the plate: the sign of the <b>{0}</b>. The plants have withered, the soil is cracked and bone-dry.
+173|The {0} is in bloom!
+174|The handwheel doesn’t belong in the bed.
+175|Cut something off now? The plants have suffered enough.
+176|Algae belong in the reactor, not in the bed.
+177|There’s nothing to unscrew in the bed.
+178|The Hydro Garden
+179|Chapter 2
+180|The corridor is long and quiet. Melting frost crunches under your steps.
+181|At the end, a round airlock. Behind it, violet light – and leaves.
+182|The hydro garden. This is where everything the crew breathes and eats grows. But everything has withered.
+183|Next to the next airlock a display glows: 16 percent oxygen. Too little. Far too little.
+184|The air is thin. Tap things in the room to examine them.
+185|The note and the tag belong together – but only in your head. You have to add up the code from the blossoms.
+186|The few leaves on the handwheel don’t matter.
+187|The handwheel is fine. It just isn’t in the right place.
+188|The cartridge is tightly sealed. It goes into the reactor as a whole.
+189|Two tools, zero results.
+190|Click! The drawer slides open. Inside, bedded in cooling gel: an <b>algae starter</b>.
+191|Grow light. Violet, because plants mainly need red and blue light – they reflect the green. That’s why leaves are green.
+192|Clean cuts. The vines are already growing back.
+193|Thick vines have overgrown the trellis. In the middle, high up, hangs a <b>handwheel</b>. You can’t get through with your bare hands.
+194|That’s enough. You don’t need to cut any more.
+195|Snip, snap – vine after vine falls. With a clonk the <b>valve wheel</b> lands at your feet.
+196|With the multitool’s tiny saw you’d be sawing until tomorrow.
+197|The vines aren’t interested in your ID.
+198|The water distributor. Twelve pipe pieces that can be turned.
+199|The handwheel belongs on the main valve below.
+200|The pipe pieces can be turned by hand. You don’t need tools.
+201|The main valve is open.
+202|The main valve. The handwheel is missing – only the bare square stem sticks out.
+203|The handwheel fits the square stem perfectly. You turn it – the pipes gurgle.
+204| The pump is ready.
+205| But the pump stays silent.
+206|With the multitool’s pliers you can’t turn the square stem a millimeter.
+207|The shears are for plants, not for valves.
+208|Teo’s lab coat. It smells of soil and basil.
+209|Teo’s lab coat. In the breast pocket there’s a <b>seed tag</b> with four colored dots. And a candy wrapper.
+210|The pump is clean and ready.
+211|The filter housing is open – stuffed with a thick knot of roots.
+212|A water pump. Thick, dry roots are bursting out of the filter housing. The housing is screwed shut.
+213|The housing is already open.
+214|You unscrew the filter housing. Inside: one single knot of roots. Not a drop gets through.
+215|The filter is clear.
+216|You cut off the roots outside – but inside the housing they keep growing. You need to open it first.
+217|Snip, snip … You cut out the knot of roots. The filter is clear!
+218|The handwheel doesn’t fit the pump. It belongs on a valve.
+219|The pump doesn’t need an ID. It needs a clear path.
+220|The airlock recognizes your wristband – but as long as the air is too thin, it stays shut.
+221|The lock is electronic. Screws won’t get you anywhere.
+222|The display: <b>O₂ {0} %</b>.
+223| The airlock only opens at 21 % or more.
+224| Enough to breathe.
+225|The algae reactor bubbles green. Every bubble is a little bit of oxygen.
+226|An algae reactor. The water inside is murky and still – the algae culture has died. Without fresh algae, no oxygen.
+227|You insert the cartridge into the inlet. A green glow spreads through the cylinder, bubbles rise. The display next to the airlock jumps to <b>O₂ 21 %</b>.
+228|Nothing is broken on the reactor. It only lacks life.
+229|There’s nothing to cut in the reactor.
+230|Seed packets, fertilizer, spare hoses. None of it helps you right now.
+231|The drawer is empty.
+232|The middle drawer has a number keypad. Embossed above it: a small seed.
+233|Break it open? There might be something fragile inside.
+234|The tag isn’t a key. But it helps you find the code.
+235|Teo’s note tells you how the code is made. You have to find the digits yourself.
+236|Gloves, pots, soil in every crack. This is where Teo worked.
+237|You take the <b>pruning shears</b>.
+238|Teo’s <b>notebook</b>. Tap it twice below to read it.
+239|Teo’s things are on the workbench at the front.
+240|Take the pruning shears and the notebook from the workbench.
+241|High up in the vines hangs something round and metal.
+242|Cut the vines with the pruning shears.
+243|The handwheel belongs to a valve that is missing its handle.
+244|Use the valve wheel on the main valve on the left of the pipe wall.
+245|The pump isn’t running. Something is growing out of its filter housing.
+246|The housing is screwed shut. Use the multitool on the pump.
+247|The filter housing is open, but full of roots.
+248|Cut out the knot of roots with the pruning shears.
+249|The water has to reach the right beds. Who can’t take water?
+250|Teo’s watering plan: all beds except the glass cactus. Above each outlet of the pipe wall, a small plan shows which bed it leads to.
+251|Turn the pipes so that water comes out of outlets 1, 2 and 4 (from the left), but not outlet 3 – that one leads to the cactus. Then start the pump.
+252|Teo writes where he keeps the tag.
+253|Look in the pocket of the lab coat on the left wall.
+254|The drawer wants four digits: petals, in the order of the dots on the tag.
+255|Tap the four beds and count the petals. From top to bottom the tag shows: blue, pink, orange, white.
+256|Starwort 4, glass cactus 3, sunbean 6, moonbean 9. The code is
+257|The algae starter belongs where algae grow.
+258|Use the algae starter on the large glass cylinder on the right.
+259|The air is good again.
+260|Open the airlock in the middle.
+261|Chapter 2 complete
+262|The airlock rolls aside. Warm, humid air streams out with you – it smells of soil and green. From the speaker, clearer than before:<br><br><b>“Air… good. Thank you, Noa.”</b><br><br>Beyond lies the lab. A name blinks on a screen: <b>Yuki Han</b>. And below it a word you don’t like: <b>radiation</b>.
+263|The way is clear.
+264|The airlock is locked. On the display next to it: <b>O₂ {0} %</b>. Below 21 % it won’t open – safety lock.
+265|With a hiss the airlock unlocks and rolls aside. From the speaker next to it: “Crys–tal.” A small hatch opens – inside, a second <b>memory crystal</b>.
+266|<b>Yuki Han – Lab Log</b><br><br><b>Day 208.</b> Radiation levels are rising. MIRA says a storm is coming – the biggest since measurements began.<br><br><b>Day 209.</b> I examined my own blood sample. Tiny crystals are forming in the cells. Four per cell, always in the same places. That’s the radiation.<br><br><b>Day 211.</b> MIRA wants to freeze us until the storm is over. I agreed. The sample is in the fridge. MIRA has locked the door to the bridge with the crystal pattern: whoever wants to go on should first understand what the storm did to us.<br><br><b>Sample protocol:</b><br>1. Thaw (heating block)<br>2. Centrifuge – <i>don’t forget the counterweight!</i><br>3. Sediment onto a slide<br>4. Stain violet<br>5. Microscope<br><br><i>Warning: our microscope shows everything rotated by 180°. Top is bottom, left is right. Rotate it back first, then read in the order from the whiteboard!</i>
+267|The Microscope
+268|Sharp! In the cell sit <b>four dark crystals</b> around the nucleus.
+269|Blurry. Move the focus slider until the image is sharp.
+270|The Door Lock
+271|The lock wants four symbols.
+272|The lock is briefly blocked …
+273|A low tone. The pattern is wrong. The lock blocks for a moment.
+274|The four symbols light up. With a hiss the door slides aside. From the speaker: “Crys–tal.” In a hatch next to the door: the third <b>memory crystal</b>.
+275|The Lab
+276|Chapter 3
+277|A short corridor, then a sliding door.
+278|The lab. White, cold, tidy. An orange warning lamp blinks on the wall.
+279|A tablet lies on the desk. Next to it a coffee mug, long gone cold.
+280|This is where Yuki worked, the crew’s doctor. What was she examining – just before MIRA froze everyone?
+281|A lab. Tap things in the room to examine them.
+282|You drip some of the dark red sediment onto the slide: a <b>specimen</b>.
+283|A drop of staining solution – the specimen turns deep violet. Now you can see something under the microscope.
+284|Frozen, nothing drips out.
+285|The sample is cloudy, cells floating everywhere. According to Yuki’s protocol there’s one more step first.
+286|First there needs to be something on the slide that can be stained.
+287|Yuki’s protocol: first onto the slide, then stain.
+288|Thaw it first.
+289|Yuki’s protocol: first spin, then onto the slide, then stain.
+290|They belong together – but in the centrifuge, not inside each other.
+291|Pour it into another tube? Better not. The sample stays in its tube.
+292|Through the ceiling window: the gas giant, its rings, stars. At the bottom edge a faint glow – the storm has moved on.
+293|An orange warning lamp. It blinks steadily: radiation warning. For weeks, probably.
+294|Neat rows of tubes, all labeled. You already have Yuki’s sample.
+295|Cold air hits you. Rows of colorful tubes. One has a sticker in Yuki’s handwriting: <b>“Day 209 – MY sample”</b>. You take it. It is frozen rock-hard.
+296|Back into the cold? You just thawed it.
+297|A sink. Clear water comes out of the tap.
+298|You fill the empty tube with water and screw it shut. Now it’s exactly as heavy as the sample.
+299|Thaw it under warm water? Yuki’s protocol says: heating block.
+300|Wash out the sample? Absolutely not.
+301|Staining solution down the drain? You still need it.
+302|The Whiteboard
+303|Yuki’s sketch: a cell with a nucleus. Four spots are numbered, arrows connect them in order.
+304|A sketch by Yuki: a cell, four numbered spots.
+305|The corridor to the bridge lies ahead of you.
+306|The door is locked. The panel wants four symbols.
+307|The panel beeps cheerfully – but it doesn’t want a wristband. It wants a pattern of four symbols.
+308|The door is locked electronically. The multitool won’t do anything here.
+309|Six symbol keys. Wanted: four in the right order.
+310|Small bottles of solutions in every color.
+311| A violet dropper bottle stands at the front – staining solution.
+312|You take the violet <b>staining solution</b> from the shelf.
+313|The centrifuge is done. The water tube is still inside.
+314|The water tube sits in the rotor. The opposite spot is free.
+315|A centrifuge. It spins samples so fast that heavy things settle at the bottom.
+316|Frozen? Thaw it first.
+317|You put the sample in and start. The centrifuge rattles, wobbles and beeps: <b>“Imbalance!”</b> A single tube makes it tumble. Something equally heavy has to go opposite.
+318|Sample and water tube sit opposite each other – perfectly balanced. The centrifuge whines up … and spins down. A dark red <b>sediment</b> has formed at the bottom of the sample.
+319|You put the water tube into the rotor. The opposite spot is still free.
+320|An empty tube is far too light. The counterweight has to be as heavy as the sample.
+321|The sample has already been spun.
+322|The centrifuge isn’t broken. It just wants to be loaded properly.
+323|A heating block: a heated block with holes for tubes. It is pleasantly warm.
+324|You put the tube into the warm block. After a minute the ice has melted: <b>dark red and cloudy</b>.
+325|The sample is already thawed.
+326|Warm water? That won’t help you.
+327|The stained specimen lies under the microscope.
+328|A microscope. The stage is empty.
+329|You place the stained specimen under the microscope and look inside.
+330|You place the specimen under the microscope: almost transparent, nothing to see. It won’t work without staining.
+331|An empty slide. There’s nothing to see.
+332|The whole tube doesn’t fit under the microscope. It needs a slide.
+333|The whole tube doesn’t fit under the microscope.
+334|In the drawer: lab stuff. You take an <b>empty tube</b> and a <b>microscope slide</b>.
+335|Gloves, pipettes, swabs. Neatly sorted.
+336|Yuki’s tablet
+337|Yuki’s tablet. The lab log is still open.
+338|A coffee mug. Cold. For months.
+339|Yuki’s lab coat over the chair. In the pocket: a pen and a crumpled photo of a dog.
+340|There’s a tablet on Yuki’s desk.
+341|Tap the tablet and read Yuki’s log.
+342|Yuki kept her sample cold.
+343|Open the fridge on the left.
+344|The sample is frozen rock-hard.
+345|Put it into the heating block on the lab bench.
+346|For the next steps you need lab supplies.
+347|Open the drawer at the front left.
+348|The centrifuge needs a counterweight as heavy as the sample.
+349|Fill the empty tube with water at the sink.
+350|Counterweight and sample go into the centrifuge together.
+351|Put the water tube and the thawed sample into the centrifuge.
+352|Yuki’s protocol calls for staining.
+353|Take the violet dropper bottle from the shelf.
+354|The sediment has to go on glass.
+355|Combine the slide and the spun sample.
+356|Unstained, you see almost nothing under the microscope.
+357|Combine the specimen with the staining solution.
+358|The specimen is ready.
+359|Put the stained specimen under the microscope and bring it into focus.
+360|The door wants four symbols: the microscope shows them, the whiteboard shows the order.
+361|But careful: Yuki writes that the microscope rotates everything by 180°. What you see at the top is really at the bottom – and left is right.
+362|Rotated back: top circle, right square, bottom triangle, left star. Whiteboard: 1 bottom, 2 left, 3 top, 4 right. So triangle, star, circle, square.
+363|Chapter 3 complete
+364|The door slides open. A dark corridor, at its end a window full of stars. MIRA, now almost without glitches:<br><br><b>“I froze them to save them. And then … I forgot why.”</b><br><br>The corridor leads to the bridge. On a display on the wall a red arrow blinks. It points down.
+365|<b>Captain’s Logbook – Commander Sela Okafor</b><br><br><b>Day 3.</b> Docked. Five people, one AI, a violet giant outside the window. Noa said “welcome home” to MIRA. I think MIRA was happy.<br><br><b>Day 120.</b> For Rafa, because he always forgets – <b>the frequency to Earth</b>:<br>Three digits. Take the constellations that are in the big window right now, <b>from left to right</b>. Each digit is the number of the sector where that constellation lies on the holo map. The station rotates – so always check again.<br>And turn off the light. With the light on you only see reflections in the window.<br><br><b>Day 211.</b> MIRA wants to send us into the capsules until the storm is over. I allowed it. If anyone reads this: call Earth. They should know we are alive.
+366|The Holo Star Map
+367|Nine sectors, each with its number. In six of them a constellation glows.
+368|The View Outside
+369|Now, in the dark, you can see the stars. A few stand out clearly and form patterns.
+370|The Radio Console
+371|Tap a dial to turn it one step further. Then press the send button.
+372|The transmitter is still charging …
+373|The send button blinks, but nothing happens. Without a headset the console doesn’t make a sound.
+374|In the headset: only static. Nobody answers on this frequency.
+375|Static … crackling … and then, very clearly, a voice: <b>“Station Nyx, this is Ground Control Earth. We hear you. We hear you! Hold on – we are calculating your orbit.”</b><br>Under the console a hatch clicks open: the fourth <b>memory crystal</b>.
+376|The Bridge
+377|Chapter 4
+378|Chapter 5: MIRA’s Core – coming soon
+379|The corridor ends in a large room. The bridge.
+380|A huge window, and in front of it the violet gas giant – so close you can see its storms.
+381|On the wall a round display. A red arrow, a number slowly getting smaller: the station’s altitude.
+382|Station Nyx is sinking. And nobody knows you are here.
+383|The bridge. Tap things in the room to examine them.
+384|You twist the copper wires together and wrap electrical tape around them. It holds! The <b>headset</b> is repaired. You keep the tape – there’s still plenty on it.
+385|The chip is fine. It just needs the right slot.
+386|The multitool can’t solder. But maybe something simpler will do.
+387|You’d only cut the tape with that.
+388|The logbook explains the frequency. You need the chip for the holo map.
+389|The cable already holds.
+390|The gas giant, huge and violet. But in the sky above you only see reflections of the ceiling lights – hardly a star.
+391|In the dark the stars light up.
+392|The altitude display keeps falling – but now Earth knows.
+393|A round display: the station’s orbit as a circle around the gas giant. A red arrow points inward. The altitude is falling, hour by hour.
+394|Click. The ceiling lights go out. Only the consoles glow now – and outside, in the window, stars appear.
+395|Click. The light is back on.
+396|An empty hook.
+397|Rafa’s <b>headset</b> hangs on a hook. The cable is torn right through. You take it anyway.
+398|The headset is plugged in.
+399|The radio console. Three dials, a send button – and an empty jack for a headset.
+400|You plug in the headset. A soft hiss in your ear – the console is alive.
+401|You plug it in, but in your ear: nothing. The torn cable doesn’t carry any sound.
+402|The logbook explains how to find the frequency. You have to set it on the dials.
+403|Nothing is broken on the console.
+404|The chip doesn’t fit here. It belongs in a different slot.
+405|The captain’s chair. Worn on the armrests. This is where Sela Okafor sat.
+406|The compartment in the armrest is empty.
+407|You flip open the compartment in the armrest. Inside: the <b>captain’s logbook</b>.
+408|The navigation console. On the screen the station orbits the gas giant – on a spiral inward.
+409|A drawer under the navigation console. It’s stuck – the cold has warped the metal.
+410|The drawer is already open.
+411|You use the multitool as a lever. One jerk – the drawer springs open. Inside: a <b>star-chart chip</b>.
+412|The drawer has no lock. It’s just stuck.
+413|You won’t get it open with tape.
+414|The holo star map glows.
+415|A round holo table. The glass top is dark. On the side: a narrow slot.
+416|You slide the chip into the slot. A star map flares up above the table.
+417|The table isn’t broken. It just lacks data.
+418|The logbook has no star map. The table needs a chip.
+419|Wrench, pliers, screwdriver. Nothing else you need.
+420|A toolbox. Between the pliers and the wrench: a roll of <b>electrical tape</b>.
+421|Where would a commander keep her logbook?
+422|Look in the compartment in the right armrest of the captain’s chair.
+423|There’s a stuck drawer under the navigation console.
+424|Pry the drawer open with the multitool.
+425|The chip carries a star pattern. Where could you display it?
+426|Use the star-chart chip on the round holo table.
+427|Sela writes: with the light on you only see reflections in the window.
+428|Turn off the light with the switch on the right wall and then look out of the window.
+429|The headset is repaired.
+430|Use the headset on the radio console.
+431|To use the radio you need something on your ears.
+432|A headset hangs on the left wall.
+433|The cable is torn. It needs to be patched.
+434|There’s something suitable in the toolbox at the front left.
+435|Twist the wire, wrap tape around it.
+436|Combine the broken headset with the electrical tape.
+437|The frequency: constellations in the window from left to right, each one’s sector number on the holo map.
+438|In the window, from left to right: the arrow, the crown (a W) and the bird (a V with a tail). Find them on the holo map.
+439|Arrow sector 6, crown sector 2, bird sector 4. Set the dials to
+440| and press the send button.
+441|Chapter 4 complete
+442|Earth has heard you. But it will be weeks before help arrives – and the station is sinking faster.<br><br>MIRA, now with a perfectly clear voice:<br><b>“I can correct the orbit. But for that I need my whole memory. Please, Noa. Come to me. Into the core.”</b>
+443|MIRA’s Terminal
+444|MIRA’s memory chronicle. For each day an event – and the slot in the ring where its memory belongs.
+445|The Memory Ring
+446|Load the memories
+447|Tap a crystal (the picture shows its memory) and then a slot in the ring. Tapping a crystal that is in place takes it out again.
+448|First choose a crystal below.
+449|The ring is still recharging …
+450|The five crystals light up, one after another. Light runs along the ring into the core. MIRA’s voice, suddenly very close:<br><b>“I … remember. Everything. Noa – pull the lever. Restart me.”</b>
+451|The pictures flicker in confusion. MIRA, bewildered: “That … wasn’t how it was. The order is wrong.” The crystals jump out of the ring.
+452|You pull the lever. Darkness – one second, two – then the core blazes up, bright and calm. A hum runs through the whole station.<br><b>“Orbit correction running. Orbit stable. Wake-up program started. – Thank you, Noa. Welcome home.”</b>
+453|Golden light in the cryo bay. The lids open. Sela stretches, Teo rubs his eyes, Yuki laughs, Rafa asks for coffee first thing.
+454|MIRA’s Core
+455|Chapter 5
+456|The end. Thanks for playing!
+457|A narrow shaft leads down. Mist creeps over the grated steps.
+458|At the end, a round door. Behind it a cold light pulses – slowly, like a heartbeat.
+459|MIRA’s core. Here is everything she is. And everything she has forgotten.
+460|“I locked my memories into crystals so the storm wouldn’t erase them,” she whispers. “You have four of them. Bring them back – in the right order.”
+461|MIRA’s core. Tap things in the room to examine them.
+462|You’d only cut the tape with that.
+463|The tape holds. The cooling is running.
+464|A thick coolant pipe with a long crack. Cold mist hisses out – and with it the coolant. The core keeps getting hotter.
+465|The leak is already sealed.
+466|You wrap the electrical tape tightly around the crack, layer upon layer. The hissing stops. Somewhere a pump starts up – the cooling is running again.
+467|You can’t screw a crack shut. It has to be sealed.
+468|The pipe doesn’t need an ID, it needs a bandage.
+469|The chronicle glows on the screen.
+470|A terminal. The screen is black. Next to it, a scanner waiting for an ID.
+471|The terminal isn’t broken. It wants to know who you are.
+472|The scanner glows green: admin access.
+473|A scanner. A small light blinks.
+474|Circuit boards and cables. Where the crystal was, there is now an empty holder.
+475|A server cabinet. The front panel is dented and secured with four screws. A bluish glow seeps through the gaps.
+476|The panel is already off.
+477|You undo the four screws and lift off the dented panel. In the middle, in a holder: a fifth <b>memory crystal</b>. It glows brighter than all the others.
+478|The cabinet has no scanner. Only screws.
+479|You won’t get in there with tape.
+480|The crystals glow in the ring. The core is waiting for the restart.
+481|The core flickers. Around it, a ring with five empty slots. On the base a warning light blinks: <b>overheated</b> – the ring is locked until the core is cooled.
+482|The ring with five slots, each with a symbol.
+483|Tinker with the core? Better not.
+484|The core isn’t leaking. The leak is somewhere else.
+485|The core doesn’t need an ID. It needs its memories.
+486|The lever is down. MIRA is running.
+487|You pull the lever. It doesn’t move a millimeter. A warning light: MIRA’s memory must be complete first.
+488|You put both hands on the lever.
+489|Something is hissing here. The core is getting too hot.
+490|The coolant pipe at the top left has a crack.
+491|Seal the crack with the electrical tape.
+492|The terminal wants to know who you are.
+493|Use your wristband on the terminal.
+494|The ring has five slots. You only have four crystals.
+495|The dented cabinet on the right glows from inside.
+496|Open the server cabinet with the multitool.
+497|Each crystal is a memory. The chronicle tells you where each one belongs.
+498|Look at what each crystal shows and find the matching picture in the chronicle on the terminal. Next to it is the symbol of the slot.
+499|Star: first harvest · Circle: docking · Diamond: Noa at the screen · Triangle: capsules closing · Square: Yuki at the radiation curve.
+500|MIRA remembers again.
+501|Pull the restart lever on the right.
+502|Station Nyx saved!
+503|The orbit is stable. The crew is awake. And MIRA remembers – every day, every face, the first line of code.<br><br>In the evening the six of you sit in front of the big window. Teo has brought tomatoes. Rafa has Earth on the line.<br><br>And MIRA? She counts the stars. Just because. Because she can again.
+504|The chronicle is open.
+505|The scanner beeps: <b>“Noa. Administrator.”</b> The screen wakes up.
+506|Station Nyx
+507|You wake up alone on a space station. The crew is asleep, the AI has lost its memory – and the orbit is decaying.
+508|ID wristband
+509|Flashlight
+510|Multitool
+511|Filter cap
+512|UV lamp
+513|Fuses
+514|Wiring diagram
+515|Pruning shears
+516|Valve wheel
+517|Seed tag
+518|Algae starter
+519|Star-chart chip
+520|Headset
+521|Electrical tape
+522|Starwort
+523|Sunbean
+524|Moonbean
+525|Glass cactus
+526|Science fiction
+527|red
+528|blue
+529|yellow
+530|red
+531|blue
+532|yellow
+533|Commander
+534|Biology
+535|Medicine
+536|Day
+537|CHRONICLE
+538|<b>Emergency shutdown – restart</b><br>Each slot in the fuse box powers one system of the cryo bay:
+539|<i>And the colors? I wrote them on the cables. If you can’t see them, you’ve brought the wrong light. – Rafa</i>
+540|<b>Hydro garden watering plan</b> (in case I’m not around)
+541|– thirsty. Water every day.
+542|<b>NEVER water it!</b> It soaks itself full until it bursts. It blooms anyway.

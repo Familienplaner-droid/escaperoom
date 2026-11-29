@@ -1,0 +1,543 @@
+0|verde
+1|blanco
+2|verde
+3|blanca
+4| En el cable que lleva hasta allí brilla bajo la luz UV una marca <b>{0}</b>.
+5|Tu pulsera de identificación. En la pequeña pantalla pone: <b>Noa</b> – Ingeniería de sistemas.
+6|Una linterna pequeña y potente de tu taquilla.
+7|Una multiherramienta. El destornillador de estrella ya está desplegado.
+8|Una tapa filtrante violeta del botiquín. Colocada delante de una lámpara da luz UV – sirve para examinar heridas.
+9|La linterna con la tapa filtrante violeta. La luz UV hace visibles cosas que normalmente no se ven.
+10|Cinco fusibles: rojo, azul, verde, amarillo y blanco. Pero ¿cuál va en cada ranura?
+11|Las tijeras de podar de Teo. Afiladas y bien engrasadas.
+12|El cuaderno de Teo
+13|Un volante con un agujero cuadrado en el centro. Todavía tiene algunas hojas pegadas.
+14|Un cartucho con un cultivo de algas de un verde luminoso. Encima, un pequeño símbolo: una burbuja.
+15|Cristal de memoria
+16|Un recuerdo de MIRA
+17|<i>Luz dorada, todo verde. Teo levanta el primer tomate maduro como si fuera un trofeo. Los demás aplauden.</i><br><br>MIRA, muy cerca:<br><b>«Primera cosecha. Teo lloró. Dice que fue el polvo.»</b>
+18|Muestra (congelada)
+19|La muestra de sangre de Yuki. Congelada como una piedra. En la etiqueta: «Día 209 – MI muestra».
+20|Muestra (descongelada)
+21|La muestra descongelada. Rojo oscuro y turbia.
+22|Muestra (centrifugada)
+23|La muestra centrifugada. En el fondo se ha asentado un sedimento rojo oscuro.
+24|Tubo vacío
+25|Un tubo vacío, exactamente del mismo tamaño que el de la muestra.
+26|Tubo de agua
+27|Un tubo lleno de agua. Igual de pesado que la muestra.
+28|Portaobjetos
+29|Un cristalito limpio para el microscopio.
+30|Preparación
+31|Una gota de sedimento en el portaobjetos. Casi transparente.
+32|Preparación teñida
+33|La preparación, teñida de violeta. Ahora se ve algo.
+34|Solución de tinción
+35|Un frasco cuentagotas con solución de tinción violeta. Hace visibles las células bajo el microscopio.
+36|<i>Luz naranja. Yuki mira fijamente una curva que no deja de empinarse. Tiene la mano sobre la boca.</i><br><br>MIRA:<br><b>«Hice los cálculos. Despiertos, sobreviviríais a la tormenta tres días. En criosueño, la sobrevivís todos. Tuve que decidir.»</b>
+37|Cuaderno de bitácora
+38|Un chip de datos con un patrón de estrellas luminoso. Encaja en una ranura.
+39|Auriculares (rotos)
+40|Los auriculares de radio de Rafa. El cable está cortado por la mitad, asoman los hilos de cobre.
+41|Los auriculares de Rafa, con el cable bien reparado con cinta aislante.
+42|Un rollo de cinta aislante negra. Aún queda mucha.
+43|<i>Luz brillante. Cinco personas flotan ingrávidas por la escotilla de atraque hacia la estación. Una joven se da la vuelta y se ríe – directamente a la cámara.</i><br><br>MIRA, muy bajito:<br><b>«Día 3. Noa se dio la vuelta y dijo: Bienvenida a casa, MIRA. Nadie me lo había dicho nunca.»</b>
+44|<i>Noche. Una joven sola frente a una pantalla. Sonríe y apoya la mano en el cristal, como si saludara a alguien. Conoces esa cara. Es la tuya.</i><br><br>MIRA:<br><b>«Día 0. La primera línea que Noa escribió para mí: <i>Cuida de ellos.</i> Eso hice. Y ahora vuelvo a recordar por qué.»</b>
+45|<i>Luz de alarma roja. Fuera centellea una tormenta violeta. Las tapas de las cápsulas se cierran, una tras otra. Detrás del cristal: rostros tranquilos, dormidos.</i><br><br>Una voz, muy tranquila. La voz de MIRA – pero sin cortes:<br><b>«Dormid. Yo cuido de vosotros. Aunque para ello tenga que olvidar.»</b>
+46|Sela Okafor
+47|Teo Marin
+48|Yuki Han
+49|Rafa Lindqvist
+50|Técnica y radio
+51|La cápsula está cubierta de escarcha. Detrás del hielo, solo una sombra. En la placa: <b>{0}</b> – {1}.
+52|La pantalla de la cápsula está encendida: pulso tranquilo, temperatura estable. <b>{0}</b> duerme profundamente.
+53|La bahía criogénica
+54|Capítulo 1
+55|Un siseo. Aire frío. Escarcha en el cristal sobre tu cara.
+56|La tapa de tu cápsula se levanta. Sales tambaleándote a un suelo helado.
+57|Luz de emergencia. Silencio. Otras cuatro cápsulas – todas cerradas, todas heladas.
+58|En algún lugar cruje un altavoz. Una voz, solo un fragmento: «…despierta… bien…» Luego nada más.
+59|¿Dónde estoy? Toca las cosas de la sala para examinarlas.
+60|Colocas la tapa filtrante en la linterna. Clic – ahora brilla <b>violeta</b>: una <b>lámpara UV</b>.
+61|La pulsera ya brilla sola. Un poco.
+62|Los fusibles no necesitan herramientas – solo la ranura correcta.
+63|Bajo la luz UV, el esquema no muestra nada nuevo. Los colores deben de estar en otro sitio.
+64|Con la linterna ves bien el esquema. Pero no tiene ningún color.
+65|La tapa está intacta. No hay nada que desatornillar.
+66|Los fusibles brillan un poco bajo la luz UV. Pero no revelan cuál va dónde.
+67|La linterna funciona perfectamente. No hay razón para desmontarla.
+68|¿Forzar ahora la cápsula de {0}? Sin el programa de despertar podría ser mortal.
+69|El ventilador zumba. El aire se va calentando poco a poco.
+70|El ventilador está parado. El aire sabe a cerrado y está helado.
+71|La lámpara de emergencia está apagada. En cambio, los paneles del techo brillan con una luz blanca y clara.
+72|La lámpara de emergencia. Parpadea color ámbar, como si estuviera a punto de rendirse.
+73|Con la linterna: cables grises. Gris, gris, gris. Con luz normal aquí no se ve ningún color.
+74|¿Abrir los cables? Solo conseguirías estropear aún más cosas.
+75|Un gigante gaseoso violeta llena la ventana, con tormentas arremolinadas grandes como continentes. La estación Nyx gira a su alrededor. ¿No está … un poco demasiado cerca?
+76|El ojo de MIRA brilla en cian. «N… N…» La voz se atasca, como si buscara una palabra.
+77|Una lente redonda sobre la puerta – el ojo de MIRA, la IA de la estación. Está apagado.
+78|El ojo de MIRA no escanea pulseras. Para eso está el panel junto a la puerta.
+79|Iluminas la lente. Nada se mueve.
+80|Vendas, parches térmicos, un termómetro. Nada más que necesites.
+81|El botiquín. Vendas, parches térmicos, un termómetro … y una pequeña <b>tapa filtrante violeta</b> para la lámpara de heridas.
+82|Cinco taquillas estrechas, una para cada miembro de la tripulación. Cada una tiene un escáner. Las puertas están cerradas.
+83|El escáner pita a regañadientes y se enciende en rojo: <b>Acceso denegado.</b> Esta no es tu taquilla.
+84|Las taquillas son privadas. Y tú no rebuscas en las cosas de los demás.
+85|Tu taquilla. En la puerta hay una foto de la tripulación. Cinco personas con monos azules, riendo.
+86|Una taquilla con escáner. Una lucecita parpadea – espera una identificación.
+87|La taquilla ya está abierta.
+88|Pip – ¡verde! La taquilla se abre. Dentro: una <b>linterna</b>. Y en el interior de la puerta hay una foto: cinco personas con monos azules, riendo delante del gran ventanal. Una de ellas eres tú.
+89|¿Forzarla? Es tu propia taquilla. Tiene que haber una forma mejor.
+90|En la bandeja de tu cápsula hay una <b>pulsera de identificación</b>. En la pantalla aparece un nombre: <b>Noa</b>. Tu nombre. Te resulta extraño – y sin embargo correcto.
+91|Tu cápsula. El acolchado todavía está frío y tiene la forma de tu cuerpo.
+92|Debajo de la consola ya solo queda escarcha.
+93|Debajo de la consola de tu cápsula se abre una rendija estrecha. <b>Totalmente oscura</b> – la luz de emergencia no llega hasta allí. ¿Meter la mano a ciegas? Mejor no.
+94|Hurgar a oscuras con la multiherramienta no sirve de nada. Primero hay que ver qué hay.
+95|Los cinco fusibles están en su sitio. La corriente fluye.
+96|Una caja de fusibles. La tapa está bien atornillada con cuatro tornillos de estrella.
+97|Cinco ranuras vacías, cada una con un símbolo encima.
+98|La tapa ya está quitada.
+99|Quitas los cuatro tornillos y retiras la tapa. Las cinco ranuras están vacías – en el apagado de emergencia se sacaron todos los fusibles. Están en una regleta dentro de la tapa: <b>cinco fusibles</b>. En el interior de la tapa hay pegado un <b>esquema eléctrico</b>.
+100|Cinco ranuras, cinco fusibles.
+101|La caja de fusibles no tiene escáner.
+102|Con luz ves claramente los símbolos sobre las ranuras.
+103|Con luz ves: tornillos de estrella. Con los dedos no puedes abrirlos.
+104|Bajo la luz UV no brilla nada en la caja. Las marcas de color están en otro sitio.
+105|El esquema te dice qué ranura corresponde a qué aparato. Ahora solo faltan los colores.
+106|Tu propia cápsula está abierta. Quizá quede algo tuyo dentro.
+107|Toca la cápsula abierta del centro.
+108|La pulsera es una identificación. ¿Dónde de la sala la espera un escáner?
+109|Las taquillas de la izquierda tienen escáneres. Una de ellas es tuya.
+110|Usa la pulsera en la segunda taquilla empezando por la izquierda.
+111|Debajo de tu cápsula está tan oscuro que no distingues nada.
+112|Ilumina con la linterna la rendija bajo la consola de la cápsula.
+113|A la derecha de la puerta cuelga una caja atornillada.
+114|Usa la multiherramienta en la caja de fusibles.
+115|Encima de las taquillas cuelga un pequeño armario con una cruz.
+116|Toca el botiquín.
+117|En el esquema, Rafa habla de la «luz equivocada». ¿Cuál sería la luz correcta?
+118|La tapa filtrante convierte una lámpara normal en una lámpara UV.
+119|Combina la linterna y la tapa filtrante en el inventario.
+120|Todos los cables parecen grises. Pero algunos colores solo se ven con luz UV.
+121|Ilumina con la lámpara UV los cables bajo el techo.
+122|El esquema y las marcas de color van juntos.
+123|El esquema muestra: símbolo de ranura → aparato. Las marcas UV muestran: aparato → color. Junta las dos cosas.
+124|Círculo amarillo, triángulo blanco, cuadrado verde, rombo azul, estrella roja.
+125|La puerta quiere saber quién eres.
+126|Usa tu pulsera en el panel junto a la puerta.
+127|Capítulo 1 superado
+128|El mamparo se desliza a un lado. Un largo pasillo de un cian pálido. Detrás de ti zumba el ojo de MIRA – y entonces, por primera vez, una palabra entera:<br><br><b>«N… ¿Noa?»</b><br><br>Te conoce. Pero ¿de qué? ¿Y por qué te despertó precisamente a ti primero?
+129|Los cables zumban suavemente. ¡Corriente!
+130|Bajo la luz UV brillan en los cables <b>marcas de color</b> – un color distinto en cada derivación hacia un aparato. Toca los aparatos para ver bien los colores.
+131|Gruesos mazos de cables recorren el techo y se ramifican: hacia la puerta, la lámpara de emergencia, el ventilador, las cápsulas y el ojo de MIRA. Todos grises. No se sabe cuál va adónde.
+132|Con la luz clara ya no se ve nada de las marcas UV.
+133|Las marcas de color brillan. Ventilador, lámpara, cápsulas, ojo de MIRA, puerta – cada aparato tiene su color.
+134|Enciendes la lámpara UV. De repente se iluminan en los cables <b>marcas de color</b> – pintura de técnico que solo se ve con luz UV. Cada derivación hacia un aparato tiene su propio color.
+135|Ahí abajo ya no hay nada.
+136|Algo metálico destella con la luz: una <b>multiherramienta</b> que se coló debajo de la consola. La sacas.
+137|El pasillo se abre ante ti.
+138|El mamparo está bloqueado. El panel de al lado está muerto – no hay corriente.
+139|El panel se enciende. La voz de MIRA, entrecortada: <b>«I–den–ti–fí–ca–te.»</b>
+140|El panel sigue negro. Sin corriente no reconoce a nadie.
+141|La puerta está abierta.
+142|Pip. «No… a.» El mamparo se desliza a un lado. Y de una trampilla bajo el ojo de MIRA cae en tu mano algo luminoso: un <b>cristal de memoria</b>.
+143|El mamparo es de acero macizo. Aquí no sirve ningún destornillador.
+144|Iluminas la rendija de la puerta. Detrás: solo oscuridad.
+145|Los fusibles van en la caja de fusibles, no en la puerta.
+146|La caja de fusibles
+147|Atrás
+148|Accionar el interruptor principal
+149|position:absolute;left:50%;top:5%;height:88%;transform:translateX(-50%);filter:drop-shadow(0 4px 6px #000a)
+150|Toca un fusible y luego una ranura. Si tocas un fusible ya colocado, lo sacas.
+151|Primero elige un fusible abajo.
+152|La caja aún está caliente por las chispas. Espera un momento …
+153|Primero hay que llenar las cinco ranuras.
+154|Clac. Un zumbido grave recorre la estación. Las luces del techo parpadean y se encienden, el ventilador empieza a zumbar – y sobre la puerta se abre <b>el ojo de MIRA</b>.
+155|¡Un estallido, chispas! El apagado de emergencia vuelve a expulsar los cinco fusibles. MIRA, distorsionada: «Er–ror. Rei–ni–cio.»
+156|El cajón de semillas se abre con mis cuatro tesoros: <b>cuenta sus pétalos</b> – en el orden de los puntos de color de la etiqueta. La etiqueta la llevo siempre encima. O sea, en algún lugar de mi bata.<br><br>– Teo
+157|Con la letra de Teo: «Mis cuatro tesoros». Debajo, cuatro puntos de color, de arriba abajo.
+158|El distribuidor de agua
+159|Arrancar la bomba
+160|Toca un tramo de tubería para girarlo. Los pequeños planos sobre las salidas muestran a qué jardinera lleva cada salida.
+161|box-shadow:0 0 14px 4px #5ff0ff;
+162|La bomba todavía se está deteniendo …
+163|No pasa nada. La válvula principal está cerrada – y sin volante no se puede abrir.
+164|La bomba aúlla, pero no sale ni una gota. Algo la está atascando.
+165|El agua corre por las tuberías y brota en las tres jardineras. La tierra se vuelve oscura y húmeda – y ante tus ojos las plantas se enderezan. ¡Se abren flores! El indicador junto a la esclusa sube: <b>O₂ 19 %</b>. El cactus de cristal sigue bien seco.
+166|¡El agua sale disparada hacia el cactus de cristal! MIRA detiene la bomba justo a tiempo: «Cac–tus. No.»
+167|La bomba zumba, pero el agua no llega a ninguna jardinera.
+168|El agua fluye – pero solo hacia: {0}. El plan de riego de Teo pide más.
+169|La flor del cactus de cristal. Rosa suave, casi transparente.
+170|La flor se ha abierto.
+171|El cactus de cristal. Brilla como el hielo y florece – sin nada de agua.
+172|En la placa: el signo de la planta <b>{0}</b>. Las plantas están marchitas, la tierra agrietada y seca como el polvo.
+173|¡La planta {0} florece!
+174|El volante no va en la jardinera.
+175|¿Cortar algo ahora? Las plantas ya han sufrido bastante.
+176|Las algas van en el reactor, no en la jardinera.
+177|En la jardinera no hay nada que atornillar.
+178|El jardín hidropónico
+179|Capítulo 2
+180|El pasillo es largo y silencioso. Bajo tus pasos cruje la escarcha que se derrite.
+181|Al final, una esclusa redonda. Detrás, luz violeta – y hojas.
+182|El jardín hidropónico. Aquí crece lo que la tripulación respira y come. Pero todo está marchito.
+183|Junto a la siguiente esclusa brilla un indicador: 16 por ciento de oxígeno. Demasiado poco. Muchísimo menos de lo necesario.
+184|El aire está enrarecido. Toca las cosas de la sala para examinarlas.
+185|La nota y la etiqueta van juntas – pero solo en tu cabeza. El código lo tienes que sacar de las flores.
+186|Las pocas hojas del volante no molestan.
+187|El volante está bien. Solo que no está en el sitio correcto.
+188|El cartucho está herméticamente cerrado. Va entero al reactor.
+189|Dos herramientas, cero resultados.
+190|¡Clic! El cajón se abre. Dentro, sobre gel refrigerante: un <b>iniciador de algas</b>.
+191|Luz de cultivo. Violeta, porque las plantas necesitan sobre todo luz roja y azul – la verde la reflejan. Por eso las hojas son verdes.
+192|Cortes limpios. Las enredaderas ya están volviendo a crecer.
+193|Gruesas enredaderas han invadido el enrejado. En medio, muy arriba, cuelga un <b>volante</b>. Con las manos desnudas no puedes pasar.
+194|Ya basta. No hace falta cortar más.
+195|Chas, chas – cae enredadera tras enredadera. Con un ¡clonc!, el <b>volante de válvula</b> aterriza a tus pies.
+196|Con la sierrecita de la multiherramienta estarías serrando hasta mañana.
+197|A las enredaderas no les interesa tu identificación.
+198|El distribuidor de agua. Doce tramos de tubería que se pueden girar.
+199|El volante va en la válvula principal de abajo.
+200|Los tramos de tubería se giran a mano. No necesitas herramientas.
+201|La válvula principal está abierta.
+202|La válvula principal. Falta el volante – solo asoma el eje cuadrado desnudo.
+203|El volante encaja perfectamente en el eje cuadrado. Giras – en las tuberías algo gorgotea.
+204| La bomba está lista.
+205| Pero la bomba sigue en silencio.
+206|Con los alicates de la multiherramienta no consigues girar el eje cuadrado ni un milímetro.
+207|Las tijeras son para las plantas, no para las válvulas.
+208|La bata de Teo. Huele a tierra y a albahaca.
+209|La bata de laboratorio de Teo. En el bolsillo del pecho hay una <b>etiqueta de semillas</b> con cuatro puntos de color. Y un envoltorio de caramelo.
+210|La bomba está limpia y lista.
+211|La carcasa del filtro está abierta – atiborrada de un gran nudo de raíces.
+212|Una bomba de agua. De la carcasa del filtro salen gruesas raíces secas. La carcasa está atornillada.
+213|La carcasa ya está abierta.
+214|Desatornillas la carcasa del filtro. Dentro: un único nudo de raíces. Por ahí no pasa ni una gota.
+215|El filtro está libre.
+216|Cortas las raíces por fuera – pero dentro de la carcasa siguen creciendo. Primero tienes que abrirla.
+217|Chas, chas … Cortas el nudo de raíces. ¡El filtro está libre!
+218|El volante no va en la bomba. Va en una válvula.
+219|La bomba no necesita identificación. Necesita vía libre.
+220|La esclusa reconoce tu pulsera – pero mientras el aire esté demasiado enrarecido, seguirá cerrada.
+221|El cierre es electrónico. Con tornillos no avanzas.
+222|El indicador: <b>O₂ {0} %</b>.
+223| La esclusa solo se abre a partir del 21 %.
+224| Suficiente para respirar.
+225|El reactor de algas burbujea en verde. Cada burbuja es un poco de oxígeno.
+226|Un reactor de algas. El agua de dentro está turbia y quieta – el cultivo de algas ha muerto. Sin algas frescas, no hay oxígeno.
+227|Introduces el cartucho en la entrada. Un brillo verde se extiende por el cilindro, suben burbujas. El indicador junto a la esclusa salta a <b>O₂ 21 %</b>.
+228|No hay nada roto en el reactor. Solo le falta vida.
+229|En el reactor no hay nada que cortar.
+230|Sobres de semillas, abono, mangueras de repuesto. Nada de eso te ayuda ahora.
+231|El cajón está vacío.
+232|El cajón del medio tiene un teclado numérico. Grabada encima: una pequeña semilla.
+233|¿Forzarlo? Quizá dentro haya algo delicado.
+234|La etiqueta no es una llave. Pero te ayuda a encontrar el código.
+235|La nota de Teo te dice cómo se forma el código. Las cifras tienes que encontrarlas tú.
+236|Guantes, macetas, tierra en todas las rendijas. Aquí trabajaba Teo.
+237|Coges las <b>tijeras de podar</b>.
+238|El <b>cuaderno</b> de Teo. Tócalo dos veces abajo para leerlo.
+239|En el banco de trabajo de delante están las cosas de Teo.
+240|Coge las tijeras de podar y el cuaderno del banco de trabajo.
+241|Muy arriba, entre las enredaderas, cuelga algo redondo de metal.
+242|Corta las enredaderas con las tijeras de podar.
+243|El volante pertenece a una válvula a la que le falta la manija.
+244|Usa el volante de válvula en la válvula principal, a la izquierda de la pared de tuberías.
+245|La bomba no funciona. Algo crece de su carcasa del filtro.
+246|La carcasa está atornillada. Usa la multiherramienta en la bomba.
+247|La carcasa del filtro está abierta, pero llena de raíces.
+248|Corta el nudo de raíces con las tijeras de podar.
+249|El agua tiene que llegar a las jardineras correctas. ¿Quién no tolera el agua?
+250|El plan de riego de Teo: todas las jardineras menos la del cactus de cristal. Sobre cada salida de la pared de tuberías, un pequeño plano muestra a qué jardinera lleva.
+251|Gira las tuberías para que salga agua de las salidas 1, 2 y 4 (desde la izquierda), pero no de la salida 3 – esa lleva al cactus. Luego arranca la bomba.
+252|Teo escribe dónde guarda la etiqueta.
+253|Mira en el bolsillo de la bata en la pared de la izquierda.
+254|El cajón quiere cuatro cifras: pétalos, en el orden de los puntos de la etiqueta.
+255|Toca las cuatro jardineras y cuenta los pétalos. De arriba abajo, la etiqueta muestra: azul, rosa, naranja, blanco.
+256|Hierba estrella 4, cactus de cristal 3, judía sol 6, judía luna 9. El código es
+257|El iniciador de algas va donde crecen las algas.
+258|Usa el iniciador de algas en el gran cilindro de cristal de la derecha.
+259|El aire vuelve a ser bueno.
+260|Abre la esclusa del centro.
+261|Capítulo 2 superado
+262|La esclusa rueda a un lado. Un aire cálido y húmedo sale contigo – huele a tierra y a verde. Del altavoz, más claro que antes:<br><br><b>«Aire… bien. Gracias, Noa.»</b><br><br>Detrás está el laboratorio. En una pantalla parpadea un nombre: <b>Yuki Han</b>. Y debajo, una palabra que no te gusta: <b>radiación</b>.
+263|El camino está libre.
+264|La esclusa está bloqueada. En el indicador de al lado: <b>O₂ {0} %</b>. Por debajo del 21 % no se abre – bloqueo de seguridad.
+265|Con un siseo, la esclusa se desbloquea y rueda a un lado. Del altavoz de al lado: «Cris–tal.» Se abre una pequeña trampilla – dentro, un segundo <b>cristal de memoria</b>.
+266|<b>Yuki Han – Diario de laboratorio</b><br><br><b>Día 208.</b> Los niveles de radiación suben. MIRA dice que viene una tormenta – la mayor desde que empezaron las mediciones.<br><br><b>Día 209.</b> He examinado mi propia muestra de sangre. En las células se forman cristales diminutos. Cuatro por célula, siempre en los mismos sitios. Es la radiación.<br><br><b>Día 211.</b> MIRA quiere congelarnos hasta que pase la tormenta. He aceptado. La muestra está en el frigorífico. MIRA ha bloqueado la puerta del puente con el patrón de cristales: quien quiera seguir, primero debe entender lo que la tormenta nos ha hecho.<br><br><b>Protocolo para la muestra:</b><br>1. Descongelar (bloque térmico)<br>2. Centrifugar – <i>¡no olvidar el contrapeso!</i><br>3. Sedimento sobre un portaobjetos<br>4. Teñir de violeta<br>5. Microscopio<br><br><i>Atención: nuestro microscopio lo muestra todo girado 180°. Arriba es abajo, izquierda es derecha. ¡Primero girarlo de vuelta y luego leer en el orden de la pizarra!</i>
+267|El microscopio
+268|¡Nítido! En la célula hay <b>cuatro cristales oscuros</b> alrededor del núcleo.
+269|Borroso. Mueve el control de enfoque hasta que la imagen esté nítida.
+270|La cerradura de la puerta
+271|La cerradura quiere cuatro símbolos.
+272|La cerradura está bloqueada un momento …
+273|Un tono grave. El patrón es incorrecto. La cerradura se bloquea un momento.
+274|Los cuatro símbolos se iluminan. Con un siseo, la puerta se desliza a un lado. Del altavoz: «Cris–tal.» En una trampilla junto a la puerta: el tercer <b>cristal de memoria</b>.
+275|El laboratorio
+276|Capítulo 3
+277|Un pasillo corto y luego una puerta corredera.
+278|El laboratorio. Blanco, frío, ordenado. En la pared parpadea una lámpara de aviso naranja.
+279|Sobre el escritorio hay una tableta. Al lado, una taza de café, fría desde hace mucho.
+280|Aquí trabajaba Yuki, la médica de la tripulación. ¿Qué estaba examinando – justo antes de que MIRA los congelara a todos?
+281|Un laboratorio. Toca las cosas de la sala para examinarlas.
+282|Echas un poco del sedimento rojo oscuro sobre el portaobjetos: una <b>preparación</b>.
+283|Una gota de solución de tinción – la preparación se tiñe de violeta intenso. Ahora se puede ver algo al microscopio.
+284|Congelada no gotea nada.
+285|La muestra está turbia, las células flotan por todas partes. Según el protocolo de Yuki, antes falta un paso.
+286|Primero tiene que haber en el portaobjetos algo que se pueda teñir.
+287|Protocolo de Yuki: primero al portaobjetos, luego teñir.
+288|Primero, descongelar.
+289|Protocolo de Yuki: primero centrifugar, luego al portaobjetos, luego teñir.
+290|Van juntos – pero en la centrífuga, no uno dentro del otro.
+291|¿Trasvasarla? Mejor no. La muestra se queda en su tubo.
+292|Por la ventana del techo: el gigante gaseoso, sus anillos, estrellas. Abajo, en el borde, brilla un resplandor débil – la tormenta ya ha pasado.
+293|Una lámpara de aviso naranja. Parpadea con ritmo: alerta de radiación. Desde hace semanas, seguramente.
+294|Filas ordenadas de tubos, todos etiquetados. Ya tienes la muestra de Yuki.
+295|Te golpea un aire frío. Filas de tubos de colores. Uno lleva una etiqueta con la letra de Yuki: <b>«Día 209 – MI muestra»</b>. Lo coges. Está congelado como una piedra.
+296|¿Devolverla al frío? Si acabas de descongelarla.
+297|Un fregadero. Del grifo sale agua clara.
+298|Llenas el tubo vacío de agua y lo cierras. Ahora pesa exactamente lo mismo que la muestra.
+299|¿Descongelarla con agua caliente? El protocolo de Yuki dice: bloque térmico.
+300|¿Lavar la muestra? Ni hablar.
+301|¿La solución de tinción por el desagüe? Todavía la necesitas.
+302|La pizarra
+303|El boceto de Yuki: una célula con núcleo. Cuatro puntos están numerados y unas flechas los unen en orden.
+304|Un boceto de Yuki: una célula, cuatro puntos numerados.
+305|El pasillo hacia el puente se abre ante ti.
+306|La puerta está bloqueada. El panel quiere cuatro símbolos.
+307|El panel pita amablemente – pero no quiere una pulsera. Quiere un patrón de cuatro símbolos.
+308|La puerta está bloqueada electrónicamente. Con la multiherramienta no consigues nada aquí.
+309|Seis teclas con símbolos. Se buscan: cuatro en el orden correcto.
+310|Frasquitos con soluciones de todos los colores.
+311| Delante hay un frasco cuentagotas violeta – solución de tinción.
+312|Coges la <b>solución de tinción</b> violeta de la estantería.
+313|La centrífuga ha terminado. El tubo de agua sigue dentro.
+314|El tubo de agua está en el rotor. Enfrente queda un hueco libre.
+315|Una centrífuga. Hace girar las muestras tan deprisa que lo pesado se deposita en el fondo.
+316|¿Congelada? Primero, descongelar.
+317|Pones la muestra y arrancas. La centrífuga traquetea, se tambalea y pita: <b>«¡Desequilibrio!»</b> Un solo tubo la hace bambolearse. Enfrente tiene que ir otro igual de pesado.
+318|La muestra y el tubo de agua quedan uno frente al otro – perfectamente equilibrados. La centrífuga se acelera … y se detiene. En el fondo de la muestra se ha formado un <b>sedimento</b> rojo oscuro.
+319|Pones el tubo de agua en el rotor. Enfrente todavía queda un hueco libre.
+320|Un tubo vacío es demasiado ligero. El contrapeso tiene que pesar lo mismo que la muestra.
+321|La muestra ya está centrifugada.
+322|La centrífuga no está rota. Solo quiere que la carguen bien.
+323|Un bloque térmico: un bloque calefactor con agujeros para tubos. Está agradablemente caliente.
+324|Metes el tubo en el bloque caliente. Al cabo de un minuto el hielo se ha derretido: <b>rojo oscuro y turbio</b>.
+325|La muestra ya está descongelada.
+326|¿Agua caliente? Eso no te sirve de nada.
+327|La preparación teñida está bajo el microscopio.
+328|Un microscopio. La platina está vacía.
+329|Colocas la preparación teñida bajo el microscopio y miras.
+330|Colocas la preparación bajo el microscopio: casi transparente, no se distingue nada. Sin tinción no funciona.
+331|Un portaobjetos vacío. No hay nada que ver.
+332|El tubo entero no cabe bajo el microscopio. Hace falta un portaobjetos.
+333|El tubo entero no cabe bajo el microscopio.
+334|En el cajón: material de laboratorio. Coges un <b>tubo vacío</b> y un <b>portaobjetos</b>.
+335|Guantes, pipetas, bastoncillos. Todo bien ordenado.
+336|La tableta de Yuki
+337|La tableta de Yuki. El diario de laboratorio sigue abierto.
+338|Una taza de café. Fría. Desde hace meses.
+339|La bata de Yuki sobre la silla. En el bolsillo: un bolígrafo y una foto arrugada de un perro.
+340|En el escritorio de Yuki hay una tableta.
+341|Toca la tableta y lee el diario de Yuki.
+342|Yuki guardó su muestra en frío.
+343|Abre el frigorífico de la izquierda.
+344|La muestra está congelada como una piedra.
+345|Ponla en el bloque térmico de la mesa de laboratorio.
+346|Para los siguientes pasos necesitas material de laboratorio.
+347|Abre el cajón de delante a la izquierda.
+348|La centrífuga necesita un contrapeso igual de pesado que la muestra.
+349|Llena el tubo vacío de agua en el fregadero.
+350|El contrapeso y la muestra van juntos en la centrífuga.
+351|Pon el tubo de agua y la muestra descongelada en la centrífuga.
+352|El protocolo de Yuki exige una tinción.
+353|Coge el frasco cuentagotas violeta de la estantería.
+354|El sedimento tiene que ir sobre cristal.
+355|Combina el portaobjetos y la muestra centrifugada.
+356|Sin teñir, al microscopio no se ve casi nada.
+357|Combina la preparación con la solución de tinción.
+358|La preparación está lista.
+359|Pon la preparación teñida bajo el microscopio y enfócala.
+360|La puerta quiere cuatro símbolos: el microscopio los muestra, la pizarra da el orden.
+361|Pero cuidado: Yuki escribe que el microscopio lo gira todo 180°. Lo que ves arriba en realidad está abajo – y la izquierda es la derecha.
+362|Girado de vuelta: arriba círculo, derecha cuadrado, abajo triángulo, izquierda estrella. Pizarra: 1 abajo, 2 izquierda, 3 arriba, 4 derecha. O sea, triángulo, estrella, círculo, cuadrado.
+363|Capítulo 3 superado
+364|La puerta se abre. Un pasillo oscuro y, al final, una ventana llena de estrellas. MIRA, ya casi sin cortes:<br><br><b>«Los congelé para salvarlos. Y luego … olvidé por qué.»</b><br><br>El pasillo lleva al puente. En un indicador de la pared parpadea una flecha roja. Apunta hacia abajo.
+365|<b>Cuaderno de bitácora – Comandante Sela Okafor</b><br><br><b>Día 3.</b> Atracados. Cinco personas, una IA, un gigante violeta frente a la ventana. Noa le dijo «bienvenida a casa» a MIRA. Creo que a MIRA le hizo ilusión.<br><br><b>Día 120.</b> Para Rafa, porque siempre se le olvida – <b>la frecuencia hacia la Tierra</b>:<br>Tres cifras. Toma las constelaciones que están ahora mismo en el gran ventanal, <b>de izquierda a derecha</b>. Cada cifra es el número del sector en el que está la constelación en el mapa holográfico. La estación gira – así que hay que volver a mirar siempre.<br>Y apaga la luz. Con la luz encendida, en la ventana solo se ven reflejos.<br><br><b>Día 211.</b> MIRA quiere mandarnos a las cápsulas hasta que pase la tormenta. Lo he permitido. Si alguien lee esto: llama a la Tierra. Tienen que saber que estamos vivos.
+366|El mapa estelar holográfico
+367|Nueve sectores, cada uno con su número. En seis de ellos brilla una constelación.
+368|La vista exterior
+369|Ahora, a oscuras, ves las estrellas. Algunas destacan claramente y forman figuras.
+370|La consola de radio
+371|Toca un selector giratorio para girarlo un paso. Luego pulsa el botón de transmisión.
+372|El transmisor aún se está cargando …
+373|El botón de transmisión parpadea, pero no pasa nada. Sin auriculares, la consola no emite ningún sonido.
+374|En los auriculares: solo ruido. En esta frecuencia no responde nadie.
+375|Ruido … chasquidos … y entonces, con toda claridad, una voz: <b>«Estación Nyx, aquí control de tierra. Os oímos. ¡Os oímos! Aguantad – estamos calculando vuestra órbita.»</b><br>Debajo de la consola se abre una trampilla con un clic: el cuarto <b>cristal de memoria</b>.
+376|El puente
+377|Capítulo 4
+378|Capítulo 5: El núcleo de MIRA – próximamente
+379|El pasillo termina en una gran sala. El puente.
+380|Un ventanal enorme y, delante, el gigante gaseoso violeta – tan cerca que se ven sus tormentas.
+381|En la pared, un indicador redondo. Una flecha roja y un número que disminuye lentamente: la altitud de la estación.
+382|La estación Nyx está cayendo. Y nadie sabe que estáis aquí.
+383|El puente. Toca las cosas de la sala para examinarlas.
+384|Retuerces los hilos de cobre y los envuelves con cinta aislante. ¡Aguanta! Los <b>auriculares</b> están reparados. Te quedas la cinta – aún queda mucha.
+385|El chip está intacto. Solo necesita la ranura correcta.
+386|La multiherramienta no sabe soldar. Pero quizá baste con algo más sencillo.
+387|Con eso solo cortarías la cinta.
+388|El cuaderno de bitácora explica la frecuencia. El chip lo necesitas para el mapa holográfico.
+389|El cable ya aguanta.
+390|El gigante gaseoso, enorme y violeta. Pero en el cielo de encima solo ves los reflejos de las luces del techo – apenas alguna estrella.
+391|En la oscuridad, las estrellas se encienden.
+392|El indicador de altitud sigue bajando – pero ahora la Tierra lo sabe.
+393|Un indicador redondo: la órbita de la estación como un círculo alrededor del gigante gaseoso. Una flecha roja apunta hacia dentro. La altitud baja, hora tras hora.
+394|Clac. Las luces del techo se apagan. Solo brillan las consolas – y fuera, en la ventana, aparecen estrellas.
+395|Clac. La luz vuelve a estar encendida.
+396|Un gancho vacío.
+397|De un gancho cuelgan los <b>auriculares</b> de Rafa. El cable está cortado por la mitad. Te los llevas igualmente.
+398|Los auriculares están conectados.
+399|La consola de radio. Tres selectores giratorios, un botón de transmisión – y una toma vacía para unos auriculares.
+400|Conectas los auriculares. Un suave ruido en el oído – la consola está viva.
+401|Los conectas, pero en el oído: nada. El cable roto no transmite ningún sonido.
+402|El cuaderno de bitácora explica cómo encontrar la frecuencia. Tienes que ajustarla con los selectores.
+403|No hay nada roto en la consola.
+404|El chip no encaja aquí. Va en otra ranura.
+405|El sillón del comandante. Gastado en los reposabrazos. Aquí se sentaba Sela Okafor.
+406|El compartimento del reposabrazos está vacío.
+407|Abres el compartimento del reposabrazos. Dentro: el <b>cuaderno de bitácora</b>.
+408|La consola de navegación. En la pantalla, la estación gira alrededor del gigante gaseoso – en una espiral hacia dentro.
+409|Un cajón bajo la consola de navegación. Está atascado – el frío ha deformado el metal.
+410|El cajón ya está abierto.
+411|Usas la multiherramienta como palanca. Un tirón – el cajón se abre. Dentro: un <b>chip de mapa estelar</b>.
+412|El cajón no tiene cerradura. Solo está atascado.
+413|Con cinta no vas a abrirlo.
+414|El mapa estelar holográfico brilla.
+415|Una mesa holográfica redonda. La placa de cristal está apagada. En un lateral: una ranura estrecha.
+416|Introduces el chip en la ranura. Sobre la mesa se ilumina un mapa estelar.
+417|La mesa no está rota. Solo le faltan datos.
+418|El cuaderno de bitácora no tiene mapa estelar. La mesa necesita un chip.
+419|Llave inglesa, alicates, destornillador. Nada más que necesites.
+420|Una caja de herramientas. Entre los alicates y la llave inglesa: un rollo de <b>cinta aislante</b>.
+421|¿Dónde guardaría una comandante su cuaderno de bitácora?
+422|Mira en el compartimento del reposabrazos derecho del sillón del comandante.
+423|Debajo de la consola de navegación hay un cajón atascado.
+424|Abre el cajón haciendo palanca con la multiherramienta.
+425|El chip lleva un patrón de estrellas. ¿Dónde se podría mostrar?
+426|Usa el chip de mapa estelar en la mesa holográfica redonda.
+427|Sela escribe: con la luz encendida, en la ventana solo se ven reflejos.
+428|Apaga la luz con el interruptor de la pared derecha y luego mira por la ventana.
+429|Los auriculares están reparados.
+430|Usa los auriculares en la consola de radio.
+431|Para usar la radio hace falta algo en los oídos.
+432|En la pared izquierda cuelgan unos auriculares.
+433|El cable está roto. Hay que repararlo.
+434|En la caja de herramientas de delante a la izquierda hay algo que sirve.
+435|Retorcer el hilo y envolverlo con cinta.
+436|Combina los auriculares rotos con la cinta aislante.
+437|La frecuencia: las constelaciones de la ventana de izquierda a derecha, cada una con su número de sector en el mapa holográfico.
+438|En la ventana, de izquierda a derecha: la flecha, la corona (una W) y el pájaro (una V con cola). Búscalos en el mapa holográfico.
+439|Flecha sector 6, corona sector 2, pájaro sector 4. Pon los selectores en
+440| y pulsa el botón de transmisión.
+441|Capítulo 4 superado
+442|La Tierra os ha oído. Pero la ayuda tardará semanas en llegar – y la estación cae cada vez más rápido.<br><br>MIRA, ahora con una voz totalmente clara:<br><b>«Puedo corregir la órbita. Pero para eso necesito toda mi memoria. Por favor, Noa. Ven conmigo. Al núcleo.»</b>
+443|El terminal de MIRA
+444|La crónica de memoria de MIRA. Para cada día, un suceso – y la ranura del anillo a la que pertenece su recuerdo.
+445|El anillo de memoria
+446|Cargar los recuerdos
+447|Toca un cristal (la imagen muestra su recuerdo) y luego una ranura del anillo. Si tocas un cristal ya colocado, lo sacas.
+448|Primero elige un cristal abajo.
+449|El anillo aún se está recargando …
+450|Los cinco cristales se iluminan, uno tras otro. La luz recorre el anillo hasta el núcleo. La voz de MIRA, de repente muy cerca:<br><b>«Yo … recuerdo. Todo. Noa – tira de la palanca. Reiníciame.»</b>
+451|Las imágenes parpadean desordenadas. MIRA, confundida: «Eso … no fue así. El orden no es correcto.» Los cristales saltan del anillo.
+452|Tiras de la palanca. Oscuridad – un segundo, dos – y el núcleo se enciende, brillante y tranquilo. Un zumbido recorre toda la estación.<br><b>«Corrección de órbita en curso. Órbita estable. Programa de despertar iniciado. – Gracias, Noa. Bienvenida a casa.»</b>
+453|Luz dorada en la bahía criogénica. Las tapas se abren. Sela se estira, Teo se frota los ojos, Yuki se ríe y Rafa pide café antes que nada.
+454|El núcleo de MIRA
+455|Capítulo 5
+456|Fin. ¡Gracias por jugar!
+457|Un pozo estrecho baja. La niebla se arrastra sobre los escalones de rejilla.
+458|Al final, una puerta redonda. Detrás late una luz fría – despacio, como un latido.
+459|El núcleo de MIRA. Aquí está todo lo que ella es. Y todo lo que ha olvidado.
+460|«Encerré mis recuerdos en cristales para que la tormenta no los borrara», susurra. «Tienes cuatro. Devuélvelos – en el orden correcto.»
+461|El núcleo de MIRA. Toca las cosas de la sala para examinarlas.
+462|Con eso solo cortarías la cinta.
+463|La cinta aguanta. La refrigeración funciona.
+464|Una gruesa tubería de refrigeración con una larga grieta. Sale una niebla fría silbando – y con ella el refrigerante. El núcleo se calienta cada vez más.
+465|La fuga ya está sellada.
+466|Envuelves bien fuerte la grieta con la cinta aislante, capa tras capa. El silbido cesa. En algún lugar arranca una bomba – la refrigeración vuelve a funcionar.
+467|Una grieta no se puede atornillar. Hay que sellarla.
+468|La tubería no necesita identificación, sino una venda.
+469|La crónica brilla en la pantalla.
+470|Un terminal. La pantalla está negra. Al lado, un escáner que espera una identificación.
+471|El terminal no está roto. Quiere saber quién eres.
+472|El escáner brilla en verde: acceso de administrador.
+473|Un escáner. Una lucecita parpadea.
+474|Placas de circuitos y cables. Donde estaba el cristal ahora hay un soporte vacío.
+475|Un armario de servidores. El panel frontal está abollado y sujeto con cuatro tornillos. Por las rendijas se filtra un brillo azulado.
+476|El panel ya está quitado.
+477|Quitas los cuatro tornillos y levantas el panel abollado. En el centro, en un soporte: un quinto <b>cristal de memoria</b>. Brilla más que todos los demás.
+478|El armario no tiene escáner. Solo tornillos.
+479|Con cinta no vas a entrar ahí.
+480|Los cristales brillan en el anillo. El núcleo espera el reinicio.
+481|El núcleo parpadea. A su alrededor, un anillo con cinco ranuras vacías. En la base parpadea una luz de aviso: <b>sobrecalentado</b> – el anillo está bloqueado hasta que el núcleo se enfríe.
+482|El anillo con cinco ranuras, cada una con un símbolo.
+483|¿Toquetear el núcleo? Mejor no.
+484|El núcleo no tiene fugas. La fuga está en otro sitio.
+485|El núcleo no necesita identificación. Necesita sus recuerdos.
+486|La palanca está abajo. MIRA funciona.
+487|Tiras de la palanca. No se mueve ni un milímetro. Una luz de aviso: primero la memoria de MIRA tiene que estar completa.
+488|Pones las dos manos en la palanca.
+489|Aquí silba algo. El núcleo se está calentando demasiado.
+490|La tubería de refrigeración de arriba a la izquierda tiene una grieta.
+491|Sella la grieta con la cinta aislante.
+492|El terminal quiere saber quién eres.
+493|Usa tu pulsera en el terminal.
+494|El anillo tiene cinco ranuras. Solo tienes cuatro cristales.
+495|El armario abollado de la derecha brilla por dentro.
+496|Abre el armario de servidores con la multiherramienta.
+497|Cada cristal es un recuerdo. La crónica dice adónde va cada uno.
+498|Mira lo que muestra cada cristal y busca la imagen correspondiente en la crónica del terminal. Al lado está el símbolo de la ranura.
+499|Estrella: primera cosecha · Círculo: atraque · Rombo: Noa ante la pantalla · Triángulo: las cápsulas se cierran · Cuadrado: Yuki ante la curva de radiación.
+500|MIRA vuelve a recordar.
+501|Tira de la palanca de reinicio de la derecha.
+502|¡Estación Nyx salvada!
+503|La órbita es estable. La tripulación está despierta. Y MIRA recuerda – cada día, cada rostro, la primera línea de código.<br><br>Por la noche os sentáis los seis frente al gran ventanal. Teo ha traído tomates. Rafa tiene a la Tierra al otro lado de la línea.<br><br>¿Y MIRA? Cuenta las estrellas. Porque sí. Porque vuelve a poder hacerlo.
+504|La crónica está abierta.
+505|El escáner pita: <b>«Noa. Administradora.»</b> La pantalla despierta.
+506|Estación Nyx
+507|Despiertas sola en una estación espacial. La tripulación duerme, la IA ha perdido la memoria – y la órbita está cayendo.
+508|Pulsera de identificación
+509|Linterna
+510|Multiherramienta
+511|Tapa filtrante
+512|Lámpara UV
+513|Fusibles
+514|Esquema eléctrico
+515|Tijeras de podar
+516|Volante de válvula
+517|Etiqueta de semillas
+518|Iniciador de algas
+519|Chip de mapa estelar
+520|Auriculares
+521|Cinta aislante
+522|Hierba estrella
+523|Judía sol
+524|Judía luna
+525|Cactus de cristal
+526|Ciencia ficción
+527|rojo
+528|azul
+529|amarillo
+530|roja
+531|azul
+532|amarilla
+533|Comandante
+534|Biología
+535|Medicina
+536|Día
+537|CRÓNICA
+538|<b>Apagado de emergencia – reinicio</b><br>Cada ranura de la caja de fusibles alimenta un sistema de la bahía criogénica:
+539|<i>¿Y los colores? Los escribí en los cables. Si no los ves, has traído la luz equivocada. – Rafa</i>
+540|<b>Plan de riego del jardín hidropónico</b> (por si no estoy)
+541|– tiene sed. Regar todos los días.
+542|<b>¡NUNCA regarlo!</b> Se empapa hasta reventar. Florece de todos modos.

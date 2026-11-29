@@ -1,0 +1,543 @@
+0|grün
+1|weiß
+2|grüne
+3|weiße
+4| Am Kabel dorthin leuchtet unter UV eine <b>{0}</b> Marke.
+5|Dein ID-Armband. Auf dem kleinen Display steht: <b>Noa</b> – Systemtechnik.
+6|Eine kleine, kräftige Taschenlampe aus deinem Spind.
+7|Ein Multitool. Der Kreuzschraubendreher ist schon ausgeklappt.
+8|Eine violette Filterkappe aus dem Medizinfach. Vor eine Lampe gesteckt, wird daraus UV-Licht – damit untersucht man Wunden.
+9|Die Taschenlampe mit der violetten Filterkappe. UV-Licht macht Dinge sichtbar, die man sonst nicht sieht.
+10|Fünf Sicherungen: rot, blau, grün, gelb und weiß. Aber welche gehört in welches Fach?
+11|Teos Gartenschere. Scharf und gut geölt.
+12|Teos Notizbuch
+13|Ein Handrad mit viereckigem Loch in der Mitte. Ein paar Blätter kleben noch daran.
+14|Eine Kartusche mit leuchtend grüner Algenkultur. Darauf ein kleines Symbol: eine Blase.
+15|Gedächtniskristall
+16|Eine Erinnerung von MIRA
+17|<i>Goldenes Licht, alles grün. Teo hält die erste reife Tomate in die Höhe, als wäre sie ein Pokal. Die anderen klatschen.</i><br><br>MIRA, ganz nah:<br><b>„Erste Ernte. Teo hat geweint. Er sagt, es war der Staub.“</b>
+18|Probe (gefroren)
+19|Yukis Blutprobe. Steinhart gefroren. Auf dem Aufkleber: „Tag 209 – MEINE Probe“.
+20|Probe (aufgetaut)
+21|Die aufgetaute Probe. Dunkelrot und trüb.
+22|Probe (geschleudert)
+23|Die geschleuderte Probe. Unten hat sich ein dunkelroter Bodensatz abgesetzt.
+24|Leeres Röhrchen
+25|Ein leeres Röhrchen, genauso groß wie das mit der Probe.
+26|Wasser-Röhrchen
+27|Ein Röhrchen voll Wasser. Genauso schwer wie die Probe.
+28|Objektträger
+29|Ein sauberes Glasplättchen fürs Mikroskop.
+30|Präparat
+31|Ein Tropfen Bodensatz auf dem Objektträger. Fast durchsichtig.
+32|Gefärbtes Präparat
+33|Das Präparat, violett gefärbt. Jetzt sieht man etwas.
+34|Färbelösung
+35|Eine Tropfflasche mit violetter Färbelösung. Sie macht Zellen unter dem Mikroskop sichtbar.
+36|<i>Oranges Licht. Yuki starrt auf eine Kurve, die immer steiler wird. Ihre Hand liegt vor dem Mund.</i><br><br>MIRA:<br><b>„Ich habe gerechnet. Wach übersteht ihr den Sturm drei Tage. Im Kälteschlaf übersteht ihr ihn alle. Ich musste mich entscheiden.“</b>
+37|Kapitänslogbuch
+38|Ein Datenchip mit einem leuchtenden Sternenmuster. Er passt in einen Schlitz.
+39|Headset (kaputt)
+40|Rafas Funk-Headset. Das Kabel ist mittendurch gerissen, die Kupferdrähte stehen heraus.
+41|Rafas Headset, das Kabel sauber mit Isolierband geflickt.
+42|Eine Rolle schwarzes Isolierband. Es ist noch reichlich drauf.
+43|<i>Helles Licht. Fünf Menschen schweben schwerelos durch die Andockluke in die Station. Eine junge Frau dreht sich um und lacht – direkt in die Kamera.</i><br><br>MIRA, ganz leise:<br><b>„Tag 3. Noa hat sich umgedreht und gesagt: Willkommen zu Hause, MIRA. Niemand hatte das vorher zu mir gesagt.“</b>
+44|<i>Nacht. Eine junge Frau allein vor einem Bildschirm. Sie lächelt und legt die Hand auf das Glas, als würde sie jemanden begrüßen. Du kennst dieses Gesicht. Es ist deins.</i><br><br>MIRA:<br><b>„Tag 0. Die erste Zeile, die Noa für mich schrieb: <i>Pass auf sie auf.</i> Das habe ich getan. Und jetzt weiß ich wieder, warum.“</b>
+45|<i>Rotes Alarmlicht. Draußen zuckt ein violetter Sturm. Die Deckel der Kapseln schließen sich, einer nach dem anderen. Hinter dem Glas: ruhige, schlafende Gesichter.</i><br><br>Eine Stimme, ganz ruhig. MIRAs Stimme – aber ohne Aussetzer:<br><b>„Schlaft. Ich passe auf euch auf. Auch wenn ich dafür vergessen muss.“</b>
+46|Sela Okafor
+47|Teo Marin
+48|Yuki Han
+49|Rafa Lindqvist
+50|Technik und Funk
+51|Die Kapsel ist zugefroren. Hinter dem Eis nur ein Schatten. Auf dem Namensschild: <b>{0}</b> – {1}.
+52|Die Anzeige der Kapsel leuchtet: Puls ruhig, Temperatur stabil. <b>{0}</b> schläft tief und fest.
+53|Die Kryo-Bucht
+54|Kapitel 1
+55|Ein Zischen. Kalte Luft. Frost auf dem Glas über deinem Gesicht.
+56|Der Deckel deiner Kapsel hebt sich. Du stolperst hinaus auf einen gefrorenen Boden.
+57|Notlicht. Stille. Vier weitere Kapseln – alle verschlossen, alle vereist.
+58|Irgendwo knackt ein Lautsprecher. Eine Stimme, nur ein Fetzen: „…wach… gut…“ Dann nichts mehr.
+59|Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.
+60|Du steckst die Filterkappe auf die Taschenlampe. Klick – sie leuchtet jetzt <b>violett</b>: eine <b>UV-Lampe</b>.
+61|Das Armband leuchtet schon selbst. Ein bisschen.
+62|Die Sicherungen brauchen kein Werkzeug – nur das richtige Fach.
+63|Unter UV-Licht zeigt der Schaltplan nichts Neues. Die Farben müssen woanders stehen.
+64|Im Lichtkegel siehst du den Plan gut. Nur Farben stehen keine darauf.
+65|Die Kappe ist heil. Da gibt es nichts zu schrauben.
+66|Die Sicherungen leuchten unter UV ein wenig. Aber welche wohin gehört, verraten sie nicht.
+67|Die Taschenlampe funktioniert einwandfrei. Kein Grund, sie aufzuschrauben.
+68|Die Kapsel von {0} jetzt aufbrechen? Ohne Aufwachprogramm wäre das lebensgefährlich.
+69|Der Lüfter brummt. Langsam wird die Luft wärmer.
+70|Der Lüfter steht still. Die Luft schmeckt abgestanden und eiskalt.
+71|Die Notlampe ist aus. Dafür leuchten die Deckenpaneele hell und weiß.
+72|Die Notlampe. Sie flackert bernsteinfarben, als würde sie gleich aufgeben.
+73|Im Lichtkegel: graue Kabel. Grau, grau, grau. Mit normalem Licht ist hier keine Farbe zu sehen.
+74|Die Kabel aufschrauben? Damit legst du höchstens noch mehr lahm.
+75|Ein violetter Gasriese füllt das Fenster, mit wirbelnden Stürmen, groß wie Kontinente. Station Nyx kreist um ihn. Ist er nicht … ein bisschen zu nah?
+76|MIRAs Auge leuchtet cyan. „N… N…“ Die Stimme stockt, als suche sie ein Wort.
+77|Eine runde Linse über der Tür – MIRAs Auge, die Stations-KI. Es ist dunkel.
+78|MIRAs Auge scannt keine Armbänder. Dafür gibt es das Bedienfeld an der Tür.
+79|Du leuchtest in die Linse. Nichts rührt sich.
+80|Verbandszeug, Wärmepflaster, ein Thermometer. Nichts mehr, was du brauchst.
+81|Das Medizinfach. Verbandszeug, Wärmepflaster, ein Thermometer … und eine kleine <b>violette Filterkappe</b> für die Wundlampe.
+82|Fünf schmale Spinde, einer für jedes Crewmitglied. An jedem ein Scanner. Die Türen sind verriegelt.
+83|Der Scanner piept unwillig und leuchtet rot: <b>Zugang verweigert.</b> Das ist nicht dein Spind.
+84|Die Spinde sind privat. Und du suchst ja nicht in fremden Sachen.
+85|Dein Spind. An der Tür klebt das Foto der Crew. Fünf Menschen in blauen Overalls, lachend.
+86|Ein Spind mit Scanner. Ein winziges Licht blinkt – er wartet auf eine Kennung.
+87|Der Spind ist schon offen.
+88|Piep – grün! Der Spind springt auf. Darin: eine <b>Taschenlampe</b>. Und an der Innenseite der Tür klebt ein Foto: fünf Menschen in blauen Overalls, lachend, vor dem großen Fenster. Eine davon bist du.
+89|Aufbrechen? Es ist doch dein eigener Spind. Es muss einen besseren Weg geben.
+90|In der Ablage deiner Kapsel liegt ein <b>ID-Armband</b>. Auf dem Display steht ein Name: <b>Noa</b>. Dein Name. Er fühlt sich fremd an – und doch richtig.
+91|Deine Kapsel. Das Polster ist noch kalt und hat die Form deines Körpers.
+92|Unter der Konsole ist nur noch Raureif.
+93|Unter der Konsole deiner Kapsel klafft ein schmaler Spalt. <b>Stockdunkel</b> – das Notlicht reicht nicht bis dorthin. Blind hineingreifen? Lieber nicht.
+94|Mit dem Multitool im Dunkeln herumstochern bringt nichts. Erst einmal sehen, was da ist.
+95|Alle fünf Sicherungen sitzen. Der Strom fließt.
+96|Ein Sicherungskasten. Der Deckel ist mit vier Kreuzschrauben fest verschraubt.
+97|Fünf leere Fächer, über jedem ein Symbol.
+98|Der Deckel ist schon ab.
+99|Du drehst die vier Schrauben heraus und nimmst den Deckel ab. Die fünf Fächer sind leer – bei der Notabschaltung wurden alle Sicherungen gezogen. Sie stecken in einer Leiste im Deckel: <b>fünf Sicherungen</b>. Innen am Deckel klebt ein <b>Schaltplan</b>.
+100|Fünf Fächer, fünf Sicherungen.
+101|Der Sicherungskasten hat keinen Scanner.
+102|Im Licht siehst du die Symbole über den Fächern ganz deutlich.
+103|Im Licht siehst du: Kreuzschrauben. Mit den Fingern bekommst du die nicht auf.
+104|Unter UV-Licht leuchtet am Kasten nichts. Die Farbmarken sitzen woanders.
+105|Der Plan sagt dir, welches Fach zu welchem Gerät gehört. Jetzt fehlen nur noch die Farben.
+106|Deine eigene Kapsel ist offen. Vielleicht liegt darin noch etwas von dir.
+107|Tippe auf die offene Kapsel in der Mitte.
+108|Das Armband ist eine Kennung. Wo im Raum wartet ein Scanner darauf?
+109|Die Spinde links haben Scanner. Einer davon gehört dir.
+110|Benutze das Armband am zweiten Spind von links.
+111|Unter deiner Kapsel ist es so dunkel, dass du nichts erkennst.
+112|Leuchte mit der Taschenlampe in den Spalt unter der Kapselkonsole.
+113|Rechts neben der Tür hängt ein zugeschraubter Kasten.
+114|Benutze das Multitool am Sicherungskasten.
+115|Über den Spinden hängt ein kleines Fach mit einem Kreuz.
+116|Tippe auf das Medizinfach.
+117|Rafa schreibt auf dem Schaltplan vom „falschen Licht“. Welches Licht wäre das richtige?
+118|Die Filterkappe macht aus einer normalen Lampe eine UV-Lampe.
+119|Kombiniere Taschenlampe und Filterkappe im Inventar.
+120|Die Kabel sehen alle grau aus. Aber manche Farbe sieht man nur unter UV-Licht.
+121|Leuchte mit der UV-Lampe auf die Kabel unter der Decke.
+122|Schaltplan und Farbmarken gehören zusammen.
+123|Der Schaltplan zeigt: Fach-Symbol → Gerät. Die UV-Marken zeigen: Gerät → Farbe. Setz beides zusammen.
+124|Kreis gelb, Dreieck weiß, Quadrat grün, Raute blau, Stern rot.
+125|Die Tür will wissen, wer du bist.
+126|Benutze dein Armband am Bedienfeld neben der Tür.
+127|Kapitel 1 geschafft
+128|Das Schott gleitet zur Seite. Ein langer Gang, in blassem Cyan. Hinter dir summt MIRAs Auge – und dann, zum ersten Mal, ein ganzes Wort:<br><br><b>„N… Noa?“</b><br><br>Sie kennt dich. Aber woher? Und warum hat sie gerade dich zuerst geweckt?
+129|Die Kabel summen leise. Strom!
+130|Unter UV-Licht leuchten an den Kabeln <b>Farbmarken</b> – an jeder Abzweigung zu einem Gerät eine andere Farbe. Tippe die Geräte an, um dir die Farben genau anzusehen.
+131|Dicke Kabelstränge laufen unter der Decke entlang und verzweigen sich: zur Tür, zur Notlampe, zum Lüfter, zu den Kapseln und zu MIRAs Auge. Alle grau. Welches wohin gehört, sieht man nicht.
+132|Im hellen Licht ist von den UV-Marken nichts mehr zu sehen.
+133|Die Farbmarken leuchten. Lüfter, Lampe, Kapseln, MIRAs Auge, Tür – jedes Gerät hat seine Farbe.
+134|Du schaltest die UV-Lampe ein. An den Kabeln leuchten plötzlich <b>Farbmarken</b> auf – Technikerfarbe, die nur unter UV-Licht sichtbar ist! Jede Abzweigung zu einem Gerät hat ihre eigene Farbe.
+135|Da unten ist nichts mehr.
+136|Im Lichtkegel blitzt etwas Metallisches: ein <b>Multitool</b>, unter die Konsole gerutscht. Du fischst es heraus.
+137|Der Gang liegt vor dir.
+138|Das Schott ist verriegelt. Das Bedienfeld daneben ist tot – kein Strom.
+139|Das Bedienfeld leuchtet. MIRAs Stimme, abgehackt: <b>„I–den–ti–fi–zie–ren.“</b>
+140|Das Bedienfeld bleibt schwarz. Ohne Strom erkennt es niemanden.
+141|Die Tür ist offen.
+142|Piep. „No… a.“ Das Schott gleitet zur Seite. Und aus einer Klappe unter MIRAs Auge gleitet etwas Leuchtendes in deine Hand: ein <b>Gedächtniskristall</b>.
+143|Das Schott ist aus massivem Stahl. Da hilft kein Schraubendreher.
+144|Du leuchtest in den Türspalt. Dahinter: nur Dunkelheit.
+145|Die Sicherungen gehören in den Sicherungskasten, nicht in die Tür.
+146|Der Sicherungskasten
+147|Zurück
+148|Hauptschalter umlegen
+149|position:absolute;left:50%;top:5%;height:88%;transform:translateX(-50%);filter:drop-shadow(0 4px 6px #000a)
+150|Tippe eine Sicherung an und dann ein Fach. Antippen einer steckenden Sicherung nimmt sie wieder heraus.
+151|Wähle zuerst unten eine Sicherung aus.
+152|Der Kasten ist noch heiß von den Funken. Warte einen Moment …
+153|Erst müssen alle fünf Fächer belegt sein.
+154|Klack. Ein tiefes Summen geht durch die Station. Die Deckenlampen flackern auf, der Lüfter beginnt zu brummen – und über der Tür öffnet sich <b>MIRAs Auge</b>.
+155|Ein Knall, Funken! Die Notabschaltung wirft alle fünf Sicherungen wieder aus. MIRA, verzerrt: „Feh–ler. Neu–start.“
+156|Das Saatgut-Fach öffnet sich mit meinen vier Schätzen: <b>Zähl ihre Blütenblätter</b> – in der Reihenfolge der Farbpunkte auf dem Etikett. Das Etikett trage ich immer bei mir. Also irgendwo in meinem Kittel.<br><br>– Teo
+157|In Teos Schrift: „Meine vier Schätze“. Darunter vier Farbpunkte, von oben nach unten.
+158|Der Wasserverteiler
+159|Pumpe starten
+160|Tippe ein Rohrstück an, um es zu drehen. Die kleinen Pläne über den Ausgängen zeigen, zu welchem Beet ein Ausgang führt.
+161|box-shadow:0 0 14px 4px #5ff0ff;
+162|Die Pumpe läuft gerade noch aus …
+163|Nichts passiert. Das Hauptventil ist zu – und ohne Handrad lässt es sich nicht öffnen.
+164|Die Pumpe heult auf, aber es kommt kein Tropfen. Irgendetwas verstopft sie.
+165|Wasser rauscht durch die Rohre und sprudelt in die drei Beete. Die Erde wird dunkel und feucht – und vor deinen Augen richten sich die Pflanzen auf. Blüten öffnen sich! Die Anzeige neben der Schleuse klettert: <b>O₂ 19 %</b>. Der Glaskaktus bleibt schön trocken.
+166|Wasser schießt in Richtung Glaskaktus! MIRA stoppt die Pumpe gerade noch: „Kak–tus. Nein.“
+167|Die Pumpe brummt, aber das Wasser kommt in keinem Beet an.
+168|Wasser fließt – aber nur zu: {0}. Teos Gießplan verlangt mehr.
+169|Die Blüte des Glaskaktus. Zart rosa, fast durchsichtig.
+170|Die Blüte hat sich geöffnet.
+171|Der Glaskaktus. Er glitzert wie Eis und blüht – ganz ohne Wasser.
+172|Auf dem Schild: das Zeichen der <b>{0}</b>. Die Pflanzen sind verdorrt, die Erde ist rissig und staubtrocken.
+173|Die {0} blüht!
+174|Das Handrad gehört nicht ins Beet.
+175|Jetzt etwas abschneiden? Die Pflanzen haben genug gelitten.
+176|Algen gehören in den Reaktor, nicht ins Beet.
+177|Im Beet gibt es nichts zu schrauben.
+178|Der Hydrogarten
+179|Kapitel 2
+180|Der Gang ist lang und still. Unter deinen Schritten knirscht schmelzender Frost.
+181|Am Ende eine runde Schleuse. Dahinter violettes Licht – und Blätter.
+182|Der Hydrogarten. Hier wächst, was die Crew atmet und isst. Doch alles ist verdorrt.
+183|Neben der nächsten Schleuse leuchtet eine Anzeige: 16 Prozent Sauerstoff. Zu wenig. Viel zu wenig.
+184|Die Luft ist dünn. Tippe auf Dinge im Raum, um sie zu untersuchen.
+185|Notiz und Etikett gehören zusammen – aber nur im Kopf. Den Code musst du dir aus den Blüten zusammenzählen.
+186|Die paar Blätter am Handrad stören nicht.
+187|Das Handrad ist in Ordnung. Es fehlt nur am richtigen Ort.
+188|Die Kartusche ist dicht verschlossen. Sie kommt als Ganzes in den Reaktor.
+189|Zwei Werkzeuge, null Ergebnis.
+190|Klick! Die Schublade gleitet auf. Darin, in Kühlgel gebettet: ein <b>Algenstarter</b>.
+191|Pflanzenlicht. Violett, weil Pflanzen vor allem rotes und blaues Licht brauchen – das grüne werfen sie zurück. Darum sind Blätter grün.
+192|Saubere Schnitte. Die Ranken wachsen schon wieder nach.
+193|Dicke Ranken haben das Rankgitter überwuchert. Mittendrin, hoch oben, hängt ein <b>Handrad</b>. Mit bloßen Händen kommst du nicht durch.
+194|Das reicht. Mehr musst du nicht schneiden.
+195|Schnipp, schnapp – Ranke um Ranke fällt. Mit einem Klonk landet das <b>Ventilrad</b> vor deinen Füßen.
+196|Mit der kleinen Säge des Multitools sägst du hier bis morgen.
+197|Die Ranken interessieren sich nicht für deinen Ausweis.
+198|Der Wasserverteiler. Zwölf Rohrstücke, die sich drehen lassen.
+199|Das Handrad gehört auf das Hauptventil darunter.
+200|Die Rohrstücke lassen sich von Hand drehen. Werkzeug brauchst du nicht.
+201|Das Hauptventil ist offen.
+202|Das Hauptventil. Das Handrad fehlt – nur der kahle Vierkant ragt heraus.
+203|Das Handrad passt genau auf den Vierkant. Du drehst – in den Rohren gurgelt es.
+204| Die Pumpe ist bereit.
+205| Aber die Pumpe bleibt still.
+206|Mit der Zange des Multitools bekommst du den Vierkant keinen Millimeter gedreht.
+207|Die Schere ist für Pflanzen, nicht für Ventile.
+208|Teos Kittel. Er riecht nach Erde und Basilikum.
+209|Teos Laborkittel. In der Brusttasche steckt ein <b>Saatgut-Etikett</b> mit vier Farbpunkten. Und ein Bonbonpapier.
+210|Die Pumpe ist sauber und bereit.
+211|Das Filtergehäuse ist offen – vollgestopft mit einem dicken Wurzelknoten.
+212|Eine Wasserpumpe. Aus dem Filtergehäuse quellen dicke, trockene Wurzeln. Das Gehäuse ist verschraubt.
+213|Das Gehäuse ist schon offen.
+214|Du schraubst das Filtergehäuse auf. Innen: ein einziger Wurzelknoten. Da kommt kein Tropfen durch.
+215|Der Filter ist frei.
+216|Du schneidest die Wurzeln außen ab – aber im Gehäuse wuchern sie weiter. Du musst es erst öffnen.
+217|Schnipp, schnipp … Du schneidest den Wurzelknoten heraus. Der Filter ist frei!
+218|Das Handrad passt nicht an die Pumpe. Es gehört auf ein Ventil.
+219|Die Pumpe braucht keinen Ausweis. Sie braucht freie Bahn.
+220|Die Schleuse erkennt dein Armband – aber solange die Luft zu dünn ist, bleibt sie zu.
+221|Die Verriegelung ist elektronisch. Mit Schrauben kommst du nicht weiter.
+222|Die Anzeige: <b>O₂ {0} %</b>.
+223| Die Schleuse öffnet erst ab 21 %.
+224| Genug zum Atmen.
+225|Der Algenreaktor blubbert grün. Jede Blase ist ein bisschen Sauerstoff.
+226|Ein Algenreaktor. Das Wasser darin ist trüb und still – die Algenkultur ist abgestorben. Ohne frische Algen kein Sauerstoff.
+227|Du setzt die Kartusche in den Einlass. Grünes Leuchten breitet sich im Zylinder aus, Blasen steigen auf. Die Anzeige neben der Schleuse springt auf <b>O₂ 21 %</b>.
+228|Am Reaktor ist nichts kaputt. Es fehlt nur Leben darin.
+229|Im Reaktor gibt es nichts zu schneiden.
+230|Saatgut in Tütchen, Dünger, Ersatzschläuche. Nichts davon hilft dir gerade.
+231|Die Schublade ist leer.
+232|Die mittlere Schublade hat eine Zifferntastatur. Darüber eingeprägt: ein kleines Samenkorn.
+233|Aufbrechen? Darin liegt vielleicht etwas Empfindliches.
+234|Das Etikett ist kein Schlüssel. Aber es hilft dir, den Code zu finden.
+235|Teos Notiz sagt dir, wie der Code entsteht. Die Ziffern musst du selbst finden.
+236|Handschuhe, Töpfe, Erde in allen Ritzen. Hier hat Teo gearbeitet.
+237|Du nimmst die <b>Gartenschere</b>.
+238|Teos <b>Notizbuch</b>. Tippe es unten zweimal an, um es zu lesen.
+239|Auf der Werkbank vorne liegen Teos Sachen.
+240|Nimm die Gartenschere und das Notizbuch von der Werkbank.
+241|Hoch oben in den Ranken hängt etwas Rundes aus Metall.
+242|Schneide die Ranken mit der Gartenschere.
+243|Das Handrad gehört zu einem Ventil, dem der Griff fehlt.
+244|Benutze das Ventilrad am Hauptventil links an der Rohrwand.
+245|Die Pumpe läuft nicht. Etwas wächst aus ihrem Filtergehäuse.
+246|Das Gehäuse ist verschraubt. Benutze das Multitool an der Pumpe.
+247|Das Filtergehäuse ist offen, aber voller Wurzeln.
+248|Schneide den Wurzelknoten mit der Gartenschere heraus.
+249|Das Wasser muss zu den richtigen Beeten. Wer verträgt kein Wasser?
+250|Teos Gießplan: alle Beete außer dem Glaskaktus. Über jedem Ausgang der Rohrwand zeigt ein kleiner Plan, zu welchem Beet er führt.
+251|Dreh die Rohre so, dass Wasser aus den Ausgängen 1, 2 und 4 (von links) kommt, aber nicht aus Ausgang 3 – der führt zum Kaktus. Dann Pumpe starten.
+252|Teo schreibt, wo er das Etikett aufbewahrt.
+253|Schau in die Tasche des Kittels links an der Wand.
+254|Die Schublade will vier Ziffern: Blütenblätter, in der Reihenfolge der Punkte auf dem Etikett.
+255|Tippe die vier Beete an und zähle die Blütenblätter. Das Etikett zeigt von oben nach unten: blau, rosa, orange, weiß.
+256|Sternwurz 4, Glaskaktus 3, Sonnenbohne 6, Mondbohne 9. Der Code ist 
+257|Der Algenstarter gehört dorthin, wo Algen wachsen.
+258|Benutze den Algenstarter am großen Glaszylinder rechts.
+259|Die Luft ist wieder gut.
+260|Öffne die Schleuse in der Mitte.
+261|Kapitel 2 geschafft
+262|Die Schleuse rollt zur Seite. Warme, feuchte Luft strömt mit dir hinaus – sie riecht nach Erde und Grün. Aus dem Lautsprecher, klarer als zuvor:<br><br><b>„Luft… gut. Danke, Noa.“</b><br><br>Dahinter liegt das Labor. Auf einem Bildschirm blinkt ein Name: <b>Yuki Han</b>. Und darunter ein Wort, das dir nicht gefällt: <b>Strahlung</b>.
+263|Der Weg ist frei.
+264|Die Schleuse ist verriegelt. Auf der Anzeige daneben: <b>O₂ {0} %</b>. Unter 21 % öffnet sie nicht – Sicherheitssperre.
+265|Mit einem Zischen entriegelt die Schleuse und rollt zur Seite. Aus dem Lautsprecher daneben: „Kri–stall.“ Eine kleine Klappe öffnet sich – darin ein zweiter <b>Gedächtniskristall</b>.
+266|<b>Yuki Han – Laborprotokoll</b><br><br><b>Tag 208.</b> Die Strahlungswerte steigen. MIRA sagt, ein Sturm kommt – der größte seit Beginn der Messungen.<br><br><b>Tag 209.</b> Ich habe meine eigene Blutprobe untersucht. In den Zellen bilden sich winzige Kristalle. Vier pro Zelle, immer an denselben Stellen. Das ist die Strahlung.<br><br><b>Tag 211.</b> MIRA will uns einfrieren, bis der Sturm vorbei ist. Ich habe zugestimmt. Die Probe liegt im Kühlschrank. MIRA hat die Tür zur Brücke mit dem Kristallmuster verriegelt: Wer weiter will, soll erst verstehen, was der Sturm mit uns gemacht hat.<br><br><b>Protokoll für die Probe:</b><br>1. Auftauen (Thermoblock)<br>2. Zentrifugieren – <i>Gegengewicht nicht vergessen!</i><br>3. Bodensatz auf einen Objektträger<br>4. Violett färben<br>5. Mikroskop<br><br><i>Achtung: Unser Mikroskop zeigt alles um 180° gedreht. Oben ist unten, links ist rechts. Erst zurückdrehen, dann in der Reihenfolge vom Whiteboard lesen!</i>
+267|Das Mikroskop
+268|Scharf! In der Zelle sitzen <b>vier dunkle Kristalle</b> rund um den Kern.
+269|Verschwommen. Schieb den Fokus-Regler, bis das Bild scharf ist.
+270|Das Türschloss
+271|Das Schloss will vier Symbole.
+272|Das Schloss ist kurz gesperrt …
+273|Ein tiefer Ton. Das Muster ist falsch. Das Schloss sperrt für einen Moment.
+274|Die vier Symbole leuchten auf. Mit einem Zischen gleitet die Tür zur Seite. Aus dem Lautsprecher: „Kris–tall.“ In einer Klappe neben der Tür: der dritte <b>Gedächtniskristall</b>.
+275|Das Labor
+276|Kapitel 3
+277|Ein kurzer Gang, dann eine Schiebetür.
+278|Das Labor. Weiß, kalt, ordentlich. An der Wand blinkt eine orange Warnlampe.
+279|Auf dem Schreibtisch liegt ein Tablet. Daneben ein Kaffeebecher, längst kalt.
+280|Hier hat Yuki gearbeitet, die Ärztin der Crew. Was hat sie untersucht – kurz bevor MIRA alle eingefroren hat?
+281|Ein Labor. Tippe auf Dinge im Raum, um sie zu untersuchen.
+282|Du tropfst etwas vom dunkelroten Bodensatz auf den Objektträger: ein <b>Präparat</b>.
+283|Ein Tropfen Färbelösung – das Präparat färbt sich tiefviolett. Jetzt kann man unter dem Mikroskop etwas sehen.
+284|Gefroren tropft nichts heraus.
+285|Die Probe ist trüb, die Zellen schwimmen überall. Laut Yukis Protokoll kommt vorher noch ein Schritt.
+286|Erst muss etwas auf den Objektträger, das man färben kann.
+287|Yukis Protokoll: erst auf den Objektträger, dann färben.
+288|Erst einmal auftauen.
+289|Yukis Protokoll: erst schleudern, dann auf den Objektträger, dann färben.
+290|Beide gehören zusammen – aber in die Zentrifuge, nicht ineinander.
+291|Umfüllen? Lieber nicht. Die Probe bleibt in ihrem Röhrchen.
+292|Durch das Deckenfenster: der Gasriese, seine Ringe, Sterne. Unten am Rand glimmt ein schwaches Leuchten – der Sturm ist weitergezogen.
+293|Eine orange Warnlampe. Sie blinkt im Takt: Strahlungswarnung. Seit Wochen, vermutlich.
+294|Ordentliche Reihen von Röhrchen, alle beschriftet. Yukis Probe hast du schon.
+295|Kalte Luft schlägt dir entgegen. Reihen bunter Röhrchen. Eines trägt einen Aufkleber in Yukis Handschrift: <b>„Tag 209 – MEINE Probe“</b>. Du nimmst es. Es ist steinhart gefroren.
+296|Zurück in die Kälte? Du hast sie doch gerade aufgetaut.
+297|Eine Spüle. Aus dem Hahn kommt klares Wasser.
+298|Du füllst das leere Röhrchen mit Wasser und schraubst es zu. Jetzt ist es genauso schwer wie die Probe.
+299|Unter warmem Wasser auftauen? Yukis Protokoll sagt: Thermoblock.
+300|Die Probe auswaschen? Bloß nicht.
+301|Die Färbelösung in den Ausguss? Die brauchst du noch.
+302|Das Whiteboard
+303|Yukis Skizze: eine Zelle mit Kern. Vier Stellen sind nummeriert, Pfeile verbinden sie der Reihe nach.
+304|Eine Skizze von Yuki: eine Zelle, vier nummerierte Stellen.
+305|Der Gang zur Brücke liegt vor dir.
+306|Die Tür ist verriegelt. Das Bedienfeld will vier Symbole.
+307|Das Bedienfeld piept freundlich – aber es will kein Armband. Es will ein Muster aus vier Symbolen.
+308|Die Tür ist elektronisch verriegelt. Mit dem Multitool richtest du hier nichts aus.
+309|Sechs Symboltasten. Gesucht: vier in der richtigen Reihenfolge.
+310|Kleine Flaschen mit Lösungen in allen Farben.
+311| Eine violette Tropfflasche steht vorne – Färbelösung.
+312|Du nimmst die violette <b>Färbelösung</b> vom Regal.
+313|Die Zentrifuge ist fertig. Das Wasserröhrchen steckt noch drin.
+314|Im Rotor steckt das Wasserröhrchen. Gegenüber ist ein Platz frei.
+315|Eine Zentrifuge. Sie schleudert Proben so schnell, dass sich Schweres unten absetzt.
+316|Gefroren? Erst einmal auftauen.
+317|Du setzt die Probe ein und startest. Die Zentrifuge rüttelt, wackelt und piept: <b>„Unwucht!“</b> Ein einzelnes Röhrchen bringt sie zum Taumeln. Gegenüber muss ein gleich schweres hinein.
+318|Probe und Wasserröhrchen sitzen sich gegenüber – perfekt ausbalanciert. Die Zentrifuge heult hoch … und läuft aus. Am Boden der Probe hat sich ein dunkelroter <b>Bodensatz</b> gebildet.
+319|Du setzt das Wasserröhrchen in den Rotor. Gegenüber ist noch ein Platz frei.
+320|Ein leeres Röhrchen ist viel zu leicht. Das Gegengewicht muss so schwer sein wie die Probe.
+321|Die Probe ist schon geschleudert.
+322|Die Zentrifuge ist nicht kaputt. Sie will nur richtig beladen werden.
+323|Ein Thermoblock: ein Heizblock mit Löchern für Röhrchen. Er ist angenehm warm.
+324|Du steckst das Röhrchen in den warmen Block. Nach einer Minute ist das Eis geschmolzen: <b>dunkelrot und trüb</b>.
+325|Die Probe ist schon aufgetaut.
+326|Warmes Wasser? Das bringt dir nichts.
+327|Das gefärbte Präparat liegt unter dem Mikroskop.
+328|Ein Mikroskop. Der Objekttisch ist leer.
+329|Du legst das gefärbte Präparat unter das Mikroskop und schaust hinein.
+330|Du legst das Präparat unter das Mikroskop: fast durchsichtig, nichts zu erkennen. Ohne Färbung geht es nicht.
+331|Ein leerer Objektträger. Da gibt es nichts zu sehen.
+332|Das ganze Röhrchen passt nicht unter das Mikroskop. Es braucht einen Objektträger.
+333|Das ganze Röhrchen passt nicht unter das Mikroskop.
+334|In der Schublade: Laborkram. Du nimmst ein <b>leeres Röhrchen</b> und einen <b>Objektträger</b>.
+335|Handschuhe, Pipetten, Tupfer. Ordentlich sortiert.
+336|Yukis Tablet
+337|Yukis Tablet. Das Laborprotokoll ist noch geöffnet.
+338|Ein Kaffeebecher. Kalt. Seit Monaten.
+339|Yukis Laborkittel über dem Stuhl. In der Tasche: ein Kuli und ein zerknittertes Foto von einem Hund.
+340|Auf Yukis Schreibtisch liegt ein Tablet.
+341|Tippe das Tablet an und lies Yukis Protokoll.
+342|Yuki hat ihre Probe kalt aufbewahrt.
+343|Öffne den Kühlschrank links.
+344|Die Probe ist steinhart gefroren.
+345|Stell sie in den Thermoblock auf der Laborbank.
+346|Für die nächsten Schritte brauchst du Laborzubehör.
+347|Öffne die Schublade vorne links.
+348|Die Zentrifuge braucht ein Gegengewicht, so schwer wie die Probe.
+349|Füll das leere Röhrchen an der Spüle mit Wasser.
+350|Gegengewicht und Probe gehören zusammen in die Zentrifuge.
+351|Setz das Wasserröhrchen und die aufgetaute Probe in die Zentrifuge.
+352|Yukis Protokoll verlangt eine Färbung.
+353|Nimm die violette Tropfflasche vom Regal.
+354|Der Bodensatz muss auf Glas.
+355|Kombiniere Objektträger und geschleuderte Probe.
+356|Ungefärbt sieht man unter dem Mikroskop fast nichts.
+357|Kombiniere das Präparat mit der Färbelösung.
+358|Das Präparat ist bereit.
+359|Leg das gefärbte Präparat unter das Mikroskop und stell es scharf.
+360|Die Tür will vier Symbole: Das Mikroskop zeigt sie, das Whiteboard die Reihenfolge.
+361|Aber Vorsicht: Yuki schreibt, das Mikroskop dreht alles um 180°. Was du oben siehst, ist in Wahrheit unten – und links ist rechts.
+362|Zurückgedreht: oben Kreis, rechts Quadrat, unten Dreieck, links Stern. Whiteboard: 1 unten, 2 links, 3 oben, 4 rechts. Also Dreieck, Stern, Kreis, Quadrat.
+363|Kapitel 3 geschafft
+364|Die Tür gleitet auf. Ein dunkler Gang, am Ende ein Fenster voller Sterne. MIRA, jetzt fast ohne Aussetzer:<br><br><b>„Ich habe sie eingefroren, um sie zu retten. Und dann … habe ich vergessen, warum.“</b><br><br>Der Gang führt zur Brücke. Auf einer Anzeige an der Wand blinkt ein roter Pfeil. Er zeigt nach unten.
+365|<b>Kapitänslogbuch – Kommandantin Sela Okafor</b><br><br><b>Tag 3.</b> Angedockt. Fünf Menschen, eine KI, ein violetter Riese vor dem Fenster. Noa hat MIRA „willkommen zu Hause“ gesagt. Ich glaube, MIRA hat sich gefreut.<br><br><b>Tag 120.</b> Für Rafa, weil er es immer vergisst – <b>die Frequenz zur Erde</b>:<br>Drei Ziffern. Nimm die Sternbilder, die gerade im großen Fenster stehen, <b>von links nach rechts</b>. Jede Ziffer ist die Nummer des Sektors, in dem das Sternbild auf der Holo-Karte liegt. Die Station dreht sich – also immer frisch nachschauen.<br>Und mach das Licht aus. Bei Licht sieht man im Fenster nur Spiegelungen.<br><br><b>Tag 211.</b> MIRA will uns in die Kapseln schicken, bis der Sturm vorbei ist. Ich habe es erlaubt. Wenn jemand das hier liest: Ruf die Erde. Sie sollen wissen, dass wir leben.
+366|Die Holo-Sternkarte
+367|Neun Sektoren, jeder mit seiner Nummer. In sechs davon leuchtet ein Sternbild.
+368|Der Blick hinaus
+369|Jetzt, im Dunkeln, siehst du die Sterne. Ein paar heben sich deutlich ab und bilden Muster.
+370|Das Funkpult
+371|Tippe einen Drehregler an, um ihn eine Stufe weiterzudrehen. Dann drück die Sendetaste.
+372|Der Sender lädt noch …
+373|Die Sendetaste blinkt, aber nichts passiert. Ohne Headset gibt das Pult keinen Ton von sich.
+374|Im Headset: nur Rauschen. Auf dieser Frequenz antwortet niemand.
+375|Rauschen … Knacken … und dann, ganz deutlich, eine Stimme: <b>„Station Nyx, hier Bodenkontrolle Erde. Wir hören euch. Wir hören euch! Haltet durch – wir rechnen eure Bahn.“</b><br>Unter dem Pult klickt eine Klappe auf: der vierte <b>Gedächtniskristall</b>.
+376|Die Brücke
+377|Kapitel 4
+378|Kapitel 5: MIRAs Kern – bald verfügbar
+379|Der Gang endet in einem großen Raum. Die Brücke.
+380|Ein riesiges Fenster, und davor der violette Gasriese – so nah, dass man seine Stürme sieht.
+381|An der Wand eine runde Anzeige. Ein roter Pfeil, eine Zahl, die langsam kleiner wird: die Höhe der Station.
+382|Station Nyx sinkt. Und niemand weiß, dass ihr hier seid.
+383|Die Brücke. Tippe auf Dinge im Raum, um sie zu untersuchen.
+384|Du drehst die Kupferdrähte zusammen und wickelst Isolierband darum. Hält! Das <b>Headset</b> ist repariert. Das Band behältst du – es ist noch viel drauf.
+385|Der Chip ist heil. Er muss nur in den richtigen Schlitz.
+386|Löten kann das Multitool nicht. Aber vielleicht reicht etwas Einfacheres.
+387|Damit schneidest du höchstens das Band ab.
+388|Das Logbuch erklärt die Frequenz. Den Chip brauchst du für die Holo-Karte.
+389|Das Kabel hält schon.
+390|Der Gasriese, riesig und violett. Aber am Himmel darüber siehst du nur die Spiegelungen der Deckenlampen – kaum ein Stern.
+391|Im Dunkeln leuchten die Sterne auf.
+392|Die Höhenanzeige sinkt weiter – aber die Erde weiß jetzt Bescheid.
+393|Eine runde Anzeige: die Umlaufbahn der Station als Kreis um den Gasriesen. Ein roter Pfeil zeigt nach innen. Die Höhe sinkt, Stunde um Stunde.
+394|Klack. Die Deckenlampen gehen aus. Nur noch die Konsolen glimmen – und draußen, im Fenster, tauchen Sterne auf.
+395|Klack. Das Licht ist wieder an.
+396|Ein leerer Haken.
+397|An einem Haken hängt Rafas <b>Headset</b>. Das Kabel ist mittendurch gerissen. Du nimmst es trotzdem mit.
+398|Das Headset ist eingesteckt.
+399|Das Funkpult. Drei Drehregler, eine Sendetaste – und eine leere Buchse für ein Headset.
+400|Du steckst das Headset ein. Ein leises Rauschen im Ohr – das Pult lebt.
+401|Du steckst es ein, aber im Ohr: nichts. Das gerissene Kabel leitet keinen Ton.
+402|Das Logbuch erklärt, wie man die Frequenz findet. Einstellen musst du sie an den Drehreglern.
+403|Am Pult ist nichts kaputt.
+404|Der Chip passt hier nicht. Er gehört in einen anderen Schlitz.
+405|Der Kapitänssessel. Abgewetzt an den Armlehnen. Hier saß Sela Okafor.
+406|Das Fach in der Armlehne ist leer.
+407|Du klappst das Fach in der Armlehne auf. Darin: das <b>Kapitänslogbuch</b>.
+408|Die Navigationskonsole. Auf dem Schirm kreist die Station um den Gasriesen – auf einer Spirale nach innen.
+409|Eine Schublade unter der Navigationskonsole. Sie klemmt – die Kälte hat das Metall verzogen.
+410|Die Schublade ist schon offen.
+411|Du setzt das Multitool als Hebel an. Ein Ruck – die Schublade springt auf. Darin: ein <b>Sternkarten-Chip</b>.
+412|Die Schublade hat kein Schloss. Sie klemmt nur.
+413|Mit Klebeband bekommst du sie nicht auf.
+414|Die Holo-Sternkarte leuchtet.
+415|Ein runder Holo-Tisch. Die Glasplatte ist dunkel. An der Seite: ein schmaler Schlitz.
+416|Du schiebst den Chip in den Schlitz. Über dem Tisch flammt eine Sternkarte auf.
+417|Der Tisch ist nicht kaputt. Ihm fehlen nur Daten.
+418|Das Logbuch hat keine Sternkarte. Der Tisch braucht einen Chip.
+419|Schraubenschlüssel, Zange, Schraubendreher. Nichts mehr, was du brauchst.
+420|Ein Werkzeugkasten. Zwischen Zange und Schraubenschlüssel: eine Rolle <b>Isolierband</b>.
+421|Wo würde eine Kommandantin ihr Logbuch aufbewahren?
+422|Schau in das Fach in der rechten Armlehne des Kapitänssessels.
+423|Unter der Navigationskonsole klemmt eine Schublade.
+424|Hebel die Schublade mit dem Multitool auf.
+425|Der Chip trägt ein Sternenmuster. Wo könnte man das anzeigen?
+426|Benutze den Sternkarten-Chip am runden Holo-Tisch.
+427|Sela schreibt: Bei Licht sieht man im Fenster nur Spiegelungen.
+428|Mach mit dem Schalter rechts an der Wand das Licht aus und schau dann aus dem Fenster.
+429|Das Headset ist repariert.
+430|Benutze das Headset am Funkpult.
+431|Zum Funken braucht man etwas auf den Ohren.
+432|Links an der Wand hängt ein Headset.
+433|Das Kabel ist gerissen. Es muss geflickt werden.
+434|Im Werkzeugkasten vorne links liegt etwas Passendes.
+435|Draht verdrehen, Band drumwickeln.
+436|Kombiniere das kaputte Headset mit dem Isolierband.
+437|Die Frequenz: Sternbilder im Fenster von links nach rechts, jeweils die Sektornummer auf der Holo-Karte.
+438|Im Fenster stehen von links nach rechts: der Pfeil, die Krone (ein W) und der Vogel (ein V mit Schwanz). Such sie auf der Holo-Karte.
+439|Pfeil Sektor 6, Krone Sektor 2, Vogel Sektor 4. Stell die Regler auf 
+440| und drück die Sendetaste.
+441|Kapitel 4 geschafft
+442|Die Erde hat euch gehört. Aber bis Hilfe kommt, vergehen Wochen – und die Station sinkt schneller.<br><br>MIRA, jetzt mit ganz klarer Stimme:<br><b>„Ich kann die Bahn korrigieren. Aber dafür brauche ich mein ganzes Gedächtnis. Bitte, Noa. Komm zu mir. In den Kern.“</b>
+443|MIRAs Terminal
+444|MIRAs Speicher-Chronik. Zu jedem Tag ein Ereignis – und das Fach im Ring, in das seine Erinnerung gehört.
+445|Der Gedächtnisring
+446|Erinnerungen einlesen
+447|Tippe einen Kristall an (das Bild zeigt seine Erinnerung) und dann ein Fach im Ring. Ein steckender Kristall kommt beim Antippen wieder heraus.
+448|Wähle zuerst unten einen Kristall aus.
+449|Der Ring lädt sich noch neu …
+450|Die fünf Kristalle leuchten auf, einer nach dem anderen. Licht läuft den Ring entlang bis in den Kern. MIRAs Stimme, plötzlich ganz nah:<br><b>„Ich … erinnere mich. An alles. Noa – zieh den Hebel. Starte mich neu.“</b>
+451|Die Bilder flackern durcheinander. MIRA, verwirrt: „Das … war nicht so. Die Reihenfolge stimmt nicht.“ Die Kristalle springen aus dem Ring.
+452|Du ziehst den Hebel. Dunkelheit – eine Sekunde, zwei – dann flammt der Kern auf, hell und ruhig. Durch die ganze Station läuft ein Summen.<br><b>„Bahnkorrektur läuft. Umlaufbahn stabil. Aufwachprogramm gestartet. – Danke, Noa. Willkommen zu Hause.“</b>
+453|Goldenes Licht in der Kryo-Bucht. Die Deckel öffnen sich. Sela streckt sich, Teo reibt sich die Augen, Yuki lacht, Rafa fragt als Erstes nach Kaffee.
+454|MIRAs Kern
+455|Kapitel 5
+456|Ende. Danke fürs Spielen!
+457|Ein schmaler Schacht führt hinab. Nebel kriecht über die Gitterstufen.
+458|Am Ende eine runde Tür. Dahinter pulsiert ein kaltes Licht – langsam, wie ein Herzschlag.
+459|MIRAs Kern. Hier ist alles, was sie ist. Und alles, was sie vergessen hat.
+460|„Ich habe meine Erinnerungen in Kristalle gesperrt, damit der Sturm sie nicht löscht“, flüstert sie. „Du hast vier davon. Bring sie zurück – in der richtigen Reihenfolge.“
+461|MIRAs Kern. Tippe auf Dinge im Raum, um sie zu untersuchen.
+462|Damit schneidest du nur das Band ab.
+463|Das Band hält. Die Kühlung läuft.
+464|Eine dicke Kühlleitung mit einem langen Riss. Kalter Nebel zischt heraus – und mit ihm das Kühlmittel. Der Kern wird immer heißer.
+465|Das Leck ist schon dicht.
+466|Du wickelst das Isolierband stramm um den Riss, Lage um Lage. Das Zischen verstummt. Irgendwo springt eine Pumpe an – die Kühlung läuft wieder.
+467|Zuschrauben lässt sich ein Riss nicht. Er muss abgedichtet werden.
+468|Die Leitung braucht keinen Ausweis, sondern einen Verband.
+469|Die Chronik leuchtet auf dem Bildschirm.
+470|Ein Terminal. Der Bildschirm ist schwarz. Daneben ein Scanner, der auf eine Kennung wartet.
+471|Das Terminal ist nicht kaputt. Es will wissen, wer du bist.
+472|Der Scanner leuchtet grün: Admin-Zugang.
+473|Ein Scanner. Ein kleines Licht blinkt.
+474|Leiterplatten und Kabel. Wo der Kristall steckte, ist jetzt eine leere Halterung.
+475|Ein Serverschrank. Die Frontplatte ist verbeult und mit vier Schrauben gesichert. Durch die Ritzen dringt ein bläuliches Leuchten.
+476|Die Platte ist schon ab.
+477|Du drehst die vier Schrauben heraus und hebst die verbeulte Platte ab. Mittendrin, in einer Halterung: ein fünfter <b>Gedächtniskristall</b>. Er leuchtet heller als alle anderen.
+478|Am Schrank gibt es keinen Scanner. Nur Schrauben.
+479|Mit Klebeband kommst du da nicht hinein.
+480|Die Kristalle leuchten im Ring. Der Kern wartet auf den Neustart.
+481|Der Kern flackert. Um ihn herum ein Ring mit fünf leeren Fächern. Auf dem Sockel blinkt ein Warnlicht: <b>überhitzt</b> – der Ring ist gesperrt, bis der Kern gekühlt wird.
+482|Der Ring mit fünf Fächern, jedes mit einem Symbol.
+483|Am Kern herumschrauben? Lieber nicht.
+484|Der Kern ist nicht undicht. Das Leck ist woanders.
+485|Der Kern braucht keine Kennung. Er braucht seine Erinnerungen.
+486|Der Hebel ist unten. MIRA läuft.
+487|Du ziehst am Hebel. Er bewegt sich keinen Millimeter. Ein Warnlicht: Erst muss MIRAs Gedächtnis vollständig sein.
+488|Du legst beide Hände an den Hebel.
+489|Hier zischt etwas. Der Kern wird zu heiß.
+490|Die Kühlleitung oben links hat einen Riss.
+491|Dichte den Riss mit dem Isolierband ab.
+492|Das Terminal will wissen, wer du bist.
+493|Benutze dein Armband am Terminal.
+494|Im Ring sind fünf Fächer. Du hast nur vier Kristalle.
+495|Der verbeulte Schrank rechts leuchtet von innen.
+496|Öffne den Serverschrank mit dem Multitool.
+497|Jeder Kristall ist eine Erinnerung. Die Chronik sagt, wohin welche gehört.
+498|Schau dir an, was jeder Kristall zeigt, und such das passende Bild in der Chronik am Terminal. Daneben steht das Symbol des Fachs.
+499|Stern: erste Ernte · Kreis: Andocken · Raute: Noa am Bildschirm · Dreieck: Kapseln schließen sich · Quadrat: Yuki vor der Strahlungskurve.
+500|MIRA erinnert sich wieder.
+501|Zieh den Neustart-Hebel rechts.
+502|Station Nyx gerettet!
+503|Die Umlaufbahn ist stabil. Die Crew ist wach. Und MIRA erinnert sich – an jeden Tag, an jedes Gesicht, an die erste Zeile Code.<br><br>Am Abend sitzt ihr zu sechst vor dem großen Fenster. Teo hat Tomaten mitgebracht. Rafa hat die Erde in der Leitung.<br><br>Und MIRA? Sie zählt die Sterne. Einfach so. Weil sie es wieder kann.
+504|Die Chronik ist offen.
+505|Der Scanner piept: <b>„Noa. Administratorin.“</b> Der Bildschirm erwacht.
+506|Station Nyx
+507|Du erwachst allein auf einer Raumstation. Die Crew schläft, die KI hat ihr Gedächtnis verloren – und die Umlaufbahn sinkt.
+508|ID-Armband
+509|Taschenlampe
+510|Multitool
+511|Filterkappe
+512|UV-Lampe
+513|Sicherungen
+514|Schaltplan
+515|Gartenschere
+516|Ventilrad
+517|Saatgut-Etikett
+518|Algenstarter
+519|Sternkarten-Chip
+520|Headset
+521|Isolierband
+522|Sternwurz
+523|Sonnenbohne
+524|Mondbohne
+525|Glaskaktus
+526|Science-Fiction
+527|rot
+528|blau
+529|gelb
+530|rote
+531|blaue
+532|gelbe
+533|Kommandantin
+534|Biologie
+535|Medizin
+536|Tag
+537|CHRONIK
+538|<b>Notabschaltung – Wiederanlauf</b><br>Jedes Fach im Sicherungskasten versorgt ein System der Kryo-Bucht:
+539|<i>Und die Farben? Hab ich an die Kabel geschrieben. Wer sie nicht sieht, hat das falsche Licht dabei. – Rafa</i>
+540|<b>Gießplan Hydrogarten</b> (falls ich mal nicht da bin)
+541|– durstig. Jeden Tag gießen.
+542|<b>NIEMALS gießen!</b> Er saugt sich voll, bis er springt. Er blüht auch so.
