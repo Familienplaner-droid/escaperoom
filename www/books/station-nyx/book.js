@@ -80,6 +80,7 @@ const ITEMS={
  headset:{n:'Headset',i:'headset.png',d:'Rafas Headset, das Kabel sauber mit Isolierband geflickt.'},
  isolierband:{n:'Isolierband',i:'isolierband.png',d:'Eine Rolle schwarzes Isolierband. Es ist noch reichlich drauf.'},
  kristall4:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung4.jpg')+'<i>Helles Licht. Fünf Menschen schweben schwerelos durch die Andockluke in die Station. Eine junge Frau dreht sich um und lacht – direkt in die Kamera.</i><br><br>MIRA, ganz leise:<br><b>„Tag 3. Noa hat sich umgedreht und gesagt: Willkommen zu Hause, MIRA. Niemand hatte das vorher zu mir gesagt.“</b>']},
+ kristall5:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung5.jpg')+'<i>Nacht. Eine junge Frau allein vor einem Bildschirm. Sie lächelt und legt die Hand auf das Glas, als würde sie jemanden begrüßen. Du kennst dieses Gesicht. Es ist deins.</i><br><br>MIRA:<br><b>„Tag 0. Die erste Zeile, die Noa für mich schrieb: <i>Pass auf sie auf.</i> Das habe ich getan. Und jetzt weiß ich wieder, warum.“</b>']},
  kristall1:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung1.jpg')+'<i>Rotes Alarmlicht. Draußen zuckt ein violetter Sturm. Die Deckel der Kapseln schließen sich, einer nach dem anderen. Hinter dem Glas: ruhige, schlafende Gesichter.</i><br><br>Eine Stimme, ganz ruhig. MIRAs Stimme – aber ohne Aussetzer:<br><b>„Schlaft. Ich passe auf euch auf. Auch wenn ich dafür vergessen muss.“</b>']}
 };
 
@@ -614,17 +615,113 @@ const R4={
   ${f.holo?`<ellipse cx="538" cy="830" rx="300" ry="110" fill="url(#nyxHolo)" class="glint"/>`:''}`]; }
 };
 
+/* ================= KAPITEL 5: MIRAS KERN ================= */
+const EREIG={
+ code:'<path d="M14 12 6 20l8 8M26 12l8 8-8 8M23 9l-6 22"/>',
+ andock:'<path d="M20 4q8 8 8 20H12Q12 12 20 4z"/><path d="M12 24l-5 7h7M28 24l5 7h-7M17 30h6l-3 6z"/>',
+ ernte:'<path d="M20 36V18"/><path d="M20 22q-12 0-12-12 12 0 12 12zM20 18q0-10 10-10 0 10-10 10z"/>',
+ strahl:'<path d="M23 4 9 23h10l-3 13 15-20H21z"/>',
+ kaelte:'<path d="M20 4v32M6 12l28 16M6 28l28-16M16 6l4 4 4-4M16 34l4-4 4 4"/>'
+};
+const CHRONIK=[[0,'code','raute'],[3,'andock','kreis'],[41,'ernte','stern'],[208,'strahl','quadrat'],[212,'kaelte','dreieck']];
+const KRIST={kristall1:'kaelte',kristall2:'ernte',kristall3:'strahl',kristall4:'andock',kristall5:'code'};
+const RING=[{c:[626,210],p:[626,66],sym:'stern'},{c:[1000,490],p:[1150,456],sym:'kreis'},{c:[880,910],p:[970,1040],sym:'raute'},{c:[380,900],p:[280,1040],sym:'dreieck'},{c:[250,490],p:[110,456],sym:'quadrat'}];
+const RING_LOES=RING.map(r=>Object.keys(KRIST).find(k=>KRIST[k]===CHRONIK.find(c=>c[2]===r.sym)[1]));
+const kThumb=(k,sz)=>`<span style="display:inline-block;width:${sz}px;height:${sz}px;border-radius:50%;background:url(${A('erinnerung'+k.slice(-1)+'.jpg')}) center/cover;border:2px solid #6ff6ff;box-shadow:0 0 8px #6ff6ff88"></span>`;
+function openChronik(){
+ const y=k=>232+k*162;
+ let svg=`<text x="627" y="200" text-anchor="middle" font-family="ui-monospace,monospace" font-weight="700" font-size="52" fill="#7dffd0" letter-spacing="6">${tr('CHRONIK')}</text>`;
+ CHRONIK.forEach(([tag,ev,sym],k)=>{ const yy=y(k)+60;
+  svg+=`<text x="180" y="${yy+24}" font-family="ui-monospace,monospace" font-weight="700" font-size="54" fill="#7dffd0">${tr('Tag')} ${tag}</text>`;
+  svg+=`<g transform="translate(560 ${yy-45}) scale(2.3)">${ico(EREIG[ev],40,'#7dffd0',2.4).replace('<svg','<svg x="0" y="0"')}</g>`;
+  svg+=`<path d="M720 ${yy}h120m-26-18 26 18-26 18" fill="none" stroke="#7dffd0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+  svg+=`<g transform="translate(880 ${yy-42}) scale(2.1)">${ico(SYM[sym],40,'#7dffd0',3).replace('<svg','<svg x="0" y="0"')}</g>`; });
+ dialog('MIRAs Terminal',`<div style="position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1;border-radius:10px;overflow:hidden">${img('terminal.jpg','width:100%;display:block')}<svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 6px #7dffd099)">${svg}</svg></div><p>${tr('MIRAs Speicher-Chronik. Zu jedem Tag ein Ereignis – und das Fach im Ring, in das seine Erinnerung gehört.')}</p>`);
+}
+let ringLock=0;
+function openRing(){
+ if(!Array.isArray(S.f.rg)) S.f.rg=[null,null,null,null,null];
+ const rg=S.f.rg, pc=v=>v/1254*100; let sel=null;
+ const plates=RING.map(r=>`<div style="position:absolute;left:${pc(r.p[0]-48)}%;top:${pc(r.p[1]-40)}%;width:${pc(96)}%;height:${pc(80)}%;display:grid;place-items:center;pointer-events:none">${ico(SYM[r.sym],'100%','#24323a',3.4)}</div>`).join('');
+ const body=dialog('Der Gedächtnisring',`<div class="nyxWrap"><div style="position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1;border-radius:50%;overflow:hidden">${img('ring.jpg','width:100%;display:block')}${plates}<div class="nyxRS"></div></div>
+  <div class="nyxRT" style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;min-height:58px;margin:10px 0 2px"></div>
+  <p class="nyxMsg small" style="min-height:3em;margin:2px 0 8px"></p><button class="btn pri" id="nyxLoad"></button></div>`,'Zurück').querySelector('.nyxWrap');
+ const rs=body.querySelector('.nyxRS'), rt=body.querySelector('.nyxRT'), msg=body.querySelector('.nyxMsg'), go=body.querySelector('#nyxLoad');
+ go.textContent=tr('Erinnerungen einlesen');
+ const draw=()=>{
+  rs.innerHTML=RING.map((r,k)=>`<button class="nyxRSlot" data-s="${k}" aria-label="${k+1}" style="position:absolute;left:${pc(r.c[0]-105)}%;top:${pc(r.c[1]-105)}%;width:${pc(210)}%;height:${pc(210)}%;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center">${rg[k]?kThumb(rg[k],42):''}</button>`).join('');
+  rt.innerHTML=Object.keys(KRIST).filter(k=>has(k)&&!rg.includes(k)).map(k=>`<button class="nyxRK" data-k="${k}" style="border:2px solid ${sel===k?'#6ff6ff':'transparent'};border-radius:50%;padding:3px;background:${sel===k?'#6ff6ff22':'none'};cursor:pointer">${kThumb(k,46)}</button>`).join('');
+  go.disabled=rg.some(x=>!x); go.style.opacity=go.disabled?.5:1; };
+ msg.textContent=tr('Tippe einen Kristall an (das Bild zeigt seine Erinnerung) und dann ein Fach im Ring. Ein steckender Kristall kommt beim Antippen wieder heraus.');
+ draw();
+ body.addEventListener('click',e=>{ const kb=e.target.closest('.nyxRK'), sb=e.target.closest('.nyxRSlot');
+  if(kb){ sel=sel===kb.dataset.k?null:kb.dataset.k; sfx('click'); draw(); return; }
+  if(sb){ const k=+sb.dataset.s; if(rg[k]){ rg[k]=null; sfx('slide'); draw(); return; }
+   if(!sel){ msg.textContent=tr('Wähle zuerst unten einen Kristall aus.'); return; }
+   rg[k]=sel; sel=null; sfx('click'); draw(); return; }
+  if(e.target.id!=='nyxLoad') return;
+  if(Date.now()<ringLock){ msg.textContent=tr('Der Ring lädt sich noch neu …'); return; }
+  if(rg.some(x=>!x)){ msg.textContent=tr('Erst müssen alle fünf Fächer belegt sein.'); return; }
+  if(rg.join()===RING_LOES.join()){ closeDialog(); S.f.ring=1; Object.keys(KRIST).forEach(k=>take(k)); sfx('chime');
+   say('Die fünf Kristalle leuchten auf, einer nach dem anderen. Licht läuft den Ring entlang bis in den Kern. MIRAs Stimme, plötzlich ganz nah:<br><b>„Ich … erinnere mich. An alles. Noa – zieh den Hebel. Starte mich neu.“</b>'); render(); return; }
+  ringLock=Date.now()+4000; sfx('no'); tone(120,.5,'sawtooth',.05);
+  msg.textContent=tr('Die Bilder flackern durcheinander. MIRA, verwirrt: „Das … war nicht so. Die Reihenfolge stimmt nicht.“ Die Kristalle springen aus dem Ring.');
+  setTimeout(()=>{ for(let k=0;k<5;k++) rg[k]=null; draw(); },800); });
+}
+function neustart(){ S.f.neu=1; sfx('door'); render();
+ say('Du ziehst den Hebel. Dunkelheit – eine Sekunde, zwei – dann flammt der Kern auf, hell und ruhig. Durch die ganze Station läuft ein Summen.<br><b>„Bahnkorrektur läuft. Umlaufbahn stabil. Aufwachprogramm gestartet. – Danke, Noa. Willkommen zu Hause.“</b>');
+ setTimeout(()=>{ const b=dialog('',`<img class="opaImg" src="${A('finale.jpg')}" alt=""><p>${tr('Goldenes Licht in der Kryo-Bucht. Die Deckel öffnen sich. Sela streckt sich, Teo reibt sich die Augen, Yuki lacht, Rafa fragt als Erstes nach Kaffee.')}</p>`,'Weiter'); $('dClose').addEventListener('click',()=>setTimeout(win,200),{once:true}); sfx('chime'); },3600); }
+const R5={
+ title:'MIRAs Kern', chapter:'Kapitel 5', img:A('kern.jpg'), imgFor:f=>A(f.neu?'kern_hell.jpg':'kern.jpg'), introImg:A('intro5.jpg'), endImg:A('cover.jpg'), last:true,
+ keep:['armband','multitool','isolierband','kristall1','kristall2','kristall3','kristall4'],
+ soon:'Ende. Danke fürs Spielen!',
+ intro:['Ein schmaler Schacht führt hinab. Nebel kriecht über die Gitterstufen.','Am Ende eine runde Tür. Dahinter pulsiert ein kaltes Licht – langsam, wie ein Herzschlag.','MIRAs Kern. Hier ist alles, was sie ist. Und alles, was sie vergessen hat.','„Ich habe meine Erinnerungen in Kristalle gesperrt, damit der Sturm sie nicht löscht“, flüstert sie. „Du hast vier davon. Bring sie zurück – in der richtigen Reihenfolge.“'],
+ firstMsg:'MIRAs Kern. Tippe auf Dinge im Raum, um sie zu untersuchen.',
+ combos:[],
+ comboNo:{'isolierband+multitool':'Damit schneidest du nur das Band ab.'},
+ cuts:[],
+ hot:[
+  {id:'rohr',r:[50,250,290,180],act:()=>S.f.leck?'Das Band hält. Die Kühlung läuft.':'Eine dicke Kühlleitung mit einem langen Riss. Kalter Nebel zischt heraus – und mit ihm das Kühlmittel. Der Kern wird immer heißer.',
+   use:{isolierband(){ if(S.f.leck) return 'Das Leck ist schon dicht.'; S.f.leck=1; sfx('slide'); render(); return 'Du wickelst das Isolierband stramm um den Riss, Lage um Lage. Das Zischen verstummt. Irgendwo springt eine Pumpe an – die Kühlung läuft wieder.'; }},
+   no:{multitool:'Zuschrauben lässt sich ein Riss nicht. Er muss abgedichtet werden.',armband:'Die Leitung braucht keinen Ausweis, sondern einen Verband.'}},
+  {id:'term',r:[20,540,170,200],act(){ if(S.f.admin){ openChronik(); return 'Die Chronik leuchtet auf dem Bildschirm.'; } return 'Ein Terminal. Der Bildschirm ist schwarz. Daneben ein Scanner, der auf eine Kennung wartet.'; },
+   use:{armband:termArm},no:{multitool:'Das Terminal ist nicht kaputt. Es will wissen, wer du bist.'}},
+  {id:'scanner',r:[178,680,90,60],act:()=>S.f.admin?'Der Scanner leuchtet grün: Admin-Zugang.':'Ein Scanner. Ein kleines Licht blinkt.',use:{armband:termArm}},
+  {id:'rack',r:[880,295,180,385],act:()=>S.f.rack?'Leiterplatten und Kabel. Wo der Kristall steckte, ist jetzt eine leere Halterung.':'Ein Serverschrank. Die Frontplatte ist verbeult und mit vier Schrauben gesichert. Durch die Ritzen dringt ein bläuliches Leuchten.',
+   use:{multitool(){ if(S.f.rack) return 'Die Platte ist schon ab.'; S.f.rack=1; give('kristall5'); sfx('slide'); setTimeout(()=>openPaper('kristall5'),900); return 'Du drehst die vier Schrauben heraus und hebst die verbeulte Platte ab. Mittendrin, in einer Halterung: ein fünfter <b>Gedächtniskristall</b>. Er leuchtet heller als alle anderen.'; }},
+   no:{armband:'Am Schrank gibt es keinen Scanner. Nur Schrauben.',isolierband:'Mit Klebeband kommst du da nicht hinein.'}},
+  {id:'kern',r:[240,340,610,555],act(){ if(S.f.ring) return 'Die Kristalle leuchten im Ring. Der Kern wartet auf den Neustart.';
+    if(!S.f.leck) return 'Der Kern flackert. Um ihn herum ein Ring mit fünf leeren Fächern. Auf dem Sockel blinkt ein Warnlicht: <b>überhitzt</b> – der Ring ist gesperrt, bis der Kern gekühlt wird.';
+    openRing(); return 'Der Ring mit fünf Fächern, jedes mit einem Symbol.'; },
+   no:{multitool:'Am Kern herumschrauben? Lieber nicht.',isolierband:'Der Kern ist nicht undicht. Das Leck ist woanders.',armband:'Der Kern braucht keine Kennung. Er braucht seine Erinnerungen.'}},
+  {id:'hebel',r:[800,680,265,500],act(){ if(S.f.neu) return 'Der Hebel ist unten. MIRA läuft.'; if(!S.f.ring){ sfx('no'); return 'Du ziehst am Hebel. Er bewegt sich keinen Millimeter. Ein Warnlicht: Erst muss MIRAs Gedächtnis vollständig sein.'; } neustart(); return 'Du legst beide Hände an den Hebel.'; }}
+ ],
+ hint(){ const f=S.f;
+  if(!f.leck) return ['Hier zischt etwas. Der Kern wird zu heiß.','Die Kühlleitung oben links hat einen Riss.','Dichte den Riss mit dem Isolierband ab.'];
+  if(!f.admin) return ['Das Terminal will wissen, wer du bist.','Benutze dein Armband am Terminal.'];
+  if(!f.rack) return ['Im Ring sind fünf Fächer. Du hast nur vier Kristalle.','Der verbeulte Schrank rechts leuchtet von innen.','Öffne den Serverschrank mit dem Multitool.'];
+  if(!f.ring) return ['Jeder Kristall ist eine Erinnerung. Die Chronik sagt, wohin welche gehört.','Schau dir an, was jeder Kristall zeigt, und such das passende Bild in der Chronik am Terminal. Daneben steht das Symbol des Fachs.','Stern: erste Ernte · Kreis: Andocken · Raute: Noa am Bildschirm · Dreieck: Kapseln schließen sich · Quadrat: Yuki vor der Strahlungskurve.'];
+  return ['MIRA erinnert sich wieder.','Zieh den Neustart-Hebel rechts.']; },
+ end:['Station Nyx gerettet!','Die Umlaufbahn ist stabil. Die Crew ist wach. Und MIRA erinnert sich – an jeden Tag, an jedes Gesicht, an die erste Zeile Code.<br><br>Am Abend sitzt ihr zu sechst vor dem großen Fenster. Teo hat Tomaten mitgebracht. Rafa hat die Erde in der Leitung.<br><br>Und MIRA? Sie zählt die Sterne. Einfach so. Weil sie es wieder kann.'],
+ ov(f){ const pi=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [f.neu?'':`${f.leck?pi('p_rohr',0,220,340,220):''}${f.admin?pi('p_term',0,525,190,235):''}${f.rack?pi('p_rack',870,285,205,405):''}
+   ${f.ring?[304,424,547,673,797].map(x=>`<circle cx="${x}" cy="575" r="16" fill="#bffcff" opacity=".9" class="glint"/>`).join(''):''}`,
+   `<defs><radialGradient id="nyxKern"><stop offset="0" stop-color="#9ffcff" stop-opacity=".5"/><stop offset="1" stop-color="#9ffcff" stop-opacity="0"/></radialGradient></defs>
+   ${f.neu?'':`<circle cx="547" cy="470" r="${f.ring?260:200}" fill="url(#nyxKern)" class="flicker"/>`}`]; }
+};
+function termArm(){ if(S.f.admin){ openChronik(); return 'Die Chronik ist offen.'; } S.f.admin=1; sfx('unlock'); render(); openChronik(); return 'Der Scanner piept: <b>„Noa. Administratorin.“</b> Der Bildschirm erwacht.'; }
+
 ITEMS.logbuch.paper=['Kapitänslogbuch',P_LOG];
 return {
  id:'station-nyx',
  title:'Station Nyx',
  genre:'Science-Fiction',
  tagline:'Du erwachst allein auf einer Raumstation. Die Crew schläft, die KI hat ihr Gedächtnis verloren – und die Umlaufbahn sinkt.',
- cover:A('kryo_hell.jpg'),
+ cover:A('cover.jpg'),
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4],
+ rooms:[R1,R2,R3,R4,R5],
  firstMsg:'Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

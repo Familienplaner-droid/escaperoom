@@ -149,5 +149,29 @@ with sync_playwright() as p:
     pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint4.png'); pg.click('#bNo')
     pg.wait_for_timeout(2200); pg.screenshot(path='n_kristall4.png'); close(); pg.wait_for_timeout(900)
     print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end4.png')
+    pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro5.png')
+    for _ in range(8):
+        try: pg.click('#bIntro',timeout=1500)
+        except Exception: pass
+        pg.wait_for_timeout(400)
+        if pg.is_visible('#sGame'): break
+    # ===== Kapitel 5 =====
+    pg.screenshot(path='n_k5_start.png'); print('INV5', pg.evaluate("[...document.querySelectorAll('.slot')].map(s=>s.dataset.i)"))
+    hot('kern'); msg('Kern heiß:'); hot('hebel'); msg('Hebel:'); hot('term'); msg('Term:')
+    item('multitool'); hot('rohr'); msg('MT Rohr:'); item('isolierband'); hot('rohr'); msg('Leck:')
+    item('armband'); hot('term'); pg.wait_for_timeout(300); pg.screenshot(path='n_chronik.png'); close()
+    item('multitool'); hot('rack'); msg('Rack:'); pg.wait_for_timeout(1200); pg.screenshot(path='n_kristall5.png'); close()
+    hot('kern'); pg.wait_for_timeout(300)
+    def place(order):
+        for k in range(5):
+            if pg.query_selector(f'.nyxRSlot[data-s="{k}"] span'): pg.click(f'.nyxRSlot[data-s="{k}"]'); pg.wait_for_timeout(30)
+        for k,c in enumerate(order): pg.click(f'.nyxRK[data-k="{c}"]'); pg.click(f'.nyxRSlot[data-s="{k}"]'); pg.wait_for_timeout(30)
+    place(['kristall1','kristall2','kristall3','kristall4','kristall5']); pg.screenshot(path='n_ring_voll.png')
+    pg.click('#nyxLoad'); pg.wait_for_timeout(1000); print('Ring falsch:', pg.inner_text('.nyxMsg')[:70]); pg.wait_for_timeout(3200)
+    place(['kristall2','kristall4','kristall5','kristall1','kristall3']); pg.screenshot(path='n_ring_ok.png'); pg.click('#nyxLoad'); pg.wait_for_timeout(500); msg('Ring:'); pg.screenshot(path='n_k5_ring.png')
+    pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint5.png'); pg.click('#bNo')
+    hot('hebel'); pg.wait_for_timeout(800); pg.screenshot(path='n_k5_neu.png'); pg.wait_for_timeout(3300); pg.screenshot(path='n_finale.png')
+    pg.click('#dClose'); pg.wait_for_timeout(900)
+    print('ENDE5:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end5.png')
     miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss[:20]]
     print('ERR',errs); b.close()

@@ -177,6 +177,11 @@ Kühlleitung (Nebel), Neustart-Hebel.
     (nur Sternpunkte, ohne Linien: Pfeil, Krone, Vogel) · Haken (headset_kaputt) + Werkzeugkasten (isolierband) → Kombi headset (Band bleibt)
     · headset ans Funkpult · `openFunk`: 3 Regler (Antippen +1), Senden → Code `CODE4` = 624, 3 s Sperre.
   - Ende: Erde antwortet → kristall4 (erinnerung4.jpg) → `win()`.
-- Für Kapitel 5 `keep:['armband','multitool','isolierband','kristall1','kristall2','kristall3','kristall4']`.
-- Nächster Schritt: Rückmeldung zu Kapitel 4, dann Bild-Prompts für Kapitel 5 (MIRAs Kern) und das Buch-Cover.
-- Übersetzungen: noch keine (leere i18n-Dateien angelegt).
+- **Kapitel 5 (MIRAs Kern) eingebaut** (29.11.2026) – **Buch komplett spielbar**. Bildaufbereitung `tools/nyx_bilder5.py`.
+  - kern.jpg / kern_hell.jpg (`f.neu` nach dem Hebel). Patches p_rohr (Band), p_term (Bildschirm an), p_rack (offen).
+  - Kette: Isolierband an Kühlleitung (`f.leck`, sonst Ring gesperrt) · Armband am Terminal (`f.admin`) → `openChronik`
+    (Tag 0 Code→Raute, Tag 3 Andocken→Kreis, Tag 41 Ernte→Stern, Tag 208 Strahlung→Quadrat, Tag 212 Kälte→Dreieck)
+    · Multitool am Rack → kristall5 · `openRing`: Kristalle (Tray zeigt Erinnerungsbild als Kreis) in 5 Symbolfächer,
+    Lösung `RING_LOES`, Fehlversuch → alle raus + 4 s Sperre · Hebel → `neustart()` → Finale-Bild finale.jpg → `win()`.
+  - `last:true`, `endImg: cover.jpg`; Buch-Cover = cover.jpg.
+- Offen: Übersetzungen (en/fr/es/pt) – i18n-Dateien sind noch leer.
