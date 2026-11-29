@@ -169,6 +169,14 @@ Kühlleitung (Nebel), Neustart-Hebel.
   - Mikroskop zeigt (gedreht) oben Dreieck, rechts Stern, unten Kreis, links Quadrat (`MIKRO`); Whiteboard-Reihenfolge 1 unten, 2 links, 3 oben, 4 rechts (`WB_ORDER`).
     Türcode `CODE3` = Dreieck, Stern, Kreis, Quadrat. Tastatur `openPad` (6 Symbole, Prüfung nach 4, 3 s Sperre).
   - Ende: Tür → kristall3 (erinnerung3.jpg) → `win()`.
-- Für Kapitel 4 `keep:['armband','multitool','kristall1','kristall2','kristall3']`.
-- Nächster Schritt: Rückmeldung zu Kapitel 3, dann Bild-Prompts für Kapitel 4 (Brücke).
+- **Kapitel 4 (Brücke) eingebaut** (29.11.2026), `keep:[…,'kristall3']`. Bildaufbereitung `tools/nyx_bilder4.py`
+  (Gegenstände mit Hintergrund → vorher mit rembg freigestellt nach /home/claude/work/rb/, Lichtstreifen per Hand weggeschnitten).
+  - bruecke.jpg / bruecke_dunkel.jpg (`f.dunkel`, Lichtschalter rechts). Patches p_fach, p_nav, p_kiste, p_haken (+ `_h` für hell).
+  - Kette: Sessel-Armlehne (logbuch, Regel) · Multitool an klemmender Nav-Schublade (chip) · chip → Holo-Tisch `openHolo`
+    (3×3 Sektoren, Sternbilder als SVG: 1 Haken, 2 Krone, 4 Vogel, 6 Pfeil, 7 Kreuz, 9 Dreieck) · Licht aus → Fenster `openFenster`
+    (nur Sternpunkte, ohne Linien: Pfeil, Krone, Vogel) · Haken (headset_kaputt) + Werkzeugkasten (isolierband) → Kombi headset (Band bleibt)
+    · headset ans Funkpult · `openFunk`: 3 Regler (Antippen +1), Senden → Code `CODE4` = 624, 3 s Sperre.
+  - Ende: Erde antwortet → kristall4 (erinnerung4.jpg) → `win()`.
+- Für Kapitel 5 `keep:['armband','multitool','isolierband','kristall1','kristall2','kristall3','kristall4']`.
+- Nächster Schritt: Rückmeldung zu Kapitel 4, dann Bild-Prompts für Kapitel 5 (MIRAs Kern) und das Buch-Cover.
 - Übersetzungen: noch keine (leere i18n-Dateien angelegt).

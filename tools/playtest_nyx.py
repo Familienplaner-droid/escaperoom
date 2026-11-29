@@ -122,5 +122,32 @@ with sync_playwright() as p:
     for t in ['dreieck','stern','kreis','quadrat']: pg.click(f'.nyxKey[data-t="{t}"]')
     pg.wait_for_timeout(500); msg('Tür:'); pg.screenshot(path='n_k3_offen.png'); pg.wait_for_timeout(1500); pg.screenshot(path='n_kristall3.png'); close(); pg.wait_for_timeout(900)
     print('ENDE3:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end3.png')
+    pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro4.png')
+    for _ in range(8):
+        try: pg.click('#bIntro',timeout=1500)
+        except Exception: pass
+        pg.wait_for_timeout(400)
+        if pg.is_visible('#sGame'): break
+    # ===== Kapitel 4 =====
+    pg.screenshot(path='n_k4_start.png'); print('INV4', pg.evaluate("[...document.querySelectorAll('.slot')].map(s=>s.dataset.i)"))
+    hot('fenster4'); msg('Fenster hell:'); hot('holo'); msg('Holo:'); hot('navlade'); msg('Lade:')
+    hot('funk'); pg.wait_for_timeout(200); pg.click('.nyxSend'); pg.wait_for_timeout(150); print('Senden ohne:', pg.inner_text('.nyxMsg')[:70]); close()
+    hot('fach'); msg('Fach:'); item('logbuch'); item('logbuch'); pg.wait_for_timeout(300); pg.screenshot(path='n_logbuch.png'); close()
+    item('multitool'); hot('navlade'); msg('Nav:'); item('chip'); hot('holo'); pg.wait_for_timeout(300); pg.screenshot(path='n_holo.png'); close()
+    hot('schalter'); pg.wait_for_timeout(300); msg('Schalter:'); pg.screenshot(path='n_k4_dunkel.png')
+    hot('fenster4'); pg.wait_for_timeout(300); pg.screenshot(path='n_fenster.png'); close()
+    hot('haken'); msg('Haken:'); item('headset_kaputt'); hot('funk'); msg('kaputt:'); close()
+    hot('kiste'); msg('Kiste:'); item('headset_kaputt'); item('isolierband'); pg.wait_for_timeout(200); msg('Kombi:')
+    item('headset'); hot('funk'); pg.wait_for_timeout(200)
+    def setd(v):
+        cur=pg.evaluate("(async()=>{const e=await import('./js/engine.js'); return e.state.f.dial})()")
+        for k in range(3):
+            for _ in range((v[k]-cur[k])%10): pg.click(f'.nyxDial[data-k="{k}"]'); pg.wait_for_timeout(20)
+    setd([2,4,6]); pg.click('.nyxSend'); pg.wait_for_timeout(200); print('Falsch:', pg.inner_text('.nyxMsg')[:60]); pg.screenshot(path='n_funk_falsch.png')
+    pg.click('.nyxSend'); pg.wait_for_timeout(100); print('Sperre:', pg.inner_text('.nyxMsg')[:40]); pg.wait_for_timeout(3100)
+    setd([6,2,4]); pg.screenshot(path='n_funk_ok.png'); pg.click('.nyxSend'); pg.wait_for_timeout(600); msg('Erde:')
+    pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint4.png'); pg.click('#bNo')
+    pg.wait_for_timeout(2200); pg.screenshot(path='n_kristall4.png'); close(); pg.wait_for_timeout(900)
+    print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end4.png')
     miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss[:20]]
     print('ERR',errs); b.close()

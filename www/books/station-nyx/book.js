@@ -74,6 +74,12 @@ const ITEMS={
  praeparat_gef:{n:'Gefärbtes Präparat',i:'praeparat_gef.png',d:'Das Präparat, violett gefärbt. Jetzt sieht man etwas.'},
  faerbung:{n:'Färbelösung',i:'faerbung.png',d:'Eine Tropfflasche mit violetter Färbelösung. Sie macht Zellen unter dem Mikroskop sichtbar.'},
  kristall3:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung3.jpg')+'<i>Oranges Licht. Yuki starrt auf eine Kurve, die immer steiler wird. Ihre Hand liegt vor dem Mund.</i><br><br>MIRA:<br><b>„Ich habe gerechnet. Wach übersteht ihr den Sturm drei Tage. Im Kälteschlaf übersteht ihr ihn alle. Ich musste mich entscheiden.“</b>']},
+ logbuch:{n:'Kapitänslogbuch',i:'logbuch.png',paper:null},
+ chip:{n:'Sternkarten-Chip',i:'chip.png',d:'Ein Datenchip mit einem leuchtenden Sternenmuster. Er passt in einen Schlitz.'},
+ headset_kaputt:{n:'Headset (kaputt)',i:'headset_kaputt.png',d:'Rafas Funk-Headset. Das Kabel ist mittendurch gerissen, die Kupferdrähte stehen heraus.'},
+ headset:{n:'Headset',i:'headset.png',d:'Rafas Headset, das Kabel sauber mit Isolierband geflickt.'},
+ isolierband:{n:'Isolierband',i:'isolierband.png',d:'Eine Rolle schwarzes Isolierband. Es ist noch reichlich drauf.'},
+ kristall4:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung4.jpg')+'<i>Helles Licht. Fünf Menschen schweben schwerelos durch die Andockluke in die Station. Eine junge Frau dreht sich um und lacht – direkt in die Kamera.</i><br><br>MIRA, ganz leise:<br><b>„Tag 3. Noa hat sich umgedreht und gesagt: Willkommen zu Hause, MIRA. Niemand hatte das vorher zu mir gesagt.“</b>']},
  kristall1:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung1.jpg')+'<i>Rotes Alarmlicht. Draußen zuckt ein violetter Sturm. Die Deckel der Kapseln schließen sich, einer nach dem anderen. Hinter dem Glas: ruhige, schlafende Gesichter.</i><br><br>Eine Stimme, ganz ruhig. MIRAs Stimme – aber ohne Aussetzer:<br><b>„Schlaft. Ich passe auf euch auf. Auch wenn ich dafür vergessen muss.“</b>']}
 };
 
@@ -421,7 +427,6 @@ function tuer3Auf(){ S.f.tuer3=1; give('kristall3'); sfx('door'); render();
  setTimeout(()=>{ openPaper('kristall3'); $('mPaper').querySelector('[data-close]').addEventListener('click',()=>setTimeout(win,400),{once:true}); },1600); }
 const R3={
  title:'Das Labor', chapter:'Kapitel 3', img:A('labor.jpg'), introImg:A('intro3.jpg'), keep:['armband','multitool','kristall1','kristall2'],
- soon:'Kapitel 4: Die Brücke – bald verfügbar',
  intro:['Ein kurzer Gang, dann eine Schiebetür.','Das Labor. Weiß, kalt, ordentlich. An der Wand blinkt eine orange Warnlampe.','Auf dem Schreibtisch liegt ein Tablet. Daneben ein Kaffeebecher, längst kalt.','Hier hat Yuki gearbeitet, die Ärztin der Crew. Was hat sie untersucht – kurz bevor MIRA alle eingefroren hat?'],
  firstMsg:'Ein Labor. Tippe auf Dinge im Raum, um sie zu untersuchen.',
  combos:[
@@ -496,6 +501,120 @@ const R3={
   <circle cx="476" cy="300" r="110" fill="url(#nyxWarn)" class="flicker"/>`]; }
 };
 
+/* ================= KAPITEL 4: DIE BRÜCKE ================= */
+// Sternbilder (Punkte in einem 100er-Kasten, Linien als Indexpaare)
+const STERNB={
+ pfeil:{p:[[8,50],[28,50],[48,50],[68,50],[90,50],[74,32],[74,68]],l:[[0,1],[1,2],[2,3],[3,4],[4,5],[4,6]]},
+ krone:{p:[[8,28],[28,72],[50,34],[72,72],[92,28]],l:[[0,1],[1,2],[2,3],[3,4]]},
+ vogel:{p:[[8,26],[30,44],[50,60],[70,44],[92,26],[50,88]],l:[[0,1],[1,2],[2,3],[3,4],[2,5]]},
+ kreuz:{p:[[50,8],[50,38],[50,92],[18,38],[82,38]],l:[[0,1],[1,2],[3,1],[1,4]]},
+ haken:{p:[[22,10],[22,48],[22,86],[56,86],[82,66]],l:[[0,1],[1,2],[2,3],[3,4]]},
+ dreieck:{p:[[50,10],[12,82],[88,82],[50,56]],l:[[0,1],[1,2],[2,0]]}
+};
+const HOLO={1:'haken',2:'krone',4:'vogel',6:'pfeil',7:'kreuz',9:'dreieck'};   // Sektor → Sternbild
+const FENSTER=['pfeil','krone','vogel'];                                        // im Fenster, links → rechts
+const CODE4=FENSTER.map(n=>Object.keys(HOLO).find(k=>HOLO[k]===n)).join('');  // 624
+const sternSVG=(n,x,y,sz,{linien=true,col='#bff8ff',r=2.2,sw=1.3}={})=>{ const b=STERNB[n], P=b.p.map(([a,c])=>[x+a*sz/100,y+c*sz/100]);
+ return (linien?b.l.map(([i,j])=>`<line x1="${P[i][0]}" y1="${P[i][1]}" x2="${P[j][0]}" y2="${P[j][1]}" stroke="${col}" stroke-width="${sw}" opacity=".55"/>`).join(''):'')
+  +P.map(([a,c])=>`<circle cx="${a}" cy="${c}" r="${r}" fill="${col}"/>`).join(''); };
+// gleichbleibender „Sternenstaub“
+const STAUB=(()=>{ let z=7; const rnd=()=>(z=(z*16807)%2147483647)/2147483647; return [...Array(70)].map(()=>[rnd(),rnd(),rnd()]); })();
+const P_LOG='<b>Kapitänslogbuch – Kommandantin Sela Okafor</b><br><br><b>Tag 3.</b> Angedockt. Fünf Menschen, eine KI, ein violetter Riese vor dem Fenster. Noa hat MIRA „willkommen zu Hause“ gesagt. Ich glaube, MIRA hat sich gefreut.<br><br><b>Tag 120.</b> Für Rafa, weil er es immer vergisst – <b>die Frequenz zur Erde</b>:<br>Drei Ziffern. Nimm die Sternbilder, die gerade im großen Fenster stehen, <b>von links nach rechts</b>. Jede Ziffer ist die Nummer des Sektors, in dem das Sternbild auf der Holo-Karte liegt. Die Station dreht sich – also immer frisch nachschauen.<br>Und mach das Licht aus. Bei Licht sieht man im Fenster nur Spiegelungen.<br><br><b>Tag 211.</b> MIRA will uns in die Kapseln schicken, bis der Sturm vorbei ist. Ich habe es erlaubt. Wenn jemand das hier liest: Ruf die Erde. Sie sollen wissen, dass wir leben.';
+function openHolo(){
+ const pc=v=>v/1254*100, CX=[360,627,895], CY=[320,553,787];
+ let svg='';
+ for(let k=1;k<=9;k++){ const cx=CX[(k-1)%3], cy=CY[Math.floor((k-1)/3)];
+  svg+=`<text x="${cx-118}" y="${cy-80}" font-family="ui-monospace,monospace" font-weight="700" font-size="44" fill="#6ff6ff" opacity=".9">${k}</text>`;
+  if(HOLO[k]) svg+=sternSVG(HOLO[k],cx-75,cy-70,150,{r:7,sw:3.5}); }
+ dialog('Die Holo-Sternkarte',`<div style="position:relative;width:100%;max-width:330px;margin:0 auto;aspect-ratio:1;border-radius:50%;overflow:hidden">${img('holo.jpg','width:100%;display:block')}<svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%">${svg}</svg></div><p>${tr('Neun Sektoren, jeder mit seiner Nummer. In sechs davon leuchtet ein Sternbild.')}</p>`);
+ sfx('chime');
+}
+function openFenster(){
+ const W_=900,H_=600; let s=STAUB.map(([a,b,c])=>`<circle cx="${40+a*820}" cy="${40+b*330}" r="${.8+c*1.4}" fill="#fff" opacity="${.25+c*.45}"/>`).join('');
+ const pos=[[95,90,170],[365,40,150],[620,100,190]];
+ FENSTER.forEach((n,k)=>{ const [x,y,sz]=pos[k]; s+=sternSVG(n,x,y,sz,{linien:false,col:'#fff',r:4.2}); });
+ dialog('Der Blick hinaus',`<div style="position:relative;width:100%;aspect-ratio:3/2;border-radius:8px;overflow:hidden">${img('fenster.jpg','width:100%;display:block')}<svg viewBox="0 0 ${W_} ${H_}" style="position:absolute;inset:0;width:100%;height:100%">${s}</svg></div><p>${tr('Jetzt, im Dunkeln, siehst du die Sterne. Ein paar heben sich deutlich ab und bilden Muster.')}</p>`);
+}
+let funkLock=0;
+function openFunk(){
+ if(!Array.isArray(S.f.dial)) S.f.dial=[0,0,0];
+ const d=S.f.dial, pc=v=>v/1254*100, DX=[218,512,800], DY=655;
+ const ticks=DX.map(x=>[...Array(10)].map((_,i)=>{ const a=(i*36-90)*Math.PI/180; return `<text x="${x+Math.cos(a)*150}" y="${DY+Math.sin(a)*150+11}" text-anchor="middle" font-family="ui-monospace,monospace" font-weight="700" font-size="30" fill="#ffd27a">${i}</text>`; }).join('')).join('');
+ const body=dialog('Das Funkpult',`<div class="nyxWrap"><div style="position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1;border-radius:10px;overflow:hidden">${img('funkpult.jpg','width:100%;display:block')}
+  <svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><g class="nyxScr"></g><g class="nyxPtr"></g></svg>
+  ${DX.map((x,k)=>`<button class="nyxDial" data-k="${k}" aria-label="${k+1}" style="position:absolute;left:${pc(x-110)}%;top:${pc(DY-110)}%;width:${pc(220)}%;height:${pc(220)}%;border-radius:50%;border:0;background:none;cursor:pointer"></button>`).join('')}
+  <button class="nyxSend" aria-label="Senden" style="position:absolute;left:${pc(985)}%;top:${pc(420)}%;width:${pc(185)}%;height:${pc(185)}%;border-radius:50%;border:0;background:none;cursor:pointer"></button></div>
+  <p class="nyxMsg small" style="min-height:3em;margin:8px 0"></p></div>`,'Zurück').querySelector('.nyxWrap');
+ const scr=body.querySelector('.nyxScr'), ptr=body.querySelector('.nyxPtr'), msg=body.querySelector('.nyxMsg');
+ const draw=()=>{ scr.innerHTML=`<text x="508" y="380" text-anchor="middle" font-family="ui-monospace,monospace" font-weight="700" font-size="130" letter-spacing="40" fill="#5dff9a" opacity=".9">${d.join('')}</text>`;
+  ptr.innerHTML=DX.map((x,k)=>{ const a=(d[k]*36-90)*Math.PI/180; return `<line x1="${x}" y1="${DY}" x2="${x+Math.cos(a)*82}" y2="${DY+Math.sin(a)*82}" stroke="#ffb347" stroke-width="12" stroke-linecap="round"/><circle cx="${x}" cy="${DY}" r="14" fill="#ffb347"/>`; }).join(''); };
+ msg.textContent=tr('Tippe einen Drehregler an, um ihn eine Stufe weiterzudrehen. Dann drück die Sendetaste.'); draw();
+ body.addEventListener('click',e=>{ const dl=e.target.closest('.nyxDial');
+  if(dl){ const k=+dl.dataset.k; d[k]=(d[k]+1)%10; sfx('click'); draw(); return; }
+  if(!e.target.closest('.nyxSend')) return;
+  if(Date.now()<funkLock){ msg.textContent=tr('Der Sender lädt noch …'); return; }
+  if(!S.f.headset){ sfx('no'); msg.textContent=tr('Die Sendetaste blinkt, aber nichts passiert. Ohne Headset gibt das Pult keinen Ton von sich.'); return; }
+  if(d.join('')===CODE4){ closeDialog(); erdeRuft(); return; }
+  funkLock=Date.now()+3000; tone(1200,.05,'square',.03); tone(90,1.2,'sawtooth',.03,.05);
+  msg.textContent=tr('Im Headset: nur Rauschen. Auf dieser Frequenz antwortet niemand.'); });
+}
+function erdeRuft(){ S.f.funk=1; give('kristall4'); sfx('chime'); render();
+ say('Rauschen … Knacken … und dann, ganz deutlich, eine Stimme: <b>„Station Nyx, hier Bodenkontrolle Erde. Wir hören euch. Wir hören euch! Haltet durch – wir rechnen eure Bahn.“</b><br>Unter dem Pult klickt eine Klappe auf: der vierte <b>Gedächtniskristall</b>.');
+ setTimeout(()=>{ openPaper('kristall4'); $('mPaper').querySelector('[data-close]').addEventListener('click',()=>setTimeout(win,400),{once:true}); },2400); }
+const R4={
+ title:'Die Brücke', chapter:'Kapitel 4', img:A('bruecke.jpg'), imgFor:f=>A(f.dunkel?'bruecke_dunkel.jpg':'bruecke.jpg'), introImg:A('intro4.jpg'),
+ keep:['armband','multitool','kristall1','kristall2','kristall3'],
+ soon:'Kapitel 5: MIRAs Kern – bald verfügbar',
+ intro:['Der Gang endet in einem großen Raum. Die Brücke.','Ein riesiges Fenster, und davor der violette Gasriese – so nah, dass man seine Stürme sieht.','An der Wand eine runde Anzeige. Ein roter Pfeil, eine Zahl, die langsam kleiner wird: die Höhe der Station.','Station Nyx sinkt. Und niemand weiß, dass ihr hier seid.'],
+ firstMsg:'Die Brücke. Tippe auf Dinge im Raum, um sie zu untersuchen.',
+ combos:[
+  {a:'headset_kaputt',b:'isolierband',t:()=>{ take('headset_kaputt'); give('headset'); return 'Du drehst die Kupferdrähte zusammen und wickelst Isolierband darum. Hält! Das <b>Headset</b> ist repariert. Das Band behältst du – es ist noch viel drauf.'; }}
+ ],
+ comboNo:{'chip+multitool':'Der Chip ist heil. Er muss nur in den richtigen Schlitz.','headset_kaputt+multitool':'Löten kann das Multitool nicht. Aber vielleicht reicht etwas Einfacheres.',
+  'isolierband+multitool':'Damit schneidest du höchstens das Band ab.','chip+logbuch':'Das Logbuch erklärt die Frequenz. Den Chip brauchst du für die Holo-Karte.','headset+isolierband':'Das Kabel hält schon.'},
+ cuts:[],
+ hot:[
+  {id:'fenster4',r:[165,300,755,265],act(){ if(!S.f.dunkel) return 'Der Gasriese, riesig und violett. Aber am Himmel darüber siehst du nur die Spiegelungen der Deckenlampen – kaum ein Stern.'; S.f.fenster=1; openFenster(); return 'Im Dunkeln leuchten die Sterne auf.'; }},
+  {id:'orbit',r:[20,335,92,145],act:()=>S.f.funk?'Die Höhenanzeige sinkt weiter – aber die Erde weiß jetzt Bescheid.':'Eine runde Anzeige: die Umlaufbahn der Station als Kreis um den Gasriesen. Ein roter Pfeil zeigt nach innen. Die Höhe sinkt, Stunde um Stunde.'},
+  {id:'schalter',r:[992,362,72,155],act(){ S.f.dunkel=!S.f.dunkel; sfx('click'); render(); return S.f.dunkel?'Klack. Die Deckenlampen gehen aus. Nur noch die Konsolen glimmen – und draußen, im Fenster, tauchen Sterne auf.':'Klack. Das Licht ist wieder an.'; }},
+  {id:'haken',r:[20,528,85,300],act(){ if(S.f.headsetHaken) return 'Ein leerer Haken.'; S.f.headsetHaken=1; give('headset_kaputt'); return 'An einem Haken hängt Rafas <b>Headset</b>. Das Kabel ist mittendurch gerissen. Du nimmst es trotzdem mit.'; }},
+  {id:'funk',r:[100,612,265,150],act(){ openFunk(); return S.f.headset?'Das Headset ist eingesteckt.':'Das Funkpult. Drei Drehregler, eine Sendetaste – und eine leere Buchse für ein Headset.'; },
+   use:{headset(){ S.f.headset=1; take('headset'); sfx('click'); openFunk(); return 'Du steckst das Headset ein. Ein leises Rauschen im Ohr – das Pult lebt.'; },
+    headset_kaputt:()=>'Du steckst es ein, aber im Ohr: nichts. Das gerissene Kabel leitet keinen Ton.',
+    logbuch:()=>'Das Logbuch erklärt, wie man die Frequenz findet. Einstellen musst du sie an den Drehreglern.'},
+   no:{multitool:'Am Pult ist nichts kaputt.',chip:'Der Chip passt hier nicht. Er gehört in einen anderen Schlitz.'}},
+  {id:'sessel',r:[650,520,140,345],act:()=>'Der Kapitänssessel. Abgewetzt an den Armlehnen. Hier saß Sela Okafor.'},
+  {id:'fach',r:[790,640,112,140],act(){ if(S.f.fach) return 'Das Fach in der Armlehne ist leer.'; S.f.fach=1; give('logbuch'); sfx('slide'); return 'Du klappst das Fach in der Armlehne auf. Darin: das <b>Kapitänslogbuch</b>.'; }},
+  {id:'nav',r:[905,600,180,160],act:()=>'Die Navigationskonsole. Auf dem Schirm kreist die Station um den Gasriesen – auf einer Spirale nach innen.'},
+  {id:'navlade',r:[855,760,200,150],act:()=>S.f.navlade?'Die Schublade ist leer.':'Eine Schublade unter der Navigationskonsole. Sie klemmt – die Kälte hat das Metall verzogen.',
+   use:{multitool(){ if(S.f.navlade) return 'Die Schublade ist schon offen.'; S.f.navlade=1; give('chip'); sfx('slide'); return 'Du setzt das Multitool als Hebel an. Ein Ruck – die Schublade springt auf. Darin: ein <b>Sternkarten-Chip</b>.'; }},
+   no:{armband:'Die Schublade hat kein Schloss. Sie klemmt nur.',isolierband:'Mit Klebeband bekommst du sie nicht auf.'}},
+  {id:'holo',r:[225,795,625,330],act(){ if(S.f.holo){ openHolo(); return 'Die Holo-Sternkarte leuchtet.'; } return 'Ein runder Holo-Tisch. Die Glasplatte ist dunkel. An der Seite: ein schmaler Schlitz.'; },
+   use:{chip(){ S.f.holo=1; take('chip'); openHolo(); return 'Du schiebst den Chip in den Schlitz. Über dem Tisch flammt eine Sternkarte auf.'; }},
+   no:{multitool:'Der Tisch ist nicht kaputt. Ihm fehlen nur Daten.',logbuch:'Das Logbuch hat keine Sternkarte. Der Tisch braucht einen Chip.'}},
+  {id:'kiste',r:[10,1095,275,215],act(){ if(S.f.kiste) return 'Schraubenschlüssel, Zange, Schraubendreher. Nichts mehr, was du brauchst.'; S.f.kiste=1; give('isolierband'); sfx('slide'); return 'Ein Werkzeugkasten. Zwischen Zange und Schraubenschlüssel: eine Rolle <b>Isolierband</b>.'; }}
+ ],
+ hint(){ const f=S.f;
+  if(!f.fach) return ['Wo würde eine Kommandantin ihr Logbuch aufbewahren?','Schau in das Fach in der rechten Armlehne des Kapitänssessels.'];
+  if(!f.navlade) return ['Unter der Navigationskonsole klemmt eine Schublade.','Hebel die Schublade mit dem Multitool auf.'];
+  if(!f.holo) return ['Der Chip trägt ein Sternenmuster. Wo könnte man das anzeigen?','Benutze den Sternkarten-Chip am runden Holo-Tisch.'];
+  if(!f.fenster) return ['Sela schreibt: Bei Licht sieht man im Fenster nur Spiegelungen.','Mach mit dem Schalter rechts an der Wand das Licht aus und schau dann aus dem Fenster.'];
+  if(!f.headset){ if(has('headset')) return ['Das Headset ist repariert.','Benutze das Headset am Funkpult.'];
+   if(!f.headsetHaken) return ['Zum Funken braucht man etwas auf den Ohren.','Links an der Wand hängt ein Headset.'];
+   if(!f.kiste) return ['Das Kabel ist gerissen. Es muss geflickt werden.','Im Werkzeugkasten vorne links liegt etwas Passendes.'];
+   return ['Draht verdrehen, Band drumwickeln.','Kombiniere das kaputte Headset mit dem Isolierband.']; }
+  return ['Die Frequenz: Sternbilder im Fenster von links nach rechts, jeweils die Sektornummer auf der Holo-Karte.','Im Fenster stehen von links nach rechts: der Pfeil, die Krone (ein W) und der Vogel (ein V mit Schwanz). Such sie auf der Holo-Karte.','Pfeil Sektor 6, Krone Sektor 2, Vogel Sektor 4. Stell die Regler auf '+CODE4+' und drück die Sendetaste.']; },
+ end:['Kapitel 4 geschafft','Die Erde hat euch gehört. Aber bis Hilfe kommt, vergehen Wochen – und die Station sinkt schneller.<br><br>MIRA, jetzt mit ganz klarer Stimme:<br><b>„Ich kann die Bahn korrigieren. Aber dafür brauche ich mein ganzes Gedächtnis. Bitte, Noa. Komm zu mir. In den Kern.“</b>'],
+ ov(f){ const H_=f.dunkel?'':'_h', pi=(n,x,y,w,h)=>`<image href="${A(n+H_+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  let st='';
+  if(f.dunkel){ st=STAUB.map(([a,b,c])=>`<circle cx="${190+a*700}" cy="${325+b*95}" r="${.6+c}" fill="#fff" opacity="${.3+c*.5}"/>`).join('');
+   [[215,335,55],[420,318,48],[640,340,60]].forEach(([x,y,sz],k)=>{ st+=sternSVG(FENSTER[k],x,y,sz,{linien:false,col:'#fff',r:1.8}); }); }
+  return [`${f.fach?pi('p_fach',780,640,125,145):''}${f.navlade?pi('p_nav',845,755,215,160):''}${f.kiste?pi('p_kiste',0,1000,305,325):''}${f.headsetHaken?pi('p_haken',0,515,110,330):''}${st}`,
+  `<defs><radialGradient id="nyxHolo"><stop offset="0" stop-color="#6ff6ff" stop-opacity=".5"/><stop offset="1" stop-color="#6ff6ff" stop-opacity="0"/></radialGradient></defs>
+  ${f.holo?`<ellipse cx="538" cy="830" rx="300" ry="110" fill="url(#nyxHolo)" class="glint"/>`:''}`]; }
+};
+
+ITEMS.logbuch.paper=['Kapitänslogbuch',P_LOG];
 return {
  id:'station-nyx',
  title:'Station Nyx',
@@ -505,7 +624,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3],
+ rooms:[R1,R2,R3,R4],
  firstMsg:'Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }
