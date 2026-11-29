@@ -64,6 +64,16 @@ const ITEMS={
  etikett:{n:'Saatgut-Etikett',i:'etikett.png',paper:null},
  algenstarter:{n:'Algenstarter',i:'algenstarter.png',d:'Eine Kartusche mit leuchtend grüner Algenkultur. Darauf ein kleines Symbol: eine Blase.'},
  kristall2:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung2.jpg')+'<i>Goldenes Licht, alles grün. Teo hält die erste reife Tomate in die Höhe, als wäre sie ein Pokal. Die anderen klatschen.</i><br><br>MIRA, ganz nah:<br><b>„Erste Ernte. Teo hat geweint. Er sagt, es war der Staub.“</b>']},
+ probe:{n:'Probe (gefroren)',i:'probe.png',d:'Yukis Blutprobe. Steinhart gefroren. Auf dem Aufkleber: „Tag 209 – MEINE Probe“.'},
+ probe_warm:{n:'Probe (aufgetaut)',i:'probe_warm.png',d:'Die aufgetaute Probe. Dunkelrot und trüb.'},
+ probe_zentri:{n:'Probe (geschleudert)',i:'probe_zentri.png',d:'Die geschleuderte Probe. Unten hat sich ein dunkelroter Bodensatz abgesetzt.'},
+ roehrchen:{n:'Leeres Röhrchen',i:'roehrchen.png',d:'Ein leeres Röhrchen, genauso groß wie das mit der Probe.'},
+ wasserroehrchen:{n:'Wasser-Röhrchen',i:'wasserroehrchen.png',d:'Ein Röhrchen voll Wasser. Genauso schwer wie die Probe.'},
+ objekttraeger:{n:'Objektträger',i:'objekttraeger.png',d:'Ein sauberes Glasplättchen fürs Mikroskop.'},
+ praeparat:{n:'Präparat',i:'praeparat.png',d:'Ein Tropfen Bodensatz auf dem Objektträger. Fast durchsichtig.'},
+ praeparat_gef:{n:'Gefärbtes Präparat',i:'praeparat_gef.png',d:'Das Präparat, violett gefärbt. Jetzt sieht man etwas.'},
+ faerbung:{n:'Färbelösung',i:'faerbung.png',d:'Eine Tropfflasche mit violetter Färbelösung. Sie macht Zellen unter dem Mikroskop sichtbar.'},
+ kristall3:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung3.jpg')+'<i>Oranges Licht. Yuki starrt auf eine Kurve, die immer steiler wird. Ihre Hand liegt vor dem Mund.</i><br><br>MIRA:<br><b>„Ich habe gerechnet. Wach übersteht ihr den Sturm drei Tage. Im Kälteschlaf übersteht ihr ihn alle. Ich musste mich entscheiden.“</b>']},
  kristall1:{n:'Gedächtniskristall',i:'kristall.png',paper:['Eine Erinnerung von MIRA',img('erinnerung1.jpg')+'<i>Rotes Alarmlicht. Draußen zuckt ein violetter Sturm. Die Deckel der Kapseln schließen sich, einer nach dem anderen. Hinter dem Glas: ruhige, schlafende Gesichter.</i><br><br>Eine Stimme, ganz ruhig. MIRAs Stimme – aber ohne Aussetzer:<br><b>„Schlaft. Ich passe auf euch auf. Auch wenn ich dafür vergessen muss.“</b>']}
 };
 
@@ -295,7 +305,6 @@ const beetHot=(id,r)=>({id,r,act(){ const k=BEET[id], p=PFL[k];
  no:{ventilrad:'Das Handrad gehört nicht ins Beet.',gartenschere:'Jetzt etwas abschneiden? Die Pflanzen haben genug gelitten.',algenstarter:'Algen gehören in den Reaktor, nicht ins Beet.',multitool:'Im Beet gibt es nichts zu schrauben.'}});
 const R2={
  title:'Der Hydrogarten', chapter:'Kapitel 2', img:A('garten.jpg'), introImg:A('intro2.jpg'), keep:['armband','multitool','kristall1'],
- soon:'Kapitel 3: Das Labor – bald verfügbar',
  intro:['Der Gang ist lang und still. Unter deinen Schritten knirscht schmelzender Frost.','Am Ende eine runde Schleuse. Dahinter violettes Licht – und Blätter.','Der Hydrogarten. Hier wächst, was die Crew atmet und isst. Doch alles ist verdorrt.','Neben der nächsten Schleuse leuchtet eine Anzeige: 16 Prozent Sauerstoff. Zu wenig. Viel zu wenig.'],
  firstMsg:'Die Luft ist dünn. Tippe auf Dinge im Raum, um sie zu untersuchen.',
  combos:[],
@@ -361,6 +370,132 @@ function lukeAct(){ const f=S.f;
  setTimeout(()=>{ openPaper('kristall2'); $('mPaper').querySelector('[data-close]').addEventListener('click',()=>setTimeout(win,400),{once:true}); },1600);
  return 'Mit einem Zischen entriegelt die Schleuse und rollt zur Seite. Aus dem Lautsprecher daneben: „Kri–stall.“ Eine kleine Klappe öffnet sich – darin ein zweiter <b>Gedächtniskristall</b>.'; }
 
+/* ================= KAPITEL 3: DAS LABOR ================= */
+SYM.kreuz='<path d="M9 9 31 31M31 9 9 31"/>';
+const TASTEN=['kreis','dreieck','quadrat','raute','stern','kreuz'];
+// Was man im Mikroskop sieht (um 180° gedreht!) – Positionen oben, rechts, unten, links
+const MIKRO={oben:'dreieck',rechts:'stern',unten:'kreis',links:'quadrat'};
+const GEGEN={oben:'unten',unten:'oben',links:'rechts',rechts:'links'};
+const WB_ORDER=['unten','links','oben','rechts'];       // Whiteboard: 1 unten, 2 links, 3 oben, 4 rechts
+const CODE3=WB_ORDER.map(p=>MIKRO[GEGEN[p]]);           // dreieck, stern, kreis, quadrat
+const POS={oben:[0,-1],rechts:[1,0],unten:[0,1],links:[-1,0]};
+// Whiteboard-Skizze (Zelle mit nummerierten Stellen und Pfeilen)
+const wbSVG=(gross)=>{ const r=gross?70:60, cx=gross?110:0, cy=gross?100:0, d=r*.62;
+ let s=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#3a55a8" stroke-width="${gross?3:5}"/><circle cx="${cx}" cy="${cy}" r="${r*.22}" fill="none" stroke="#3a55a8" stroke-width="${gross?2.5:4}"/>`;
+ const pts=WB_ORDER.map(p=>[cx+POS[p][0]*d,cy+POS[p][1]*d]);
+ pts.forEach(([x,y],k)=>{ s+=`<text x="${x}" y="${y+ (gross?8:11)}" text-anchor="middle" font-family="Comic Sans MS,Segoe Print,cursive" font-weight="700" font-size="${gross?24:32}" fill="#c0392b">${k+1}</text>`; });
+ for(let k=0;k<3;k++){ const [x1,y1]=pts[k],[x2,y2]=pts[k+1], mx=(x1+x2)/2+(cy-(y1+y2)/2)*-.25+(cx-(x1+x2)/2)*-.25, my=(y1+y2)/2+(cx-(x1+x2)/2)*.0+(cy-(y1+y2)/2)*-.25;
+  s+=`<path d="M${x1+(x2-x1)*.25} ${y1+(y2-y1)*.25}Q${mx} ${my} ${x1+(x2-x1)*.75} ${y1+(y2-y1)*.75}" fill="none" stroke="#c0392b" stroke-width="${gross?2:3}" stroke-dasharray="${gross?'5 4':'7 5'}"/>`; }
+ return s; };
+const P_TABLET='<b>Yuki Han – Laborprotokoll</b><br><br><b>Tag 208.</b> Die Strahlungswerte steigen. MIRA sagt, ein Sturm kommt – der größte seit Beginn der Messungen.<br><br><b>Tag 209.</b> Ich habe meine eigene Blutprobe untersucht. In den Zellen bilden sich winzige Kristalle. Vier pro Zelle, immer an denselben Stellen. Das ist die Strahlung.<br><br><b>Tag 211.</b> MIRA will uns einfrieren, bis der Sturm vorbei ist. Ich habe zugestimmt. Die Probe liegt im Kühlschrank. MIRA hat die Tür zur Brücke mit dem Kristallmuster verriegelt: Wer weiter will, soll erst verstehen, was der Sturm mit uns gemacht hat.<br><br><b>Protokoll für die Probe:</b><br>1. Auftauen (Thermoblock)<br>2. Zentrifugieren – <i>Gegengewicht nicht vergessen!</i><br>3. Bodensatz auf einen Objektträger<br>4. Violett färben<br>5. Mikroskop<br><br><i>Achtung: Unser Mikroskop zeigt alles um 180° gedreht. Oben ist unten, links ist rechts. Erst zurückdrehen, dann in der Reihenfolge vom Whiteboard lesen!</i>';
+function openMikro(){
+ const pc=v=>v/1254*100, d=175;
+ const syms=Object.entries(MIKRO).map(([p,sym])=>`<g transform="translate(${622+POS[p][0]*d-50} ${612+POS[p][1]*d-50}) scale(2.5)"><svg x="0" y="0" width="40" height="40" viewBox="0 0 40 40" fill="#2e0b55" fill-opacity=".7" stroke="#1d0638" stroke-width="2.2" stroke-linejoin="round">${SYM[sym]}</svg></g>`).join('');
+ const body=dialog('Das Mikroskop',`<div class="nyxWrap"><div class="nyxMik" style="position:relative;width:100%;max-width:330px;margin:0 auto;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#000">
+  <div class="nyxBlur" style="position:absolute;inset:0">${img('mikroskop.jpg','width:100%;display:block')}<svg viewBox="0 0 1254 1254" style="position:absolute;inset:0;width:100%;height:100%">${syms}</svg></div></div>
+  <input type="range" min="0" max="100" value="${S.f.fokus??12}" class="nyxFok" style="width:90%;margin:14px auto 4px;display:block;accent-color:#6ff6ff" aria-label="Fokus">
+  <p class="nyxMsg small" style="min-height:3em;margin:4px 0"></p></div>`,'Zurück').querySelector('.nyxWrap');
+ const blur=body.querySelector('.nyxBlur'), fok=body.querySelector('.nyxFok'), msg=body.querySelector('.nyxMsg');
+ const upd=()=>{ const v=+fok.value, b=Math.abs(v-72)/5; S.f.fokus=v; blur.style.filter=`blur(${b.toFixed(1)}px)`;
+  msg.innerHTML=b<1.6?tr('Scharf! In der Zelle sitzen <b>vier dunkle Kristalle</b> rund um den Kern.'):tr('Verschwommen. Schieb den Fokus-Regler, bis das Bild scharf ist.'); };
+ fok.addEventListener('input',upd); upd();
+}
+let padLock=0;
+function openPad(){
+ const eing=[];
+ const body=dialog('Das Türschloss',`<div class="nyxWrap"><div class="nyxShow" style="display:flex;justify-content:center;gap:8px;margin:6px 0 14px"></div>
+  <div style="display:grid;grid-template-columns:repeat(3,64px);gap:10px;justify-content:center">${TASTEN.map(t=>`<button class="nyxKey" data-t="${t}" aria-label="${t}" style="height:64px;border-radius:12px;border:1px solid #6ff6ff55;background:#122a2e;cursor:pointer;display:grid;place-items:center">${ico(SYM[t],36,'#9ff8ff',2.8)}</button>`).join('')}</div>
+  <p class="nyxMsg small" style="min-height:3em;margin:10px 0 4px"></p></div>`,'Zurück').querySelector('.nyxWrap');
+ const show=body.querySelector('.nyxShow'), msg=body.querySelector('.nyxMsg');
+ const draw=()=>{ show.innerHTML=[0,1,2,3].map(k=>`<div style="width:50px;height:50px;border-radius:10px;border:2px solid ${eing[k]?'#6ff6ff':'#6ff6ff44'};display:grid;place-items:center;background:#0a1518">${eing[k]?ico(SYM[eing[k]],32,'#6ff6ff',2.8):''}</div>`).join(''); };
+ msg.textContent=tr('Das Schloss will vier Symbole.'); draw();
+ body.addEventListener('click',e=>{ const k=e.target.closest('.nyxKey'); if(!k) return;
+  if(Date.now()<padLock){ msg.textContent=tr('Das Schloss ist kurz gesperrt …'); return; }
+  eing.push(k.dataset.t); sfx('click'); draw(); if(eing.length<4) return;
+  if(eing.join()===CODE3.join()){ closeDialog(); tuer3Auf(); return; }
+  padLock=Date.now()+3000; sfx('no'); msg.textContent=tr('Ein tiefer Ton. Das Muster ist falsch. Das Schloss sperrt für einen Moment.');
+  setTimeout(()=>{ eing.length=0; draw(); },700); });
+}
+function tuer3Auf(){ S.f.tuer3=1; give('kristall3'); sfx('door'); render();
+ say('Die vier Symbole leuchten auf. Mit einem Zischen gleitet die Tür zur Seite. Aus dem Lautsprecher: „Kris–tall.“ In einer Klappe neben der Tür: der dritte <b>Gedächtniskristall</b>.');
+ setTimeout(()=>{ openPaper('kristall3'); $('mPaper').querySelector('[data-close]').addEventListener('click',()=>setTimeout(win,400),{once:true}); },1600); }
+const R3={
+ title:'Das Labor', chapter:'Kapitel 3', img:A('labor.jpg'), introImg:A('intro3.jpg'), keep:['armband','multitool','kristall1','kristall2'],
+ soon:'Kapitel 4: Die Brücke – bald verfügbar',
+ intro:['Ein kurzer Gang, dann eine Schiebetür.','Das Labor. Weiß, kalt, ordentlich. An der Wand blinkt eine orange Warnlampe.','Auf dem Schreibtisch liegt ein Tablet. Daneben ein Kaffeebecher, längst kalt.','Hier hat Yuki gearbeitet, die Ärztin der Crew. Was hat sie untersucht – kurz bevor MIRA alle eingefroren hat?'],
+ firstMsg:'Ein Labor. Tippe auf Dinge im Raum, um sie zu untersuchen.',
+ combos:[
+  {a:'objekttraeger',b:'probe_zentri',t:()=>{ take('objekttraeger'); take('probe_zentri'); give('praeparat'); S.f.praep=1; return 'Du tropfst etwas vom dunkelroten Bodensatz auf den Objektträger: ein <b>Präparat</b>.'; }},
+  {a:'faerbung',b:'praeparat',t:()=>{ take('faerbung'); take('praeparat'); give('praeparat_gef'); S.f.gef=1; return 'Ein Tropfen Färbelösung – das Präparat färbt sich tiefviolett. Jetzt kann man unter dem Mikroskop etwas sehen.'; }}
+ ],
+ comboNo:{
+  'objekttraeger+probe':'Gefroren tropft nichts heraus.',
+  'objekttraeger+probe_warm':'Die Probe ist trüb, die Zellen schwimmen überall. Laut Yukis Protokoll kommt vorher noch ein Schritt.',
+  'faerbung+objekttraeger':'Erst muss etwas auf den Objektträger, das man färben kann.',
+  'faerbung+probe_zentri':'Yukis Protokoll: erst auf den Objektträger, dann färben.',
+  'faerbung+probe':'Erst einmal auftauen.','faerbung+probe_warm':'Yukis Protokoll: erst schleudern, dann auf den Objektträger, dann färben.',
+  'probe_warm+wasserroehrchen':'Beide gehören zusammen – aber in die Zentrifuge, nicht ineinander.',
+  'probe+roehrchen':'Umfüllen? Lieber nicht. Die Probe bleibt in ihrem Röhrchen.','probe_warm+roehrchen':'Umfüllen? Lieber nicht. Die Probe bleibt in ihrem Röhrchen.'
+ },
+ cuts:[],
+ hot:[
+  {id:'fenster3',r:[230,0,600,180],act:()=>'Durch das Deckenfenster: der Gasriese, seine Ringe, Sterne. Unten am Rand glimmt ein schwaches Leuchten – der Sturm ist weitergezogen.'},
+  {id:'warnlampe',r:[448,262,58,88],act:()=>'Eine orange Warnlampe. Sie blinkt im Takt: Strahlungswarnung. Seit Wochen, vermutlich.'},
+  {id:'kuehl',r:[0,310,170,410],act(){ if(S.f.kuehl) return 'Ordentliche Reihen von Röhrchen, alle beschriftet. Yukis Probe hast du schon.'; S.f.kuehl=1; give('probe'); sfx('slide');
+    return 'Kalte Luft schlägt dir entgegen. Reihen bunter Röhrchen. Eines trägt einen Aufkleber in Yukis Handschrift: <b>„Tag 209 – MEINE Probe“</b>. Du nimmst es. Es ist steinhart gefroren.'; },
+   no:{probe_warm:'Zurück in die Kälte? Du hast sie doch gerade aufgetaut.'}},
+  {id:'spuele',r:[165,585,160,110],act:()=>'Eine Spüle. Aus dem Hahn kommt klares Wasser.',
+   use:{roehrchen(){ take('roehrchen'); give('wasserroehrchen'); sfx('click'); return 'Du füllst das leere Röhrchen mit Wasser und schraubst es zu. Jetzt ist es genauso schwer wie die Probe.'; }},
+   no:{probe:'Unter warmem Wasser auftauen? Yukis Protokoll sagt: Thermoblock.',probe_warm:'Die Probe auswaschen? Bloß nicht.',faerbung:'Die Färbelösung in den Ausguss? Die brauchst du noch.'}},
+  {id:'whiteboard',r:[195,355,295,232],act(){ dialog('Das Whiteboard',`<svg viewBox="0 0 220 200" style="width:100%;max-width:300px;display:block;margin:0 auto;background:#f4f6fa;border-radius:8px">${wbSVG(true)}</svg><p>${tr('Yukis Skizze: eine Zelle mit Kern. Vier Stellen sind nummeriert, Pfeile verbinden sie der Reihe nach.')}</p>`); return 'Eine Skizze von Yuki: eine Zelle, vier nummerierte Stellen.'; }},
+  {id:'tuer3',r:[515,345,235,465],act(){ if(S.f.tuer3){ setTimeout(win,300); return 'Der Gang zur Brücke liegt vor dir.'; } openPad(); return 'Die Tür ist verriegelt. Das Bedienfeld will vier Symbole.'; },
+   use:{armband:()=>'Das Bedienfeld piept freundlich – aber es will kein Armband. Es will ein Muster aus vier Symbolen.'},no:{multitool:'Die Tür ist elektronisch verriegelt. Mit dem Multitool richtest du hier nichts aus.'}},
+  {id:'pad3',r:[768,478,54,64],act(){ if(S.f.tuer3) return 'Die Tür ist offen.'; openPad(); return 'Sechs Symboltasten. Gesucht: vier in der richtigen Reihenfolge.'; }},
+  {id:'regal',r:[860,280,226,150],act:()=>'Kleine Flaschen mit Lösungen in allen Farben.'+(S.f.flasche?'':' Eine violette Tropfflasche steht vorne – Färbelösung.')},
+  {id:'flasche',r:[988,298,54,122],vis:()=>!S.f.flasche,act(){ S.f.flasche=1; give('faerbung'); return 'Du nimmst die violette <b>Färbelösung</b> vom Regal.'; }},
+  {id:'zentrifuge',r:[780,565,140,78],act:()=>S.f.zentri?'Die Zentrifuge ist fertig. Das Wasserröhrchen steckt noch drin.':S.f.zWasser?'Im Rotor steckt das Wasserröhrchen. Gegenüber ist ein Platz frei.':'Eine Zentrifuge. Sie schleudert Proben so schnell, dass sich Schweres unten absetzt.',
+   use:{probe:()=>'Gefroren? Erst einmal auftauen.',
+    probe_warm(){ if(!S.f.zWasser){ sfx('no'); return 'Du setzt die Probe ein und startest. Die Zentrifuge rüttelt, wackelt und piept: <b>„Unwucht!“</b> Ein einzelnes Röhrchen bringt sie zum Taumeln. Gegenüber muss ein gleich schweres hinein.'; }
+     take('probe_warm'); give('probe_zentri'); S.f.zentri=1; tone(300,1.2,'sine',.05); tone(600,1,'sine',.04,.3); return 'Probe und Wasserröhrchen sitzen sich gegenüber – perfekt ausbalanciert. Die Zentrifuge heult hoch … und läuft aus. Am Boden der Probe hat sich ein dunkelroter <b>Bodensatz</b> gebildet.'; },
+    wasserroehrchen(){ S.f.zWasser=1; take('wasserroehrchen'); sfx('click'); return 'Du setzt das Wasserröhrchen in den Rotor. Gegenüber ist noch ein Platz frei.'; },
+    roehrchen:()=>'Ein leeres Röhrchen ist viel zu leicht. Das Gegengewicht muss so schwer sein wie die Probe.',
+    probe_zentri:()=>'Die Probe ist schon geschleudert.'},
+   no:{multitool:'Die Zentrifuge ist nicht kaputt. Sie will nur richtig beladen werden.'}},
+  {id:'thermo',r:[850,645,130,85],act:()=>'Ein Thermoblock: ein Heizblock mit Löchern für Röhrchen. Er ist angenehm warm.',
+   use:{probe(){ take('probe'); give('probe_warm'); S.f.warm=1; sfx('slide'); return 'Du steckst das Röhrchen in den warmen Block. Nach einer Minute ist das Eis geschmolzen: <b>dunkelrot und trüb</b>.'; },
+    probe_warm:()=>'Die Probe ist schon aufgetaut.',wasserroehrchen:()=>'Warmes Wasser? Das bringt dir nichts.'}},
+  {id:'mikroskop',r:[950,520,136,280],act(){ if(S.f.mikro){ openMikro(); return 'Das gefärbte Präparat liegt unter dem Mikroskop.'; } return 'Ein Mikroskop. Der Objekttisch ist leer.'; },
+   use:{praeparat_gef(){ S.f.mikro=1; take('praeparat_gef'); openMikro(); return 'Du legst das gefärbte Präparat unter das Mikroskop und schaust hinein.'; },
+    praeparat:()=>'Du legst das Präparat unter das Mikroskop: fast durchsichtig, nichts zu erkennen. Ohne Färbung geht es nicht.',
+    objekttraeger:()=>'Ein leerer Objektträger. Da gibt es nichts zu sehen.',probe_zentri:()=>'Das ganze Röhrchen passt nicht unter das Mikroskop. Es braucht einen Objektträger.',
+    probe_warm:()=>'Das ganze Röhrchen passt nicht unter das Mikroskop.',probe:()=>'Das ganze Röhrchen passt nicht unter das Mikroskop.'}},
+  {id:'lade3',r:[0,870,140,125],act(){ if(S.f.lade3) return 'Die Schublade ist leer.'; S.f.lade3=1; give('roehrchen'); give('objekttraeger'); sfx('slide'); return 'In der Schublade: Laborkram. Du nimmst ein <b>leeres Röhrchen</b> und einen <b>Objektträger</b>.'; }},
+  {id:'schrank3',r:[0,995,140,330],act:()=>'Handschuhe, Pipetten, Tupfer. Ordentlich sortiert.'},
+  {id:'tablet',r:[815,888,220,118],act(){ S.f.tablet=1; openPaperHTML('Yukis Tablet',P_TABLET); return 'Yukis Tablet. Das Laborprotokoll ist noch geöffnet.'; }},
+  {id:'kaffee',r:[995,838,88,92],act:()=>'Ein Kaffeebecher. Kalt. Seit Monaten.'},
+  {id:'kittel3',r:[555,880,215,560],act:()=>'Yukis Laborkittel über dem Stuhl. In der Tasche: ein Kuli und ein zerknittertes Foto von einem Hund.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.tablet) return ['Auf Yukis Schreibtisch liegt ein Tablet.','Tippe das Tablet an und lies Yukis Protokoll.'];
+  if(!f.kuehl) return ['Yuki hat ihre Probe kalt aufbewahrt.','Öffne den Kühlschrank links.'];
+  if(!f.warm) return ['Die Probe ist steinhart gefroren.','Stell sie in den Thermoblock auf der Laborbank.'];
+  if(!f.lade3) return ['Für die nächsten Schritte brauchst du Laborzubehör.','Öffne die Schublade vorne links.'];
+  if(!f.zentri&&!f.zWasser&&!has('wasserroehrchen')) return ['Die Zentrifuge braucht ein Gegengewicht, so schwer wie die Probe.','Füll das leere Röhrchen an der Spüle mit Wasser.'];
+  if(!f.zentri) return ['Gegengewicht und Probe gehören zusammen in die Zentrifuge.','Setz das Wasserröhrchen und die aufgetaute Probe in die Zentrifuge.'];
+  if(!f.flasche) return ['Yukis Protokoll verlangt eine Färbung.','Nimm die violette Tropfflasche vom Regal.'];
+  if(!f.praep) return ['Der Bodensatz muss auf Glas.','Kombiniere Objektträger und geschleuderte Probe.'];
+  if(!f.gef) return ['Ungefärbt sieht man unter dem Mikroskop fast nichts.','Kombiniere das Präparat mit der Färbelösung.'];
+  if(!f.mikro) return ['Das Präparat ist bereit.','Leg das gefärbte Präparat unter das Mikroskop und stell es scharf.'];
+  return ['Die Tür will vier Symbole: Das Mikroskop zeigt sie, das Whiteboard die Reihenfolge.','Aber Vorsicht: Yuki schreibt, das Mikroskop dreht alles um 180°. Was du oben siehst, ist in Wahrheit unten – und links ist rechts.','Zurückgedreht: oben Kreis, rechts Quadrat, unten Dreieck, links Stern. Whiteboard: 1 unten, 2 links, 3 oben, 4 rechts. Also Dreieck, Stern, Kreis, Quadrat.']; },
+ end:['Kapitel 3 geschafft','Die Tür gleitet auf. Ein dunkler Gang, am Ende ein Fenster voller Sterne. MIRA, jetzt fast ohne Aussetzer:<br><br><b>„Ich habe sie eingefroren, um sie zu retten. Und dann … habe ich vergessen, warum.“</b><br><br>Der Gang führt zur Brücke. Auf einer Anzeige an der Wand blinkt ein roter Pfeil. Er zeigt nach unten.'],
+ ov(f){ const pi=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`${f.kuehl?pi('p_kuehl',0,300,262,500):''}${f.lade3?pi('p_lade3',0,815,232,370):''}${f.tuer3?pi('p_tuer3',500,330,265,500):''}${f.flasche?pi('p_flasche',985,285,65,140):''}
+  <g transform="translate(342 470) scale(.95)" opacity=".85">${wbSVG(false)}</g>
+  ${f.tuer3?'':`<rect x="778" y="490" width="34" height="40" rx="4" fill="#6ff6ff" opacity=".18" class="glint"/>`}`,
+  `<defs><radialGradient id="nyxWarn"><stop offset="0" stop-color="#ffab3d" stop-opacity=".55"/><stop offset="1" stop-color="#ffab3d" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="476" cy="300" r="110" fill="url(#nyxWarn)" class="flicker"/>`]; }
+};
+
 return {
  id:'station-nyx',
  title:'Station Nyx',
@@ -370,7 +505,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2],
+ rooms:[R1,R2,R3],
  firstMsg:'Wo bin ich? Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

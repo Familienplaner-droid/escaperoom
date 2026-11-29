@@ -161,6 +161,14 @@ Kühlleitung (Nebel), Neustart-Hebel.
     Lösung: Ausgänge 1, 2, 4 nass, 3 (Kaktus) trocken; z. B. Drehungen Reihe 1: 0,0,0,0 · Reihe 2: 0,0,1,3 · Reihe 3: 0,1,3,beliebig.
   - Blüten-Nahansicht `openBluete`: Blütenblätter blatt_<farbe>.webp einzeln gesetzt (Zahl = Code). Etikett: blau, rosa, orange, weiß → Code 4369 (`CODE2`).
   - O₂-Anzeige als SVG-Text neben der Luke (16 → 19 → 21 %). Ende: Luke → kristall2 (erinnerung2.jpg) → `win()`.
-- Für Kapitel 3 `keep:['armband','multitool','kristall1','kristall2']`.
-- Nächster Schritt: Rückmeldung zu Kapitel 2, dann Bild-Prompts für Kapitel 3 (Labor).
+- **Kapitel 3 (Labor) eingebaut** (29.11.2026), `keep:['armband','multitool','kristall1','kristall2']`. Bildaufbereitung `tools/nyx_bilder3.py`.
+  - labor.jpg; Patches p_kuehl (unten schmal, sonst verschwindet die Spüle), p_lade3, p_tuer3, p_flasche (Flasche weg).
+  - Kette: Tablet (Protokoll + „Mikroskop dreht 180°“) → Kühlschrank (probe) → Thermoblock (probe_warm) → Schublade (roehrchen, objekttraeger)
+    → Spüle (wasserroehrchen) → Zentrifuge: erst Wasser, dann Probe (sonst „Unwucht“) → probe_zentri → Flasche (faerbung)
+    → Kombi objekttraeger+probe_zentri = praeparat → +faerbung = praeparat_gef → Mikroskop `openMikro` (Fokus-Regler, Ziel 72).
+  - Mikroskop zeigt (gedreht) oben Dreieck, rechts Stern, unten Kreis, links Quadrat (`MIKRO`); Whiteboard-Reihenfolge 1 unten, 2 links, 3 oben, 4 rechts (`WB_ORDER`).
+    Türcode `CODE3` = Dreieck, Stern, Kreis, Quadrat. Tastatur `openPad` (6 Symbole, Prüfung nach 4, 3 s Sperre).
+  - Ende: Tür → kristall3 (erinnerung3.jpg) → `win()`.
+- Für Kapitel 4 `keep:['armband','multitool','kristall1','kristall2','kristall3']`.
+- Nächster Schritt: Rückmeldung zu Kapitel 3, dann Bild-Prompts für Kapitel 4 (Brücke).
 - Übersetzungen: noch keine (leere i18n-Dateien angelegt).
