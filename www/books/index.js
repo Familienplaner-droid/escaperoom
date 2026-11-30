@@ -2,7 +2,8 @@
 import villaMorgenrot from './villa-morgenrot/book.js';
 import augeDesJaguars from './auge-des-jaguars/book.js';
 import stationNyx from './station-nyx/book.js';
+import dieAlchemistin from './die-alchemistin/book.js';
 
-export const BOOKS = [villaMorgenrot, augeDesJaguars, stationNyx];
+export const BOOKS = [villaMorgenrot, augeDesJaguars, stationNyx, dieAlchemistin];
 // Ordner der Bücher (für die Übersetzungsdateien), gleiche Reihenfolge wie BOOKS
-export const BOOK_DIRS = ['books/villa-morgenrot', 'books/auge-des-jaguars', 'books/station-nyx'];
+export const BOOK_DIRS = ['books/villa-morgenrot', 'books/auge-des-jaguars', 'books/station-nyx', 'books/die-alchemistin'];

@@ -167,5 +167,14 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
 - Mitnahme: K2 Rezept, Tinktur, Fingerhut · K3 + Bernstein · K4 + Sternenstaub · K5 Rest Wachstrank. Plus jeweils Notenblatt.
 
 ## Stand
-- Konzept v1 freigegeben (30.11.2026), inkl. „Jakub in Kap. 4 noch klein“.
-- Kapitel 1: Bild-Prompts geliefert (Raum hell/dunkel + „erledigt“-Varianten, Intro, Misch-Nahansicht, 7 Icons, Papiere). **Warte auf Bilder.** Reime: Kernaussagen festgelegt (siehe oben). Noch kein Code, keine Bilder.
+- Konzept v1 freigegeben (30.11.2026), inkl. „Jakub in Kap. 4 noch klein“. Reime: Kernaussagen festgelegt (siehe oben).
+- **Kapitel 1 (Laboratorium) eingebaut** und im Regal angemeldet (`www/books/index.js`), wartet auf Test des Nutzers.
+  - Durchspiel-Test: `tools/playtest_alch.py` (Kap. 1 inkl. Fehlversuchen, Bildschirmfotos `a_*.png`).
+  - Bildaufbereitung: `tools/alch_bilder1.py <quellordner> www/books/die-alchemistin/img/` (Quellen 01–15.png = Uploads in Prompt-Reihenfolge).
+  - Bilder: labor.jpg / labor_d.jpg (`f.dark`). Patches aus den „erledigt“-Varianten: p_fingerhut, p_zettel, p_waage (+`_d`);
+    p_nadel ist per Inpainting aus dem Original entfernt (sonst sähe man schon die gekippte Waage).
+  - Misch-Oberfläche `openMix` auf mischen.jpg; leuchtende Etiketten-Symbole als SVG (`PL`, `sym()`), Flaschen-Zeichen `FLASCHEN`.
+  - Rezeptzettel als HTML auf pergament.jpg (`rezeptHTML`), Notenstreifen auf notenstreifen.webp (`streifenHTML(n)`, Lied `LIED`).
+    Flammen-Stufen für Kap. 4 stehen schon im Rezept (`HITZE`).
+  - Faden beim Abseilen als SVG. Cover vorläufig = labor.jpg.
+- Offen: Kapitel 2–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
