@@ -119,7 +119,7 @@ function openSchalen(){
   const ok=gespielt.join()===LIED.join();
   setTimeout(()=>{
    if(ok){ S.f.schlaf=1; sfx('chime'); msg.innerHTML=tr('Die Augen des Golems werden matt. Er seufzt, tief wie ein Erdbeben – und schläft ein.'); render();
-    setTimeout(()=>{ closeDialog(); say('Der Golem schläft. Seine riesige Hand liegt still neben dem Glas.'); },2000); return; }
+    setTimeout(()=>{ closeDialog(); say('Der Golem schläft. Seine riesigen Hände sind von den Schätzen gerutscht und ruhen still in seinem Schoß.'); },2000); return; }
    sfx('door'); liedLock=Date.now()+5000; gespielt=[]; show(); flash();
    msg.innerHTML=tr('Der Golem hebt den Kopf. Seine Augen glühen heller, ein tiefes Grollen rollt durch das Gewölbe. <i>Das war nicht sein Lied.</i>');
   },700);
@@ -131,7 +131,7 @@ const korvin5=()=>{ const f=S.f;
  return '„Krah! Er schläft! Jetzt schnell, du Held – hol die Meisterin zurück in die Welt!“';
 };
 const R5={
- title:'Die Katakomben des Golems', chapter:'Kapitel 5', img:A('kata_d.jpg'), imgFor:f=>A(f.licht?'kata.jpg':'kata_d.jpg'), introImg:A('intro5.jpg'), keep:['trankrest','noten4'],
+ title:'Die Katakomben des Golems', chapter:'Kapitel 5', img:A('kata_d.jpg'), imgFor:f=>A(f.schlaf?'kata_s.jpg':f.licht?'kata.jpg':'kata_d.jpg'), introImg:A('intro5.jpg'), keep:['trankrest','noten4'],
  soon:'Ende. Danke fürs Spielen!', endImg:A('finale.jpg'), last:true,
  intro:['Unter dem Brunnen führt eine Treppe hinab, glitschig und kalt. Stufe um Stufe steigst du hinunter.','Das Grollen wird lauter. Dann stehst du in einem Gewölbe – und dort sitzt er.','Der Golem. Groß wie ein Haus, aus Lehm und Rissen. Seine Augen glimmen im Dunkeln. Neben ihm ein Berg aus Schätzen: Glocken, Leuchter, Spielzeug.','Und ganz oben, in einem Einmachglas: eine winzige Gestalt im Umhang. Meisterin Ludmila.'],
  firstMsg:'Die Katakomben. Es ist fast dunkel. Der Golem beobachtet dich.',
@@ -172,7 +172,6 @@ const R5={
   return ['Der Golem schläft. Jetzt zu Ludmila!','Benutze den Rest Wachstrank am Glas.']; },
  end:['Das Ende','Ludmila wächst, bis sie wieder vor dir steht, groß, streng und mit Tränen in den Augen. „Du dummer, mutiger Junge“, sagt sie und drückt dich an sich.<br><br>Gemeinsam singt ihr dem Golem sein Lied, wieder und wieder, und führt ihn schlafwandelnd durch die Gänge hinaus zur Moldau. Als die Sonne aufgeht, legt er sich an die Karlsbrücke und rührt sich nicht mehr: ein Stein unter Steinen, mit Moos und Blumen. Er hütet jetzt die ganze Stadt.<br><br>Korvin landet auf deiner Schulter. „Krah! Ende gut, alles gut – und Jakub hat jetzt Alchemistenmut!“'],
  ov(f){ return [`
-  ${f.schlaf?`<image href="${A('p_schlaf.webp')}" x="395" y="345" width="120" height="55"/>`:''}
   ${f.kloeppel?`<image href="${A('p_kloeppel.webp')}" x="780" y="1200" width="200" height="248"/>`:''}
   ${(!f.licht&&!f.schlaf)?`<g class="flicker"><ellipse cx="425" cy="378" rx="18" ry="6" fill="#ffb02e" opacity=".35"/><ellipse cx="474" cy="368" rx="16" ry="6" fill="#ffb02e" opacity=".35"/></g>`:''}
   ${f.frei5?`<ellipse cx="944" cy="560" rx="110" ry="130" fill="#fff4cc" opacity=".55"/>`:''}`,

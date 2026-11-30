@@ -10,7 +10,7 @@ Q=sys.argv[1].rstrip('/')+'/'; O=sys.argv[2].rstrip('/')+'/'
 def L(n): return Image.open(Q+n+'.png')
 L('01').convert('RGB').save(O+'kata_d.jpg',quality=82,optimize=True)
 R=L('02').convert('RGB'); R.save(O+'kata.jpg',quality=82,optimize=True)
-# Augen zu: helle Augenpixel im Ausschnitt wegretuschieren, dann Lidstrich
+# (nicht mehr verwendet, seit kata_s.jpg da ist) Augen zu: helle Augenpixel im Ausschnitt wegretuschieren, dann Lidstrich
 box=(395,345,515,400); x0,y0,x1,y1=box
 src=cv2.cvtColor(np.array(R.crop(box)),cv2.COLOR_RGB2BGR); hsv=cv2.cvtColor(src,cv2.COLOR_BGR2HSV)
 m=((hsv[:,:,2]>150)&(hsv[:,:,1]>60)).astype(np.uint8)*255
@@ -41,4 +41,7 @@ def icon(im,name,pad=.06):
     sq.resize((480,480),Image.LANCZOS).save(O+'big/'+name+'.webp',quality=88)
 for n,name in (('08','zunder'),('09','kloeppel'),('11','wiegenlied')):
     icon(L(n).convert('RGBA'),name)
+# 12 = Golem schläft (nachgeliefert) → eigenes Raumbild kata_s.jpg (deckungsgleich mit 02, Klöppel-Patch passt)
+import os
+if os.path.exists(Q+'12.png'): L('12').convert('RGB').save(O+'kata_s.jpg',quality=82,optimize=True)
 print('fertig')

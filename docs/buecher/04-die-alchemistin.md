@@ -199,7 +199,7 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - kata_d.jpg / kata.jpg (`f.licht`). Relief `openRelief` (Planet über Metall, `RELIEF`), Klangschalen `openSchalen` (`SCHALEN` = Eisen, Zinn, Gold,
     Blei, Silber, Kupfer, Quecksilber; Lied `LIED` → Schalen 5-6-3-4-7; Töne `TON`; Fehlversuch 5 s Sperre).
   - Kombi noten4 + streifen5 → wiegenlied (notenblatt.webp mit SVG-Symbolen). Finale: Rest Wachstrank am Glas (nur wenn `f.schlaf`), Wachs schmilzt an der Fackel automatisch.
-  - Bild „Golem schläft“ (Prompt 3) kam nicht: geschlossene Augen per Inpainting als Patch p_schlaf. Klöppel-Patch p_kloeppel.
+  - Golem schläft: eigenes Raumbild kata_s.jpg (nachgeliefert, Quelle 12.png). Klöppel-Patch p_kloeppel passt auf alle drei Raumbilder.
   - Abweichung vom Konzept: Fackel wird nicht als Gegenstand mitgenommen (Wegretuschieren sah schlecht aus).
 - **Buch inhaltlich komplett.** Cover gesetzt.
 - Offen: Übersetzungen EN/FR/ES/PT (i18n-Dateien noch leer; Reime frei nachdichten, Kernaussagen siehe oben), Bestätigung des Nutzers nach Test.
