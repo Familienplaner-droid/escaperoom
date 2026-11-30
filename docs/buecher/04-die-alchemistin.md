@@ -177,4 +177,9 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - Rezeptzettel als HTML auf pergament.jpg (`rezeptHTML`), Notenstreifen auf notenstreifen.webp (`streifenHTML(n)`, Lied `LIED`).
     Flammen-Stufen für Kap. 4 stehen schon im Rezept (`HITZE`).
   - Faden beim Abseilen als SVG. Cover vorläufig = labor.jpg.
-- Offen: Kapitel 2–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
+- **Kapitel 2 (Mäusegänge) eingebaut** (wartet auf Test). Bildaufbereitung `tools/alch_bilder2.py` (01 Raum, 02 erledigt, 03 Pípa nah, 04 Intro, 05–09 Icons).
+  - Raum maeuse.jpg, Patches p_zaun, p_falle, p_bernstein, p_tor. Pípa-Dialog mit pipa.jpg.
+  - Mäusezeichen `ZEICHEN`, Rattenzeichen `RATTE` (Dreieck, Raute, Welle); Gangnetz `KN`/`GAENGE`, einziger sicherer Weg `RICHTIG`.
+    Labyrinth-Oberfläche `openWeg` (Weg antippen, Prüfung bei „Losgehen“, 5 s Sperre). Warntafel `tafelHTML` (nur nach Tinktur-Licht).
+  - Notenstreifen 2 gibt Pípa beim Bernstein-Tausch (ersetzt noten1).
+- Offen: Kapitel 3–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).

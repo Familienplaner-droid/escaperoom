@@ -46,7 +46,7 @@ function rezeptHTML(){
 const LIED=['mond','venus','sonne','saturn','merkur'];
 function streifenHTML(n){
  return `<div style="font-style:normal">${LIED.slice(0,n).map(p=>`<div style="position:relative;margin:0 auto 6px;max-width:420px"><img src="${A('notenstreifen.webp')}" alt="" style="width:100%;display:block"><div style="position:absolute;left:44%;top:33%;width:12%;height:34%;display:flex;align-items:center;justify-content:center;color:#3b1d0c">${sym(p,'100%','#3b1d0c')}</div></div>`).join('')}
- <p>${n<5?tf('{0} von 5 Streifen eines Notenblatts. Ludmilas Siegel ist darauf. Statt Noten steht auf jedem Streifen nur ein Zeichen.',n):''}</p></div>`;
+ <p>${n<5?n+' von 5 Streifen eines Notenblatts. Ludmilas Siegel ist darauf. Statt Noten steht auf jedem Streifen nur ein Zeichen.':''}</p></div>`;
 }
 
 /* ================= GEGENSTÄNDE ================= */
@@ -57,7 +57,147 @@ const ITEMS={
  nadelfaden:{n:'Nadel mit Faden',i:'nadelfaden.png',d:'Die Nadel, eingefädelt mit dem Faden der Garnrolle. Der Faden rollt sich ab, so lang du willst.'},
  flaeschchen:{n:'Leeres Fläschchen',i:'flaeschchen.png',d:'Ein Probierfläschchen mit Korken. Für dich ist es so groß wie eine Kanne – aber du kannst es gerade noch tragen.'},
  tinktur:{n:'Smaragdtinktur',i:'tinktur.png',d:'Die erste Zutat für den Wachstrank. Sie leuchtet grün wie eine kleine Laterne.'},
- noten1:{n:'Notenstreifen (1/5)',i:'noten.png',paper:['Ein Notenstreifen',streifenHTML(1)]}
+ noten1:{n:'Notenstreifen (1/5)',i:'noten.png',paper:['Ein Notenstreifen',streifenHTML(1)]},
+ noten2:{n:'Notenstreifen (2/5)',i:'noten.png',paper:['Zwei Notenstreifen',streifenHTML(2)]},
+ zahnstocher:{n:'Zahnstocher',i:'zahnstocher.png',d:'Ein Zahnstocher aus dem Mäusezaun. Für dich ein langer, spitzer Stab.'},
+ mandel:{n:'Zuckermandel',i:'mandel.png',d:'Eine Zuckermandel, groß wie ein Kürbis und herrlich süß. Für eine Maus ein Schatz.'},
+ karte:{n:'Gangkarte',i:'karte.png',paper:['Pípas Gangkarte',null]},
+ knopf:{n:'Silberknopf',i:'knopf.png',d:'Ein Silberknopf mit Ranken am Rand. Er glänzt wie ein kleiner Mond.'},
+ bernstein:{n:'Bernsteinperle',i:'bernstein.png',d:'Die zweite Zutat für den Wachstrank. In der Perle steckt eine winzige Mücke, seit tausend Jahren.'}
+};
+
+/* ================= KAPITEL 2: DIE MÄUSEGÄNGE – Zeichen, Karte, Warntafel ================= */
+const ZEICHEN={
+ kreis:'<circle cx="20" cy="20" r="11"/>',
+ dreieck:'<path d="M20 7 33 31H7z"/>',
+ quadrat:'<path d="M9 9h22v22H9z"/>',
+ welle:'<path d="M5 17q5-7 10 0t10 0 10 0M5 26q5-7 10 0t10 0 10 0"/>',
+ pfote:'<ellipse cx="20" cy="26" rx="7.5" ry="6"/><circle cx="10.5" cy="15" r="3"/><circle cx="20" cy="10.5" r="3"/><circle cx="29.5" cy="15" r="3"/>',
+ raute:'<path d="M20 5 33 20 20 35 7 20z"/>'
+};
+const RATTE=['dreieck','raute','welle'];
+const zeichen=(z,sz=24,col='#3b2410',sw=3)=>`<svg viewBox="0 0 40 40" width="${sz}" height="${sz}" style="vertical-align:middle" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${ZEICHEN[z]}</svg>`;
+const RATTENKOPF='<path d="M4 22q2-9 13-11 9-1 15 5l5 2-5 3q-5 6-15 5Q6 25 4 22z" fill="#2a2222"/><circle cx="14" cy="11" r="4.5" fill="#2a2222"/><circle cx="27" cy="17" r="1.4" fill="#ff5a4a"/><path d="M4 22q-3 2-2 6" stroke="#2a2222" stroke-width="2" fill="none"/>';
+// Gangnetz: Kreuzungen in 3 Reihen, Start unten, Ausgang oben. Jeder Gang trägt ein Mäusezeichen.
+const KN={S:[150,392],a1:[60,310],a2:[150,310],a3:[240,310],b1:[60,220],b2:[150,220],b3:[240,220],c1:[60,130],c2:[150,130],c3:[240,130],E:[150,40]};
+const GAENGE=[['S','a1','pfote'],['S','a2','dreieck'],['S','a3','kreis'],['a1','a2','quadrat'],['a2','a3','raute'],
+ ['a1','b1','welle'],['a2','b2','dreieck'],['a3','b3','quadrat'],['b1','b2','kreis'],['b2','b3','pfote'],
+ ['b1','c1','quadrat'],['b2','c2','raute'],['b3','c3','welle'],['c1','c2','dreieck'],['c2','c3','kreis'],
+ ['c1','E','pfote'],['c2','E','welle'],['c3','E','raute']];
+const gang=(a,b)=>GAENGE.find(g=>(g[0]===a&&g[1]===b)||(g[0]===b&&g[1]===a));
+function karteSVG(weg=[]){
+ const lines=GAENGE.map(([a,b,z])=>{ const [x1,y1]=KN[a],[x2,y2]=KN[b], mx=(x1+x2)/2, my=(y1+y2)/2;
+  return `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="#5a3a1c" stroke-width="9" stroke-linecap="round" opacity=".35"/><path d="M${x1} ${y1}L${x2} ${y2}" stroke="#5a3a1c" stroke-width="2.2" stroke-dasharray="1 5" stroke-linecap="round"/>
+  <g transform="translate(${mx-11} ${my-11}) scale(.55)"><circle cx="20" cy="20" r="18" fill="#e9d3a6" stroke="none"/><g fill="none" stroke="#3b2410" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${ZEICHEN[z]}</g></g>`; }).join('');
+ const path=weg.length>1?`<path d="M${weg.map(k=>KN[k].join(' ')).join('L')}" stroke="#1f9d55" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>`:'';
+ const nodes=Object.entries(KN).map(([k,[x,y]])=>k==='S'?`<g transform="translate(${x} ${y})"><path d="M-14 8q0-20 14-20t14 20z" fill="#3b2410"/><path d="M-9 8q0-13 9-13t9 13" fill="#f0c56a"/></g>`
+  :k==='E'?`<g transform="translate(${x} ${y})"><circle r="17" fill="#2b2140"/><path d="M0-11l3.2 7.6 8.2.7-6.2 5.4 1.9 8L0 6.6-7.1 10.7l1.9-8-6.2-5.4 8.2-.7z" fill="#f4e7a1"/></g>`
+  :`<circle cx="${x}" cy="${y}" r="${weg.includes(k)?9:7}" fill="${weg.includes(k)?'#1f9d55':'#3b2410'}"/>`).join('');
+ return `<svg viewBox="0 0 300 420" style="width:100%;display:block">${lines}${path}${nodes}</svg>`;
+}
+const karteHTML=()=>`<div style="background:#d9b77e url(${A('pergament.jpg')}) center/cover;border-radius:6px;padding:10px 14px;font-style:normal">${karteSVG()}</div><p>${('Pípas Karte der Mäusegänge. Unten der Eingang beim Dorf, oben der Ausgang – dort ist ein Stern gemalt. Jeder Gang ist mit einem Mäusezeichen markiert.')}</p>`;
+ITEMS.karte.paper[1]=karteHTML();
+function tafelHTML(){
+ return `<div style="background:#3a3d40;border-radius:8px;padding:16px 10px;box-shadow:inset 0 0 30px #000;font-style:normal">
+  <div style="display:flex;justify-content:space-around;align-items:center">${RATTE.map(z=>`<div style="text-align:center">${zeichen(z,46,'#f1ede4',2.6)}<br><svg viewBox="0 0 40 30" width="48" height="36" style="filter:invert(1) opacity(.9)">${RATTENKOPF}</svg></div>`).join('')}</div>
+  <div style="text-align:center;margin-top:10px"><svg viewBox="0 0 120 60" width="130" height="64"><g transform="translate(8 6) scale(1.3)" opacity=".95">${RATTENKOPF.replace(/#2a2222/g,'#f1ede4')}</g><path d="M2 2 118 58M118 2 2 58" stroke="#e5534b" stroke-width="5" stroke-linecap="round"/></svg></div>
+ </div><p>${('Mit Kreide gemalt, von Mäusepfoten: drei Zeichen, unter jedem ein Rattenkopf. Und darunter eine durchgestrichene Ratte.')}</p>`;
+}
+let wegLock=0;
+const RICHTIG=['S','a3','b3','b2','b1','c1','E'];
+function openWeg(){
+ let weg=['S'];
+ const body=dialog('Die Gangkarte',`<p class="small" style="margin-top:0">Tippe die Kreuzungen nacheinander an, vom Eingang (unten) bis zum Stern (oben). Dann „Losgehen“.</p>
+  <div class="alMap" style="position:relative;max-width:250px;margin:0 auto;background:#d9b77e url(${A('pergament.jpg')}) center/cover;border-radius:8px;padding:8px 12px"></div>
+  <div style="display:flex;gap:8px;justify-content:center;margin-top:10px"><button class="btn" id="alNeu" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Neu</button><button class="btn pri" id="alGo" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Losgehen</button></div>
+  <p class="alMsg small" style="min-height:2.6em;text-align:center"></p>`,'Zurück');
+ const map=body.querySelector('.alMap'), msg=body.querySelector('.alMsg');
+ const draw=()=>{ map.innerHTML=karteSVG(weg)+Object.entries(KN).filter(([k])=>k!=='S').map(([k,[x,y]])=>`<button class="alKn" data-k="${k}" aria-label="${k}" style="position:absolute;left:calc(12px + (100% - 24px)*${(x-24)/300});top:calc(8px + (100% - 16px)*${(y-24)/420});width:calc((100% - 24px)*${48/300});aspect-ratio:1;border-radius:50%;background:none;border:0;cursor:pointer"></button>`).join(''); };
+ draw();
+ map.addEventListener('click',e=>{ const b=e.target.closest('.alKn'); if(!b) return; const k=b.dataset.k, last=weg[weg.length-1];
+  if(last==='E') return;
+  if(weg.length>1&&k===weg[weg.length-2]){ weg.pop(); sfx('click'); draw(); return; }
+  if(weg.includes(k)||!gang(last,k)){ msg.textContent=tr('Von hier führt kein Gang dorthin.'); return; }
+  weg.push(k); sfx('click'); msg.textContent=''; draw(); });
+ body.querySelector('#alNeu').onclick=()=>{ weg=['S']; msg.textContent=''; draw(); };
+ body.querySelector('#alGo').onclick=()=>{
+  if(Date.now()<wegLock){ msg.textContent=tr('Du bist noch ganz außer Atem. Warte einen Moment.'); return; }
+  if(weg[weg.length-1]!=='E'){ msg.textContent=tr('Dein Weg endet noch nicht am Stern.'); return; }
+  if(weg.join()===RICHTIG.join()){ sfx('slide'); closeDialog(); S.f.weg=1; render();
+   say('Du läufst los – rechts, hinauf, nach links, immer weiter. Kein Rascheln, kein Fauchen. Nur Stille. Und dann: Sternenlicht über dir.'); setTimeout(win,2600); return; }
+  sfx('no'); wegLock=Date.now()+5000; weg=['S']; draw();
+  msg.innerHTML=tr('Du läufst los … in einem Gang hörst du Krallen kratzen und rote Augen funkeln! Du rennst zurück, so schnell du kannst – und kommst bei der Käserinde wieder heraus.');
+ };
+}
+const pipaText=()=>{ const f=S.f;
+ if(!f.mandel) return 'Pípa wischt über ihre Theke. „Willkommen, Riesling! Pípa tauscht – Pípa schenkt nie. Die <b>Gangkarte</b> gibt’s für etwas <b>Süßes</b>. Die <b>Bernsteinperle</b> – und den Schlüssel zum Tunnel – für etwas <b>Glänzendes</b>.“';
+ if(!f.tor) return 'Pípa reibt sich die Pfoten. „Die Bernsteinperle und der Tunnelschlüssel, Riesling – für etwas <b>Glänzendes</b>. Silber, am liebsten.“';
+ return '„Gute Reise, Riesling. Und denk dran: Wo die Ratte wohnt, steht an unserer Tafel.“';
+};
+function pipa(t){ dialog('Pípa',`<img src="${A('pipa.jpg')}" alt="" style="width:100%;max-width:300px;display:block;margin:0 auto 10px;border-radius:10px"><p>${t}</p>`); }
+const korvin2=()=>{ const f=S.f;
+ if(!f.tafel) return 'Durch den Spalt in der Vertäfelung blitzt ein schwarzes Auge. Korvin! „Krah! Die Mäuse malen’s an die Tafel dort im Dunkeln: wo Rattenaugen in den Gängen funkeln.“';
+ if(!f.tor) return '„Krah! Wer Pípa nichts Glänzendes bringt, der bleibt, wo die Käserinde stinkt.“';
+ return '„Krah! Ich flieg außen herum und warte oben. Lauf nicht, wo die Ratten toben!“';
+};
+const R2={
+ title:'Die Mäusegänge', chapter:'Kapitel 2', img:A('maeuse.jpg'), introImg:A('intro2.jpg'), keep:['rezept','tinktur','fingerhut','noten1'],
+ soon:'Kapitel 3: Die Sternwarte – bald verfügbar',
+ intro:['Das Mauseloch ist warm und riecht nach Käse und Kerzenwachs.','Hinter der Wandvertäfelung liegt ein ganzes Dorf: Häuser aus Streichholzschachteln, Laternen mit Glühwürmchen, ein Laden in einer Walnussschale.','Von hier aus führen die Mäusegänge durch die Wände bis hinauf in die Sternwarte. Aber die Mäuse flüstern von einer Ratte, die in manchen Gängen wohnt.'],
+ firstMsg:'Ein Mäusedorf! Schau dich um. Deine Smaragdtinktur leuchtet in dunklen Ecken.',
+ comboNo:{'mandel+zahnstocher':'Eine Mandel am Spieß. Lecker – aber Pípa will sie im Ganzen.','fingerhut+knopf':'Der Knopf passt in den Fingerhut. Hübsch. Bringt aber nichts.','knopf+tinktur':'Im grünen Licht glänzt der Knopf noch schöner.','bernstein+tinktur':'Grün und Gold. Zwei Zutaten – aber gemischt wird erst später.','karte+tinktur':'Im grünen Licht siehst du die Karte gut. Welche Gänge gefährlich sind, steht aber nicht darauf.'},
+ combos:[],
+ cuts:[],
+ hot:[
+  {id:'tafel',r:[50,55,200,200],act(){ if(!S.f.tafel) return 'In der finsteren Ecke hängt etwas Graues an einem Nagel. Viel zu dunkel, um mehr zu erkennen.'; openPaperHTML('Die Warntafel der Mäuse',tafelHTML()); return 'Die Warntafel der Mäuse.'; },
+   use:{tinktur(){ S.f.tafel=1; flash(); openPaperHTML('Die Warntafel der Mäuse',tafelHTML()); return 'Im grünen Schein erkennst du eine <b>Schiefertafel</b>. Mäusepfoten haben mit Kreide darauf gemalt.'; }},
+   no:{fingerhut:'Im Dunkeln tastest du mit dem Fingerhut an der Wand herum. Pling. Eine glatte, kalte Fläche.'}},
+  {id:'spalt',r:[890,0,110,235],act:korvin2,no:{knopf:'Korvin hätte den Knopf zu gern. „Krah! Gib her!“ Lieber nicht.',bernstein:'„Krah! So schön golden …“ Korvin klappert gierig mit dem Schnabel. Du steckst die Perle schnell weg.'}},
+  {id:'haus',r:[10,345,320,345],act:()=>'Ein Haus aus drei Streichholzschachteln. Hinter dem Fenster kichern Mäusekinder. „Ein Riese, ein Riese!“ – na ja, für sie bist du einer.'},
+  {id:'zaun',r:[0,690,350,195],act(){ if(!S.f.zahn){ S.f.zahn=1; give('zahnstocher'); return 'Du ziehst einen <b>Zahnstocher</b> aus dem Mäusezaun. Er wackelte sowieso.'; } return 'Ein Zaun aus Zahnstochern. Jetzt mit Lücke.'; }},
+  {id:'laterne',r:[372,340,85,165],act:()=>'Eine Laterne aus einem Glas. Darin sitzt ein Glühwürmchen und leuchtet. Es winkt dir zu – glaubst du.'},
+  {id:'pipa',r:[465,370,210,225],act(){ pipa(pipaText()); return 'Pípa, die Händlerin.'; },
+   use:{mandel(){ S.f.mandel=1; take('mandel'); give('karte'); sfx('pick'); pipa('Pípas Schnurrhaare zittern. „Eine Zuckermandel! Aus der Falle? Du bist mutig, Riesling.“ Sie gibt dir eine eingerollte <b>Gangkarte</b>. „Damit findest du nach oben. Aber nicht jeder Gang ist sicher …“'); return 'Du hast die <b>Gangkarte</b>! Tippe sie im Inventar zweimal an.'; },
+        knopf(){ if(!S.f.mandel) return '„Silber! Schön! Aber zuerst die Karte – für etwas Süßes, Riesling. Pípa macht eins nach dem anderen.“'; S.f.tor=1; take('knopf'); give('bernstein'); take('noten1'); give('noten2'); sfx('unlock');
+          pipa('„Silber! Echtes Silber!“ Pípa beißt hinein und strahlt. Sie gibt dir die <b>Bernsteinperle</b> und schließt das Tunneltor auf. Dann zieht sie einen Papierstreifen unter der Theke hervor: „Hat deine Meisterin hier verloren. Gestern Nacht. Sie war genauso klein wie du.“'); return 'Die <b>Bernsteinperle</b> – Zutat II! Und ein zweiter <b>Notenstreifen</b>. Das Tunneltor steht offen.'; }},
+   no:{tinktur:'„Hui, das leuchtet!“ Pípa schnuppert. „Aber das brauchst du selbst, Riesling. Pípa sieht so was.“',fingerhut:'„Fingerhüte hab ich schon drei.“',rezept:'„Lesen kann Pípa nicht. Rechnen schon.“',zahnstocher:'„Zahnstocher? Davon steht ein ganzer Zaun da draußen.“',noten1:'„Papier frisst Pípa nicht.“',karte:'„Die Karte gehört jetzt dir. Pípa tauscht nicht zurück.“'}},
+  {id:'perle',r:[675,480,130,120],vis:()=>!S.f.tor,act:()=>'Auf der Theke glänzt eine große <b>Bernsteinperle</b>. Sie sieht genau aus wie Zutat II auf deinem Rezeptzettel! „Finger weg, Riesling“, sagt Pípa. „Nur gegen etwas Glänzendes.“'},
+  {id:'stand',r:[375,590,445,320],act:()=>'Pípas Laden: eine halbe Walnussschale auf einer Garnrolle. Knöpfe, Samen, eine blaue Glasperle.'},
+  {id:'tor',r:[840,290,246,350],act(){ if(!S.f.tor) return 'Ein Tor aus Streichhölzern vor einem steilen Tunnel nach oben. Es ist mit einem kleinen Schloss aus einer gebogenen Nadel zu. „Den Schlüssel hat Pípa“, piepst ein Mäusekind.'; if(!has('karte')) return 'Dahinter: ein Gewirr aus Gängen. Ohne Karte verläufst du dich.'; openWeg(); return 'Welchen Weg nimmst du?'; },
+   use:{karte(){ if(!S.f.tor) return 'Das Tor ist noch zu.'; openWeg(); return 'Welchen Weg nimmst du?'; },
+        tinktur(){ return S.f.tor?'Im grünen Licht siehst du nur: Gänge, Gänge, Gänge. Du brauchst eine Karte.':'Hinter dem Tor: ein steiler Gang nach oben.'; }},
+   no:{zahnstocher:'Mit dem Zahnstocher im Schloss herumstochern? Das Schloss ist aus einer Nadel gebogen und erstaunlich stabil.',fingerhut:'Das Tor ist verschlossen, nicht verstopft.'}},
+  {id:'falle',r:[0,905,560,440],act(){ if(S.f.falle) return 'Die Falle ist zugeschnappt. Gut, dass du nicht drinsteckst.'; return 'Eine Mausefalle! Auf der Klappe liegt eine <b>Zuckermandel</b>. Um sie zu holen, müsstest du auf die Klappe steigen – und dann: SCHNAPP. Lieber nicht mit den Händen.'; },
+   use:{zahnstocher(){ if(S.f.falle) return 'Die Falle ist schon zu.'; S.f.falle=1; take('zahnstocher'); give('mandel'); sfx('door'); return 'Du stupst mit dem Zahnstocher auf die Klappe. <b>SCHNAPP!</b> Der Bügel kracht herunter und zerbricht den Zahnstocher. Die <b>Zuckermandel</b> kullert dir vor die Füße.'; },
+        fingerhut(){ return 'Den Fingerhut auf die Klappe werfen? Er ist zu leicht, die Falle merkt es nicht.'; }},
+   no:{tinktur:'Im grünen Licht sieht die Falle noch gemeiner aus.',rezept:'Mit dem Zettel auf die Klappe tippen? Viel zu leicht.'}},
+  {id:'kaese',r:[505,935,180,100],act:()=>'Eine alte Käserinde. Sie riecht so streng, dass dir die Augen tränen.'},
+  {id:'rohr',r:[905,690,181,300],act:()=>'Ein undichtes Rohr. Tropf … tropf … tropf … direkt in die Tasse darunter.'},
+  {id:'tasse',r:[620,990,466,458],act:()=>S.f.knopf?'Eine Tasse voll kaltem, schwarzem Wasser. Leer gefischt.':S.f.glanz?'Am Grund der Tasse glänzt etwas Silbernes. Viel zu tief zum Tauchen – das Wasser ist eiskalt.':'Eine Teetasse, randvoll mit schwarzem Wasser. Es ist so dunkel hier, dass du nicht auf den Grund sehen kannst.',
+   use:{tinktur(){ if(S.f.glanz) return 'Am Grund glänzt der Silberknopf.'; S.f.glanz=1; sfx('chime'); return 'Du hältst die Tinktur über das Wasser. Grünes Licht fällt hinein – und am Grund <b>glänzt etwas Silbernes</b>!'; },
+        fingerhut(){ if(S.f.knopf) return 'Da ist nichts mehr drin.'; if(!S.f.glanz) return 'Wasser schöpfen – aber wozu? Du siehst nicht einmal, was in der Tasse ist.'; S.f.knopf=1; give('knopf'); sfx('slide'); return 'Du schöpfst und schöpfst, Fingerhut um Fingerhut, bis dir die Arme wehtun. Dann kannst du hineinlangen: ein <b>Silberknopf</b>!'; }},
+   no:{zahnstocher:'Du stocherst im Wasser. Der Zahnstocher ist zu kurz für die tiefe Tasse.'}}
+ ],
+ hint(){ const f=S.f;
+  if(!f.mandel&&!has('mandel')) return f.zahn?['In der Mausefalle liegt etwas Süßes. Mit den Händen ist das gefährlich.','Löse die Falle aus der Ferne aus.','Benutze den Zahnstocher an der Mausefalle.']:['Pípa will für die Karte etwas Süßes. Wo gibt es hier Süßes?','In der Mausefalle liegt eine Zuckermandel. Du brauchst etwas Langes, um die Falle auszulösen.','Zieh einen Zahnstocher aus dem Zaun und benutze ihn an der Falle.'];
+  if(!f.mandel) return ['Pípa tauscht die Karte gegen etwas Süßes.','Gib Pípa die Zuckermandel.'];
+  if(!f.tor){ if(f.knopf) return ['Pípa will etwas Glänzendes.','Gib Pípa den Silberknopf.'];
+   if(!f.glanz) return ['Pípa will etwas Glänzendes. In einer dunklen Ecke könnte etwas liegen.','Leuchte mit der Smaragdtinktur in die Teetasse.'];
+   return ['Am Grund der Tasse liegt der Knopf. Das Wasser ist zu tief.','Schöpf die Tasse aus. Womit?','Benutze den Fingerhut an der Teetasse.']; }
+  if(!f.tafel) return ['Nicht jeder Gang ist sicher. Wer weiß, wo die Ratte wohnt?','Korvin spricht von einer Tafel im Dunkeln. Oben links in der Ecke hängt etwas.','Leuchte mit der Smaragdtinktur auf die Tafel oben links.'];
+  return ['Auf der Karte trägt jeder Gang ein Zeichen. Die Tafel sagt, welche Zeichen zur Ratte gehören.','Meide alle Gänge mit Dreieck, Raute und Welle. Es gibt genau einen Weg nur über Kreis, Quadrat und Pfote.','Vom Eingang rechts hoch (Kreis), weiter hoch (Quadrat), nach links (Pfote), nach links (Kreis), hoch (Quadrat), zum Stern (Pfote).']; },
+ end:['Kapitel 2 geschafft','Der letzte Gang endet unter einer Bodendiele. Du stemmst dich dagegen – und kletterst hinaus in die <b>Sternwarte</b>. Über dir wölbt sich die Kuppel, und durch einen Spalt fällt Mondlicht auf das riesige Fernrohr.<br><br>Auf dem Himmelsglobus sitzt Korvin. „Krah! Zwei Zutaten hast du schon. Die dritte liegt bei den Sternen – sie fiel vom Himmel, das weiß ich schon.“'],
+ ov(f){ return [`
+  ${f.zahn?`<image href="${A('p_zaun.webp')}" x="130" y="690" width="145" height="145"/>`:''}
+  ${f.falle?`<image href="${A('p_falle.webp')}" x="0" y="895" width="580" height="365"/>`:''}
+  ${f.tor?`<image href="${A('p_bernstein.webp')}" x="665" y="470" width="150" height="140"/><image href="${A('p_tor.webp')}" x="835" y="275" width="251" height="375"/>`:''}
+  ${f.tafel?`<g transform="rotate(-4 150 155)" opacity=".85">${RATTE.map((z,k)=>`<g transform="translate(${78+k*50} 105) scale(.95)" fill="none" stroke="#efe9da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${ZEICHEN[z]}</g><g transform="translate(${80+k*50} 150) scale(.9)" opacity=".8">${RATTENKOPF.replace(/#2a2222/g,'#efe9da')}</g>`).join('')}</g>`:''}
+  ${f.glanz&&!f.knopf?`<g class="glint"><circle cx="880" cy="1085" r="6" fill="#f4f8ff"/><path d="M880 1068v34M863 1085h34" stroke="#f4f8ff" stroke-width="2"/></g>`:''}
+  <radialGradient id="alFl2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8dffbf" stop-opacity=".55"/><stop offset="1" stop-color="#8dffbf" stop-opacity="0"/></radialGradient>
+  <ellipse id="gFlash" cx="150" cy="155" rx="150" ry="130" fill="url(#alFl2)" opacity="0"/>`,
+  `<defs><radialGradient id="alLaG"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".35"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="735" cy="235" r="110" fill="url(#alLaG)" class="flicker"/><circle cx="430" cy="745" r="110" fill="url(#alLaG)" class="flicker" style="animation-delay:-1.2s"/>
+  ${(f.glanz||f.tafel)?'':''}`]; }
 };
 
 /* ================= KAPITEL 1: DAS LABORATORIUM ================= */
@@ -194,7 +334,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1],
+ rooms:[R1,R2],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }
