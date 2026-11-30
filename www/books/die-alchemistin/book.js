@@ -63,7 +63,99 @@ const ITEMS={
  mandel:{n:'Zuckermandel',i:'mandel.png',d:'Eine Zuckermandel, groß wie ein Kürbis und herrlich süß. Für eine Maus ein Schatz.'},
  karte:{n:'Gangkarte',i:'karte.png',paper:['Pípas Gangkarte',null]},
  knopf:{n:'Silberknopf',i:'knopf.png',d:'Ein Silberknopf mit Ranken am Rand. Er glänzt wie ein kleiner Mond.'},
+ noten3:{n:'Notenstreifen (3/5)',i:'noten.png',paper:['Drei Notenstreifen',streifenHTML(3)]},
+ muenze:{n:'Kupfermünze',i:'muenze.png',d:'Eine alte Kupfermünze mit einer Krone. Für dich so groß wie ein Wagenrad – und sie glänzt.'},
+ linse:{n:'Okular-Linse',i:'linse.png',d:'Eine geschliffene Glaslinse in einem Messingring. Sie gehört ins Fernrohr.'},
+ sternenstaub:{n:'Sternenstaub',i:'sternenstaub.png',d:'Die dritte Zutat für den Wachstrank: Staub von einem Stern, der vom Himmel gefallen ist. Er funkelt bei jeder Bewegung.'},
+ brief:{n:'Ludmilas Brief',i:'brief.png',paper:['Ludmilas Brief','Jakub,<br><br>wenn du das liest, ist etwas schiefgegangen.<br><br>Der <b>Golem</b> ist erwacht. Er sammelt unter der Stadt alles, was ihm wertvoll scheint – Glocken, Kerzenleuchter, Kinderspielzeug. Ich habe einen Schrumpftrank gebraut, um durch den Spalt am Brunnen in der <b>Goldmachergasse</b> zu ihm hinunterzuschlüpfen.<br><br>Wütend ist er nicht. Nur einsam. Sein <b>Wiegenlied</b> beruhigt ihn. Ich habe das Notenblatt zerrissen und die Stücke versteckt, damit kein Fremder es findet. Eines liegt bei diesem Brief.<br><br>Korvin kennt den Weg.<br><br><i>– L.</i>']},
  bernstein:{n:'Bernsteinperle',i:'bernstein.png',d:'Die zweite Zutat für den Wachstrank. In der Perle steckt eine winzige Mücke, seit tausend Jahren.'}
+};
+
+/* ================= KAPITEL 3: DIE STERNWARTE ================= */
+const PLANETEN=['sonne','mond','merkur','venus','mars','jupiter','saturn'];
+const ASTRO_CODE=['mars','saturn','jupiter'];
+// Symbole im Deckengemälde (decke.jpg, Prozent): neben jedem Medaillon
+const DECKE_POS={sonne:[49.8,29],mond:[79.5,37.5],saturn:[23.9,37.5],jupiter:[14,63.8],merkur:[83,63.8],mars:[34.3,85],venus:[65.4,85]};
+function openDecke(){
+ dialog('Das Deckengemälde',`<div style="position:relative;border-radius:10px;overflow:hidden"><img src="${A('decke.jpg')}" alt="" style="width:100%;display:block">
+  ${PLANETEN.map(p=>{ const [x,y]=DECKE_POS[p]; return `<div style="position:absolute;left:${x-3.6}%;top:${y-3.6}%;width:7.2%;height:7.2%;filter:drop-shadow(0 0 3px #000) drop-shadow(0 0 2px #000)">${sym(p,'100%','#f3cf6b')}</div>`; }).join('')}</div>
+  <p>Im Mondlicht leuchtet das alte Deckengemälde: sieben Himmelskörper in goldenen Rahmen, jeder mit seinem Zeichen.</p>`);
+}
+// Fernrohr: drei Planeten nebeneinander (gemalt als SVG, passend zum Deckengemälde)
+function himmelSVG(){
+ return `<svg viewBox="0 0 100 100" style="position:absolute;inset:0;width:100%;height:100%">
+  <defs><radialGradient id="alMa" cx=".35" cy=".35"><stop offset="0" stop-color="#f08a5d"/><stop offset="1" stop-color="#8c2a1a"/></radialGradient>
+  <radialGradient id="alSa" cx=".35" cy=".35"><stop offset="0" stop-color="#fbe7b0"/><stop offset="1" stop-color="#b48a45"/></radialGradient>
+  <linearGradient id="alJu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d6b5"/><stop offset=".3" stop-color="#b98a5e"/><stop offset=".45" stop-color="#efe0c4"/><stop offset=".6" stop-color="#a7764d"/><stop offset=".8" stop-color="#e6d2b0"/><stop offset="1" stop-color="#9c7350"/></linearGradient></defs>
+  <circle cx="24" cy="41" r="4.6" fill="url(#alMa)"/>
+  <g transform="translate(50 39)"><ellipse rx="11" ry="3" fill="none" stroke="#e8d7a8" stroke-width="1.3" transform="rotate(-14)"/><circle r="5.6" fill="url(#alSa)"/><path d="M-10.6 2.4A11 3 -14 0 0 10.6-2.4" fill="none" stroke="#e8d7a8" stroke-width="1.3" transform="rotate(0)"/></g>
+  <circle cx="75" cy="42" r="6.4" fill="url(#alJu)"/>${[[84,41.4],[87.5,42.6],[66,42.8],[91,41]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r=".9" fill="#f4f1e6"/>`).join('')}
+ </svg>`;
+}
+function openFernrohr(){
+ const body=dialog('Durchs Fernrohr',`<div class="alScope" style="position:relative;max-width:300px;margin:0 auto;border-radius:50%;overflow:hidden;aspect-ratio:1"><div class="alSky" style="position:absolute;inset:0;transition:filter .15s"><img src="${A('fernrohr.jpg')}" alt="" style="width:100%;height:100%;display:block">${himmelSVG()}</div></div>
+  <p class="small" style="text-align:center;margin:10px 0 2px">Dreh am Rädchen, bis das Bild scharf ist.</p>
+  <input class="alFok" type="range" min="0" max="100" value="12" style="width:100%;accent-color:#c9a86a">
+  <p class="alTxt" style="min-height:3.2em;text-align:center"></p>`,'Zurück');
+ const sky=body.querySelector('.alSky'), r=body.querySelector('.alFok'), t=body.querySelector('.alTxt');
+ const upd=()=>{ const b=Math.abs(+r.value-67)/5; sky.style.filter=`blur(${b.toFixed(1)}px)`;
+  t.innerHTML=b<1.2?tr('Gestochen scharf! Mitten im Sternenband stehen <b>drei Planeten</b> nebeneinander: ein roter, einer mit einem Ring und ein großer, gestreifter mit vier kleinen Monden.'):''; };
+ r.addEventListener('input',upd); upd(); sfx('slide');
+}
+const korvin3=()=>{ const f=S.f;
+ if(!f.klinke) return 'Korvin sitzt auf dem Himmelsglobus und plustert sich auf. „Krah! Ein Rabe hilft gern, doch nicht umsonst: Erst bring mir was Glänzendes – das ist meine Kunst!“';
+ if(!f.astro) return '„Krah! Wie die Wanderer am Himmel stehn, so lass sie im Kästchen von links nach rechts gehn.“';
+ return 'Korvin hüpft vom Globus und duckt sich vor dir auf den Boden. „Krah! Steig auf, kleiner Wicht – zur Goldmachergasse, bevor’s wird licht!“';
+};
+const R3={
+ title:'Die Sternwarte', chapter:'Kapitel 3', img:A('sternwarte.jpg'), imgFor:f=>A(f.kuppel?'sternwarte_mond.jpg':'sternwarte.jpg'), introImg:A('intro3.jpg'), keep:['rezept','tinktur','fingerhut','bernstein','noten2'],
+ soon:'Kapitel 4: Die Goldmachergasse – bald verfügbar',
+ intro:['Du stemmst die Bodendiele hoch und kletterst hinaus.','Die Sternwarte. Ganz oben im Turm, unter einer hölzernen Kuppel. Hier hat Ludmila jede klare Nacht verbracht.','Das riesige Fernrohr zeigt zur Kuppel – doch die ist geschlossen. Nur eine kleine Öllampe brennt.','Irgendwo hier liegt die dritte Zutat: Sternenstaub.'],
+ firstMsg:'Die Sternwarte. Korvin wartet schon auf dem Himmelsglobus.',
+ comboNo:{'linse+tinktur':'Durch die Linse wirkt das grüne Licht riesig. Hübsch, aber nutzlos.','fingerhut+muenze':'Die Münze passt nicht in den Fingerhut. Sie ist für dich so groß wie ein Wagenrad.','muenze+tinktur':'Grün beleuchtet glänzt die Münze noch schöner. Korvin würde sie lieben.','bernstein+sternenstaub':'Zwei Zutaten. Gemischt wird später – nach Rezept.'},
+ combos:[], cuts:[],
+ hot:[
+  {id:'decke',r:[150,0,440,300],act(){ if(!S.f.kuppel) return 'Die Kuppel liegt im tiefen Schatten. Ist da oben etwas gemalt? Du erkennst nichts.'; openDecke(); return 'Das Deckengemälde im Mondlicht.'; }},
+  {id:'decke2',r:[780,0,306,250],act(){ if(!S.f.kuppel) return 'Die Kuppel liegt im tiefen Schatten. Ist da oben etwas gemalt? Du erkennst nichts.'; openDecke(); return 'Das Deckengemälde im Mondlicht.'; }},
+  {id:'klappe',r:[590,0,190,290],act:()=>S.f.kuppel?'Die Kuppelklappe steht offen. Dahinter: Sterne, so viele Sterne. Und der Mond.':'Eine Klappe in der Kuppel. <b>Geschlossen.</b> Ein Seil führt von ihr hinunter zu dem großen Rad an der Wand.'},
+  {id:'rad',r:[0,120,300,860],act(){ const f=S.f; if(f.kuppel) return 'Das große Rad steht still. Die Klappe ist offen.'; if(!f.klinke) return 'Ein riesiges Zahnrad mit einem Seil, das hinauf zur Kuppelklappe führt. Eine schwere eiserne <b>Sperrklinke</b> steckt zwischen den Zähnen. Du kannst sie nicht einmal ein bisschen anheben.'; f.kuppel=1; sfx('door'); return 'Du kletterst auf die Speichen des Rads. Dein Gewicht reicht nicht … also springst du, Speiche um Speiche. Knarr – knarr – das Rad dreht sich, das Seil spannt sich, und oben schwingt die <b>Kuppelklappe auf</b>! Mondlicht flutet herein.'; },
+   no:{muenze:'Das Rad will keine Münze. Aber vielleicht kennst du jemanden, der Glänzendes liebt …',fingerhut:'Mit dem Fingerhut gegen die Klinke klopfen? Pling. Sie rührt sich nicht.'}},
+  {id:'korvin',r:[855,245,231,150],act:()=>{ if(S.f.astro){ S.f.flug=1; take('noten2'); give('noten3'); setTimeout(win,2200); return 'Du kletterst auf Korvins Rücken und hältst dich an seinen Federn fest. Er breitet die Flügel aus – und stößt sich ab, hinauf zur offenen Kuppel!'; } return korvin3(); },
+   use:{muenze(){ S.f.klinke=1; take('muenze'); sfx('unlock'); return 'Korvins Augen funkeln. „Krah! Gold ist’s nicht, doch es glänzt!“ Er schnappt sich die Münze, fliegt hinüber zum Rad und hebt mit dem Schnabel die schwere <b>Sperrklinke</b> heraus. Klonk.'; },
+        brief(){ return S.f.astro?korvin3():'„Krah! Lesen? Ich? Lies du, ich flieg.“'; }},
+   no:{bernstein:'„Krah! Golden …“ Korvin starrt die Perle an. Du steckst sie schnell weg. Die brauchst du selbst.',tinktur:'„Krah! Ich trink nichts Grünes mehr.“',sternenstaub:'Korvin niest. Sternenstaub kitzelt.',linse:'Korvin betrachtet sich in der Linse. Er findet sich sehr schön.',fingerhut:'Korvin setzt sich den Fingerhut auf den Kopf. Er steht ihm nicht.'}},
+  {id:'globus',r:[790,395,296,300],act:()=>'Ein Himmelsglobus mit goldenen Sternbildern: ein Bär, ein Skorpion, ein geflügeltes Pferd. Für dich so groß wie ein Haus.'},
+  {id:'fenster',r:[310,500,150,230],act:()=>'Durch das kleine Fenster siehst du die Dächer von Prag und die Burg. Alles schläft.'},
+  {id:'okular',r:[345,750,245,165],act(){ const f=S.f; if(!f.linse) return 'Das Ende des Fernrohrs – genau auf deiner Höhe. Aber im Okular <b>fehlt die Linse</b>. Nur ein leerer Messingring.'; if(!f.kuppel) return 'Du schaust hindurch … und siehst Holzbretter. Die Kuppel ist ja noch zu.'; openFernrohr(); return 'Du schaust durchs Fernrohr.'; },
+   use:{linse(){ S.f.linse=1; take('linse'); sfx('click'); return 'Du hebst die Linse in den Messingring und drehst sie fest. Klick. Das Fernrohr ist wieder ganz.'+(S.f.kuppel?'':' Nur zeigt es leider auf eine geschlossene Klappe.'); }},
+   no:{tinktur:'Grünes Licht ins Fernrohr? Die Sterne leuchten von selbst.',muenze:'Die Münze ist keine Linse.'}},
+  {id:'rohr',r:[380,215,350,535],act:()=>'Ein gewaltiges Messing-Fernrohr auf einem Dreibein. Es zeigt hinauf zur Kuppelklappe. Bewegen kannst du es keinen Millimeter – zum Glück steht es richtig.'},
+  {id:'pult',r:[760,630,326,250],act:()=>'Ludmilas Schreibpult. Ganz oben liegen bestimmt ihre Sternkarten. Für dich unerreichbar.'},
+  {id:'luecke',r:[870,880,216,345],act:()=>S.f.lfund?'Unter dem Pult: Staub und eine tote Spinne. Sonst nichts.':'Unter dem Pult ist es <b>stockdunkel</b>. Nicht einmal das Mondlicht reicht hier hinein.',
+   use:{tinktur(){ if(S.f.lfund) return 'Da liegt nichts mehr.'; S.f.lfund=1; give('linse'); sfx('chime'); return 'Im grünen Schein blitzt etwas Rundes: eine <b>Okular-Linse</b>! Sie muss Ludmila beim Putzen hinuntergerollt sein.'; }},
+   no:{fingerhut:'Im Dunkeln mit dem Fingerhut herumschaufeln? Du siehst nicht einmal, wo du gräbst.'}},
+  {id:'lampe',r:[190,860,165,350],act:()=>'Eine kleine Öllampe. Sie brennt ruhig. Zu schwer zum Tragen – und unter das Pult reicht ihr Licht nicht.'},
+  {id:'astro',r:[440,925,265,150],act(){ if(S.f.astro) return 'Das Astrolabium-Kästchen steht offen. Leer.'; openLock({title:'Ludmilas Astrolabium',skin:{img:A('astrolab.jpg'),slots:[[7.7,35.4,22.1,22.1],[39.3,35.4,22.1,22.1],[70.6,35.4,22.1,22.1]]},vals:PLANETEN,show:p=>`<style>.lsSym:has(.alAst){mix-blend-mode:normal;opacity:1}</style><span class="alAst" style="display:flex;width:100%;height:100%;align-items:center;justify-content:center;filter:drop-shadow(0 0 4px #000)">${sym(p,'70%','#f3cf6b')}</span>`,code:ASTRO_CODE,start:[0,1,2],ok(){ S.f.astro=1; give('sternenstaub'); give('brief'); sfx('chime'); say('Klick – klick – klick. Der Deckel springt auf! Darin: ein Fläschchen <b>Sternenstaub</b> und ein <b>Brief</b> mit Ludmilas Siegel.'); render(); }}); return 'Ein rundes Kästchen wie ein Astrolabium. Drei Fenster mit drehbaren Ringen voller Planetenzeichen.'; },
+   no:{muenze:'Das Kästchen hat keinen Münzschlitz.',fingerhut:'Mit dem Fingerhut klopfst du auf den Deckel. Hohl. Da ist etwas drin.'}},
+  {id:'sand',r:[120,1195,300,110],act:()=>S.f.muenze?'Ein zerwühlter Sandhaufen. Nichts mehr drin.':'Sand aus der zerbrochenen Sanduhr. Zwischen den Körnern blitzt etwas. Aber überall liegen <b>Glassplitter</b> – mit bloßen Händen wühlst du da lieber nicht.',
+   use:{fingerhut(){ if(S.f.muenze) return 'Da ist nichts mehr.'; S.f.muenze=1; give('muenze'); sfx('slide'); return 'Mit dem Fingerhut als Schaufel gräbst du dich vorsichtig zwischen den Splittern durch. Klonk – eine <b>Kupfermünze</b>!'; }},
+   no:{tinktur:'Im grünen Licht funkeln die Glassplitter. Und darunter etwas Rundes.'}},
+  {id:'sanduhr',r:[0,1030,330,170],act:()=>'Eine zerbrochene Sanduhr. Ludmila hat sie bestimmt nicht absichtlich fallen lassen.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.kuppel){
+   if(!f.klinke){ if(!f.muenze) return ['Korvin will etwas Glänzendes. Im Sand der zerbrochenen Sanduhr blitzt etwas.','Mit bloßen Händen ist es zu gefährlich – Glassplitter.','Benutze den Fingerhut am Sandhaufen.']; return ['Korvin will etwas Glänzendes.','Gib Korvin die Kupfermünze.']; }
+   return ['Die Sperrklinke ist weg. Was hält die Kuppel noch zu?','Tippe auf das große Rad an der Wand.']; }
+  if(!f.linse){ if(!f.lfund) return ['Dem Fernrohr fehlt die Linse. Wo könnte sie hingerollt sein?','Unter dem Pult ist es zu dunkel. Was leuchtet hier?','Leuchte mit der Smaragdtinktur unter das Pult.']; return ['Die Linse gehört ins Fernrohr.','Benutze die Linse am Okular – dem Ende des Fernrohrs.']; }
+  if(!f.astro) return ['Das Astrolabium will drei Planeten. Welche stehen heute Nacht am Himmel?','Schau durchs Fernrohr: drei Planeten nebeneinander. Das Deckengemälde zeigt, welches Zeichen zu welchem gehört.',`Von links nach rechts: ${sym('mars')} ${sym('saturn')} ${sym('jupiter')} (rot, mit Ring, mit vier Monden).`];
+  return ['Du hast die dritte Zutat. Wie kommst du hier heraus?','Tippe auf Korvin.']; },
+ end:['Kapitel 3 geschafft','Korvin trägt dich durch die Kuppel hinaus in die Nacht. Unter dir glitzern die Dächer von Prag, die Moldau, die Karlsbrücke.<br><br>In Ludmilas Brief steckte ein dritter <b>Notenstreifen</b>. Drei Zeichen hast du jetzt.<br><br>Korvin legt sich in die Kurve, hinunter zu einer schmalen Gasse mit winzigen, bunten Häusern. Die <b>Goldmachergasse</b>. Unten plätschert ein Brunnen.'],
+ ov(f){ return [`
+  ${f.linse?`<circle cx="467" cy="833" r="66" fill="#9fb6e8" opacity=".28"/><path d="M430 800q25-22 60-10" stroke="#eef4ff" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/>`:''}
+  ${f.astro?`<ellipse cx="573" cy="985" rx="120" ry="42" fill="#0b0716" opacity=".55"/><g class="glint"><circle cx="560" cy="980" r="4" fill="#dfe8ff"/><circle cx="600" cy="990" r="3" fill="#dfe8ff"/></g>`:''}
+  ${f.lfund?'':`<radialGradient id="alLuG"><stop offset="0" stop-color="#000" stop-opacity=".0"/></radialGradient>`}`,
+  `<defs><radialGradient id="alLa3" cx="270" cy="985" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".3"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#alLa3)" class="flicker"/>`]; }
 };
 
 /* ================= KAPITEL 2: DIE MÄUSEGÄNGE – Zeichen, Karte, Warntafel ================= */
@@ -334,7 +426,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2],
+ rooms:[R1,R2,R3],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

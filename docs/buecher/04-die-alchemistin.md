@@ -182,4 +182,10 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - Mäusezeichen `ZEICHEN`, Rattenzeichen `RATTE` (Dreieck, Raute, Welle); Gangnetz `KN`/`GAENGE`, einziger sicherer Weg `RICHTIG`.
     Labyrinth-Oberfläche `openWeg` (Weg antippen, Prüfung bei „Losgehen“, 5 s Sperre). Warntafel `tafelHTML` (nur nach Tinktur-Licht).
   - Notenstreifen 2 gibt Pípa beim Bernstein-Tausch (ersetzt noten1).
-- Offen: Kapitel 3–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
+- **Kapitel 3 (Sternwarte) eingebaut** (wartet auf Test). Bildaufbereitung `tools/alch_bilder3.py` (01 Kuppel zu, 02 Kuppel offen, 03 Intro,
+  04 Deckengemälde, 05 Fernrohrblick, 06 Astrolabium-Schloss → quadratisch zugeschnitten, 07–10 Icons).
+  - sternwarte.jpg / sternwarte_mond.jpg (`f.kuppel`). Deckengemälde `openDecke` mit SVG-Symbolen (`DECKE_POS`), Fernrohr `openFernrohr`
+    (Schärfe-Regler, Planeten als SVG `himmelSVG`: ♂ ♄ ♃), Astrolabium = `openLock` mit Skin astrolab.jpg, Code `ASTRO_CODE`.
+    Eigene Regel `.lsSym:has(.alAst)` schaltet das Multiply der Schloss-Skins für die goldenen Symbole ab.
+  - **Fehlt noch:** Bild „Kuppel offen, Astrolabium offen“ (Prompt 3). Bis dahin nur Abdunklung als SVG.
+- Offen: Kapitel 4–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
