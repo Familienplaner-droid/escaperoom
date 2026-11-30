@@ -41,7 +41,7 @@ nachdichten. Lösungen über Symbole und Farben, nicht über Wortspiele.
 Cover: Turmhaus über den Dächern Prags bei Nacht, ein Fenster leuchtet grün, Rabe auf dem Sims.
 Finale: Ludmila und Jakub im Morgenlicht auf der Karlsbrücke, der Golem schlafend als Brückenstein.
 
-## Konzept (v1 – Entwurf, wartet auf Freigabe)
+## Konzept (v1 – freigegeben 30.11.2026)
 
 ### Figuren
 - **Du: Jakub**, 12, Lehrling. Hat morgens aus Versehen Ludmilas grünen **Schrumpftrank** getrunken
@@ -167,4 +167,5 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
 - Mitnahme: K2 Rezept, Tinktur, Fingerhut · K3 + Bernstein · K4 + Sternenstaub · K5 Rest Wachstrank. Plus jeweils Notenblatt.
 
 ## Stand
-- Konzept v1 geschrieben (30.11.2026), **wartet auf Freigabe** des Nutzers. Reime: Kernaussagen festgelegt (siehe oben). Noch kein Code, keine Bilder.
+- Konzept v1 freigegeben (30.11.2026), inkl. „Jakub in Kap. 4 noch klein“.
+- Kapitel 1: Bild-Prompts geliefert (Raum hell/dunkel + „erledigt“-Varianten, Intro, Misch-Nahansicht, 7 Icons, Papiere). **Warte auf Bilder.** Reime: Kernaussagen festgelegt (siehe oben). Noch kein Code, keine Bilder.
