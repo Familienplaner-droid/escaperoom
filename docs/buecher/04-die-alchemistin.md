@@ -144,6 +144,16 @@ Ludmilas Tasche am Eingang, unangezündete Fackel, Steinrelief, sieben Klangscha
 8. Rest Wachstrank an Ludmila → sie wächst.
 Finale: Gemeinsam führen sie den schlafenden Golem hinaus; am Morgen ist er ein Stein der Karlsbrücke.
 
+### Korvins Reime (Kernaussagen – müssen in jeder Sprache erhalten bleiben)
+Reime werden pro Sprache **frei nachgedichtet**: Es muss reimen und die Kernaussage enthalten, Wortlaut egal.
+Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchstaben oder Wortspiel.
+- K1: Ludmilas Schrift zeigt sich erst im Dunkeln.
+- K2: Wo die Ratte wohnt, steht an der Mäusetafel – und die liegt im Dunkeln.
+- K3: Ich helfe nur für Glänzendes. / Die Wandrer am Himmel stellt man so ein, wie man sie sieht (links nach rechts).
+  (Die Ring-Reihenfolge ergibt sich auch ohne Reim: Schloss-Ringe stehen links→rechts wie das Fernrohrbild.)
+- K4: Die Nachbarn verraten den Code mit ihren Lichtern.
+- K5: Der Golem schläft bei seinem Lied – gespielt auf dem Metall, das zu jedem Stern gehört.
+
 ### Prüfung der Regeln
 - ≥ 2 Hinweise: K1 Rezept + Etiketten · K2 Karte + Warntafel · K3 Fernrohr + Deckengemälde (+ Reim) ·
   K4 Zettel + Fenster, Rezept + Glutfarben-Tafel · K5 Wiegenlied + Relief + Schalen.
@@ -157,4 +167,4 @@ Finale: Gemeinsam führen sie den schlafenden Golem hinaus; am Morgen ist er ein
 - Mitnahme: K2 Rezept, Tinktur, Fingerhut · K3 + Bernstein · K4 + Sternenstaub · K5 Rest Wachstrank. Plus jeweils Notenblatt.
 
 ## Stand
-- Konzept v1 geschrieben (30.11.2026), **wartet auf Freigabe** des Nutzers. Noch kein Code, keine Bilder.
+- Konzept v1 geschrieben (30.11.2026), **wartet auf Freigabe** des Nutzers. Reime: Kernaussagen festgelegt (siehe oben). Noch kein Code, keine Bilder.
