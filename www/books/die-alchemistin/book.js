@@ -68,7 +68,143 @@ const ITEMS={
  linse:{n:'Okular-Linse',i:'linse.png',d:'Eine geschliffene Glaslinse in einem Messingring. Sie gehört ins Fernrohr.'},
  sternenstaub:{n:'Sternenstaub',i:'sternenstaub.png',d:'Die dritte Zutat für den Wachstrank: Staub von einem Stern, der vom Himmel gefallen ist. Er funkelt bei jeder Bewegung.'},
  brief:{n:'Ludmilas Brief',i:'brief.png',paper:['Ludmilas Brief','Jakub,<br><br>wenn du das liest, ist etwas schiefgegangen.<br><br>Der <b>Golem</b> ist erwacht. Er sammelt unter der Stadt alles, was ihm wertvoll scheint – Glocken, Kerzenleuchter, Kinderspielzeug. Ich habe einen Schrumpftrank gebraut, um durch den Spalt am Brunnen in der <b>Goldmachergasse</b> zu ihm hinunterzuschlüpfen.<br><br>Wütend ist er nicht. Nur einsam. Sein <b>Wiegenlied</b> beruhigt ihn. Ich habe das Notenblatt zerrissen und die Stücke versteckt, damit kein Fremder es findet. Eines liegt bei diesem Brief.<br><br>Korvin kennt den Weg.<br><br><i>– L.</i>']},
+ noten4:{n:'Notenstreifen (4/5)',i:'noten.png',paper:['Vier Notenstreifen',streifenHTML(4)]},
+ feder:{n:'Korvins Feder',i:'feder.png',d:'Die fünfte Zutat: eine Rabenfeder, freiwillig geschenkt. Sie schimmert blau und violett.'},
+ holzspan:{n:'Holzspan',i:'holzspan.png',d:'Ein trockener, gekringelter Holzspan. Brennt bestimmt wie Zunder.'},
+ wasser:{n:'Mitternachtswasser',i:'wasser.png',d:'Dein Fingerhut, randvoll mit Brunnenwasser, um Mitternacht geschöpft. Darin spiegelt sich der Mond. Die vierte Zutat.'},
+ wachstrank:{n:'Wachstrank',i:'wachstrank.png',d:'Der Wachstrank! Er leuchtet golden und funkelt wie ein Sternenhimmel.'},
+ trankrest:{n:'Rest Wachstrank',i:'wachstrank.png',d:'Ein Rest Wachstrank in der Phiole. Genug für einen einzigen Schluck – für jemanden, der so klein ist, wie du es warst.'},
  bernstein:{n:'Bernsteinperle',i:'bernstein.png',d:'Die zweite Zutat für den Wachstrank. In der Perle steckt eine winzige Mücke, seit tausend Jahren.'}
+};
+
+/* ================= KAPITEL 4: DIE GOLDMACHERGASSE ================= */
+// Häuser: Hauszeichen, Fenster (Raumkoordinaten) und welche davon leuchten
+const HAEUSER=[
+ {z:'venus',sign:[265,630],box:[165,385,150,170],fen:[[188,403,25,47],[227,418,22,44],[262,433,20,44],[185,468,25,49],[223,482,24,45],[260,495,20,43]],an:[0,2,3,4]},
+ {z:'saturn',sign:[377,664],box:[310,478,125,140],fen:[[335,492,18,36],[363,502,18,36],[391,512,16,35],[333,543,19,37],[362,552,18,36],[389,561,17,36]],an:[1,5]},
+ {z:'merkur',sign:[473,688],box:[425,522,100,122],fen:[[445,537,15,30],[469,543,15,30],[492,550,14,30],[443,580,16,32],[468,588,15,30],[490,595,15,30]],an:[0,1,2,4,5]}
+];
+const KAEFIG_CODE=['5','4','2'];
+// Schloss-Skins der Engine mischen Symbole per Multiply ins Bild – für helle Symbole hier abschalten
+if(!document.getElementById('alCss')){ const st=document.createElement('style'); st.id='alCss'; st.textContent='.lsSym:has(.alAst){mix-blend-mode:normal;opacity:1}'; document.head.appendChild(st); }
+const fensterSVG=h=>h.fen.map(([x,y,w,hh],k)=>h.an.includes(k)?`<rect x="${x+1}" y="${y+1}" width="${w-2}" height="${hh-2}" fill="#ffb347" opacity=".55" filter="url(#alWin)"/><rect x="${x+2}" y="${y+2}" width="${w-4}" height="${hh-4}" fill="url(#alKz)"/><path d="M${x+w/2} ${y+2}v${hh-4}M${x+2} ${y+hh*.45}h${w-4}" stroke="#4a2a12" stroke-width="1.2" opacity=".8"/>`:'').join('');
+const schildSVG=h=>`<g transform="translate(${h.sign[0]-13} ${h.sign[1]-13}) scale(.65)" fill="none" stroke="#2a170b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${PL[h.z].replace('fill="currentColor"','fill="#2a170b"')}</g>`;
+const WINF='<filter id="alWin" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter><radialGradient id="alKz" cx=".5" cy=".6" r=".7"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#ffc05a"/><stop offset="1" stop-color="#b8601c"/></radialGradient>';
+function openHaus(k){
+ const h=HAEUSER[k], [x,y,w,hh]=h.box;
+ dialog('Ein Nachbarhaus',`<svg viewBox="${x} ${y} ${w} ${hh}" style="width:100%;max-width:320px;max-height:42vh;display:block;margin:0 auto;border-radius:10px"><defs>${WINF}</defs><image href="${A('gasse.jpg')}" width="${W}" height="${H}"/>${fensterSVG(h)}${schildSVG(h)}</svg>
+  <p style="display:flex;align-items:center;gap:10px;justify-content:center"><svg viewBox="${h.sign[0]-30} ${h.sign[1]-22} 60 44" style="width:84px;border-radius:6px"><image href="${A('gasse.jpg')}" width="${W}" height="${H}"/>${schildSVG(h)}</svg><span>Das Schild über der Tür.</span></p><p>Du legst den Kopf in den Nacken. In manchen Fenstern brennen Kerzen.</p>`);
+}
+function zettel4(){
+ const k=z=>`<div style="text-align:center">${sym(z,'38px','#3b2410')}<br><svg viewBox="0 0 24 34" width="22" height="30"><path d="M12 2q5 6 1 11-3 3-1 0-4 2-3-4z" fill="#e8882a"/><rect x="7" y="14" width="10" height="18" rx="2" fill="#efe4cf" stroke="#3b2410" stroke-width="1.5"/></svg><div style="font:700 20px Georgia,serif">?</div></div>`;
+ openPaperHTML('Ein Zettel an der Werkstatttür',`Mein Käfigschloss? Die drei Zahlen vergesse ich nie. Ich zähle einfach die Kerzen in den Fenstern meiner Nachbarn – immer in dieser Reihenfolge:<div style="display:flex;justify-content:space-around;margin:12px 0;font-style:normal">${['merkur','venus','saturn'].map(k).join('')}</div><i>– Der Glasbläser</i>`);
+}
+const GLUT=['#3a1a14','#c0281c','#f07c1e','#f7d23c','#f6f2e6','#5aa9ff'];
+function tafel4(){
+ openPaperHTML('Die Glutfarben-Tafel',`<div style="background:#2f3134;border-radius:8px;padding:12px;font-style:normal">${[1,2,3,4,5].map(n=>`<div style="display:flex;align-items:center;gap:12px;margin:6px 0"><span style="flex:0 0 120px;text-align:right">${flames(n).replace('#c2410c','#f1ede4')}</span><span style="flex:1;height:22px;border-radius:11px;background:${GLUT[n]};box-shadow:0 0 10px ${GLUT[n]}"></span></div>`).join('')}</div><p>Mit Kreide an die Tafel gemalt: Wie viele Flämmchen – welche Farbe hat die Glut.</p>`);
+}
+const ZUT_ITEM={1:'tinktur',2:'bernstein',3:'sternenstaub',4:'wasser',5:'feder'};
+let brauLock=0;
+function openOfen(){
+ const f=S.f;
+ let rein=[]; // [zutat, hitze]
+ const body=dialog('Der Glasofen',`<div class="alOfen" style="position:relative;border-radius:10px;overflow:hidden"><img src="${A('ofen.jpg')}" alt="" style="width:100%;display:block">
+  <div class="alGlut" style="position:absolute;left:50.2%;top:45.9%;width:20.7%;height:18.3%;border-radius:45% 45% 6% 6%;mix-blend-mode:screen;transition:background .5s,box-shadow .5s"></div>
+  <div class="alPhi" style="position:absolute;left:61%;top:27%;width:6%;height:8%;border-radius:50%;transition:background .6s,box-shadow .6s"></div>
+  <button class="alBalg" aria-label="Blasebalg" style="position:absolute;left:2%;top:46%;width:46%;height:34%;background:none;border:0;cursor:pointer"></button>
+  <button class="alKlappe" aria-label="Klappe" style="position:absolute;left:79%;top:39%;width:16%;height:16%;background:none;border:0;cursor:pointer"></button></div>
+  <p class="small" style="margin:8px 0 4px;text-align:center">Auf den Blasebalg springen: heißer. Die Klappe rechts öffnen: kühler. Zutaten unten antippen: in die Phiole.</p>
+  <div class="alZut" style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"></div>
+  <p class="alMsg small" style="min-height:2.6em;text-align:center"></p>`,'Zurück');
+ const glut=body.querySelector('.alGlut'), phi=body.querySelector('.alPhi'), zut=body.querySelector('.alZut'), msg=body.querySelector('.alMsg');
+ const show=()=>{ const g=f.hitze||0; glut.style.background=`radial-gradient(ellipse at 50% 85%,${GLUT[g]} 0%,${GLUT[g]}aa 35%,transparent 75%)`; glut.style.boxShadow=g?`0 0 40px 10px ${GLUT[g]}66`:'none';
+  phi.style.background=rein.length?'#d9a441aa':'transparent'; phi.style.boxShadow=rein.length?'0 0 12px #f7c75a':'none';
+  zut.innerHTML=[1,2,3,4,5].filter(n=>has(ZUT_ITEM[n])&&!rein.some(r=>r[0]===n)).map(n=>`<button class="alZb" data-n="${n}" aria-label="${n}" style="width:52px;height:52px;border-radius:10px;border:1px solid #c9a86a;background:#1b140c;padding:4px;cursor:pointer"><img src="${A(ITEMS[ZUT_ITEM[n]].i)}" alt="" style="width:100%;height:100%"></button>`).join(''); };
+ show();
+ if(!f.holz){ msg.innerHTML=tr('Die Glut ist fast erloschen. Ohne neues Brennholz wird hier nichts heiß.'); }
+ body.querySelector('.alOfen').addEventListener('click',e=>{
+  if(e.target.closest('.alBalg')){ if(!f.holz){ msg.textContent=tr('Du springst auf den Blasebalg. Pfff – Asche wirbelt auf. Ohne Brennholz gibt es kein Feuer.'); sfx('no'); return; }
+   if((f.hitze||1)>=5){ msg.textContent=tr('Heißer geht es nicht. Die Glut ist schon blau.'); return; } f.hitze=(f.hitze||1)+1; sfx('slide'); msg.textContent=tr('Du springst auf den Blasebalg. Fauch! Die Glut wird heißer.'); show(); render(); return; }
+  if(e.target.closest('.alKlappe')){ if(!f.holz) return; if((f.hitze||1)<=1){ msg.textContent=tr('Kühler geht es nicht, sonst geht das Feuer aus.'); return; } f.hitze--; sfx('click'); msg.textContent=tr('Du ziehst an der Klappe. Kalte Luft strömt hinein, die Glut wird kühler.'); show(); render(); }
+ });
+ zut.addEventListener('click',e=>{ const b=e.target.closest('.alZb'); if(!b) return;
+  if(!f.holz){ msg.textContent=tr('In eine kalte Phiole? Erst muss das Feuer brennen.'); return; }
+  if(Date.now()<brauLock){ msg.textContent=tr('Die Phiole ist noch zu heiß. Warte einen Moment.'); return; }
+  const n=+b.dataset.n; rein.push([n,f.hitze||1]); sfx('pick'); show();
+  if(rein.length<5){ msg.textContent=tr('Du wirfst die Zutat in die Phiole. Es zischt leise.'); return; }
+  const ok=rein.every(([z,hz],k)=>z===k+1&&hz===HITZE[z]);
+  msg.textContent=tr('Die fünfte Zutat … der Trank brodelt …');
+  setTimeout(()=>{
+   if(ok){ f.trank=1; take('tinktur'); take('bernstein'); take('sternenstaub'); take('wasser'); take('feder'); give('wachstrank'); phi.style.background='#ffcf4a'; phi.style.boxShadow='0 0 30px 10px #ffd86a'; sfx('chime');
+    msg.innerHTML=tr('Gold! Der Trank leuchtet golden und funkelt wie ein Sternenhimmel: der <b>Wachstrank</b>!'); render();
+    setTimeout(()=>{ closeDialog(); trinken(); },1800); return; }
+   sfx('no'); brauLock=Date.now()+5000; phi.style.background='#6b665c'; rein=[];
+   msg.innerHTML=tr('Der Trank wird grau und fällt zischend in sich zusammen. <i>Das stimmte nicht.</i> Zum Glück sinken deine Zutaten unversehrt zu Boden – du fischst sie wieder heraus.');
+   setTimeout(show,2500);
+  },900);
+ });
+}
+function trinken(){
+ say('Du hebst die Phiole an die Lippen und trinkst einen großen Schluck. Es kribbelt in den Zehen … in den Knien … im Bauch …');
+ setTimeout(()=>{ take('wachstrank'); give('trankrest'); take('noten3'); give('noten4'); S.f.gross=1; sfx('door'); flash(); render(); },1600);
+ setTimeout(win,4200);
+}
+const korvin4=()=>{ const f=S.f;
+ if(!f.frei) return 'Korvin sitzt im Vogelkäfig und rüttelt am Gitter. „Krah! Eine Murmel glänzte so schön – zack, war die Tür zu!“ Dann leiser: „Die Nachbarn halten den Code für dich bereit: Zähl ihre Kerzen in der Dunkelheit!“';
+ if(!has('wasser')&&!f.trank) return 'Korvin sitzt auf der Laterne. „Krah! Mitternachtswasser, frisch vom Brunnen – ich heb dich hinauf, dann wird’s gelingen!“';
+ return '„Krah! Das Rezept sagt, wie heiß es sein muss – die Tafel an der Wand, welche Farbe das ist.“';
+};
+const R4={
+ title:'Die Goldmachergasse', chapter:'Kapitel 4', img:A('gasse.jpg'), introImg:A('intro4.jpg'), keep:['rezept','tinktur','fingerhut','bernstein','sternenstaub','noten3'],
+ soon:'Kapitel 5: Die Katakomben des Golems – bald verfügbar',
+ intro:['Korvin gleitet über die Dächer von Prag hinunter in eine schmale Gasse. Er setzt dich auf dem nassen Pflaster ab.','Die Goldmachergasse. Hier wohnen Glasbläser und Goldschmiede in winzigen, bunten Häusern. Von der Burg schlägt es Mitternacht.','Aus der Werkstatt des Glasbläsers glimmt Licht. Darin steht ein Ofen – genau richtig, um einen Trank zu brauen.','Doch kaum hast du dich umgedreht, schnappt etwas zu. Korvin krächzt empört.'],
+ firstMsg:'Die Goldmachergasse. Wo ist Korvin?',
+ comboNo:{'feder+tinktur':'Gemischt wird im Ofen, nicht in der Hand.','bernstein+sternenstaub':'Zwei Zutaten – gemischt wird im Ofen, nach Rezept.','fingerhut+holzspan':'Der Holzspan passt in den Fingerhut. Brennen tut er da aber nicht.','holzspan+tinktur':'Die Tinktur leuchtet, aber sie brennt nicht. Der Span bleibt kalt.'},
+ combos:[], cuts:[],
+ hot:[
+  {id:'himmel',r:[150,0,450,200],act:()=>'Der Vollmond über der Prager Burg. Von irgendwo schlägt eine Glocke zwölf.'},
+  {id:'haus1',r:[175,390,125,300],act(){ openHaus(0); return 'Ein ockergelbes Häuschen.'; }},
+  {id:'haus2',r:[318,478,105,225],act(){ openHaus(1); return 'Ein blaues Häuschen.'; }},
+  {id:'haus3',r:[428,525,40,185],act(){ openHaus(2); return 'Ein rosa Häuschen.'; }},
+  {id:'loewe',r:[0,90,160,330],act:()=>'Ein bronzener Löwenkopf. Aus seinem Maul plätschert Wasser in das Brunnenbecken.'},
+  {id:'brunnen',r:[0,420,225,690],act:()=>S.f.frei?(has('wasser')||S.f.trank?'Der Brunnen plätschert. Im Wasser spiegelt sich der Mond.':'Der Brunnenrand ist hoch wie eine Mauer. Korvin hockt schon bereit: Er würde dich hinaufheben.'):'Der Brunnenrand ist für dich hoch wie eine Mauer. Glatt, nass, kein Halt. Da kommst du allein nicht hinauf.',
+   use:{fingerhut(){ if(!S.f.frei) return 'Du hältst den Fingerhut hoch. Er reicht nicht annähernd bis zum Wasser. Der Rand ist viel zu hoch.'; take('fingerhut'); give('wasser'); sfx('slide'); return 'Korvin packt dich vorsichtig mit den Krallen und setzt dich auf den Brunnenrand. Du tauchst den Fingerhut ins Wasser: <b>Mitternachtswasser</b>, und der Mond schwimmt darin.'; }},
+   no:{tinktur:'Grünes Licht im Brunnen. Hübsch. Aber du brauchst Wasser, nicht Licht.'}},
+  {id:'laterne',r:[470,270,110,680],act:()=>'Eine Straßenlaterne. Für dich so hoch wie ein Kirchturm.'},
+  {id:'korvinL',r:[455,145,130,125],vis:()=>S.f.frei,act:korvin4},
+  {id:'kaefig',r:[800,30,190,360],vis:()=>!S.f.frei,act(){ openLock({title:'Das Käfigschloss',skin:{img:A('kaefigschloss.jpg'),slots:[[30.9,54,12,12],[44.4,54,12,12],[57.4,54,12,12]]},vals:['0','1','2','3','4','5','6','7','8','9'],show:c=>`<span class="alAst" style="font:700 clamp(22px,7vw,30px)/1 Georgia,serif;color:#f3cf6b;text-shadow:0 0 4px #000">${c}</span>`,code:KAEFIG_CODE,start:[0,0,0],ok(){ S.f.frei=1; give('feder'); sfx('chime'); say('Klack! Die Käfigtür springt auf. Korvin flattert heraus und landet auf der Laterne. Dann zupft er sich eine Feder aus der Brust und lässt sie dir vor die Füße segeln. „Krah! Freiwillig geschenkt, so steht’s im Rezept – die fünfte Zutat, damit es klappt!“'); render(); }}); return korvin4(); },
+   no:{fingerhut:'Du klopfst mit dem Fingerhut gegen das Gitter. Korvin klopft genervt zurück.',tinktur:'Im grünen Licht: ein Schloss mit drei Zahlenrädchen.',holzspan:'Mit einem Holzspan bekommst du kein Schloss auf.'}},
+  {id:'tafel',r:[935,345,151,320],act(){ tafel4(); return 'Eine Schiefertafel neben der Tür.'; }},
+  {id:'fenster',r:[630,190,170,320],act:()=>'Im Werkstattfenster glühen bunte Glasflaschen im Feuerschein.'},
+  {id:'ofen',r:[735,685,195,265],act(){ openOfen(); return S.f.holz?'Der Glasofen.':'Du schlüpfst durch den Türspalt. Drinnen steht ein Glasofen – die Glut ist fast erloschen.'; },
+   use:{holzspan(){ if(S.f.holz) return 'Das Feuer brennt schon.'; S.f.holz=1; S.f.hitze=1; take('holzspan'); sfx('unlock'); return 'Du schleppst den Holzspan durch den Türspalt und schiebst ihn in die Glut. Er fängt sofort Feuer – die Glut glüht wieder <b>dunkelrot</b>.'; },
+        tinktur(){ openOfen(); return 'Der Glasofen.'; }},
+   no:{fingerhut:'Wasser in den Ofen? Dann ist die Glut ganz aus.',wasser:'Wasser in den Ofen? Dann ist die Glut ganz aus. Das Wasser gehört in die Phiole.',feder:'Die Feder gehört in die Phiole, nicht ins Feuer.'}},
+  {id:'ofen2',r:[868,440,62,245],act(){ openOfen(); return S.f.holz?'Der Glasofen.':'Du schlüpfst durch den Türspalt. Drinnen steht ein Glasofen – die Glut ist fast erloschen.'; },
+   use:{holzspan(){ if(S.f.holz) return 'Das Feuer brennt schon.'; S.f.holz=1; S.f.hitze=1; take('holzspan'); sfx('unlock'); return 'Du schleppst den Holzspan durch den Türspalt und schiebst ihn in die Glut. Er fängt sofort Feuer – die Glut glüht wieder <b>dunkelrot</b>.'; },
+        tinktur(){ openOfen(); return 'Der Glasofen.'; }},
+   no:{fingerhut:'Wasser in den Ofen? Dann ist die Glut ganz aus.',wasser:'Wasser in den Ofen? Dann ist die Glut ganz aus. Das Wasser gehört in die Phiole.',feder:'Die Feder gehört in die Phiole, nicht ins Feuer.'}},
+  {id:'zettel',r:[785,515,75,165],act(){ zettel4(); return 'Ein Zettel an der Werkstatttür.'; }},
+  {id:'spaene',r:[790,850,296,220],act(){ if(!S.f.span){ S.f.span=1; give('holzspan'); return 'Du ziehst einen langen, gekringelten <b>Holzspan</b> aus dem Haufen. Für dich ist er so groß wie ein Baumstamm.'; } return 'Holzspäne. Einer reicht für den Ofen.'; }},
+  {id:'pflaster',r:[230,1100,856,348],act:()=>'Nasses Kopfsteinpflaster. Jeder Stein ist für dich so groß wie ein Felsbrocken.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.frei) return ['Korvin sitzt im Käfig. Das Schloss will drei Zahlen. Was steht auf dem Zettel an der Werkstatttür?','Der Zettel nennt drei Hauszeichen. Tippe die drei Häuser an und zähle, in wie vielen Fenstern eine Kerze brennt.',`Haus ${sym('merkur')} (rosa): 5, Haus ${sym('venus')} (gelb): 4, Haus ${sym('saturn')} (blau): 2. Der Code ist 5 4 2.`];
+  if(!has('wasser')) return ['Die vierte Zutat ist Wasser mit einem Mond darin.','Der Brunnen ist zu hoch – aber Korvin ist jetzt frei.','Benutze den Fingerhut am Brunnen.'];
+  if(!f.holz) return f.span?['Der Ofen ist fast aus.','Benutze den Holzspan am Ofen (Werkstatttür).']:['Der Ofen in der Werkstatt ist fast aus. Du brauchst Brennholz.','Vor der Werkstatt liegt ein Haufen Holzspäne.','Nimm einen Holzspan und benutze ihn am Ofen.'];
+  return ['Alle Zutaten sind da. Das Rezept sagt die Reihenfolge und wie viele Flämmchen.','Die Tafel neben der Tür zeigt, welche Glutfarbe zu wie vielen Flämmchen gehört. Mit dem Blasebalg wird es heißer, mit der Klappe kühler.','I bei Orange, II bei Weiß, III bei Blau, IV bei Dunkelrot, V bei Gelb.']; },
+ end:['Kapitel 4 geschafft','Es kribbelt, es zieht, es knackt – und dann stehst du wieder groß in der Gasse. Die Laterne reicht dir nur noch bis zur Schulter. Der Brunnen ist ein Brunnen, kein Berg.<br><br>Korvin landet auf deiner Schulter und legt dir einen <b>vierten Notenstreifen</b> in die Hand. „Krah! Lag im Käfig, bei der Murmel – Ludmila hat ihn verloren, beim Gemurmel.“<br><br>In der Phiole ist noch ein Rest Wachstrank. Und unter dem Brunnen, tief in der Erde, <b>grollt es</b>.'],
+ ov(f){ return [`<defs>${WINF}</defs>
+  ${f.frei?`<image href="${A('p_kaefig.webp')}" x="790" y="25" width="220" height="370"/><image href="${A('p_korvin.webp')}" x="440" y="140" width="150" height="150"/>`:''}
+  ${f.span?`<image href="${A('p_spaene.webp')}" x="780" y="840" width="306" height="235"/>`:''}
+  ${HAEUSER.map(h=>fensterSVG(h)+schildSVG(h)).join('')}
+  <rect x="799" y="532" width="48" height="128" fill="none"/><g opacity=".75" transform="translate(800 545) scale(.5)">${['merkur','venus','saturn'].map((z,k)=>`<g transform="translate(${k*30} 0) scale(.7)" fill="none" stroke="#3b2410" stroke-width="3.4">${PL[z].replace('fill="currentColor"','fill="#3b2410"')}</g>`).join('')}</g>
+  <g opacity=".85">${[1,2,3,4,5].map(n=>`<rect x="1000" y="${400+n*40}" width="58" height="16" rx="8" fill="${GLUT[n]}"/><g fill="#f1ede4">${[...Array(n)].map((_,k)=>`<circle cx="${960+ (k%3)*11}" cy="${404+n*40+Math.floor(k/3)*9}" r="3.5"/>`).join('')}</g>`).join('')}</g>
+  ${f.holz?`<rect x="893" y="460" width="24" height="480" fill="${GLUT[f.hitze||1]}" opacity=".35" class="flicker"/>`:''}`,
+  `<defs><radialGradient id="alLt4" cx="515" cy="310" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".3"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="alGr" cx="543" cy="724" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe6a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffe6a0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#alLt4)" class="flicker"/>
+  ${f.gross?`<rect width="${W}" height="${H}" fill="url(#alGr)" opacity=".7"/>`:''}`]; }
 };
 
 /* ================= KAPITEL 3: DIE STERNWARTE ================= */
@@ -135,7 +271,7 @@ const R3={
    use:{tinktur(){ if(S.f.lfund) return 'Da liegt nichts mehr.'; S.f.lfund=1; give('linse'); sfx('chime'); return 'Im grünen Schein blitzt etwas Rundes: eine <b>Okular-Linse</b>! Sie muss Ludmila beim Putzen hinuntergerollt sein.'; }},
    no:{fingerhut:'Im Dunkeln mit dem Fingerhut herumschaufeln? Du siehst nicht einmal, wo du gräbst.'}},
   {id:'lampe',r:[190,860,165,350],act:()=>'Eine kleine Öllampe. Sie brennt ruhig. Zu schwer zum Tragen – und unter das Pult reicht ihr Licht nicht.'},
-  {id:'astro',r:[440,925,265,150],act(){ if(S.f.astro) return 'Das Astrolabium-Kästchen steht offen. Leer.'; openLock({title:'Ludmilas Astrolabium',skin:{img:A('astrolab.jpg'),slots:[[7.7,35.4,22.1,22.1],[39.3,35.4,22.1,22.1],[70.6,35.4,22.1,22.1]]},vals:PLANETEN,show:p=>`<style>.lsSym:has(.alAst){mix-blend-mode:normal;opacity:1}</style><span class="alAst" style="display:flex;width:100%;height:100%;align-items:center;justify-content:center;filter:drop-shadow(0 0 4px #000)">${sym(p,'70%','#f3cf6b')}</span>`,code:ASTRO_CODE,start:[0,1,2],ok(){ S.f.astro=1; give('sternenstaub'); give('brief'); sfx('chime'); say('Klick – klick – klick. Der Deckel springt auf! Darin: ein Fläschchen <b>Sternenstaub</b> und ein <b>Brief</b> mit Ludmilas Siegel.'); render(); }}); return 'Ein rundes Kästchen wie ein Astrolabium. Drei Fenster mit drehbaren Ringen voller Planetenzeichen.'; },
+  {id:'astro',r:[440,925,265,150],act(){ if(S.f.astro) return 'Das Astrolabium-Kästchen steht offen. Leer.'; openLock({title:'Ludmilas Astrolabium',skin:{img:A('astrolab.jpg'),slots:[[7.7,35.4,22.1,22.1],[39.3,35.4,22.1,22.1],[70.6,35.4,22.1,22.1]]},vals:PLANETEN,show:p=>`<span class="alAst" style="display:flex;width:100%;height:100%;align-items:center;justify-content:center;filter:drop-shadow(0 0 4px #000)">${sym(p,'70%','#f3cf6b')}</span>`,code:ASTRO_CODE,start:[0,1,2],ok(){ S.f.astro=1; give('sternenstaub'); give('brief'); sfx('chime'); say('Klick – klick – klick. Der Deckel springt auf! Darin: ein Fläschchen <b>Sternenstaub</b> und ein <b>Brief</b> mit Ludmilas Siegel.'); render(); }}); return 'Ein rundes Kästchen wie ein Astrolabium. Drei Fenster mit drehbaren Ringen voller Planetenzeichen.'; },
    no:{muenze:'Das Kästchen hat keinen Münzschlitz.',fingerhut:'Mit dem Fingerhut klopfst du auf den Deckel. Hohl. Da ist etwas drin.'}},
   {id:'sand',r:[120,1195,300,110],act:()=>S.f.muenze?'Ein zerwühlter Sandhaufen. Nichts mehr drin.':'Sand aus der zerbrochenen Sanduhr. Zwischen den Körnern blitzt etwas. Aber überall liegen <b>Glassplitter</b> – mit bloßen Händen wühlst du da lieber nicht.',
    use:{fingerhut(){ if(S.f.muenze) return 'Da ist nichts mehr.'; S.f.muenze=1; give('muenze'); sfx('slide'); return 'Mit dem Fingerhut als Schaufel gräbst du dich vorsichtig zwischen den Splittern durch. Klonk – eine <b>Kupfermünze</b>!'; }},
@@ -426,7 +562,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3],
+ rooms:[R1,R2,R3,R4],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

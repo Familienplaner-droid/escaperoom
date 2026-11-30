@@ -112,5 +112,33 @@ with sync_playwright() as p:
     hot('korvin'); msg('Flug:'); pg.wait_for_timeout(3000)
     print('ENDE3:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='a_end3.png')
     print('Inventar:', pg.evaluate("JSON.parse(localStorage.getItem('eb:die-alchemistin')).inv"))
+    # ===== Kapitel 4 =====
+    pg.click('#bNext'); pg.wait_for_timeout(4000); pg.screenshot(path='a_intro4.png'); pg.click('#bIntro'); pg.wait_for_timeout(500)
+    pg.screenshot(path='a_k4_start.png'); hint('K4 Start')
+    for h in ['brunnen','ofen','spaene','zettel','tafel','haus1','haus2','haus3']:
+        hot(h); pg.wait_for_timeout(250); pg.screenshot(path=f'a_k4_{h}.png'); close(); msg(h+':')
+    item('fingerhut'); hot('brunnen'); msg('Fingerhut Brunnen:')
+    hot('kaefig'); pg.wait_for_timeout(300); pg.screenshot(path='a_kaefig.png')
+    pg.click('#bLockOpen'); pg.wait_for_timeout(300); msg('Käfig falsch:')
+    def setd(k,n):
+        for _ in range(n): pg.click(f'#rings button[data-r="{k}"][data-d="1"]'); pg.wait_for_timeout(30)
+    setd(0,5); setd(1,4); setd(2,2); pg.screenshot(path='a_kaefig_richtig.png'); pg.click('#bLockOpen'); pg.wait_for_timeout(500); msg('Käfig:')
+    pg.screenshot(path='a_k4_frei.png')
+    item('fingerhut'); hot('brunnen'); msg('Brunnen:')
+    hot('ofen'); pg.wait_for_timeout(300); pg.click('.alBalg'); pg.wait_for_timeout(150); print('Balg kalt:', pg.inner_text('.alMsg')); close()
+    item('holzspan'); hot('ofen'); msg('Holz:')
+    def brau(seq):
+        hot('ofen'); pg.wait_for_timeout(300)
+        for n,hz in seq:
+            cur=pg.evaluate("JSON.parse(localStorage.getItem('eb:die-alchemistin')).f.hitze")
+            while cur<hz: pg.click('.alBalg'); pg.wait_for_timeout(60); cur+=1
+            while cur>hz: pg.click('.alKlappe'); pg.wait_for_timeout(60); cur-=1
+            pg.screenshot(path=f'a_ofen_{n}.png') if n==3 else None
+            pg.click(f'.alZb[data-n="{n}"]'); pg.wait_for_timeout(120)
+    brau([(1,2),(2,4),(3,5),(4,2),(5,3)]); pg.wait_for_timeout(1200); print('Brau falsch:', pg.inner_text('.alMsg')[:120]); pg.screenshot(path='a_ofen_falsch.png'); close()
+    pg.wait_for_timeout(5200)
+    brau([(1,2),(2,4),(3,5),(4,1),(5,3)]); pg.wait_for_timeout(1300); pg.screenshot(path='a_ofen_richtig.png'); pg.wait_for_timeout(2500); msg('Trank:'); pg.wait_for_timeout(1200); pg.screenshot(path='a_k4_gross.png'); pg.wait_for_timeout(3500)
+    print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='a_end4.png')
+    print('Inventar:', pg.evaluate("JSON.parse(localStorage.getItem('eb:die-alchemistin')).inv"))
     print('Fehler:', errs); print('trMiss:', pg.evaluate('[...window.__trMiss].slice(0,20)'))
     b.close()

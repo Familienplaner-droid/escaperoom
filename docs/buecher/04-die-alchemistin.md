@@ -188,4 +188,10 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
     (Schärfe-Regler, Planeten als SVG `himmelSVG`: ♂ ♄ ♃), Astrolabium = `openLock` mit Skin astrolab.jpg, Code `ASTRO_CODE`.
     Eigene Regel `.lsSym:has(.alAst)` schaltet das Multiply der Schloss-Skins für die goldenen Symbole ab.
   - **Fehlt noch:** Bild „Kuppel offen, Astrolabium offen“ (Prompt 3). Bis dahin nur Abdunklung als SVG.
-- Offen: Kapitel 4–5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
+- **Kapitel 4 (Goldmachergasse) eingebaut** (wartet auf Test). Bildaufbereitung `tools/alch_bilder4.py` (01 Gasse, 02 erledigt, 03 Intro,
+  04 Glasofen, 05 Käfigschloss, 06–09 Icons).
+  - Häuser `HAEUSER` (Hauszeichen + leuchtende Fenster als SVG, Nahansicht `openHaus`), Zettel `zettel4`, Käfigcode `KAEFIG_CODE` 5-4-2.
+  - Glutfarben `GLUT` (1 dunkelrot … 5 blau), Tafel `tafel4`; Brau-Oberfläche `openOfen` (Blasebalg/Klappe, Zutaten I–V, Prüfung nach V
+    gegen `HITZE`; Fehlversuch: Zutaten bleiben erhalten, 5 s Sperre). Danach `trinken()` → Rest Wachstrank + Notenstreifen 4.
+  - Fingerhut wird zum Item `wasser`. Patches p_kaefig, p_korvin, p_spaene. CSS-Regel `#alCss` (helle Symbole in Schloss-Skins).
+- Offen: Kapitel 5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
