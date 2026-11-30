@@ -194,4 +194,12 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - Glutfarben `GLUT` (1 dunkelrot … 5 blau), Tafel `tafel4`; Brau-Oberfläche `openOfen` (Blasebalg/Klappe, Zutaten I–V, Prüfung nach V
     gegen `HITZE`; Fehlversuch: Zutaten bleiben erhalten, 5 s Sperre). Danach `trinken()` → Rest Wachstrank + Notenstreifen 4.
   - Fingerhut wird zum Item `wasser`. Patches p_kaefig, p_korvin, p_spaene. CSS-Regel `#alCss` (helle Symbole in Schloss-Skins).
-- Offen: Kapitel 5, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
+- **Kapitel 5 (Katakomben, Finale) eingebaut** (wartet auf Test). Bildaufbereitung `tools/alch_bilder5.py` (01 dunkel, 02 Fackel, 03 Intro,
+  04 Relief, 05 Klangschalen, 06 Schlussbild → finale.jpg, 07 Cover → cover.jpg, 08 Zunder, 09 Klöppel, 10 Fackel (nicht verwendet), 11 Notenblatt).
+  - kata_d.jpg / kata.jpg (`f.licht`). Relief `openRelief` (Planet über Metall, `RELIEF`), Klangschalen `openSchalen` (`SCHALEN` = Eisen, Zinn, Gold,
+    Blei, Silber, Kupfer, Quecksilber; Lied `LIED` → Schalen 5-6-3-4-7; Töne `TON`; Fehlversuch 5 s Sperre).
+  - Kombi noten4 + streifen5 → wiegenlied (notenblatt.webp mit SVG-Symbolen). Finale: Rest Wachstrank am Glas (nur wenn `f.schlaf`), Wachs schmilzt an der Fackel automatisch.
+  - Bild „Golem schläft“ (Prompt 3) kam nicht: geschlossene Augen per Inpainting als Patch p_schlaf. Klöppel-Patch p_kloeppel.
+  - Abweichung vom Konzept: Fackel wird nicht als Gegenstand mitgenommen (Wegretuschieren sah schlecht aus).
+- **Buch inhaltlich komplett.** Cover gesetzt.
+- Offen: Übersetzungen EN/FR/ES/PT (Reime frei nachdichten, Kernaussagen siehe oben), Bestätigung des Nutzers nach Test, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).

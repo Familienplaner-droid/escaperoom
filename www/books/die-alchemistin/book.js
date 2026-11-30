@@ -74,7 +74,110 @@ const ITEMS={
  wasser:{n:'Mitternachtswasser',i:'wasser.png',d:'Dein Fingerhut, randvoll mit Brunnenwasser, um Mitternacht geschöpft. Darin spiegelt sich der Mond. Die vierte Zutat.'},
  wachstrank:{n:'Wachstrank',i:'wachstrank.png',d:'Der Wachstrank! Er leuchtet golden und funkelt wie ein Sternenhimmel.'},
  trankrest:{n:'Rest Wachstrank',i:'wachstrank.png',d:'Ein Rest Wachstrank in der Phiole. Genug für einen einzigen Schluck – für jemanden, der so klein ist, wie du es warst.'},
+ streifen5:{n:'Notenstreifen (5/5)',i:'noten.png',paper:['Der letzte Notenstreifen',null]},
+ zunder:{n:'Zunderkästchen',i:'zunder.png',d:'Ludmilas Zunderkästchen mit Feuerstahl und Feuerstein. Ein paar Schläge, und es brennt.'},
+ kloeppel:{n:'Glockenklöppel',i:'kloeppel.png',d:'Der Klöppel aus der alten Glocke. Schwer, aus Bronze – damit bringt man Metall zum Klingen.'},
+ wiegenlied:{n:'Das Wiegenlied',i:'wiegenlied.png',paper:['Das Wiegenlied des Golems',null]},
  bernstein:{n:'Bernsteinperle',i:'bernstein.png',d:'Die zweite Zutat für den Wachstrank. In der Perle steckt eine winzige Mücke, seit tausend Jahren.'}
+};
+
+/* ================= KAPITEL 5: DIE KATAKOMBEN DES GOLEMS ================= */
+// Relief: Planet über Metall (Prozent in relief.jpg)
+const RELIEF=['sonne','mond','merkur','venus','mars','jupiter','saturn'];
+const RELIEF_X=[11.9,24.7,37.3,50.2,62.8,75.5,88.4];
+// Klangschalen von links nach rechts: Eisen, Zinn, Gold, Blei, Silber, Kupfer, Quecksilber
+const SCHALEN=['mars','jupiter','sonne','saturn','mond','venus','merkur'];
+const SCHALE_X=[9,22.8,36.4,50,63.5,77.2,90.9];
+const TON={sonne:392,mond:440,merkur:587,venus:494,mars:330,jupiter:294,saturn:262};
+const STREIFEN_Y=[15.9,33.5,49.7,67.3,83.9];
+ITEMS.streifen5.paper[1]=`<div style="position:relative;margin:0 auto;max-width:420px"><img src="${A('notenstreifen.webp')}" alt="" style="width:100%;display:block"><div style="position:absolute;left:44%;top:33%;width:12%;height:34%;display:flex;align-items:center;justify-content:center">${sym('merkur','100%','#3b1d0c')}</div></div><p>Der fünfte Streifen, aus Ludmilas Tasche. Er passt genau an die anderen vier.</p>`;
+ITEMS.wiegenlied.paper[1]=`<div style="position:relative;max-width:340px;margin:0 auto"><img src="${A('notenblatt.webp')}" alt="" style="width:100%;display:block">${LIED.map((p,k)=>`<div style="position:absolute;left:43%;top:${STREIFEN_Y[k]-4.5}%;width:14%;height:9%;display:flex;align-items:center;justify-content:center">${sym(p,'100%','#3b1d0c')}</div>`).join('')}</div><p>Fünf Streifen, ein Notenblatt. Von oben nach unten: das Wiegenlied des Golems. Statt Noten – Zeichen.</p>`;
+function openRelief(){
+ dialog('Das Steinrelief',`<div style="position:relative;border-radius:10px;overflow:hidden"><img src="${A('relief.jpg')}" alt="" style="width:100%;display:block">
+  ${RELIEF.map((p,k)=>`<div style="position:absolute;left:${RELIEF_X[k]-4.6}%;top:27.8%;width:9.2%;height:10.4%;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 1px 1px #fff6) drop-shadow(0 -1px 1px #0008)">${sym(p,'100%','#3a2210')}</div>`).join('')}</div>
+  <p>Unter dem Bild der Stadt, in den Stein gehauen: sieben Zeichen. Unter jedem eine runde Scheibe aus Metall.</p>`);
+}
+let liedLock=0;
+function openSchalen(){
+ const f=S.f, mit=has('kloeppel');
+ let gespielt=[];
+ const body=dialog('Die Klangschalen',`<p class="small" style="margin-top:0">${mit?'Schlag die Schalen mit dem Klöppel an. Nach dem fünften Ton zeigt sich, ob der Golem sein Lied erkennt.':'Sieben Schalen aus verschiedenen Metallen. Mit bloßen Fingern klingen sie kaum.'}</p>
+  <div class="alSch" style="position:relative;border-radius:10px;overflow:hidden"><img src="${A('schalen.jpg')}" alt="" style="width:100%;display:block">
+  ${SCHALEN.map((p,k)=>`<button class="alSb" data-k="${k}" aria-label="${k+1}" style="position:absolute;left:${SCHALE_X[k]-6.5}%;top:41%;width:13%;height:17%;background:none;border:0;border-radius:50%;cursor:pointer;transition:box-shadow .3s"></button>`).join('')}</div>
+  <div class="alTn" style="display:flex;gap:8px;justify-content:center;margin:10px 0 2px">${[0,1,2,3,4].map(()=>'<span style="width:14px;height:14px;border-radius:50%;border:2px solid #c9a86a;display:inline-block"></span>').join('')}</div>
+  <p class="alMsg small" style="min-height:2.6em;text-align:center"></p>`,'Zurück');
+ const msg=body.querySelector('.alMsg'), dots=[...body.querySelectorAll('.alTn span')];
+ const show=()=>dots.forEach((d,k)=>d.style.background=k<gespielt.length?'#c9a86a':'none');
+ body.querySelector('.alSch').addEventListener('click',e=>{ const b=e.target.closest('.alSb'); if(!b) return; const p=SCHALEN[+b.dataset.k];
+  if(!mit){ tone(TON[p],.25,'sine',.05); msg.textContent=tr('Ein leises Pling. Viel zu leise – du brauchst etwas zum Anschlagen.'); return; }
+  if(S.f.schlaf){ tone(TON[p],1.6,'sine',.12); msg.textContent=tr('Ein sanfter Ton. Der Golem schläft tief.'); return; }
+  if(Date.now()<liedLock){ msg.textContent=tr('Der Golem grollt noch. Warte, bis er sich beruhigt hat.'); return; }
+  tone(TON[p],1.8,'sine',.14); tone(TON[p]*2,1.2,'sine',.03);
+  b.style.boxShadow='0 0 24px 6px #ffd98a88'; setTimeout(()=>b.style.boxShadow='none',500);
+  gespielt.push(p); show(); msg.textContent='';
+  if(gespielt.length<5) return;
+  const ok=gespielt.join()===LIED.join();
+  setTimeout(()=>{
+   if(ok){ S.f.schlaf=1; sfx('chime'); msg.innerHTML=tr('Die Augen des Golems werden matt. Er seufzt, tief wie ein Erdbeben – und schläft ein.'); render();
+    setTimeout(()=>{ closeDialog(); say('Der Golem schläft. Seine riesige Hand liegt still neben dem Glas.'); },2000); return; }
+   sfx('door'); liedLock=Date.now()+5000; gespielt=[]; show(); flash();
+   msg.innerHTML=tr('Der Golem hebt den Kopf. Seine Augen glühen heller, ein tiefes Grollen rollt durch das Gewölbe. <i>Das war nicht sein Lied.</i>');
+  },700);
+ });
+}
+const korvin5=()=>{ const f=S.f;
+ if(!f.licht) return 'Durch das Gitter hoch oben fällt ein Schatten. Korvin! „Krah! Im Dunkeln siehst du nicht, was zählt – mach Licht, bevor dir alles fehlt!“';
+ if(!f.schlaf) return '„Krah! Sein Lied macht ihn müd, das ist bekannt – gespielt auf dem Metall, das zu jedem Stern gehört, nicht aus der Hand!“';
+ return '„Krah! Er schläft! Jetzt schnell, du Held – hol die Meisterin zurück in die Welt!“';
+};
+const R5={
+ title:'Die Katakomben des Golems', chapter:'Kapitel 5', img:A('kata_d.jpg'), imgFor:f=>A(f.licht?'kata.jpg':'kata_d.jpg'), introImg:A('intro5.jpg'), keep:['trankrest','noten4'],
+ soon:'Ende. Danke fürs Spielen!', endImg:A('finale.jpg'), last:true,
+ intro:['Unter dem Brunnen führt eine Treppe hinab, glitschig und kalt. Stufe um Stufe steigst du hinunter.','Das Grollen wird lauter. Dann stehst du in einem Gewölbe – und dort sitzt er.','Der Golem. Groß wie ein Haus, aus Lehm und Rissen. Seine Augen glimmen im Dunkeln. Neben ihm ein Berg aus Schätzen: Glocken, Leuchter, Spielzeug.','Und ganz oben, in einem Einmachglas: eine winzige Gestalt im Umhang. Meisterin Ludmila.'],
+ firstMsg:'Die Katakomben. Es ist fast dunkel. Der Golem beobachtet dich.',
+ comboNo:{'kloeppel+trankrest':'Vorsicht mit der Phiole!','trankrest+zunder':'Den Trank anzünden? Lieber nicht.','noten4+wiegenlied':'Das Notenblatt ist schon vollständig.'},
+ combos:[
+  {a:'noten4',b:'streifen5',t:()=>{ take('noten4'); take('streifen5'); give('wiegenlied'); sfx('pick'); return 'Du legst die fünf Streifen aneinander. Die Risse passen genau: <b>Das Wiegenlied</b> des Golems! Tippe es zweimal an, um es zu lesen.'; }}
+ ],
+ cuts:[],
+ hot:[
+  {id:'golem',r:[150,270,520,680],act:()=>S.f.schlaf?'Der Golem schläft tief und fest. Er atmet langsam, wie ein Berg, der träumt.':S.f.licht?'Der Golem. Seine Augen folgen dir. Er ist nicht wütend – eher wachsam. Wie ein Kind, das seine Schätze hütet.':'Zwei glühende Augen im Dunkeln. Ein Atmen, tief wie ein Brunnen.',
+   no:{trankrest:'Dem Golem den Trank geben? Ein Riese, der noch größer wird – lieber nicht!',kloeppel:'Den Golem anschlagen? Er hebt warnend die Hand. Lieber nicht.',wiegenlied:'Der Golem kann nicht lesen. Man muss es ihm vorspielen.',zunder:'Funken vor dem Gesicht des Golems? Er grollt. Schnell weg damit.'}},
+  {id:'gitter',r:[700,0,240,90],act:korvin5},
+  {id:'fackel',r:[0,0,145,400],act:()=>S.f.licht?'Die Fackel brennt hell und wirft tanzende Schatten an die Wände.':'Eine Fackel in einer eisernen Halterung. Sie ist nicht angezündet.',
+   use:{zunder(){ if(S.f.licht) return 'Die Fackel brennt schon.'; S.f.licht=1; sfx('unlock'); flash(); return 'Ratsch – ratsch – Funken springen. Die Fackel fängt Feuer! Warmes Licht flutet das Gewölbe. Jetzt siehst du alles: das Relief an der Wand, die <b>sieben Schalen</b> auf dem Sims, die alte Glocke.'; }},
+   no:{trankrest:'Die Fackel braucht Feuer, keinen Trank.',kloeppel:'Mit dem Klöppel gegen die Fackel? Davon wird sie nicht hell.'}},
+  {id:'relief',r:[125,160,185,305],act(){ if(!S.f.licht) return 'An der Wand ist etwas in den Stein gehauen. Zu dunkel, um es zu erkennen.'; openRelief(); return 'Das Steinrelief.'; }},
+  {id:'schalen',r:[560,280,526,80],act(){ if(!S.f.licht) return 'Auf einem Sims stehen Schalen. Im Dunkeln kannst du nicht einmal zählen, wie viele.'; openSchalen(); return 'Die Klangschalen.'; },
+   use:{kloeppel(){ if(!S.f.licht) return 'Im Dunkeln triffst du nichts.'; openSchalen(); return 'Die Klangschalen.'; }},
+   no:{wiegenlied:'Das Lied muss man spielen, nicht vorzeigen.'}},
+  {id:'glas',r:[860,450,170,215],act:()=>S.f.schlaf?'Ludmila im Glas! Sie klopft gegen die Scheibe und zeigt auf deine Phiole. Der Deckel ist mit rotem Wachs versiegelt.':S.f.licht?'Im Glas sitzt Ludmila, winzig klein. Sie legt einen Finger an die Lippen und deutet auf den Golem. Seine Hand liegt direkt neben dem Glas.':'Oben auf dem Schatzberg glänzt ein Glas. Darin bewegt sich etwas.',
+   use:{trankrest(){ if(!S.f.schlaf){ sfx('door'); return 'Kaum streckst du die Hand aus, glühen die Augen des Golems auf. Ein tiefes Grollen. Du weichst zurück. Er muss erst schlafen.'; }
+     S.f.frei5=1; take('trankrest'); sfx('chime'); setTimeout(()=>{ flash(); render(); },1400); setTimeout(win,3600);
+     return 'Ganz leise nimmst du das Glas vom Schatzberg und hältst den Deckel an die Fackel. Das Wachs schmilzt, der Deckel springt auf. Ludmila klettert auf deine Hand – und trinkt den letzten Schluck Wachstrank …'; }},
+   no:{kloeppel:'Das Glas zerschlagen? Ludmila sitzt darin!',zunder:'Das Wachs mit ein paar Funken schmelzen? Dafür brauchst du eine richtige Flamme.'}},
+  {id:'schatz',r:[580,620,280,330],act:()=>'Kerzenleuchter, ein Schaukelpferd, Münzen, eine Glocke, ein Zinnsoldat. Alles, was der Golem für wertvoll hält.'},
+  {id:'schatz2',r:[930,670,156,250],act:()=>'Truhen und Leuchter. Der Golem hat wirklich alles gesammelt, was glänzt.'},
+  {id:'tasche',r:[10,1045,320,290],act(){ if(!S.f.tasche){ S.f.tasche=1; give('zunder'); give('streifen5'); sfx('pick'); return 'Ludmilas Tasche! Darin: ein <b>Zunderkästchen</b> und ein Papierstreifen mit ihrem Siegel – der <b>fünfte Notenstreifen</b>.'; } return 'Ludmilas Ledertasche. Jetzt leer.'; }},
+  {id:'kloeppel',r:[790,1200,170,248],vis:()=>!S.f.kloeppel,act(){ if(!S.f.licht) return 'Unter der umgekippten Glocke ist es stockfinster. Da tastest du nicht blind herum.'; S.f.kloeppel=1; give('kloeppel'); sfx('pick'); return 'Im Fackelschein siehst du ihn: den <b>Klöppel</b> der alten Glocke. Du ziehst ihn heraus.'; }},
+  {id:'glocke',r:[650,920,436,280],act:()=>'Eine alte Bronzeglocke mit einem Riss. Sie liegt auf der Seite.'+(S.f.kloeppel?'':S.f.licht?' Darin hängt noch der <b>Klöppel</b>.':'')},
+  {id:'treppe',r:[0,700,140,330],act:()=>'Die Treppe hinauf zum Brunnen. Ohne Ludmila gehst du nicht zurück.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.tasche) return ['Auf der Treppe liegt etwas, das Ludmila gehört.','Tippe auf die Ledertasche unten links.'];
+  if(!f.licht) return ['Es ist zu dunkel. Was in Ludmilas Tasche kann Feuer machen?','Benutze das Zunderkästchen an der Fackel.'];
+  if(!has('wiegenlied')) return ['Du hast fünf Notenstreifen. Gehören sie zusammen?','Kombiniere den Notenstreifen (4/5) mit dem fünften Streifen.'];
+  if(!f.kloeppel) return ['Die Schalen brauchen etwas zum Anschlagen.','In der alten Glocke hängt etwas.','Tippe auf den Klöppel in der umgekippten Glocke unten rechts.'];
+  if(!f.schlaf) return ['Das Wiegenlied besteht aus fünf Planetenzeichen. Die Schalen zeigen keine Zeichen, nur Metalle.','Das Relief an der Wand verrät, welches Metall zu welchem Planeten gehört. Spiel das Lied in der Reihenfolge des Notenblatts.','Silber, Kupfer, Gold, Blei, Quecksilber – die 5., 6., 3., 4. und 7. Schale von links.'];
+  return ['Der Golem schläft. Jetzt zu Ludmila!','Benutze den Rest Wachstrank am Glas.']; },
+ end:['Das Ende','Ludmila wächst, bis sie wieder vor dir steht, groß, streng und mit Tränen in den Augen. „Du dummer, mutiger Junge“, sagt sie und drückt dich an sich.<br><br>Gemeinsam singt ihr dem Golem sein Lied, wieder und wieder, und führt ihn schlafwandelnd durch die Gänge hinaus zur Moldau. Als die Sonne aufgeht, legt er sich an die Karlsbrücke und rührt sich nicht mehr: ein Stein unter Steinen, mit Moos und Blumen. Er hütet jetzt die ganze Stadt.<br><br>Korvin landet auf deiner Schulter. „Krah! Ende gut, alles gut – und Jakub hat jetzt Alchemistenmut!“'],
+ ov(f){ return [`
+  ${f.schlaf?`<image href="${A('p_schlaf.webp')}" x="395" y="345" width="120" height="55"/>`:''}
+  ${f.kloeppel?`<image href="${A('p_kloeppel.webp')}" x="780" y="1200" width="200" height="248"/>`:''}
+  ${(!f.licht&&!f.schlaf)?`<g class="flicker"><ellipse cx="425" cy="378" rx="18" ry="6" fill="#ffb02e" opacity=".35"/><ellipse cx="474" cy="368" rx="16" ry="6" fill="#ffb02e" opacity=".35"/></g>`:''}
+  ${f.frei5?`<ellipse cx="944" cy="560" rx="110" ry="130" fill="#fff4cc" opacity=".55"/>`:''}`,
+  `<defs><radialGradient id="alFk" cx="70" cy="80" r="900" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb35a" stop-opacity=".28"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient></defs>
+  ${f.licht?`<rect width="${W}" height="${H}" fill="url(#alFk)" class="flicker"/>`:''}`]; }
 };
 
 /* ================= KAPITEL 4: DIE GOLDMACHERGASSE ================= */
@@ -156,7 +259,7 @@ const korvin4=()=>{ const f=S.f;
 };
 const R4={
  title:'Die Goldmachergasse', chapter:'Kapitel 4', img:A('gasse.jpg'), introImg:A('intro4.jpg'), keep:['rezept','tinktur','fingerhut','bernstein','sternenstaub','noten3'],
- soon:'Kapitel 5: Die Katakomben des Golems – bald verfügbar',
+ soon:'',
  intro:['Korvin gleitet über die Dächer von Prag hinunter in eine schmale Gasse. Er setzt dich auf dem nassen Pflaster ab.','Die Goldmachergasse. Hier wohnen Glasbläser und Goldschmiede in winzigen, bunten Häusern. Von der Burg schlägt es Mitternacht.','Aus der Werkstatt des Glasbläsers glimmt Licht. Darin steht ein Ofen – genau richtig, um einen Trank zu brauen.','Doch kaum hast du dich umgedreht, schnappt etwas zu. Korvin krächzt empört.'],
  firstMsg:'Die Goldmachergasse. Wo ist Korvin?',
  comboNo:{'feder+tinktur':'Gemischt wird im Ofen, nicht in der Hand.','bernstein+sternenstaub':'Zwei Zutaten – gemischt wird im Ofen, nach Rezept.','fingerhut+holzspan':'Der Holzspan passt in den Fingerhut. Brennen tut er da aber nicht.','holzspan+tinktur':'Die Tinktur leuchtet, aber sie brennt nicht. Der Span bleibt kalt.'},
@@ -245,7 +348,7 @@ const korvin3=()=>{ const f=S.f;
 };
 const R3={
  title:'Die Sternwarte', chapter:'Kapitel 3', img:A('sternwarte.jpg'), imgFor:f=>A(f.kuppel?'sternwarte_mond.jpg':'sternwarte.jpg'), introImg:A('intro3.jpg'), keep:['rezept','tinktur','fingerhut','bernstein','noten2'],
- soon:'Kapitel 4: Die Goldmachergasse – bald verfügbar',
+ soon:'',
  intro:['Du stemmst die Bodendiele hoch und kletterst hinaus.','Die Sternwarte. Ganz oben im Turm, unter einer hölzernen Kuppel. Hier hat Ludmila jede klare Nacht verbracht.','Das riesige Fernrohr zeigt zur Kuppel – doch die ist geschlossen. Nur eine kleine Öllampe brennt.','Irgendwo hier liegt die dritte Zutat: Sternenstaub.'],
  firstMsg:'Die Sternwarte. Korvin wartet schon auf dem Himmelsglobus.',
  comboNo:{'linse+tinktur':'Durch die Linse wirkt das grüne Licht riesig. Hübsch, aber nutzlos.','fingerhut+muenze':'Die Münze passt nicht in den Fingerhut. Sie ist für dich so groß wie ein Wagenrad.','muenze+tinktur':'Grün beleuchtet glänzt die Münze noch schöner. Korvin würde sie lieben.','bernstein+sternenstaub':'Zwei Zutaten. Gemischt wird später – nach Rezept.'},
@@ -370,7 +473,7 @@ const korvin2=()=>{ const f=S.f;
 };
 const R2={
  title:'Die Mäusegänge', chapter:'Kapitel 2', img:A('maeuse.jpg'), introImg:A('intro2.jpg'), keep:['rezept','tinktur','fingerhut','noten1'],
- soon:'Kapitel 3: Die Sternwarte – bald verfügbar',
+ soon:'',
  intro:['Das Mauseloch ist warm und riecht nach Käse und Kerzenwachs.','Hinter der Wandvertäfelung liegt ein ganzes Dorf: Häuser aus Streichholzschachteln, Laternen mit Glühwürmchen, ein Laden in einer Walnussschale.','Von hier aus führen die Mäusegänge durch die Wände bis hinauf in die Sternwarte. Aber die Mäuse flüstern von einer Ratte, die in manchen Gängen wohnt.'],
  firstMsg:'Ein Mäusedorf! Schau dich um. Deine Smaragdtinktur leuchtet in dunklen Ecken.',
  comboNo:{'mandel+zahnstocher':'Eine Mandel am Spieß. Lecker – aber Pípa will sie im Ganzen.','fingerhut+knopf':'Der Knopf passt in den Fingerhut. Hübsch. Bringt aber nichts.','knopf+tinktur':'Im grünen Licht glänzt der Knopf noch schöner.','bernstein+tinktur':'Grün und Gold. Zwei Zutaten – aber gemischt wird erst später.','karte+tinktur':'Im grünen Licht siehst du die Karte gut. Welche Gänge gefährlich sind, steht aber nicht darauf.'},
@@ -478,7 +581,7 @@ const korvin=()=>{ const f=S.f;
 };
 const R1={
  title:'Das Laboratorium', chapter:'Kapitel 1', img:A('labor.jpg'), imgFor:f=>A(f.dark?'labor_d.jpg':'labor.jpg'), introImg:A('intro1.jpg'),
- soon:'Kapitel 2: Die Mäusegänge – bald verfügbar',
+ soon:'',
  intro:['Ein Krachen. Glas klirrt. Dann wird alles grün.','Du bist Jakub, Lehrling der Alchemistin Ludmila. Eben hast du noch deinen Morgentee getrunken – aus einer grünen Flasche, die nach Minze roch.','Jetzt stehst du auf der Werkbank. Die Kerze ist hoch wie ein Turm, der Fingerhut groß wie ein Eimer. Du bist kleiner als ein Daumen.','Von Meisterin Ludmila keine Spur. Nur ihr Rabe Korvin schaut von oben auf dich herab.'],
  firstMsg:'Du bist winzig! Tippe auf Dinge auf der Werkbank, um sie zu untersuchen.',
  comboNo:{'fingerhut+nadel':'Fingerhut auf, Nadel rein – nähen kannst du später.','fingerhut+flaeschchen':'Wasser schöpfen? Erst brauchst du etwas, das hineinsoll.','nadel+tinktur':'Die Nadel in die Tinktur tauchen? Dann ist sie grün. Sonst nichts.','nadelfaden+tinktur':'Ein leuchtender Faden wäre hübsch. Hilft aber nicht.','rezept+tinktur':'Im grünen Schein liest sich der Zettel wunderbar. Es steht aber dasselbe darauf.','fingerhut+tinktur':'Die Tinktur in den Fingerhut kippen? Im Fläschchen ist sie besser aufgehoben.','flaeschchen+nadel':'Mit der Nadel ins Fläschchen stochern bringt nichts. Es ist leer.'},
@@ -558,11 +661,11 @@ return {
  title:'Die Alchemistin von Prag',
  genre:'Fantasy',
  tagline:'Prag, 1601. Ein missglückter Trank, ein Rabe, der in Reimen spricht – und du bist plötzlich kleiner als ein Daumen.',
- cover:A('labor.jpg'),
+ cover:A('cover.jpg'),
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4],
+ rooms:[R1,R2,R3,R4,R5],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }
