@@ -21,4 +21,11 @@ def icon(im,name,pad=.06):
     sq.resize((480,480),Image.LANCZOS).save(O+'big/'+name+'.webp',quality=88)
 for n,name in (('07','muenze'),('08','linse'),('09','sternenstaub'),('10','brief')):
     icon(L(n).convert('RGBA'),name)
+# 11 = Kuppel offen, Astrolabium offen (nachgeliefert) → Ausschnitt-Patch über sternwarte_mond.jpg
+from PIL import ImageFilter, ImageDraw
+import os
+if os.path.exists(Q+'11.png'):
+    src=L('11').convert('RGB'); box=(425,815,840,1090); x0,y0,x1,y1=box
+    m=Image.new('L',(x1-x0,y1-y0),0); ImageDraw.Draw(m).rectangle([8,8,x1-x0-9,y1-y0-9],fill=255); m=m.filter(ImageFilter.GaussianBlur(5))
+    c=src.crop(box).convert('RGBA'); c.putalpha(m); c.save(O+'p_astro.webp',quality=88)
 print('fertig')

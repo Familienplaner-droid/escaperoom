@@ -187,7 +187,7 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - sternwarte.jpg / sternwarte_mond.jpg (`f.kuppel`). Deckengemälde `openDecke` mit SVG-Symbolen (`DECKE_POS`), Fernrohr `openFernrohr`
     (Schärfe-Regler, Planeten als SVG `himmelSVG`: ♂ ♄ ♃), Astrolabium = `openLock` mit Skin astrolab.jpg, Code `ASTRO_CODE`.
     Eigene Regel `.lsSym:has(.alAst)` schaltet das Multiply der Schloss-Skins für die goldenen Symbole ab.
-  - **Fehlt noch:** Bild „Kuppel offen, Astrolabium offen“ (Prompt 3). Bis dahin nur Abdunklung als SVG.
+  - Astrolabium offen: Patch p_astro.webp aus nachgeliefertem Bild (Quelle 11.png).
 - **Kapitel 4 (Goldmachergasse) eingebaut** (wartet auf Test). Bildaufbereitung `tools/alch_bilder4.py` (01 Gasse, 02 erledigt, 03 Intro,
   04 Glasofen, 05 Käfigschloss, 06–09 Icons).
   - Häuser `HAEUSER` (Hauszeichen + leuchtende Fenster als SVG, Nahansicht `openHaus`), Zettel `zettel4`, Käfigcode `KAEFIG_CODE` 5-4-2.

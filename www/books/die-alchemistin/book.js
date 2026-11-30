@@ -288,7 +288,7 @@ const R3={
  end:['Kapitel 3 geschafft','Korvin trägt dich durch die Kuppel hinaus in die Nacht. Unter dir glitzern die Dächer von Prag, die Moldau, die Karlsbrücke.<br><br>In Ludmilas Brief steckte ein dritter <b>Notenstreifen</b>. Drei Zeichen hast du jetzt.<br><br>Korvin legt sich in die Kurve, hinunter zu einer schmalen Gasse mit winzigen, bunten Häusern. Die <b>Goldmachergasse</b>. Unten plätschert ein Brunnen.'],
  ov(f){ return [`
   ${f.linse?`<circle cx="467" cy="833" r="66" fill="#9fb6e8" opacity=".28"/><path d="M430 800q25-22 60-10" stroke="#eef4ff" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/>`:''}
-  ${f.astro?`<ellipse cx="573" cy="985" rx="120" ry="42" fill="#0b0716" opacity=".55"/><g class="glint"><circle cx="560" cy="980" r="4" fill="#dfe8ff"/><circle cx="600" cy="990" r="3" fill="#dfe8ff"/></g>`:''}
+  ${f.astro?`<image href="${A('p_astro.webp')}" x="425" y="815" width="415" height="275"/>`:''}
   ${f.lfund?'':`<radialGradient id="alLuG"><stop offset="0" stop-color="#000" stop-opacity=".0"/></radialGradient>`}`,
   `<defs><radialGradient id="alLa3" cx="270" cy="985" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".3"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs>
   <rect width="${W}" height="${H}" fill="url(#alLa3)" class="flicker"/>`]; }
