@@ -202,4 +202,4 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - Bild „Golem schläft“ (Prompt 3) kam nicht: geschlossene Augen per Inpainting als Patch p_schlaf. Klöppel-Patch p_kloeppel.
   - Abweichung vom Konzept: Fackel wird nicht als Gegenstand mitgenommen (Wegretuschieren sah schlecht aus).
 - **Buch inhaltlich komplett.** Cover gesetzt.
-- Offen: Übersetzungen EN/FR/ES/PT (Reime frei nachdichten, Kernaussagen siehe oben), Bestätigung des Nutzers nach Test, Cover, Finale, Übersetzungen (i18n-Dateien noch leer).
+- Offen: Übersetzungen EN/FR/ES/PT (i18n-Dateien noch leer; Reime frei nachdichten, Kernaussagen siehe oben), Bestätigung des Nutzers nach Test.
