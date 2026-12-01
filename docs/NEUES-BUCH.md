@@ -134,6 +134,12 @@ Rätsel mit Sprache (Wörter, Buchstaben, Wochentage) müssen pro Sprache funkti
 Vorbild: das Morsewort in Villa Morgenrot (`WORD = {de:'MUT', en:'HOPE', …}` über `lang()`).
 Portugiesisch = brasilianisch.
 
+### HTML-Datei für Schüler
+`python3 tools/html_datei.py` baut die ganze App als eine Datei `dist/questory.html` (ohne Server per Doppelklick
+spielbar, ca. 30 MB). Neue Bücher sind automatisch dabei. Pfade auf Bilder müssen dafür die Form
+`books/<buch>/img/…` haben (so wie über `A()` erzeugt). Testen: Durchspiel-Skript mit
+`file:///…/dist/questory.html` als Adresse; `window.__questoryEngine` ersetzt dort `import('./js/engine.js')`.
+
 ### Durchspiel-Test
 `tools/playtest.py` spielt Villa Morgenrot komplett durch (Playwright). Für das neue Buch ein eigenes
 Skript nach diesem Muster schreiben und nach jedem Kapitel laufen lassen: keine JS-Fehler, alle Wege
