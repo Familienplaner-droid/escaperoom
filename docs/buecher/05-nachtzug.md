@@ -222,4 +222,4 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
   - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
     Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
   - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.
-- Nächster Schritt: Bild-Prompts Kapitel 4 (Salonwagen). Telegrammformular `telegrammblatt.jpg` ist schon da (für K4 wiederverwenden).
+- Kapitel 4: Bild-Prompts geliefert (01 Raum, 02 erledigt, 03 Sekretär mit 6 Medaillons, 04 Briefkopf mit Wappen, 05 Blick durch die Lupe, 06 Hundeporträt, 07 Intro, 08–10 Icons Lupe/Police/Codebuch), warte auf Bilder. Statt Porträt der Gräfin: Ölbild von Bijou (keine Personen im Bild). Telegrammformular `telegrammblatt.jpg` wiederverwenden.
