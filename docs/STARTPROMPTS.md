@@ -103,6 +103,28 @@ Dann:
 Bitte antworte auf Deutsch und halte dich kurz – ich lese am Handy.
 ```
 
+## Spezialbuch: Die Aurora (Abenteuer, mit Bewegung und Videos)
+
+```
+Hallo! Wir entwickeln zusammen ein Spezialbuch für meine Rätsel-App „Questory“: „Die Aurora“ (Abenteuer). Es soll aufwendiger werden als die bisherigen Bücher: mehrere Blickrichtungen pro Raum, Hineinzoomen in Nahszenen, lebendige Bilder und kurze Videosequenzen. Es ist nur für die App gedacht, die ich im Play Store veröffentlichen will – nicht für die HTML-Datei für meine Schüler.
+
+Mein GitHub-Repository ist Familienplaner-droid/escaperoom – bitte hinzufügen und klonen.
+Lies zuerst diese Dateien komplett:
+1. CLAUDE.md
+2. docs/NEUES-BUCH.md (Arbeitsweise, Technik, Rätsel-Regeln, Bild-Stil)
+3. docs/SPEZIALBUCH-TECHNIK.md (die neue Technik für Spezialbücher)
+4. docs/buecher/07-aurora.md (Idee für dieses Buch)
+Schau dir außerdem www/books/villa-morgenrot/book.js und www/js/engine.js an.
+
+Dann:
+– Arbeite das Konzept aus: Geschichte, Figuren, für alle 6 Kapitel die vollständige Rätselkette und für jeden Raum die Liste der Ansichten, Nahszenen, Effekte und Videos. Prüfe streng die Rätsel-Regeln. Stell mir das Konzept kurz vor und warte auf meine Freigabe.
+– Danach erweiterst du die Engine (die bisherigen Bücher müssen weiter funktionieren – teste sie alle) und baust zuerst nur Kapitel 1 als Prototyp. Ich teste ihn auf dem Handy, bevor wir weitermachen.
+– Für jedes Bild und jedes Video einen eigenen Prompt in einem eigenen Codeblock, mit Angabe, welches Referenz- oder Startbild ich mitschicken muss. Bilder mache ich mit ChatGPT; sag mir, welche Art Videowerkzeug ich brauche.
+– Halte den Abschnitt „Stand“ in docs/buecher/07-aurora.md aktuell, damit ein neuer Chat jederzeit weitermachen kann.
+
+Bitte antworte auf Deutsch und halte dich kurz – ich lese am Handy.
+```
+
 ## Weitermachen, wenn ein Chat zu lang geworden ist
 
 ```

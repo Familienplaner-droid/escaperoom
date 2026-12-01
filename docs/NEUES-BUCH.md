@@ -1,5 +1,7 @@
 # Ein neues Buch für Questory bauen
 
+> Spezialbücher (mit Blickrichtungen, Zoom und Videos): zusätzlich `docs/SPEZIALBUCH-TECHNIK.md`.
+
 Dieses Dokument ist die Arbeitsanleitung für einen neuen Chat, der ein weiteres Buch entwickelt.
 Erst ganz lesen, dann `CLAUDE.md`, dann das Buch-Konzept unter `docs/buecher/`.
 Das fertige Vorbild ist **Villa Morgenrot** (`www/books/villa-morgenrot/book.js`) – bei jeder Frage
