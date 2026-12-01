@@ -55,8 +55,19 @@ function notizHTML(){
   +p('<b>Major a. D. Konrad Hollenstein</b> – laut, Zigarre. Man munkelt von Spielschulden.')
   +p('<b>Lucia Ferri</b> – Opernsängerin aus Triest, fährt weiter nach Venedig.')
   +p('<b>Dr. Felix Lenz</b> – Donau-Versicherung. Soll den Diamanten bewachen. Schöne Bewachung.');
- if(S.room===0&&S.f.gitter) s+=h('Neu')+p('Jemand will mir helfen: „Ein Freund“. Er schreibt vom <b>langen Tunnel</b>.');
- if(S.room===0&&S.f.fahrplan) s+=p('Das Nachbarabteil gehört <b>Anton Weiss</b>. Ob er der Freund ist?');
+ if(S.room>0||S.f.gitter) s+=h('Neu')+p('Jemand will mir helfen: „Ein Freund“. Er schreibt vom <b>langen Tunnel</b>.');
+ if(S.room>0||S.f.fahrplan) s+=p('Das Nachbarabteil gehört <b>Anton Weiss</b>. Ob er der Freund ist?');
+ if(S.room>=1){
+  s+=h('Beim Abendessen')
+   +p('Ich saß an <b>Tisch 1, Platz 2</b>. Nach dem Hauptgang bin ich mit Kopfweh ins Abteil gegangen – noch <b>vor dem Dessert</b>. Mein Füller blieb auf dem Tisch liegen!')
+   +p('<b>Die Gräfin</b> trinkt nur Champagner. Und dieser kirschrote Lippenstift …')
+   +p('<b>Lucia Ferri</b> schont vor dem Auftritt in Triest ihre Stimme: kein Alkohol, nichts Kaltes.')
+   +p('<b>Major Hollenstein</b>: Slibowitz und Zigarren, eine nach der anderen.')
+   +p('<b>Dr. Lenz</b>: kein Alkohol im Dienst. Und Zucker rührt er nicht an – „wegen der Linie“.')
+   +p('<b>Anton Weiss</b>: trinkt nie Alkohol, nascht aber wie ein Schuljunge.');
+  if(S.room>1||S.f.plan) s+=p('<b>Beim Dessert saß die Gräfin direkt neben meinem Platz – neben meinem Füller!</b> Sie hat mit Lucia Ferri den Platz getauscht.');
+  if(S.room>1||S.f.gelesen) s+=p('Auf dem Löschblatt, in <b>grüner Tinte</b> – meiner Tinte: „Futter für Bijou in den Gepäckwagen. Postschloss: Abfahrt Graz.“');
+ }
  return s;
 }
 
@@ -67,7 +78,10 @@ const ITEMS={
  muenze:{n:'Münze',i:'muenze.png',d:'Ein Schilling mit Edelweiß. Dünn und fest – der Rand passt genau in einen Schraubenschlitz.'},
  zettel1:{n:'Zettel',i:'zettel.png',paper:['Ein Zettel aus dem Lüftungsgitter','Fräulein Novak,<br><br>ich weiß, dass Sie es nicht waren. Ihr Füller wurde Ihnen gestohlen. Kommen Sie in den <b>Speisewagen</b> – dort finden Sie mehr.<br><br>Das Abteil neben Ihnen ist leer.<br><br>Der Schaffner verlässt seinen Platz nur ein einziges Mal: im <b>langen Tunnel</b>. Dann muss er alle Gangfenster schließen, wegen des Rauchs.<br><br>– Ein Freund']},
  puderdose:{n:'Puderdose',i:'puderdose.png',d:'Deine Puderdose. Im Deckel steckt ein kleiner, runder Spiegel.'},
- schuhloeffel:{n:'Schuhlöffel',i:'schuhloeffel.png',d:'Ein langer, flacher Schuhlöffel aus Messing. Dünn genug, um unter einer Tür durchzupassen.'}
+ schuhloeffel:{n:'Schuhlöffel',i:'schuhloeffel.png',d:'Ein langer, flacher Schuhlöffel aus Messing. Dünn genug, um unter einer Tür durchzupassen.'},
+ zettel2:{n:'Zettel',i:'zettel.png',paper:['Ein Zettel unter deiner Serviette','Fräulein Novak,<br><br>die Tischkarten lügen.<br><br>Fragen Sie sich, wer beim <b>Dessert</b> neben Ihrem Platz saß – neben Ihrem Füller.<br><br>– Ein Freund']},
+ rechnungen:{n:'Rechnungen',i:'rechnungen.png',get paper(){ return ['Rechnungen vom Spieß',bonsHTML()]; }},
+ loeschblatt:{n:'Löschblatt',i:'loeschblatt.png',get paper(){ return ['Löschblatt',loeschHTML(false)]; }}
 };
 
 /* ================= KAPITEL 1: DAS ABTEIL ================= */
@@ -96,7 +110,7 @@ function openWecker(){
   body.querySelectorAll('.nzD').forEach((d,k)=>d.textContent=k?weck[k]:weck[0]); };
  draw(); if(!can) return;
  const msg=body.querySelector('.nzMsg');
- body.addEventListener('click',e=>{
+ body.onclick=e=>{
   const b=e.target.closest('.nzW');
   if(b){ const k=+b.dataset.k, n=[24,6,10][k]; weck[k]=(weck[k]+(+b.dataset.d)+n)%n; sfx('click'); draw(); msg.textContent=''; return; }
   if(!e.target.closest('.nzSet')) return;
@@ -107,7 +121,7 @@ function openWecker(){
    setTimeout(win,3200); return; }
   sfx('no'); weckLock=Date.now()+5000;
   msg.innerHTML=tr('Du rechnest noch einmal nach … Nein. Um diese Zeit sitzt der Schaffner bestimmt auf seinem Klappsitz im Gang. Das wäre viel zu riskant.');
- });
+ };
 }
 function openSpiegel(){
  dialog('Im Spiegel',`<div style="border-radius:12px;overflow:hidden">${img('spiegel.jpg','width:100%;display:block')}</div><p>Du schiebst die offene Puderdose flach an den Spalt und kippst den Spiegel. Auf der anderen Seite, ganz unten an der Tür: ein <b>Fußriegel</b> aus Messing, fest in seine Öse geschoben.</p>`);
@@ -118,7 +132,6 @@ const R1={
  intro:['Oktober 1936. Der Nachtzug D 211 von Wien nach Triest kriecht durch die Nacht den Semmering hinauf.','Vor einer Stunde ist im Salonwagen die „Träne von Ragusa“ verschwunden – der berühmte Diamant der Gräfin Varga.','Neben der leeren Schatulle fand man einen grünen Füller. Deinen.','Der Schaffner hat dich in dein Abteil gesperrt. In Triest wartet bei Sonnenaufgang die Polizei.','Du bist Mila Novak, Reporterin. Und du hast nichts gestohlen.'],
  onStart(){ give('notizbuch'); },
  firstMsg:'Eingesperrt. Bei dir: dein <b>Notizbuch</b>. Tippe es unten zweimal an, um es zu lesen.',
- soon:'Kapitel 2: Der Speisewagen – bald verfügbar',
  combos:[],
  comboNo:{
   'fahrplan+zettel1':'Der Zettel sagt, <i>was</i> passiert, der Fahrplan, <i>wann</i> der Zug wo ist. Fehlt nur noch, <i>wo</i> der lange Tunnel liegt.',
@@ -187,6 +200,107 @@ const R1={
          :`<ellipse cx="543" cy="80" rx="170" ry="120" fill="url(#nzWarm)" class="flicker"/>`]; }
 };
 
+/* ================= KAPITEL 2: DER SPEISEWAGEN ================= */
+// Plätze: Tisch 1 = 1 (hinten Fenster), 2 (hinten Gang, Mila), 3 (vorn Fenster), 4 (vorn Gang); Tisch 2 = 5 (hinten), 6 (vorn).
+// Sitzordnung beim Dessert (wahr) – die Tischkarten zeigen noch die alte: 1 Lucia, 5 Gräfin.
+const LEUTE=['Gräfin','Lucia','Major','Lenz','Anton'];
+const SITZ={1:'Gräfin',3:'Major',4:'Lenz',5:'Lucia',6:'Anton'};
+const KARTE={1:'Lucia Ferri',2:'Mila Novak',3:'Major Hollenstein',4:'Dr. Felix Lenz',5:'Gräfin Varga',6:'Anton Weiss'};
+const BONS=[[1,'1 Stück Sachertorte','½ Flasche Champagner'],[2,'1 Mokka – nicht serviert, Gast gegangen'],[3,'2 × Slibowitz','1 Virginia-Zigarre'],[4,'1 Mineralwasser'],[5,'1 Kamillentee mit Honig'],[6,'1 Himbeerlimonade','1 Apfelstrudel']];
+const POST_CODE=['0','1','5','0'];   // Graz ab 1:50
+function bonsHTML(){
+ return papier(`<div style="text-align:center;font:700 15px Georgia,serif;color:#5a1e1e;letter-spacing:.05em">${tr('Speisewagen D 211')}</div>
+ <div style="text-align:center;font:italic 13px Georgia,serif;color:#5a4a40;margin-bottom:8px">${tr('Dessert und Getränke, nach dem Hauptgang')}</div>
+ ${BONS.map(([n,...z])=>`<div style="border-top:1px dashed #9a7a5a;padding:5px 2px;font:14px/1.35 Georgia,serif;color:#2a2416"><b style="color:#5a1e1e">${tf('Tisch {0} · Platz {1}',n<5?1:2,n)}</b><br>${z.map(x=>tr(x)).join('<br>')}</div>`).join('')}`);
+}
+// Löschblatt: grüne Schrift, spiegelverkehrt (im Spiegel lesbar)
+function loeschHTML(lesbar){
+ const zeilen=['Herr Ober – um 1 Uhr bitte','Futter für Bijou','in den Gepäckwagen.','Das Postschloss:','Abfahrt Graz!','I. V.'];
+ const t=zeilen.map((z,k)=>`<text x="${k===5?520:70}" y="${120+k*62}" font-family="'Brush Script MT','Segoe Script','Lucida Handwriting',cursive" font-size="${k===4?46:38}" fill="#1f6b33" opacity="${lesbar?.92:.7}">${tr(z)}</text>`).join('');
+ return `<div style="margin:-18px;position:relative;border-radius:6px;overflow:hidden">${img('loeschblatt_nah.jpg','width:100%;display:block')}
+ <svg viewBox="0 0 720 540" style="position:absolute;inset:0;width:100%;height:100%"><g transform="${lesbar?'rotate(-3 360 270)':'translate(720 0) scale(-1 1) rotate(-3 360 270)'}">${t}</g></svg></div>
+ <p style="margin:26px 0 0;font-style:normal">${tr(lesbar?'Im Spiegel der Puderdose wird die grüne Schrift lesbar.':'Rosa Löschpapier voller Kleckse. Darauf grüne Schrift – aber verkehrt herum. Spiegelschrift!')}</p>`;
+}
+const CHIP=[[23.1,41.9],[43,41.9],[21.2,68],[41.8,68],[79.8,41],[80.5,68]];
+let plan={1:null,3:null,4:null,5:null,6:null}, planLock=0;
+function openSitzplan(text){
+ const body=dialog('Sitzplan beim Dessert',`${text?`<p class="small" style="margin-top:0">${text}</p>`:''}
+ <p class="small" style="margin:4px 0 8px">${tr('Tippe auf einen Platz, um eine Person hinzusetzen. Platz 2 ist deiner.')}</p>
+ <div style="position:relative;border-radius:12px;overflow:hidden">${img('tische.jpg','width:100%;display:block')}
+ ${CHIP.map(([x,y],k)=>`<button class="nzChip" data-p="${k+1}" style="position:absolute;left:${x}%;top:${y}%;transform:translate(-50%,-50%);min-width:15%;padding:2px 4px;border-radius:7px;border:1.5px solid #6b4a1e;background:#f6ecd2e6;color:#2a1c0c;font:700 11.5px/1.1 Georgia,serif;box-shadow:0 2px 6px #0008"></button>`).join('')}</div>
+ <button class="btn pri nzPlanOk">${tr('Sitzplan prüfen')}</button><p class="nzPlanMsg small" style="min-height:2.6em"></p>`,'Zurück');
+ const draw=()=>body.querySelectorAll('.nzChip').forEach(c=>{ const n=+c.dataset.p; c.innerHTML=`<small style="font-weight:400;opacity:.7">${n}</small><br>${n===2?tr('Mila'):plan[n]?tr(plan[n]):'?'}`; });
+ draw(); const msg=body.querySelector('.nzPlanMsg');
+ body.onclick=e=>{
+  const c=e.target.closest('.nzChip');
+  if(c){ const n=+c.dataset.p; if(n===2){ msg.textContent=tr('Das war dein Platz – bis du vor dem Dessert gegangen bist.'); return; }
+   const k=plan[n]?LEUTE.indexOf(plan[n])+1:0; plan[n]=k<LEUTE.length?LEUTE[k]:null; sfx('click'); draw(); msg.textContent=''; return; }
+  if(!e.target.closest('.nzPlanOk')) return;
+  const v=Object.values(plan);
+  if(v.includes(null)){ msg.textContent=tr('Es fehlen noch Personen. Jeder Platz war besetzt.'); return; }
+  if(new Set(v).size<v.length){ msg.textContent=tr('Jede Person kann nur auf einem Platz sitzen.'); return; }
+  if(Date.now()<planLock){ msg.textContent=tr('Lies lieber noch einmal in Ruhe nach.'); return; }
+  if(Object.keys(SITZ).every(n=>plan[n]===SITZ[n])){ S.f.plan=1; sfx('chime'); closeDialog(); render();
+   say('Natürlich! Beim Dessert hat die <b>Gräfin</b> mit Lucia Ferri den Platz getauscht – die Tischkarten zeigen noch die alte Ordnung. Die Gräfin saß direkt neben deinem leeren Platz. <b>Neben deinem Füller.</b>'); return; }
+  sfx('no'); planLock=Date.now()+5000; msg.innerHTML=tr('Irgendetwas passt nicht zusammen. Vergleiche die Rechnungen, dein Notizbuch und die Reste auf den Tischen noch einmal.');
+ };
+}
+function platz(n,rest){
+ const text=tf('Tisch {0}, Platz {1}.',n<5?1:2,n)+' '+tr(rest)+' '+tf('Auf der Tischkarte steht: <b>{0}</b>.',KARTE[n]);
+ if(n===2&&!S.f.zettel2){ S.f.zettel2=1; give('zettel2'); render(); return text+' '+tr('Unter deiner Serviette steckt ein <b>Zettel</b>!'); }
+ if(has('rechnungen')&&!S.f.plan){ openSitzplan(text); return text; }
+ return text;
+}
+const R2={
+ title:'Der Speisewagen', chapter:'Kapitel 2', img:A('speisewagen.jpg'), introImg:A('intro2.jpg'),
+ intro:['23:52. Der Zug hat den Tunnel verlassen und rollt hinunter ins Mürztal.','Der Speisewagen ist leer. Hinter einem Vorhang schnarcht der Kellner.','Hier lag dein Füller, als du vor dem Dessert gegangen bist. Wer hat ihn genommen?'],
+ keep:['notizbuch','fahrplan','puderdose'],
+ firstMsg:'Der Speisewagen nach dem Abendessen. Du hast an <b>Tisch 1, Platz 2</b> gesessen – hinten links, am Gang.',
+ soon:'Kapitel 3: Der Gepäckwagen – bald verfügbar',
+ combos:[{a:'loeschblatt',b:'puderdose',t(){ S.f.gelesen=1; openPaperHTML('Im Spiegel',loeschHTML(true)); render(); return 'Im Spiegel steht da, in grüner Tinte: „Herr Ober – um 1 Uhr bitte Futter für Bijou in den Gepäckwagen. Das Postschloss: <b>Abfahrt Graz</b>! – I. V.“ <b>I. V. – Ilona Varga.</b> Und die Tinte ist grün. Deine Tinte.'; }}],
+ comboNo:{
+  'fahrplan+rechnungen':'Die Uhrzeiten auf dem Fahrplan helfen dir beim Sitzplan nicht weiter.',
+  'notizbuch+rechnungen':'Genau so geht es: Wer trinkt was – und was wurde an welchem Platz bestellt? Tippe auf einen Platz, um den Sitzplan aufzuzeichnen.',
+  'puderdose+rechnungen':'Die Rechnungen sind ganz normal geschrieben. Kein Grund für einen Spiegel.',
+  'puderdose+zettel2':'Der Zettel ist ganz normal geschrieben.',
+  'fahrplan+loeschblatt':'Erst musst du lesen können, was auf dem Löschblatt steht.',
+  'loeschblatt+notizbuch':'Du könntest das Löschblatt abschreiben – wenn du die Schrift lesen könntest.'
+ },
+ cuts:[],
+ hot:[
+  {id:'fenster',r:[0,160,212,450],act:()=>'Draußen glitzert die Mürz im Mondlicht. Der Zug rollt bergab, die Schienen singen.'},
+  {id:'vorhang',r:[300,195,140,300],act:()=>'Hinter dem schweren Vorhang schnarcht der Kellner auf einem Hocker. Wenn du ihn weckst, holt er sofort den Schaffner.',no:{rechnungen:'Den Kellner wecken und fragen? Dann bist du schneller wieder eingesperrt, als du „Dessert“ sagen kannst.'}},
+  {id:'vitrine',r:[440,240,115,195],act:()=>'Karaffen, Gläser, eine Flasche Slibowitz – fast leer. Der Major war fleißig.'},
+  {id:'spiess',r:[378,410,96,108],act(){ if(!S.f.bons){ S.f.bons=1; give('rechnungen'); render(); return 'Auf dem Spieß stecken die <b>Rechnungen</b> vom Dessert, säuberlich nach Plätzen. Du ziehst sie ab.'; } return 'Der Rechnungsspieß ist leer.'; }},
+  {id:'mappe',r:[458,462,160,72],act(){
+   if(S.f.loesch) return 'Briefpapier der Schlafwagengesellschaft. Sonst nichts.';
+   if(!S.f.plan) return 'Eine Schreibmappe für die Gäste: Briefpapier und ein <b>Löschblatt</b> voller Kleckse. Das kann von jedem sein.';
+   S.f.loesch=1; give('loeschblatt'); render(); return 'Die Gräfin saß neben deinem Füller. Hat sie damit geschrieben? Du nimmst das <b>Löschblatt</b> aus der Mappe: frische Abdrücke in <b>Grün</b> – der Farbe deiner Tinte!'; },
+   no:{puderdose:'Nimm das Löschblatt erst aus der Mappe.'}},
+  {id:'tuer',r:[652,248,186,400],act(){ openLock({title:'Das Postschloss',skin:{img:A('postschloss.jpg'),slots:[[34.1,60.2,7.6,13.6],[42.7,60.2,7.6,13.6],[51.1,60.2,7.6,13.6],[59.6,60.2,7.6,13.6]]},vals:['0','1','2','3','4','5','6','7','8','9'],show:c=>`<span style="font:700 clamp(20px,6vw,28px)/1 Georgia,serif;color:#3a2608">${c}</span>`,code:POST_CODE,start:[0,0,0,0],ok(){ S.f.offen=1; sfx('door'); render(); say('Klack! Das Schloss springt auf. Die Tür zum Gepäckwagen schwingt auf …'); setTimeout(win,2600); }});
+   return 'Die Tür zum Gepäckwagen. Ein schweres <b>Postschloss</b> mit vier Zahlenrädern.'; },
+   no:{loeschblatt:'Die Spiegelschrift verrät dir den Code nicht, solange du sie nicht lesen kannst.',puderdose:'Im Spiegel siehst du die Rückseite des Schlosses. Keine Zahlen.'}},
+  {id:'platz1',r:[122,676,186,156],act:()=>platz(1,'Ein Champagnerglas mit einem <b>kirschroten Lippenabdruck</b>, Krümel von Sachertorte.')},
+  {id:'platz2',r:[322,688,166,148],act:()=>platz(2,'Dein Platz. Deine Serviette, dein halbes Glas Rotwein. Der Füller ist weg.')},
+  {id:'platz3',r:[66,846,186,116],act:()=>platz(3,'Ein Aschenbecher mit einem <b>Zigarrenstummel</b>, ein leeres Schnapsglas.')},
+  {id:'platz4',r:[330,840,160,116],act:()=>platz(4,'Ein Glas <b>Wasser</b>, ein sauberer Teller. Kein Krümel.')},
+  {id:'platz5',r:[838,616,132,104],act:()=>platz(5,'Eine Teetasse – noch warm duftet es nach <b>Kamille</b>.')},
+  {id:'platz6',r:[896,660,140,126],act:()=>platz(6,'Ein Glas <b>Himbeerlimonade</b> mit Strohhalm. Daneben Strudelkrümel.')}
+ ],
+ hint(){ const f=S.f;
+  if(!f.zettel2) return ['Fang an deinem eigenen Platz an.','Dein Platz: Tisch 1, Platz 2 – links hinten, am Gang. Tippe ihn an.'];
+  if(!f.bons) return ['Wer saß beim Dessert wo? Der Kellner schreibt alles auf.','Auf der Bar steckt etwas auf einem Spieß.','Nimm die Rechnungen vom Spieß auf der Bar.'];
+  if(!f.plan) return ['Die Tischkarten zeigen die alte Sitzordnung. Wer saß beim Dessert wirklich wo?','Die Rechnungen sagen, was an welchem Platz bestellt wurde. Dein Notizbuch sagt, wer was trinkt. Tippe auf einen Platz, um den Sitzplan zu zeichnen.','Platz 1 Gräfin, 3 Major, 4 Lenz, 5 Lucia, 6 Anton.'];
+  if(!f.loesch) return ['Die Gräfin saß neben deinem Füller. Hat sie damit etwas geschrieben?','Auf der Bar liegt eine Schreibmappe.','Nimm das Löschblatt aus der Schreibmappe auf der Bar.'];
+  if(!f.gelesen) return ['Die grüne Schrift auf dem Löschblatt ist spiegelverkehrt.','Du hast etwas mit einem Spiegel dabei.','Kombiniere das Löschblatt mit der Puderdose.'];
+  return ['Das Postschloss: „Abfahrt Graz“. Wo steht, wann der Zug in Graz abfährt?','Schau in den Fahrplan: Graz, Spalte „ab“.','Graz ab 1:50 – stell das Postschloss an der Tür auf 0150.']; },
+ end:['Kapitel 2 geschafft','Klack. Hinter der Tür: Dunkelheit, der Geruch von Leder, Kohle und Postsäcken – und ein leises, empörtes Kläffen.<br><br>Bijou, der Hund der Gräfin. Was hat sie ihm in den Gepäckwagen geschickt? Du schlüpfst hinein und ziehst die Tür hinter dir zu.'],
+ ov(f){ const P=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`<defs><radialGradient id="nzWarm2"><stop offset="0" stop-color="#ffd690" stop-opacity=".3"/><stop offset="1" stop-color="#ffd690" stop-opacity="0"/></radialGradient></defs>
+   ${f.zettel2?P('p_serviette',318,742,274,124):''}${f.bons?P('p_spiess',372,420,108,92):''}${f.loesch?P('p_mappe',452,456,172,84):''}${f.offen?P('p_tuer2',636,236,216,436):''}`,
+   `<ellipse cx="68" cy="610" rx="120" ry="90" fill="url(#nzWarm2)" class="flicker"/><ellipse cx="1020" cy="560" rx="100" ry="80" fill="url(#nzWarm2)" class="flicker"/>`]; }
+};
+
 return {
  id:'nachtzug',
  title:'Nachtzug nach Triest',
@@ -196,7 +310,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1],
+ rooms:[R1,R2],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

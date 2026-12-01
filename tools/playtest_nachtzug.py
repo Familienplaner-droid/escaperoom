@@ -58,6 +58,38 @@ with sync_playwright() as p:
     for _ in range(3): pg.click('.nzW[data-k="2"][data-d="-1"]')   # 0 -> 7 (rückwärts)
     snap('n_wecker_47.png'); pg.click('.nzSet'); pg.wait_for_timeout(400); msg('Richtig:')
     pg.wait_for_timeout(3600); print('ENDE1:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end1.png')
+    # ===== Kapitel 2 =====
+    pg.click('#bNext')
+    pg.wait_for_timeout(5500); snap('n_intro2.png'); pg.click('#bIntro'); pg.wait_for_timeout(500)
+    snap('n_k2_start.png'); hint('K2 Start')
+    print('Inventar:', pg.evaluate("[...document.querySelectorAll('.slot[data-i]')].map(e=>e.dataset.i)"))
+    hot('mappe'); msg('Mappe vorher:'); hot('platz1'); msg('Platz1 vorher:')
+    hot('platz2'); msg('Platz2:'); item('zettel2'); item('zettel2'); snap('n_zettel2.png'); close()
+    hot('tuer'); snap('n_postschloss.png'); pg.click('#bLockOpen'); pg.wait_for_timeout(200); close(); msg('Schloss 0000:')
+    hot('spiess'); msg('Spieß:'); item('rechnungen'); item('rechnungen'); snap('n_bons.png'); close()
+    item('notizbuch'); item('notizbuch'); snap('n_notiz_k2.png'); close()
+    item('notizbuch'); item('rechnungen'); msg('Kombi:')
+    hot('platz3'); snap('n_sitzplan_leer.png')
+    def setze(p, name):
+        for _ in range(8):
+            if pg.inner_text(f'.nzChip[data-p="{p}"]').split()[-1] == name: return
+            pg.click(f'.nzChip[data-p="{p}"]'); pg.wait_for_timeout(40)
+    # falsch: Tischkarten glauben
+    for p_, n_ in ((1,'Lucia'),(3,'Major'),(4,'Lenz'),(5,'Gräfin'),(6,'Anton')): setze(p_, n_)
+    pg.click('.nzPlanOk'); pg.wait_for_timeout(200); print('Plan falsch:', pg.inner_text('.nzPlanMsg')); snap('n_sitzplan_falsch.png'); close()
+    hot('platz4'); pg.wait_for_timeout(5200)
+    print('Plan erhalten?', pg.inner_text('.nzChip[data-p="1"]'))
+    setze(1, 'Gräfin'); setze(5, 'Lucia')
+    print('Chips:', [pg.inner_text(f'.nzChip[data-p="{k}"]').replace(chr(10),' ') for k in (1,3,4,5,6)])
+    snap('n_sitzplan_richtig.png'); pg.click('.nzPlanOk'); pg.wait_for_timeout(300); msg('Plan:')
+    hot('mappe'); msg('Mappe:'); item('loeschblatt'); item('loeschblatt'); snap('n_loesch.png'); close()
+    item('loeschblatt'); item('puderdose'); snap('n_loesch_spiegel.png'); close(); msg('Spiegel:')
+    hint('K2 Schloss')
+    hot('tuer'); pg.click('.ringBtn') if False else None
+    for k, d in enumerate([0,1,5,0]):
+        for _ in range(d): pg.click(f'#rings button[data-r="{k}"][data-d="1"]')
+    snap('n_postschloss_0150.png'); pg.click('#bLockOpen'); pg.wait_for_timeout(400); msg('Schloss:'); snap('n_k2_offen.png')
+    pg.wait_for_timeout(3000); print('ENDE2:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end2.png')
     print('Fehler:', errs)
     print('trMiss:', pg.evaluate('[...window.__trMiss].slice(0,10)'))
     b.close()

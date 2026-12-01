@@ -110,8 +110,13 @@ Ende: Wecker summt unterm Kissen, der Zug donnert in den Tunnel, Rauch, Mila hus
 Raum: leerer Speisewagen nach dem Dinner. Tisch A (4 Plätze, Milas Tisch) und Tisch B (2 Plätze) noch nicht abgeräumt
 (Gläser, Aschenbecher, Tischkarten), Bar mit Rechnungsspieß und Schreibmappe, Vorhang zur Anrichte (Kellner schnarcht),
 Stirntür zum Gepäckwagen mit **Postschloss (4 Ziffern)**, Fenster (Mürztal im Mond).
-Sitzordnung (wahr): A1 Gräfin · A2 **Mila** · A3 Major · A4 Lenz · B1 Lucia · B2 Anton.
-Tischkarten (falsch): A1 „Lucia Ferri“, B1 „Gräfin Varga“ – die beiden haben getauscht.
+Plätze: Tisch 1 = 1 (hinten Fenster), 2 (hinten Gang, **Mila**), 3 (vorn Fenster), 4 (vorn Gang); Tisch 2 = 5 (hinten), 6 (vorn).
+Mila ist **vor dem Dessert** gegangen (Kopfweh), ihr Füller blieb liegen – darum weiß sie nicht, wer danach neben ihr saß.
+Sitzordnung beim Dessert (wahr): 1 Gräfin · 3 Major · 4 Lenz · 5 Lucia · 6 Anton.
+Tischkarten (alte Ordnung): 1 „Lucia Ferri“, 5 „Gräfin Varga“ – die beiden haben zum Dessert getauscht.
+Rechnungen (Dessert & Getränke): 1 Sachertorte, Champagner · 2 Mokka nicht serviert · 3 2× Slibowitz, Zigarre · 4 Mineralwasser ·
+5 Kamillentee mit Honig · 6 Himbeerlimonade, Apfelstrudel. Notizbuch: Gräfin nur Champagner/Lippenstift · Lucia kein Alkohol, nichts Kaltes ·
+Major Slibowitz/Zigarre · Lenz kein Alkohol, kein Zucker · Anton kein Alkohol, nascht.
 1. Milas Platz: unter der Serviette **Zettel „Ein Freund“**: „Die Tischkarten lügen. Wer saß wirklich neben Ihnen?“
 2. Bar → **Rechnungen** (pro Platz: Getränke und Speisen).
 3. Notizbuch: neue Einträge zu den Gewohnheiten (Gräfin nur Champagner, kirschroter Lippenstift; Lucia schont die
@@ -120,11 +125,11 @@ Tischkarten (falsch): A1 „Lucia Ferri“, B1 „Gräfin Varga“ – die beide
 4. Plätze ansehen: Reste (Glas mit kirschrotem Lippenstift, Zigarrenstummel, Teetasse …).
 5. **Spezialrätsel Sitzplan**: 5 Namen auf 5 Plätze legen (Mila steht fest), geprüft erst wenn alle liegen.
    Hinweise: Rechnungen (Platz → Bestellung) + Notizbuch (Person → Gewohnheit) + Reste am Platz. Tischkarten = Falle.
+   Der Sitzplan öffnet sich beim Antippen eines Platzes, sobald man die Rechnungen hat.
    Richtig → „Neben dir saß die Gräfin!“ Notizbuch ergänzt.
-6. Jetzt erinnert sich Mila: Die Gräfin hat beim Dessert etwas geschrieben – mit einem **grünen** Füller – und es mit dem
-   Löschblatt der Schreibmappe getrocknet. Schreibmappe → **Löschblatt** (vorher: „nur Kleckse“).
-7. Löschblatt ist spiegelverkehrt → mit der **Puderdose** kombinieren → lesbar: „Bijou → Gepäckwagen.
-   Postschloss = Abfahrt Graz.“ (Grüne Tinte = Milas Füller → Beweisstück.)
+6. Jetzt erst ist das Löschblatt interessant: Schreibmappe → **Löschblatt** mit grünen Abdrücken (vorher: „Kleckse von jedem“).
+7. Löschblatt ist spiegelverkehrt → mit der **Puderdose** kombinieren → lesbar: „Herr Ober – um 1 Uhr bitte Futter für Bijou
+   in den Gepäckwagen. Das Postschloss: Abfahrt Graz! – I. V.“ (Grüne Tinte = Milas Füller → Beweisstück.)
 8. Fahrplan: Graz ab 1:50 → Postschloss **0150**. Hinweise: Löschblatt + Fahrplan.
 Ende: Hinter der Tür: Dunkelheit, Postsäcke, ein leises Kläffen.
 
@@ -205,12 +210,14 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 
 ## Stand
 - Konzept v1 freigegeben (01.12.2026).
-- **Kapitel 1 (Abteil) eingebaut** und im Regal angemeldet (`www/books/index.js`), wartet auf Test des Nutzers.
-  - Bildaufbereitung: `tools/nachtzug_bilder1.py <quellordner> www/books/nachtzug/img/` (01 hell, 02 dunkel, 03/04 „erledigt“,
-    05 Intro, 06 Spiegelblick, 07 Wecker, 08 Papier, 09–14 Icons). Patches p_gitter, p_muenze, p_loeffel, p_tuer (+`_d`).
-  - Durchspiel-Test: `tools/playtest_nachtzug.py` (Kap. 1 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
-  - Fahrplan `FAHRPLAN` + `fahrplanHTML()` und Papier `papier.jpg` sind für alle Kapitel angelegt. Streckenkarte `streckeHTML()` (SVG).
-    Notizbuch `notizHTML()` wächst mit `S.room`/Flags – in jedem Kapitel ergänzen.
-  - Wecker-Oberfläche `openWecker()` (Zifferblatt als SVG auf wecker.jpg, Prüfung erst bei „Wecker stellen“, 5 s Sperre).
-  - Cover vorläufig = abteil.jpg. i18n-Dateien sind noch leer (`{}`), Übersetzung erst am Ende.
-- Nächster Schritt: Bild-Prompts Kapitel 2 (Speisewagen).
+- **Kapitel 1 (Abteil)** eingebaut, vom Nutzer getestet (ok).
+- **Kapitel 2 (Speisewagen)** eingebaut, wartet auf Test des Nutzers.
+- Technik:
+  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), jeweils `<quellordner> www/books/nachtzug/img/`
+    mit den Bildern in Prompt-Reihenfolge 01, 02, …
+  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1 + 2 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
+  - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`, Notizbuch `notizHTML()` (wächst mit `S.room`/Flags – in jedem Kapitel ergänzen).
+  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
+    Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
+  - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.
+- Nächster Schritt: Bild-Prompts Kapitel 3 (Gepäckwagen).
