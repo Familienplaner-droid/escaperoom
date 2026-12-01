@@ -40,5 +40,96 @@ Noten, Zimmernummern, Symbole. Die Leuchtreklame bleibt „HOTEL“ (in allen f�
 Cover: Grand Hotel im Nebel am See, ein einziges Fenster erleuchtet, kleine Silhouette darin.
 Finale: Dachterrasse im Sonnenaufgang, der See klar, ein Notenblatt im Wind.
 
+## Ausgearbeitetes Konzept (Entwurf, wartet auf Freigabe)
+
+### Geschichte und Figuren
+- **Du** – Nachname **Brandt**. Der Schlüsselanhänger von Zimmer 13 trägt deinen Namen.
+- **Lotte Brandt** (10) – Geist, verspielt, einsam. Am 31. Oktober 1958 schloss das Hotel über Nacht
+  (Nebel, Hochwasser, alle Gäste mussten fort). Lotte durfte ihr Lied nicht zu Ende spielen; im Winter
+  darauf wurde sie krank. Seitdem wartet sie. Sie versteckt Dinge, malt Zeichnungen (ohne Worte), zeigt
+  sich in Spiegeln.
+- **Grete Brandt** – Lottes kleine Schwester = deine Großmutter. Taucht nur im Gästebuch (Kap. 1:
+  „Familie Brandt mit Töchtern Lotte und Grete, Zi. 13“) und im Finale (Foto) auf.
+- **Lottes Lied**: 5 Notenblätter (eins pro Kapitel). Noten als SVG auf Notenlinien; die Tasten am Klavier
+  tragen Lottes **Farbaufkleber**, ihre **Klavierfibel** ordnet Notenposition → Farbe zu. Keine Notennamen
+  (do-re-mi/B-H wären sprachabhängig).
+
+### Kapitel 1 – Die Lobby (leichter, ca. 10 Schritte)
+Ziel: Aufzug in den 1. Stock. Spezial: Schlüsselbrett-Ansicht. Code, Kombinieren, Licht (Strom an).
+1. Tresen: Schlüssel 13 verschwindet (Kichern, Licht flackert). Dort liegt **Zeichnung (linke Hälfte)**:
+   Schlüsselbrett, vier Haken durchgekreuzt, Pfeil.
+2. Gästebuch (auf dem Tresen): darin steckt **Zeichnung (rechte Hälfte)**: Pfeil → Portierschublade, kleine Uhren.
+   Letzte Seite 31.10.1958: Ankünfte mit Uhrzeit – Zi. 6 (16:10), Zi. 2 (17:30), Zi. 9 (18:05),
+   Zi. 4 (19:20), Zi. 3 (20:00), Zi. 7 (20:45), Zi. 13 Familie Brandt (21:30).
+3. Kombi Hälften → **Lottes Zeichnung**: „fehlende Schlüssel → Schublade, sortiert nach Uhrzeit“.
+4. Schlüsselbrett (Spezialansicht, Nummern als SVG): leer sind die Haken **2, 4, 7, 9** (6 und 3 hängen).
+5. Portierschublade, 4-stellig: **2947** (Hinweise: Zeichnung = Methode, Brett = welche, Gästebuch = Reihenfolge).
+   Inhalt: **Sicherung**, **Uhrschlüssel**.
+6. Standuhr + Uhrschlüssel: Glastür auf, Uhr schlägt 13-mal → **Liftschlüssel** (hing am Pendel).
+7. Sicherungskasten + Sicherung → 8. Hauptschalter: Kronleuchter an (Bildwechsel), Aufzug hat Strom.
+9. Rufknopf: Kabine kommt herunter, Gitter auf. 10. Liftschlüssel ins Bedienpult → Fahrt nach oben.
+Ende: In der Kabine liegt Schlüssel 13 – und **Notenblatt 1**. Lotte will spielen.
+Gegenstände: zeichnungL, zeichnungR, zeichnung, sicherung, uhrschluessel, liftschluessel, notenblatt1 (→ Kap. 3).
+
+### Kapitel 2 – Zimmer 13 (ca. 10 Schritte)
+Ziel: Tür, die hinter dir zufiel. Spezial: Puppenhaus (Miniatur des Hotels; was du darin änderst, passiert im echten Raum). Licht, Kombi, Symbolschloss.
+1. Puppenhaus öffnen (Spezialansicht). 2. Mini-Vorhänge in Mini-Zimmer 13 aufziehen → die echten Vorhänge
+   gehen auf, Mondlicht flutet den Raum (Bildwechsel).
+3. Unter dem Bett (vorher stockdunkel) → **Spieluhrschlüssel**. 4. Spieluhr vom Kaminsims nehmen.
+5. Kombi Spieluhr + Schlüssel → sie spielt Lottes Melodie; Lotte erscheint im Spiegel, haucht ihn von innen an,
+   ihr Finger malt 4 Kinderbildchen mit Pfeilen: **Fenster → Bett → Schrank → Tür** (SVG).
+6. Möbel antippen: jedes trägt ein geschnitztes Symbol (Fenstergriff Mond, Bettpfosten Stern, Schrank Vogel,
+   Tür Schlüssel; Köder: Nachttisch Herz, Kommode Blume).
+7. Lottes Kinderkoffer, 4 Symbolringe (je 6 Symbole): **Mond, Stern, Vogel, Schlüssel**
+   (Hinweise: Spiegel = Reihenfolge der Möbel, Möbel = Symbole). Inhalt: **Puppe**, **Notenblatt 2**.
+8. Puppe ins Mini-Bett im Puppenhaus → Lotte lacht, die echte Tür springt auf.
+Gegenstände: spieluhrschluessel, spieluhr, puppe, notenblatt2 (→ Kap. 3).
+
+### Kapitel 3 – Der Ballsaal (ca. 11 Schritte)
+Ziel: Lottes Liedanfang auf dem Flügel spielen. Spezial: Klaviatur (Melodie). Kombi, Licht (dunkle Bühne).
+1. Flügel: 3 Tasten fehlen. 2. Klavierbank → **Klavierfibel** (Notenposition ↔ Aufkleberfarbe).
+3. Garderobe, Mantel des Kapellmeisters → **Taste A**, **Streichhölzer**.
+4. Grammophon (Feder gebrochen) → **Kurbel** abnehmen. 5. Kurbel an Wandwinde → Kronleuchter senkt sich →
+   **Taste B** (hing daran) und **Kerze**.
+6. Kombi Kerze + Streichhölzer → **brennende Kerze**. 7. Bühnenvorhang auf; Bühne stockdunkel →
+   mit Kerze: unter Lottes Kinderstuhl **Taste C**.
+8. Tasten A, B, C einsetzen. 9. Melodie spielen (8 Töne aus Notenblatt 1 + 2; Rückmeldung erst nach dem 8. Ton).
+   Hinweise: Notenblätter (Noten) + Fibel (Farben) + Tasten (Aufkleber).
+Ende: Geisterhände spielen mit, im Flügel liegt **Notenblatt 3**; hinter der Bühne öffnet sich der Wäscheaufzug-Schacht/Personaltreppe nach unten.
+Gegenstände: kurbel, tasteA/B/C, kerze, kerzeAn, streich (→ Kap. 4), fibel (→ Kap. 5), notenblatt3 (→ Kap. 5).
+
+### Kapitel 4 – Wäscherei und Keller (ca. 12 Schritte)
+Ziel: Wäscheaufzug zum Dach. Spezial: Kessel mit Manometern. Zahlencode, Kombi, Feuer.
+1. **Wäschestange** (Stange mit Haken) aus der Ecke. 2. Damit die hohe Wäscheleine herunterziehen →
+   Heizerjacke → **Schuppenschlüssel**. 3. Bootsschuppen-Tür (Nebel, See, Kohlenhaufen) aufschließen.
+4. **Kohlenschaufel** am Kessel nehmen → 5. an der Kohle benutzen → **Schaufel mit Kohle** → 6. in den Kessel.
+7. Wäschekorb → **Zeitung**. 8. Kombi Zeitung + Streichhölzer → **Fidibus** → 9. Kessel anzünden.
+10. Dampf: die Dampfmangel läuft an, das eingeklemmte Laken kommt frei → **Notenblatt 4**.
+11. Heizerbuch: „Wäscheaufzug: Code = Druck, dann Temperatur, bei Volllast“. Manometer (vorher auf 0):
+    Druck **12**, Temperatur **85** → Wäscheaufzug-Schloss **1285** (Hinweise: Buch + Anzeigen; Anzeigen erst nach dem Feuer).
+Gegenstände: waeschestange (→ Kap. 5), schuppenschluessel, schaufel, schaufelKohle, zeitung, fidibus, notenblatt4 (→ Kap. 5).
+
+### Kapitel 5 – Die Dachterrasse (ca. 10 Schritte + Finale)
+Ziel: Lied zu Ende spielen auf Lottes Pianino im Musikpavillon (statt Rückweg in den Ballsaal – alles an einem Ort).
+Spezial: Blick vom Wasserturm, Pianino. Buchstabenschloss (H O T E L – in allen Sprachen gleich).
+1. Werkzeugkiste → **Zange**. 2. Schaltkasten der Leuchtreklame ist mit Draht zugebunden → Zange.
+3. Hebel → „HOTEL“ glüht rot im Nebel, aber von hier unten nur ein Schimmer.
+4. Feuerleiter am Wasserturm hochgeklappt → mit der Wäschestange herunterziehen. 5. Hinauf: über dem Nebel
+   siehst du die Reklame – jeder Buchstabe blinkt verschieden oft (T 1×, H 2×, L 3×, E 4×, O 5×).
+   Oben am Geländer: **Notenblatt 5**.
+6. Pavillon: Lottes **Zeichnung** – die Reklame, unter jedem Buchstaben Blink-Punkte, Pfeil zum Pianino-Schloss
+   mit 1…5 Punkten. 7. Pianino-Schloss (5 Buchstabenringe): **T H L E O**.
+8. Lotte spielt den Anfang, du spielst Teil 3–5 (12 Töne, Notenblätter 3–5 + Fibel; Rückmeldung am Ende).
+Finale: Nebel weicht, Morgensonne über dem klaren See. Im Pianino ein Foto: Lotte und Grete, 1958 –
+„Grete“ ist deine Großmutter. Lotte winkt und verblasst; ein Notenblatt fliegt im Wind davon.
+Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt4).
+
+### Geprüft
+- Jede Lösung hat ≥ 2 Hinweise: 2947 (Zeichnung + Brett + Gästebuch), Symbole (Spiegel + Möbel),
+  Melodie 1 (Notenblätter + Fibel + Aufkleber), 1285 (Heizerbuch + Manometer), THLEO (Blinken + Zeichnung),
+  Melodie 2 (Notenblätter + Fibel).
+- Rückmeldung immer erst nach vollständiger Eingabe. Jeder Gegenstand wird gebraucht (Kette oben).
+
 ## Stand
-Noch nicht begonnen.
+- Konzept ausgearbeitet (siehe oben), **wartet auf Freigabe** durch den Nutzer.
+- Noch keine Bilder, kein Code.
