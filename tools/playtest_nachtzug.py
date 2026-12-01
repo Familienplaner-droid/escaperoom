@@ -1,0 +1,63 @@
+# Spielt „Nachtzug nach Triest“ durch und macht Bildschirmfotos (Präfix n_).
+# Aufruf: im Zielordner  python3 tools/playtest_nachtzug.py http://localhost:8765/ [de|en|fr|es|pt] [breite höhe]
+from playwright.sync_api import sync_playwright
+import sys
+url = sys.argv[1]; LANG = sys.argv[2] if len(sys.argv) > 2 else 'de'
+VW, VH = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (360, 640)
+with sync_playwright() as p:
+    b = p.chromium.launch(); pg = b.new_page(viewport={'width': VW, 'height': VH}, device_scale_factor=3)
+    errs = []; pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('response', lambda r: errs.append('404 ' + r.url) if r.status == 404 else None)
+    pg.goto(url); pg.evaluate(f"localStorage.clear();localStorage.setItem('eb:lang','{LANG}');localStorage.setItem('eb:tutorial','1')"); pg.reload(); pg.evaluate('window.__trMiss=new Set()'); pg.wait_for_timeout(800)
+    pg.screenshot(path='n_lib.png')
+    pg.click('.bk[data-k="4"]'); pg.wait_for_timeout(300); pg.screenshot(path='n_book.png')
+    pg.click('#bPlay'); pg.wait_for_timeout(7000); pg.screenshot(path='n_intro1.png'); pg.click('#bIntro'); pg.wait_for_timeout(500)
+    def hot(i): pg.click(f'.h[data-id="{i}"]', force=True); pg.wait_for_timeout(180)
+    def item(i): pg.click(f'.slot[data-i="{i}"]'); pg.wait_for_timeout(60)
+    def close():
+        for m in pg.query_selector_all('.modal.on [data-close]'): m.click()
+        pg.wait_for_timeout(150)
+    def msg(t=''): pg.wait_for_timeout(150); print(t, pg.inner_text('#msg').replace('\n', ' ')[:170])
+    def hint(t):
+        pg.click('#bHint'); pg.wait_for_timeout(150)
+        if pg.query_selector('#bHintGo') and 'Werbung' not in pg.inner_text('#bHintGo'): pg.click('#bHintGo'); pg.wait_for_timeout(200)
+        print('HINT', t, pg.inner_text('#hintBody').replace('\n', ' | ')[:220]); pg.click('#bNo'); pg.wait_for_timeout(100)
+    def snap(n): pg.wait_for_timeout(250); pg.screenshot(path=n)
+    # ===== Kapitel 1 =====
+    snap('n_k1_start.png'); hint('Start')
+    item('notizbuch'); item('notizbuch'); snap('n_notiz.png'); close()
+    # Falsche Wege / Abkürzungen
+    hot('gangtuer'); msg('Gangtür 1:'); hot('gangtuer'); msg('Gangtür 2:')
+    hot('vtuer'); msg('VTür hell:'); hot('gitter'); msg('Gitter:')
+    hot('wecker'); snap('n_wecker_vorher.png'); close(); msg('Wecker vorher:')
+    hot('bild'); snap('n_strecke.png'); close()
+    hot('muenze'); msg('Münze:')
+    item('muenze'); hot('gangtuer'); msg('Münze Gangtür:')
+    item('muenze'); hot('gitter'); msg('Münze Gitter:'); snap('n_k1_gitter.png')
+    item('zettel1'); item('zettel1'); snap('n_zettel.png'); close()
+    hot('mantel'); msg('Mantel:'); hot('loeffel'); msg('Löffel:')
+    item('puderdose'); hot('vtuer'); msg('Dose hell:')
+    item('schuhloeffel'); hot('vtuer'); msg('Löffel hell:')
+    hint('vor Dunkel')
+    hot('schalter'); msg('Schalter:'); snap('n_k1_dunkel.png')
+    item('schuhloeffel'); hot('vtuer'); msg('Löffel ohne Riegel:')
+    item('puderdose'); hot('vtuer'); snap('n_spiegel.png'); close(); msg('Dose dunkel:')
+    hint('Riegel gesehen')
+    item('schuhloeffel'); hot('vtuer'); msg('Löffel:'); snap('n_k1_tuer_d.png')
+    hot('schalter'); msg('Licht an:'); snap('n_k1_tuer.png')
+    hot('nachbar'); msg('Nachbar:')
+    item('fahrplan'); item('fahrplan'); snap('n_fahrplan.png'); close()
+    item('notizbuch'); item('notizbuch'); snap('n_notiz2.png'); close()
+    item('fahrplan'); item('zettel1'); msg('Kombi:')
+    hint('Wecker')
+    hot('wecker'); snap('n_wecker.png')
+    pg.click('.nzSet'); pg.wait_for_timeout(200); print('Falsch:', pg.inner_text('.nzMsg')[:120])
+    pg.click('.nzSet'); pg.wait_for_timeout(200); print('Sperre:', pg.inner_text('.nzMsg')[:120])
+    pg.wait_for_timeout(5200)
+    # 23:30 -> 23:47 : Zehner +1, Minute +7 ... start ist 23:30
+    pg.click('.nzW[data-k="1"][data-d="1"]')
+    for _ in range(3): pg.click('.nzW[data-k="2"][data-d="-1"]')   # 0 -> 7 (rückwärts)
+    snap('n_wecker_47.png'); pg.click('.nzSet'); pg.wait_for_timeout(400); msg('Richtig:')
+    pg.wait_for_timeout(3600); print('ENDE1:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end1.png')
+    print('Fehler:', errs)
+    print('trMiss:', pg.evaluate('[...window.__trMiss].slice(0,10)'))
+    b.close()

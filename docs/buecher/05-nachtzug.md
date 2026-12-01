@@ -205,4 +205,12 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 
 ## Stand
 - Konzept v1 freigegeben (01.12.2026).
-- Kapitel 1: Bild-Prompts geliefert (01–14, Upload in dieser Reihenfolge), warte auf Bilder.
+- **Kapitel 1 (Abteil) eingebaut** und im Regal angemeldet (`www/books/index.js`), wartet auf Test des Nutzers.
+  - Bildaufbereitung: `tools/nachtzug_bilder1.py <quellordner> www/books/nachtzug/img/` (01 hell, 02 dunkel, 03/04 „erledigt“,
+    05 Intro, 06 Spiegelblick, 07 Wecker, 08 Papier, 09–14 Icons). Patches p_gitter, p_muenze, p_loeffel, p_tuer (+`_d`).
+  - Durchspiel-Test: `tools/playtest_nachtzug.py` (Kap. 1 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
+  - Fahrplan `FAHRPLAN` + `fahrplanHTML()` und Papier `papier.jpg` sind für alle Kapitel angelegt. Streckenkarte `streckeHTML()` (SVG).
+    Notizbuch `notizHTML()` wächst mit `S.room`/Flags – in jedem Kapitel ergänzen.
+  - Wecker-Oberfläche `openWecker()` (Zifferblatt als SVG auf wecker.jpg, Prüfung erst bei „Wecker stellen“, 5 s Sperre).
+  - Cover vorläufig = abteil.jpg. i18n-Dateien sind noch leer (`{}`), Übersetzung erst am Ende.
+- Nächster Schritt: Bild-Prompts Kapitel 2 (Speisewagen).
