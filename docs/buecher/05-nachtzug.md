@@ -41,7 +41,7 @@ deutschen Wortes. Namen der Figuren bleiben in allen Sprachen gleich.
 Cover: Schlafwagenzug bei Nacht auf einem Viadukt, ein Abteilfenster erleuchtet, Mond über den Bergen.
 Finale: Bahnsteig in Triest im Morgenrot, Mila mit Notizbuch.
 
-## Konzept (v1 – Entwurf, wartet auf Freigabe)
+## Konzept (v1 – freigegeben 01.12.2026)
 
 ### Figuren
 - **Du: Mila Novak**, 27, Reporterin beim „Wiener Tagblatt“. Wollte die Gräfin interviewen, wurde abgewiesen.
@@ -204,4 +204,5 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
   K5 Notizbuch, Fahrplan, Löschblatt, Halsband, Telegramm, Codebuch, Police.
 
 ## Stand
-- Konzept v1 geschrieben (01.12.2026), **wartet auf Freigabe** durch den Nutzer. Noch kein Code, keine Bilder.
+- Konzept v1 freigegeben (01.12.2026).
+- Kapitel 1: Bild-Prompts geliefert (01–14, Upload in dieser Reihenfolge), warte auf Bilder.
