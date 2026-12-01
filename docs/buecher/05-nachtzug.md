@@ -215,11 +215,14 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 - **Kapitel 3 (Gepäckwagen)** eingebaut, wartet auf Test des Nutzers. Waage: Waage antippen → Koffer wählen → Laufgewicht schieben
   (gezeichneter Balken unter dem Bild, Zunge zeigt hoch/runter/waagerecht). Beweis = Gepäckliste gelesen + beide Koffer gewogen.
 - Technik:
-  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), `tools/nachtzug_bilder3.py` (Kap. 3), jeweils `<quellordner> www/books/nachtzug/img/`
+  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), `tools/nachtzug_bilder3.py` (Kap. 3), `tools/nachtzug_bilder4.py` (Kap. 4), jeweils `<quellordner> www/books/nachtzug/img/`
     mit den Bildern in Prompt-Reihenfolge 01, 02, …
-  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1–3 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
+  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1–4 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
   - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`. Notizbuch `notizHTML()` hat **Seiten zum Umblättern** (öffnet auf der neuesten); pro Kapitel eine neue Seite anhängen.
-  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
+  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3), `openSekretaer()` (K4) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
     Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
   - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.
-- Kapitel 4: Bild-Prompts geliefert (01 Raum, 02 erledigt, 03 Sekretär mit 6 Medaillons, 04 Briefkopf mit Wappen, 05 Blick durch die Lupe, 06 Hundeporträt, 07 Intro, 08–10 Icons Lupe/Police/Codebuch), warte auf Bilder. Statt Porträt der Gräfin: Ölbild von Bijou (keine Personen im Bild). Telegrammformular `telegrammblatt.jpg` wiederverwenden.
+- **Kapitel 4 (Salonwagen)** eingebaut, wartet auf Test des Nutzers. Statt Porträt der Gräfin: Ölbild von Bijou (Halsband ohne Stein).
+  Sekretär-Rätsel: 6 Medaillons als große Tasten (`med0..5.webp`), Lösung Hirsch, Krone, Rose, Stern. Sieg = Träne erkannt (Lupe+Halsband nach Police)
+  UND Ort entschlüsselt (Codebuch+Telegramm, dann Fahrplan+Telegramm → Villa Opicina).
+- Nächster Schritt: Bild-Prompts Kapitel 5 (Lokomotive).

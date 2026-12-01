@@ -75,6 +75,13 @@ function notizHTML(){
   if(S.room>2||S.f.beweis) t+=p('<b>Die Anhänger sind vertauscht!</b> Der Koffer „Ferri“ gehört in Wahrheit der Gräfin. Er soll nach Venedig – unter falschem Namen.');
   if(S.room>2||S.f.telegramm) t+=p('Im Koffer: ein Telegramm von „B.“ aus Triest. Nur Zahlen: <b>4711 · 2316 · 14</b>. Ein Code?');
   seiten.push(h('Im Gepäckwagen')+t); }
+ if(S.room>=3&&(S.f.anton||S.f.fach||S.f.decoded||S.room>3)){ let t='';
+  if(S.room>3||S.f.anton) t+=p('Der Zettel in der Schreibmaschine ist mit „Ein Freund“ unterschrieben. <b>Der Freund ist Anton Weiss!</b>');
+  if(S.room>3||S.f.fach) t+=p('Im Geheimfach: eine <b>Versicherungspolice</b> über 2 000 000 Schilling für die Träne – zahlbar bei Diebstahl. Abgeschlossen drei Wochen vor der Reise!');
+  if(S.room>3||S.f.decoded) t+=p('Das Telegramm, entschlüsselt: <b>4711</b> = „Die Ware reist mit dem Hund“. <b>2316</b> = „Abholung im Gepäckwagen“. <b>14</b> = Zeile 14 im Fahrplan.');
+  if(S.room>3||S.f.ort) t+=p('Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22. Der letzte Halt vor Triest!');
+  if(S.room>3||S.f.traene) t+=p('<b>Der „Glasstein“ an Bijous Halsband ist die Träne von Ragusa!</b> Unter der Lupe: der Einschluss in Form eines Sterns, genau wie in der Police beschrieben.');
+  seiten.push(h('Im Salonwagen')+t); }
  const n=seiten.length, btn=(d,t)=>`<button class="nzBlatt" data-d="${d}" style="min-width:44px;min-height:40px;border-radius:10px;border:1px solid #8a6a3a;background:#efe0bd;color:#5a1e1e;font:700 20px Georgia,serif">${t}</button>`;
  return `<div class="nzBuch" data-n="${n}" data-s="${n-1}">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;border-bottom:1px solid #b9a27a;padding-bottom:8px;font-style:normal">
@@ -103,6 +110,9 @@ const ITEMS={
  wurst:{n:'Wurst',i:'wurst.png',d:'Ein Stück Krakauer aus der Jause des Gepäckschaffners. Duftet kräftig.'},
  halsband:{n:'Halsband',i:'halsband.png',d:'Bijous rotes Halsband. Daran: ein kleiner Kofferschlüssel und ein tropfenförmiger, funkelnder Stein – Glas, vermutlich.'},
  telegramm:{n:'Telegramm',i:'telegramm.png',get paper(){ return ['Telegramm',telegrammHTML()]; }},
+ lupe:{n:'Lupe',i:'lupe.png',d:'Antons Briefmarkenlupe aus Messing. Sie vergrößert stark.'},
+ police:{n:'Versicherungspolice',i:'police.png',get paper(){ return ['Versicherungspolice',policeHTML()]; }},
+ codebuch:{n:'Codebuch',i:'codebuch.png',get paper(){ return ['Telegrafen-Codebuch',codebuchHTML()]; }},
  loeschblatt:{n:'Löschblatt',i:'loeschblatt.png',get paper(){ return ['Löschblatt',loeschHTML(false)]; }}
 };
 
@@ -386,7 +396,6 @@ const R3={
  intro:['0:50. Hinter dir fällt die Tür ins Schloss. Stockdunkel.','Es riecht nach Leder, Kohle und Postsäcken. Irgendwo im Finstern knurrt ein kleiner Hund.','Bijou. Was hat die Gräfin ihm in den Gepäckwagen geschickt?'],
  keep:['notizbuch','fahrplan','loeschblatt'],
  firstMsg:'Stockdunkel. Nur durch ein vergittertes Fenster fällt etwas Mondlicht.',
- soon:'Kapitel 4: Der Salonwagen – bald verfügbar',
  combos:[],
  comboNo:{
   'halsband+wurst':'Bijou hat das Halsband nicht mehr – und die Wurst gehört jetzt ihm.',
@@ -448,6 +457,114 @@ const R3={
    f.licht?`<ellipse cx="172" cy="330" rx="170" ry="150" fill="url(#nzLat)" class="flicker"/>`:`<circle cx="862" cy="628" r="9" fill="#fff" opacity=".7" class="flicker"/>`]; }
 };
 
+/* ================= KAPITEL 4: DER SALONWAGEN ================= */
+const SYMBOLE=['Hirsch','Krone','Rose','Stern','Lilie','Anker'];
+const FACH_CODE=[0,1,2,3];   // Wappen im Uhrzeigersinn ab oben links: Hirsch, Krone, Rose, Stern
+const CODES=[['1204','Alles läuft nach Plan.'],['2316','Abholung im Gepäckwagen.'],['3088','Die Polizei ist gewarnt.'],['4711','Die Ware reist mit dem Hund.'],['5120','Die Ware reist im Koffer.'],['6034','Treffen im Hotel.'],['7702','Bezahlung bei Übergabe.']];
+function policeHTML(){
+ const r=(a,b)=>`<div style="border-top:1px dotted #9a7a5a;padding:4px 0;font:14px/1.35 Georgia,serif;color:#2a2416"><div style="font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:#6a5a48">${tr(a)}</div>${tr(b)}</div>`;
+ return papier(`<div style="text-align:center;font:700 16px Georgia,serif;color:#2c2b44;letter-spacing:.05em">${tr('DONAU-VERSICHERUNG · WIEN')}</div>
+ <div style="text-align:center;font:italic 13px Georgia,serif;color:#4a4560;margin-bottom:8px">${tr('Police Nr. 7/1936 – Schmuck und Juwelen')}</div>
+ ${r('Versicherungsnehmerin','Gräfin Ilona Varga')}${r('Gegenstand','Diamant „Träne von Ragusa“')}
+ ${r('Beschreibung','Tropfenschliff, 31 Karat, farblos. Kennzeichen: ein winziger Einschluss in Form eines <b>Sterns</b>.')}
+ ${r('Versicherungssumme','2 000 000 Schilling')}${r('Auszahlung','bei Diebstahl binnen 30 Tagen')}${r('Begleitung auf Reisen','Dr. Felix Lenz')}
+ <p style="margin:10px 0 0;font:italic 12.5px Georgia,serif;color:#5a4a40">${tr('Wien, am 30. September 1936')}</p>`);
+}
+function codebuchHTML(){
+ return papier(`<div style="text-align:center;font:700 16px Georgia,serif;color:#1f3a28">${tr('Telegrafen-Code')}</div>
+ <div style="text-align:center;font:italic 13px Georgia,serif;color:#4a4560;margin-bottom:8px">${tr('Privat – nur für I. V. und B.')}</div>
+ ${CODES.map(([c,t])=>`<div style="display:flex;gap:10px;border-top:1px dotted #9a7a5a;padding:4px 0;font:14px/1.3 Georgia,serif;color:#2a2416"><b style="font-family:'Courier New',monospace;flex:0 0 46px">${c}</b><span>${tr(t)}</span></div>`).join('')}
+ <p style="margin:10px 0 0;font:italic 13px Georgia,serif;color:#5a1e1e;border-top:1px solid #9a7a5a;padding-top:8px">${tr('Eine Zahl ohne Code bedeutet: die Zeile im Fahrplan des Zuges – dort ist der Ort.')}</p>`);
+}
+function antonHTML(){
+ return papier(`<div style="font:15px/1.55 'Courier New',monospace;color:#222;white-space:pre-wrap">${tr('Für den Gast, der hierher findet:')}\n\n${tr('Das Fach im Sekretär öffnet sich, wenn man das Wappen der Familie drückt – im Uhrzeigersinn, oben links beginnend.')}\n\n${tr('Darin liegt alles, was Sie brauchen.')}\n\n${tr('– Ein Freund')}</div>`);
+}
+const MED=[14.7,28.9,43.0,57.1,71.2,85.5];
+let fachEingabe=[], fachLock=0;
+function openSekretaer(){
+ fachEingabe=[];
+ const body=dialog('Der Sekretär',`<p class="small" style="margin-top:0">${tr('Sechs eingelegte Medaillons. Sie geben nach, wenn man darauf drückt.')}</p>
+ <div style="border-radius:12px;overflow:hidden">${img('sekretaer.jpg','width:100%;display:block')}</div>
+ <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 4px 4px">
+ ${SYMBOLE.map((n,k)=>`<button class="nzMed" data-k="${k}" aria-label="${tr(n)}" style="border-radius:50%;border:2px solid #6b4a1e;padding:0;overflow:hidden;aspect-ratio:1;background:#2a160c">${img('med'+k+'.webp','width:100%;display:block;pointer-events:none')}</button>`).join('')}</div>
+ <p class="nzFachMsg small" style="min-height:2.6em"></p>`,'Zurück');
+ const msg=body.querySelector('.nzFachMsg');
+ const draw=()=>body.querySelectorAll('.nzMed').forEach(b=>{ const on=fachEingabe.includes(+b.dataset.k); b.style.boxShadow=on?'0 0 0 3px #ffd98a, 0 0 16px #ffcf6a':'none'; b.style.transform=on?'scale(.94)':'none'; });
+ body.onclick=e=>{
+  const b=e.target.closest('.nzMed'); if(!b) return;
+  if(Date.now()<fachLock){ msg.textContent=tr('Die Medaillons klemmen noch. Warte einen Moment.'); return; }
+  const k=+b.dataset.k; if(fachEingabe.includes(k)) return;
+  fachEingabe.push(k); sfx('click'); draw(); msg.textContent='';
+  if(fachEingabe.length<4) return;
+  if(fachEingabe.every((v,i)=>v===FACH_CODE[i])){ S.f.fach=1; give('police'); give('codebuch'); sfx('unlock'); render(); closeDialog();
+   say('Klick – klick – klick – klick. Unter den Medaillons springt eine schmale <b>Geheimschublade</b> auf! Darin: eine <b>Versicherungspolice</b> und ein kleines grünes <b>Codebuch</b>.'); return; }
+  sfx('no'); fachLock=Date.now()+5000; fachEingabe=[]; setTimeout(draw,600);
+  msg.textContent=tr('Klack. Nichts. Die Medaillons springen zurück in ihre Fassung.');
+ };
+}
+function pruefeK4(){
+ if(S.f.traene&&S.f.ort&&!S.f.k4fertig){ S.f.k4fertig=1; setTimeout(win,3600); return ' <b>Jetzt verstehst du den ganzen Plan.</b> Da knarrt hinter dir die Tür …'; }
+ return '';
+}
+const R4={
+ title:'Der Salonwagen', chapter:'Kapitel 4', img:A('salon.jpg'), introImg:A('intro4.jpg'),
+ intro:['3:30. Die Grenze liegt hinter dir. Der Zug rollt durch die Nacht nach Süden.','Der Salonwagen der Gräfin. Hier verschwand die Träne. Hier lag dein Füller.','Die Gräfin schläft für den Rest der Nacht im Schlafwagen. Der Salon ist versiegelt – und leer.'],
+ keep:['notizbuch','fahrplan','loeschblatt','halsband','telegramm'],
+ firstMsg:'Der Salon der Gräfin. Im ersten Morgengrauen glänzen Samt und Messing.',
+ soon:'Kapitel 5: Die Lokomotive – bald verfügbar',
+ combos:[
+  {a:'codebuch',b:'telegramm',t(){ if(S.f.decoded) return 'Schon entschlüsselt: 4711 – die Ware reist mit dem Hund. 2316 – Abholung im Gepäckwagen. Und 14 ist eine Zeile im Fahrplan.'; S.f.decoded=1; render();
+   return 'Du legst das Telegramm neben das Codebuch. <b>4711</b>: „Die Ware reist mit dem Hund.“ <b>2316</b>: „Abholung im Gepäckwagen.“ Und die <b>14</b> hat keinen Code – also eine Zeile im Fahrplan.'; }},
+  {a:'fahrplan',b:'telegramm',t(){ if(!S.f.decoded) return 'Die 14 könnte eine Zeile im Fahrplan sein – Villa Opicina. Aber was bedeuten 4711 und 2316? Dafür brauchst du den Schlüssel zum Code.';
+   if(S.f.ort) return 'Zeile 14: Villa Opicina, an 7:22.'; S.f.ort=1; render();
+   return 'Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22 – der letzte Halt vor Triest. Dort soll jemand im Gepäckwagen „die Ware“ abholen, die mit dem Hund reist.'+pruefeK4(); }},
+  {a:'halsband',b:'lupe',t(){
+   if(!S.f.fach) return 'Durch die Lupe: ein tropfenförmiger, geschliffener Stein. Hübsch. Glas, vermutlich – du verstehst nichts von Edelsteinen.';
+   if(!S.f.traene){ S.f.traene=1; render(); dialog('Durch die Lupe',`<div style="border-radius:12px;overflow:hidden">${img('lupenblick.jpg','width:100%;display:block')}</div><p>Tief im Inneren des Steins: ein winziger <b>Stern</b>. Genau wie in der Police beschrieben.</p>`); }
+   return 'Unter der Lupe: tief im Stein ein winziger Einschluss in Form eines <b>Sterns</b> – wie in der Police! Das ist kein Glas. <b>Das ist die Träne von Ragusa.</b> Du trägst sie seit dem Gepäckwagen mit dir herum!'+(S.f.ort?pruefeK4():' Aber warum hängt sie an Bijous Halsband? Das Telegramm muss es verraten.'); }}
+ ],
+ comboNo:{
+  'codebuch+fahrplan':'Das Codebuch sagt: Eine Zahl ohne Code ist eine Zeile im Fahrplan. Aber welche Zahl? Die steht im Telegramm.',
+  'halsband+police':'Die Police beschreibt die Träne genau. Um den Stein zu vergleichen, müsstest du ihn genauer ansehen können.',
+  'lupe+telegramm':'Durch die Lupe sind die Zahlen auch nicht klüger: 4711 · 2316 · 14.',
+  'lupe+police':'Unter der Lupe: das Kleingedruckte. Auszahlung bei Diebstahl binnen 30 Tagen.',
+  'lupe+loeschblatt':'Grüne Tinte, ganz frisch. Deine Tinte.',
+  'loeschblatt+police':'Ein Beweis für die Gelegenheit, einer für das Motiv. Fehlt noch die Beute.'
+ },
+ cuts:[],
+ hot:[
+  {id:'bild',r:[45,78,208,392],act(){ dialog('Ölbild',`<div style="border-radius:12px;overflow:hidden">${img('portraet.jpg','width:100%;display:block')}</div><p>Bijou auf seinem Samtkissen, stolz wie ein Kaiser. Am roten Halsband: nur die Schnalle. <b>Kein Stein.</b></p>`); return 'Ein Ölbild von Bijou. Sein Halsband trägt auf dem Bild keinen Stein.'; }},
+  {id:'fenster',r:[408,248,302,272],act:()=>'Draußen dämmert es. Nebel liegt über bewaldeten Hügeln. Bald seid ihr in Ljubljana.'},
+  {id:'grammophon',r:[788,358,150,220],act:()=>'Ein Grammophon. Auf dem Teller eine Platte: Lucia Ferri singt Puccini. Die Gräfin hat Geschmack – und Fräulein Ferri eine Bewunderin.'},
+  {id:'sofa',r:[320,545,490,250],act:()=>'Ein rotes Samtsofa. Zwischen den Polstern steckt nichts außer einer Haarnadel.'},
+  {id:'tuer',r:[965,180,121,620],act:()=>S.f.k4fertig?'Die Tür nach vorn – zum Tender und zur Lok.':'Die Tür nach vorn – zum Tender und zur Lokomotive. Erst brauchst du Beweise, sonst glaubt dir niemand.'},
+  {id:'sekretaer',r:[30,495,312,640],act(){ if(S.f.fach) return 'Die Geheimschublade steht offen. Leer.'; openSekretaer(); return 'Ein Sekretär mit eingelegten Medaillons. Verschlossen – aber das Schlüsselloch ist nur Zierde.'; },
+   no:{halsband:'Der kleine Kofferschlüssel ist viel zu klein für den Sekretär.',lupe:'Unter der Lupe: feinste Intarsien. Hirsch, Krone, Rose, Stern, Lilie, Anker.'}},
+  {id:'schatulle',r:[360,732,212,258],act:()=>'Die Schmuckschatulle der Gräfin. Leer. Im blauen Samt ein Abdruck in Form eines <b>Tropfens</b>, etwa so groß wie ein Daumennagel. Hier lag die Träne.',
+   no:{halsband:'Du hältst den Stein über den Abdruck im Samt. Er passt. Genau.'}},
+  {id:'tablett',r:[580,846,214,86],act:()=>'Ein Silbertablett mit Telegrammen an die Gräfin. Glückwünsche, eine Einladung nach Venedig – und eins von der Donau-Versicherung: „POLICE BESTAETIGT. DR LENZ BEGLEITET.“'},
+  {id:'mappe',r:[516,928,272,150],act(){ S.f.wappen=1; render(); dialog('Briefpapier',`<div style="border-radius:12px;overflow:hidden">${img('briefkopf.jpg','width:100%;display:block')}</div><p>Das Briefpapier der Gräfin, mit eingeprägtem Familienwappen: ein Schild mit vier Feldern.</p>`); return 'Briefpapier mit dem Wappen der Familie Varga.'; }},
+  {id:'schreibmaschine',r:[842,640,220,170],act(){ const neu=!S.f.anton; S.f.anton=1; render(); openPaperHTML('Ein Bogen in der Schreibmaschine',antonHTML());
+   return neu?'Getippt – auf <b>Antons</b> Schreibmaschine! Und unterschrieben wie die Zettel: „Ein Freund“. Der Freund ist <b>Anton Weiss</b>, der Sekretär der Gräfin.':'Antons Bogen: Das Wappen im Uhrzeigersinn drücken, oben links beginnend.'; }},
+  {id:'marken',r:[850,815,215,205],act:()=>'Antons Briefmarkensammlung. Ordentlich, in Reih und Glied.'+(S.f.lupe?'':' Obendrauf liegt eine <b>Lupe</b>.')},
+  {id:'lupe',r:[930,872,122,94],vis:()=>!S.f.lupe,act(){ S.f.lupe=1; give('lupe'); render(); return 'Du nimmst die <b>Lupe</b>. Anton wird sie dir sicher leihen.'; }}
+ ],
+ hint(){ const f=S.f;
+  if(!f.fach){
+   if(!f.anton) return ['Anton hat hier gearbeitet. Was liegt auf seinem Tischchen?','In der Schreibmaschine steckt ein Bogen.','Lies den Bogen in der Schreibmaschine (rechts).'];
+   if(!f.wappen) return ['Antons Bogen spricht vom Wappen der Familie. Wo ist es abgebildet?','Schau in die grüne Schreibmappe auf dem runden Tisch.','Das Briefpapier zeigt das Wappen. Dann drück die Medaillons am Sekretär in der Reihenfolge des Wappens.'];
+   return ['Welche vier Symbole hat das Wappen – und wo sitzen sie?','Im Uhrzeigersinn, oben links beginnend: oben links, oben rechts, unten rechts, unten links.','Drück am Sekretär: Hirsch, Krone, Rose, Stern.']; }
+  if(!f.decoded) return ['Das Telegramm ist verschlüsselt. Du hast jetzt den Schlüssel.','Kombiniere das Telegramm mit dem Codebuch.'];
+  if(!f.ort) return ['Die 14 im Telegramm hat keinen Code. Was sagt das Codebuch dazu?','Kombiniere das Telegramm mit dem Fahrplan.'];
+  if(!f.traene) return ['„Die Ware reist mit dem Hund.“ Was hast du von Bijou mitgenommen?','Schau dir den Stein am Halsband genauer an. Auf Antons Briefmarkenkasten liegt eine Lupe.','Kombiniere die Lupe mit dem Halsband und vergleiche mit der Police.'];
+  return ['Gleich ist es geschafft.']; },
+ end:['Kapitel 4 geschafft','In der Tür steht <b>Anton Weiss</b>, blass, das Haar zerzaust. „Sie haben es gefunden“, flüstert er. „Ich habe gesehen, wie die Gräfin Ihren Füller nahm. Und wie sie Bijou den Stein umhängte. Ich hatte Angst – sie hätte mich entlassen, und niemand hätte mir geglaubt.“<br><br>„Jetzt glaubt man uns beiden“, sagst du. „Aber nur, wenn in Opicina die Polizei wartet, nicht der Käufer.“<br><br>Anton nickt zur Stirntür. „Dann müssen wir zur Lok. Nur der Lokführer kann den Bahnhof warnen.“'],
+ ov(f){ const P=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`<defs><radialGradient id="nzWarm4"><stop offset="0" stop-color="#ffd690" stop-opacity=".3"/><stop offset="1" stop-color="#ffd690" stop-opacity="0"/></radialGradient></defs>
+   ${f.fach?P('p_fach',160,668,158,84):''}${f.lupe?P('p_lupe',922,872,136,96):''}${f.wappen?P('p_mappe4',484,921,326,173):''}`,
+   `<ellipse cx="310" cy="300" rx="80" ry="70" fill="url(#nzWarm4)" class="flicker"/><ellipse cx="930" cy="300" rx="80" ry="70" fill="url(#nzWarm4)" class="flicker"/>`]; }
+};
+
 return {
  id:'nachtzug',
  title:'Nachtzug nach Triest',
@@ -457,7 +574,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3],
+ rooms:[R1,R2,R3,R4],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }
