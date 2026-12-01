@@ -225,4 +225,4 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 - **Kapitel 4 (Salonwagen)** eingebaut, wartet auf Test des Nutzers. Statt Porträt der Gräfin: Ölbild von Bijou (Halsband ohne Stein).
   Sekretär-Rätsel: 6 Medaillons als große Tasten (`med0..5.webp`), Lösung Hirsch, Krone, Rose, Stern. Sieg = Träne erkannt (Lupe+Halsband nach Police)
   UND Ort entschlüsselt (Codebuch+Telegramm, dann Fahrplan+Telegramm → Villa Opicina).
-- Nächster Schritt: Bild-Prompts Kapitel 5 (Lokomotive).
+- Kapitel 5: Bild-Prompts geliefert (01 Führerstand, 02 erledigt, 03 Signallaterne, 04 Intro, 05 Finale Triest, 06 Cover, 07–09 Icons Handschuhe/Span/brennender Span), warte auf Bilder. Signalbuch und Beweis-Oberfläche zeichne ich selbst.
