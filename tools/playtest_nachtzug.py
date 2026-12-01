@@ -140,6 +140,36 @@ with sync_playwright() as p:
     item('notizbuch'); item('notizbuch'); snap('n_notiz_k4.png'); close()
     item('fahrplan'); item('telegramm'); msg('Ort:')
     pg.wait_for_timeout(4200); print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end4.png')
+    # ===== Kapitel 5 =====
+    pg.click('#bNext'); pg.wait_for_timeout(6500); snap('n_intro5.png'); pg.click('#bIntro'); pg.wait_for_timeout(500)
+    snap('n_k5_start.png'); hint('K5 Start')
+    print('Inventar:', pg.evaluate("[...document.querySelectorAll('.slot[data-i]')].map(e=>e.dataset.i)"))
+    hot('laterne'); msg('Laterne aus:'); hot('feuer'); msg('Feuer:')
+    hot('spaene'); item('span'); hot('feuer'); msg('Span Feuer zu:')
+    hot('lokfuehrer'); snap('n_beweise_leer.png')
+    def bw(k, name):
+        for _ in range(10):
+            if name in pg.inner_text(f'.nzBw[data-k="{k}"]'): return
+            pg.click(f'.nzBw[data-k="{k}"]'); pg.wait_for_timeout(40)
+    bw('gelegenheit','Fahrplan'); bw('motiv','Telegramm'); bw('beute','Halsband')
+    pg.click('.nzBwOk'); pg.wait_for_timeout(200); print('Beweise falsch:', pg.inner_text('.nzBwMsg')); close()
+    pg.wait_for_timeout(5200)
+    hot('lokfuehrer'); bw('gelegenheit','Löschblatt'); bw('motiv','Versicherungspolice'); bw('beute','Halsband'); snap('n_beweise.png')
+    pg.click('.nzBwOk'); pg.wait_for_timeout(300); msg('Beweise:')
+    hot('handschuhe'); item('handschuhe'); hot('feuer'); msg('Handschuhe:'); snap('n_k5_feuer.png')
+    item('span'); hot('feuer'); msg('Span:'); item('span_brennt'); hot('laterne'); msg('Laterne:')
+    hot('spind'); msg('Spind:'); item('signalbuch'); item('signalbuch'); snap('n_signalbuch.png'); close()
+    item('notizbuch'); item('notizbuch'); snap('n_notiz_k5.png'); close()
+    hint('K5 Signal')
+    hot('laterne'); snap('n_signal_leer.png')
+    def sg(k, c):
+        for _ in range(6):
+            if pg.get_attribute(f'.nzSg[data-k="{k}"]','aria-label') == c: return
+            pg.click(f'.nzSg[data-k="{k}"]'); pg.wait_for_timeout(40)
+    sg(0,'rot'); sg(1,'weiß'); sg(2,'blau'); pg.click('.nzSgOk'); pg.wait_for_timeout(200); print('Signal falsch:', pg.inner_text('.nzSgMsg'))
+    pg.wait_for_timeout(5200)
+    sg(0,'blau'); sg(1,'weiß'); sg(2,'rot'); snap('n_signal.png'); pg.click('.nzSgOk'); pg.wait_for_timeout(300); msg('Signal:')
+    pg.wait_for_timeout(4800); print('ENDE5:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end5.png')
     print('Fehler:', errs)
     print('trMiss:', pg.evaluate('[...window.__trMiss].slice(0,10)'))
     b.close()

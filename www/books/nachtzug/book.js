@@ -82,6 +82,12 @@ function notizHTML(){
   if(S.room>3||S.f.ort) t+=p('Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22. Der letzte Halt vor Triest!');
   if(S.room>3||S.f.traene) t+=p('<b>Der „Glasstein“ an Bijous Halsband ist die Träne von Ragusa!</b> Unter der Lupe: der Einschluss in Form eines Sterns, genau wie in der Police beschrieben.');
   seiten.push(h('Im Salonwagen')+t); }
+ if(S.room>=4){ let t=p('Zanetti glaubt mir nicht. Ein Richter würde drei Fragen stellen:')
+   +p('<b>Gelegenheit:</b> Wer konnte meinen Füller nehmen – und hat damit geschrieben?')
+   +p('<b>Motiv:</b> Warum sollte jemand seinen eigenen Diamanten stehlen?')
+   +p('<b>Beute:</b> Wo ist die Träne jetzt?');
+  if(S.f.beweise) t+=p('<b>Zanetti glaubt mir!</b> In Opicina gibt er dem Vorsteher ein Laternensignal. Aber welches?');
+  seiten.push(h('Auf der Lok')+t); }
  const n=seiten.length, btn=(d,t)=>`<button class="nzBlatt" data-d="${d}" style="min-width:44px;min-height:40px;border-radius:10px;border:1px solid #8a6a3a;background:#efe0bd;color:#5a1e1e;font:700 20px Georgia,serif">${t}</button>`;
  return `<div class="nzBuch" data-n="${n}" data-s="${n-1}">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;border-bottom:1px solid #b9a27a;padding-bottom:8px;font-style:normal">
@@ -113,6 +119,10 @@ const ITEMS={
  lupe:{n:'Lupe',i:'lupe.png',d:'Antons Briefmarkenlupe aus Messing. Sie vergrößert stark.'},
  police:{n:'Versicherungspolice',i:'police.png',get paper(){ return ['Versicherungspolice',policeHTML()]; }},
  codebuch:{n:'Codebuch',i:'codebuch.png',get paper(){ return ['Telegrafen-Codebuch',codebuchHTML()]; }},
+ handschuhe:{n:'Handschuhe',i:'handschuhe.png',d:'Dicke Lederhandschuhe des Heizers, schwarz vom Kohlenstaub. Damit fasst man heißes Eisen an.'},
+ span:{n:'Span',i:'span.png',d:'Ein dünner Holzspan zum Anzünden.'},
+ span_brennt:{n:'Brennender Span',i:'span_brennt.png',d:'Der Span brennt. Schnell, bevor er ausgeht!'},
+ signalbuch:{n:'Signalbuch',i:'signalbuch.png',get paper(){ return ['Signalbuch',signalbuchHTML()]; }},
  loeschblatt:{n:'Löschblatt',i:'loeschblatt.png',get paper(){ return ['Löschblatt',loeschHTML(false)]; }}
 };
 
@@ -511,7 +521,6 @@ const R4={
  intro:['3:30. Die Grenze liegt hinter dir. Der Zug rollt durch die Nacht nach Süden.','Der Salonwagen der Gräfin. Hier verschwand die Träne. Hier lag dein Füller.','Die Gräfin schläft für den Rest der Nacht im Schlafwagen. Der Salon ist versiegelt – und leer.'],
  keep:['notizbuch','fahrplan','loeschblatt','halsband','telegramm'],
  firstMsg:'Der Salon der Gräfin. Im ersten Morgengrauen glänzen Samt und Messing.',
- soon:'Kapitel 5: Die Lokomotive – bald verfügbar',
  combos:[
   {a:'codebuch',b:'telegramm',t(){ if(S.f.decoded) return 'Schon entschlüsselt: 4711 – die Ware reist mit dem Hund. 2316 – Abholung im Gepäckwagen. Und 14 ist eine Zeile im Fahrplan.'; S.f.decoded=1; render();
    return 'Du legst das Telegramm neben das Codebuch. <b>4711</b>: „Die Ware reist mit dem Hund.“ <b>2316</b>: „Abholung im Gepäckwagen.“ Und die <b>14</b> hat keinen Code – also eine Zeile im Fahrplan.'; }},
@@ -565,16 +574,125 @@ const R4={
    `<ellipse cx="310" cy="300" rx="80" ry="70" fill="url(#nzWarm4)" class="flicker"/><ellipse cx="930" cy="300" rx="80" ry="70" fill="url(#nzWarm4)" class="flicker"/>`]; }
 };
 
+/* ================= KAPITEL 5: DIE LOKOMOTIVE ================= */
+const FARBE={r:['rot','#d8382c'],g:['grün','#2fa84a'],w:['weiß','#f4efe0'],b:['blau','#2f5fd8']};
+const SIGNALE=[['rrr','Sofort halten! Gefahr auf der Strecke.'],['gwg','Arzt an den Zug.'],['rwb','Polizei an die Lokomotive.'],['bwr','Polizei an den Gepäckwagen.'],['bgb','Polizei an den Speisewagen.'],['wwg','Verspätung, sonst alles in Ordnung.'],['grg','Einen Wagen abhängen.']];
+const SIGNAL_OK='bwr';
+const BEWEIS_OK={gelegenheit:'loeschblatt',motiv:'police',beute:'halsband'};
+const punkt=c=>`<span style="display:inline-block;width:18px;height:18px;border-radius:50%;background:${FARBE[c][1]};border:2px solid #2a1c08;vertical-align:middle;margin-right:3px"></span>`;
+function signalbuchHTML(){
+ return papier(`<div style="text-align:center;font:700 16px Georgia,serif;color:#2c2b44">${tr('Signalbuch')}</div>
+ <div style="text-align:center;font:italic 13px Georgia,serif;color:#4a4560;margin-bottom:8px">${tr('Laternensignale an den Stationsvorsteher – drei Farben nacheinander')}</div>
+ ${SIGNALE.map(([c,t])=>`<div style="display:flex;align-items:center;gap:10px;border-top:1px dotted #9a7a5a;padding:6px 0;font:14px/1.3 Georgia,serif;color:#2a2416"><span style="flex:0 0 72px">${[...c].map(punkt).join('')}</span><span>${tr(t)}</span></div>`).join('')}`);
+}
+let beweis={gelegenheit:null,motiv:null,beute:null}, beweisLock=0;
+function openBeweise(){
+ const kand=()=>S.inv.filter(i=>!['handschuhe','span','span_brennt','signalbuch'].includes(i));
+ const body=dialog('Lokführer Zanetti',`<p class="small" style="margin-top:0">${tr('„Gelegenheit, Motiv, Beute – wie vor Gericht. Zeigen Sie es mir, Fräulein.“ Tippe auf ein Feld, um ein Beweisstück hineinzulegen.')}</p>
+ <div style="display:flex;flex-direction:column;gap:8px">${['gelegenheit','motiv','beute'].map(k=>`<button class="btn nzBw" data-k="${k}" style="display:flex;align-items:center;gap:10px;justify-content:flex-start;text-align:left;margin:0;min-height:64px">
+  <span style="flex:0 0 92px;font:700 13px Georgia,serif;color:var(--amber)">${tr({gelegenheit:'Gelegenheit',motiv:'Motiv',beute:'Beute'}[k])}</span><span class="nzBwI" style="display:flex;align-items:center;gap:8px"></span></button>`).join('')}</div>
+ <button class="btn pri nzBwOk">${tr('Beweise vorlegen')}</button><p class="nzBwMsg small" style="min-height:2.6em"></p>`,'Zurück');
+ const msg=body.querySelector('.nzBwMsg');
+ const draw=()=>body.querySelectorAll('.nzBw').forEach(b=>{ const i=beweis[b.dataset.k], it=i&&ITEMS[i];
+  b.querySelector('.nzBwI').innerHTML=it?`<img src="${A(it.i)}" alt="" style="width:40px;height:40px;flex:0 0 40px"><span style="font-size:13px;line-height:1.2;white-space:normal;overflow-wrap:anywhere">${tr(it.n)}</span>`:`<span style="opacity:.6">${tr('– leer –')}</span>`; });
+ draw();
+ body.onclick=e=>{
+  const b=e.target.closest('.nzBw');
+  if(b){ const k=b.dataset.k, l=kand(), cur=l.indexOf(beweis[k]); beweis[k]=cur+1<l.length?l[cur+1]:null; sfx('click'); draw(); msg.textContent=''; return; }
+  if(!e.target.closest('.nzBwOk')) return;
+  if(Object.values(beweis).includes(null)){ msg.textContent=tr('Zanetti wartet. „Drei Dinge, Fräulein. Nicht weniger.“'); return; }
+  if(Date.now()<beweisLock){ msg.textContent=tr('Zanetti winkt ab. „Denken Sie erst nach.“'); return; }
+  if(Object.keys(BEWEIS_OK).every(k=>beweis[k]===BEWEIS_OK[k])){ S.f.beweise=1; sfx('chime'); closeDialog(); render();
+   say('Zanetti betrachtet das Löschblatt, liest die Police, hält den Stein ins Morgenlicht. Lange sagt er nichts. Dann: „Grüne Tinte. Zwei Millionen. Und der Diamant am Hund … <b>Ich glaube Ihnen.</b> In Opicina gebe ich dem Vorsteher ein Laternensignal. Zünden Sie die Signallaterne an – ich muss den Regler halten. Das Signalbuch liegt im Spind.“'); return; }
+  sfx('no'); beweisLock=Date.now()+5000;
+  msg.textContent=tr('Zanetti schüttelt den Kopf. „Das beweist gar nichts. Ein Richter würde Sie auslachen.“');
+ };
+}
+let signal=[null,null,null], signalLock=0;
+function openSignal(){
+ const body=dialog('Signallaterne',`<p class="small" style="margin-top:0">${tr('Stell die drei Farben ein, die Zanetti in Opicina nacheinander zeigen soll.')}</p>
+ <div style="position:relative;border-radius:12px;overflow:hidden">${img('signallaterne.jpg','width:100%;display:block')}<div class="nzLicht" style="position:absolute;left:50%;top:51%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;mix-blend-mode:color;transition:background .3s"></div></div>
+ <div style="display:flex;justify-content:center;gap:14px;margin:12px 0 4px">${[0,1,2].map(k=>`<button class="nzSg" data-k="${k}" style="width:62px;height:62px;border-radius:50%;border:3px solid #6b4a1e;font:700 12px Georgia,serif;color:#2a1c08"></button>`).join('')}</div>
+ <button class="btn pri nzSgOk">${tr('Signal geben')}</button><p class="nzSgMsg small" style="min-height:2.6em"></p>`,'Zurück');
+ const msg=body.querySelector('.nzSgMsg'), licht=body.querySelector('.nzLicht'); let zuletzt=null;
+ const draw=()=>{ body.querySelectorAll('.nzSg').forEach(b=>{ const c=signal[+b.dataset.k]; b.style.background=c?FARBE[c][1]:'#3a2c20'; b.textContent=c?'':(+b.dataset.k+1); b.setAttribute('aria-label',c?tr(FARBE[c][0]):'?'); });
+  licht.style.background=zuletzt?FARBE[zuletzt][1]:'transparent'; };
+ draw();
+ body.onclick=e=>{
+  const b=e.target.closest('.nzSg');
+  if(b){ const k=+b.dataset.k, o='rgwb', cur=signal[k]?o.indexOf(signal[k]):-1; signal[k]=cur+1<4?o[cur+1]:null; zuletzt=signal[k]; sfx('click'); draw(); msg.textContent=''; return; }
+  if(!e.target.closest('.nzSgOk')) return;
+  if(signal.includes(null)){ msg.textContent=tr('Ein Signal hat drei Farben.'); return; }
+  if(Date.now()<signalLock){ msg.textContent=tr('Zanetti hebt die Hand. „Ruhig. Noch einmal überlegen.“'); return; }
+  if(signal.join('')===SIGNAL_OK){ S.f.signal=1; sfx('chime'); closeDialog(); render();
+   say('Zanetti zieht an der Pfeife. Der Zug rollt in Villa Opicina ein. Er hebt die Laterne: <b>Blau – Weiß – Rot.</b> Auf dem Bahnsteig reißt der Vorsteher die Augen auf – und läuft zum Telefon …'); setTimeout(win,4200); return; }
+  sfx('no'); signalLock=Date.now()+5000;
+  msg.textContent=tr('Zanetti zögert. „Sind Sie sicher? Ein falsches Signal – und der Käufer ist gewarnt.“');
+ };
+}
+const R5={
+ title:'Die Lokomotive', chapter:'Kapitel 5', img:A('lok.jpg'), introImg:A('intro5.jpg'), endImg:A('finale.jpg'), last:true,
+ intro:['6:55. Postumia. Die Sonne geht über dem Karst auf.','Anton und du klettert über die Kohlen des Tenders nach vorn. Der Wind reißt an deinem Mantel.','Auf dem Führerstand fährt Lokführer Bruno Zanetti herum. „Die Diebin! Was wollen Sie auf meiner Lok?“','Noch eine halbe Stunde bis Villa Opicina. Dort wartet der Käufer.'],
+ keep:['notizbuch','fahrplan','loeschblatt','halsband','telegramm','codebuch','police'],
+ firstMsg:'Der Führerstand. Lokführer Zanetti lehnt am rechten Fenster, die Hand am Regler, und lässt dich nicht aus den Augen.',
+ soon:'Ende. Danke fürs Spielen!',
+ combos:[],
+ comboNo:{
+  'signalbuch+span_brennt':'Das Signalbuch anzünden? Bist du verrückt?',
+  'handschuhe+span':'Die Handschuhe brauchst du für die heiße Feuertür, nicht für den Span.',
+  'codebuch+signalbuch':'Zwei Codes: einer für Telegramme, einer für Laternen. Was im Telegramm stand, sagt dir, welches Laternensignal passt.',
+  'signalbuch+telegramm':'„Abholung im Gepäckwagen.“ Dorthin muss die Polizei. Such im Signalbuch das passende Signal.',
+  'halsband+handschuhe':'Den Diamanten mit Handschuhen anfassen? Gute Idee für die Fingerabdrücke – aber jetzt nicht wichtig.'
+ },
+ cuts:[],
+ hot:[
+  {id:'lokfuehrer',r:[958,190,128,390],act(){ if(S.f.beweise) return S.f.laterne?'„Die Laterne brennt. Welches Signal soll ich geben, Fräulein?“':'„Zünden Sie die Laterne an. Das Signalbuch ist im Spind. Ich halte den Regler.“';
+   openBeweise(); return '„Gelegenheit, Motiv, Beute“, brummt Zanetti. „Zeigen Sie es mir.“'; }},
+  {id:'fenster',r:[10,170,186,400],act:()=>'Die Sonne geht über dem Karst auf. Weiße Steine, Wacholder, der Wind pfeift durch den Führerstand.'},
+  {id:'front',r:[345,128,452,132],act:()=>'Durch die runden Fenster: die Gleise, die sich durch die Steinwüste winden. Irgendwo dahinter liegt Opicina.'},
+  {id:'armaturen',r:[262,205,620,460],act:()=>'Manometer, Wasserstandsgläser, der Regler. Zanetti hat alles im Blick.',no:{lupe:'Die Zeiger zittern. Volle Fahrt.'}},
+  {id:'pfeife',r:[205,0,52,412],act:()=>'Der Zug für die Dampfpfeife. Lieber nicht – sonst weckst du den ganzen Zug. Und die Gräfin.'},
+  {id:'bremse',r:[110,580,240,620],act:()=>'Der Bremshebel. Zanetti knurrt: „Finger weg.“'},
+  {id:'handschuhe',r:[12,652,136,306],vis:()=>!S.f.hand,act(){ S.f.hand=1; give('handschuhe'); render(); return 'Die <b>Handschuhe</b> des Heizers. Er ist hinten im Tender und schaufelt Kohlen.'; }},
+  {id:'spaene',r:[8,1045,200,295],act(){ if(has('span')||has('span_brennt')||S.f.laterne) return 'Eine Kiste mit Anzündspänen.'; give('span'); return 'Du nimmst einen <b>Span</b> aus der Kiste.'; }},
+  {id:'feuer',r:[368,688,394,384],act(){ if(S.f.feuer) return 'Die Feuertür steht offen. Die Glut brüllt.'; return 'Die Feuertür. Durch die Ritzen leuchtet rote Glut. Der Griff ist glühend heiß.'; },
+   use:{handschuhe(){ if(S.f.feuer) return 'Die Tür ist schon offen.'; S.f.feuer=1; take('handschuhe'); sfx('door'); render(); return 'Mit den dicken Handschuhen packst du den Griff und reißt die Feuertür auf. Hitze schlägt dir entgegen.'; },
+    span(){ if(!S.f.feuer) return 'Die Feuertür ist zu – und der Griff viel zu heiß, um ihn mit bloßen Händen anzufassen.'; take('span'); give('span_brennt'); return 'Du hältst den Span in die Glut. Er fängt sofort Feuer.'; }},
+   no:{signalbuch:'Das Signalbuch ins Feuer? Niemals!',police:'Den Beweis verbrennen? Genau das würde der Gräfin gefallen.'}},
+  {id:'schaufel',r:[650,700,180,510],act:()=>'Die Kohlenschaufel des Heizers.'},
+  {id:'spind',r:[884,594,190,316],act(){ if(S.f.spind) return 'Der Spind ist offen. Mützen, Ölkanne, Lappen.'; S.f.spind=1; give('signalbuch'); render(); return 'Im Spind: Mützen, eine Ölkanne – und das <b>Signalbuch</b>.'; }},
+  {id:'laterne',r:[838,878,214,396],act(){
+   if(!S.f.laterne) return 'Die Signallaterne mit Farbscheiben: rot, grün, weiß, blau. Sie ist aus.';
+   if(!S.f.beweise) return 'Die Laterne brennt. Aber Zanetti glaubt dir noch nicht – er wird kein Signal geben.';
+   openSignal(); return 'Die Signallaterne brennt. Welche Farben?'; },
+   use:{span_brennt(){ if(S.f.laterne) return 'Die Laterne brennt schon.'; S.f.laterne=1; take('span_brennt'); sfx('chime'); render(); return 'Du hältst den brennenden Span an den Docht. Die Signallaterne leuchtet auf – rot, grün, weiß, blau.'; }},
+   no:{span:'Der Span brennt nicht. Du brauchst Feuer.',handschuhe:'Die Laterne ist kalt. Handschuhe brauchst du woanders.'}}
+ ],
+ hint(){ const f=S.f;
+  if(!f.beweise) return ['Zanetti will Beweise: Gelegenheit, Motiv, Beute.','Dein Notizbuch stellt die drei Fragen. Wer hatte deinen Füller? Warum der Diebstahl? Wo ist die Träne?','Tippe auf Zanetti (rechtes Fenster): Gelegenheit = Löschblatt, Motiv = Police, Beute = Halsband.'];
+  if(!f.laterne){
+   if(!f.feuer) return ['Die Signallaterne muss brennen. Woher bekommst du Feuer?','Die Feuertür ist glühend heiß. Am Haken links hängt etwas.','Nimm die Handschuhe und benutze sie an der Feuertür.'];
+   return ['Das Feuer brennt. Wie bringst du es zur Laterne?','In der Kiste links liegen Anzündspäne.','Halte einen Span ins Feuer und benutze den brennenden Span an der Laterne.']; }
+  if(!f.spind) return ['Zanetti sagt: Das Signalbuch ist im Spind.','Öffne den Spind rechts.'];
+  return ['Welche Signale gibt es? Lies das Signalbuch.','Wo soll der Käufer die „Ware“ abholen? Das steht im entschlüsselten Telegramm.','Polizei an den Gepäckwagen: Blau – Weiß – Rot. Tippe auf die Laterne.']; },
+ end:['Ende – Nachtzug nach Triest','In Villa Opicina warten keine Käufer auf Bijou, sondern zwei Carabinieri. Herr Bassi, Juwelier aus Triest, wird am Hundekorb verhaftet – mit einem Gepäckschein auf den Namen „L. Ferri“ in der Tasche.<br><br>Um 7:48, im goldenen Morgenlicht, rollt der Zug in Trieste Centrale ein. Auf dem Bahnsteig wartet die Polizei, wie versprochen. Aber sie nimmt nicht dich mit. Gräfin Ilona Varga verlässt den Zug in Handschellen, Anton Weiss sagt als Zeuge aus, und Bijou bekommt ein neues Halsband.<br><br>Und du? Du bekommst deinen grünen Füller zurück. Die Titelgeschichte schreibst du noch am selben Morgen, in einem Café am Hafen:<br><b>„Die Träne von Ragusa – eine Nacht im D 211“.</b>'],
+ ov(f){ const P=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`<defs><radialGradient id="nzFeuer"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient></defs>
+   ${f.hand?P('p_hand',10,650,140,315):''}${f.feuer?P('p_feuer',300,680,540,680):''}${f.spind?P('p_spind',872,586,210,332):''}${f.laterne?P('p_laterne',830,870,245,510):''}`,
+   (f.feuer?`<ellipse cx="560" cy="900" rx="260" ry="230" fill="url(#nzFeuer)" class="flicker"/>`:`<ellipse cx="565" cy="890" rx="150" ry="140" fill="url(#nzFeuer)" opacity=".35" class="flicker"/>`)
+   +(f.laterne?`<ellipse cx="950" cy="1100" rx="120" ry="110" fill="url(#nzFeuer)" class="flicker"/>`:'')]; }
+};
+
 return {
  id:'nachtzug',
  title:'Nachtzug nach Triest',
  genre:'Krimi',
  tagline:'Herbst 1936. Ein gestohlener Diamant, ein falscher Verdacht – und nur eine Nacht bis Triest.',
- cover:A('abteil.jpg'),
+ cover:A('cover.jpg'),
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4],
+ rooms:[R1,R2,R3,R4,R5],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

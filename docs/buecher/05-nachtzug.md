@@ -215,14 +215,16 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 - **Kapitel 3 (Gepäckwagen)** eingebaut, wartet auf Test des Nutzers. Waage: Waage antippen → Koffer wählen → Laufgewicht schieben
   (gezeichneter Balken unter dem Bild, Zunge zeigt hoch/runter/waagerecht). Beweis = Gepäckliste gelesen + beide Koffer gewogen.
 - Technik:
-  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), `tools/nachtzug_bilder3.py` (Kap. 3), `tools/nachtzug_bilder4.py` (Kap. 4), jeweils `<quellordner> www/books/nachtzug/img/`
+  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), `tools/nachtzug_bilder3.py` (Kap. 3), `tools/nachtzug_bilder4.py` (Kap. 4), `tools/nachtzug_bilder5.py` (Kap. 5 + Cover), jeweils `<quellordner> www/books/nachtzug/img/`
     mit den Bildern in Prompt-Reihenfolge 01, 02, …
-  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1–4 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
+  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (alle 5 Kapitel inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
   - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`. Notizbuch `notizHTML()` hat **Seiten zum Umblättern** (öffnet auf der neuesten); pro Kapitel eine neue Seite anhängen.
-  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3), `openSekretaer()` (K4) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
+  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3), `openSekretaer()` (K4), `openBeweise()`/`openSignal()` (K5) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
     Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
-  - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.
 - **Kapitel 4 (Salonwagen)** eingebaut, wartet auf Test des Nutzers. Statt Porträt der Gräfin: Ölbild von Bijou (Halsband ohne Stein).
   Sekretär-Rätsel: 6 Medaillons als große Tasten (`med0..5.webp`), Lösung Hirsch, Krone, Rose, Stern. Sieg = Träne erkannt (Lupe+Halsband nach Police)
   UND Ort entschlüsselt (Codebuch+Telegramm, dann Fahrplan+Telegramm → Villa Opicina).
-- Kapitel 5: Bild-Prompts geliefert (01 Führerstand, 02 erledigt, 03 Signallaterne, 04 Intro, 05 Finale Triest, 06 Cover, 07–09 Icons Handschuhe/Span/brennender Span), warte auf Bilder. Signalbuch und Beweis-Oberfläche zeichne ich selbst.
+- **Kapitel 5 (Lokomotive)** eingebaut – **Buch vollständig spielbar**, wartet auf Test des Nutzers. Beweise beim Lokführer (Felder durchtippen):
+  Löschblatt · Police · Halsband. Feuer: Handschuhe → Feuertür, Span → brennender Span → Laterne. Signal: Blau – Weiß – Rot (Polizei an den Gepäckwagen).
+  Cover jetzt `cover.jpg`, Schlussbild `finale.jpg`.
+- Offen: Übersetzungen (`www/books/nachtzug/i18n/*.json` sind noch leer, Werkzeug `tools/buch_i18n.py`), danach ggf. Feinschliff nach Nutzer-Test.
