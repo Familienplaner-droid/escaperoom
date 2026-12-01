@@ -216,7 +216,7 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
   - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), jeweils `<quellordner> www/books/nachtzug/img/`
     mit den Bildern in Prompt-Reihenfolge 01, 02, …
   - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1 + 2 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
-  - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`, Notizbuch `notizHTML()` (wächst mit `S.room`/Flags – in jedem Kapitel ergänzen).
+  - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`. Notizbuch `notizHTML()` hat **Seiten zum Umblättern** (öffnet auf der neuesten); pro Kapitel eine neue Seite anhängen.
   - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
     Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
   - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.

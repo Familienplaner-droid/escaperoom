@@ -45,31 +45,42 @@ function streckeHTML(){
 }
 // Mila's Notizbuch: wächst Kapitel für Kapitel
 function notizHTML(){
- const p=t=>`<p style="margin:0 0 9px">${tr(t)}</p>`, h=t=>`<p style="margin:12px 0 4px;font:700 14px Georgia,serif;font-style:normal;color:#5a1e1e">${tr(t)}</p>`;
- let s=p('Mittwoch, 21. Oktober 1936. Nachtzug D 211, Wien – Triest.')
+ const p=t=>`<p style="margin:0 0 9px">${tr(t)}</p>`, h=t=>`<p style="margin:0 0 8px;font:700 15px Georgia,serif;font-style:normal;color:#5a1e1e">${tr(t)}</p>`;
+ const seiten=[];
+ seiten.push(h('Mittwoch, 21. Oktober 1936')+p('Nachtzug D 211, Wien – Triest.')
   +p('Abendessen im Speisewagen. Die Gräfin hat mein Interview abgelehnt – „keine Zeitungen“. Um 22:45 Geschrei aus dem Salonwagen: Die <b>Träne von Ragusa</b> ist weg.')
-  +p('Und neben der leeren Schatulle lag <b>mein grüner Füller</b>. Beim Abendessen lag er noch neben meinem Teller! Jetzt bin ich die Diebin. Der Schaffner hat mich eingeschlossen. In Triest wartet die Polizei.')
-  +h('Mitreisende')
+  +p('Und neben der leeren Schatulle lag <b>mein grüner Füller</b>. Beim Abendessen lag er noch neben meinem Teller! Jetzt bin ich die Diebin. Der Schaffner hat mich eingeschlossen. In Triest wartet die Polizei.'));
+ seiten.push(h('Mitreisende')
   +p('<b>Gräfin Ilona Varga</b> – die Besitzerin. Elegant, kühl, kirschroter Lippenstift.')
   +p('<b>Anton Weiss</b> – ihr Sekretär. Schüchtern. Hat mir beim Essen zugenickt, als wollte er etwas sagen.')
   +p('<b>Major a. D. Konrad Hollenstein</b> – laut, Zigarre. Man munkelt von Spielschulden.')
   +p('<b>Lucia Ferri</b> – Opernsängerin aus Triest, fährt weiter nach Venedig.')
-  +p('<b>Dr. Felix Lenz</b> – Donau-Versicherung. Soll den Diamanten bewachen. Schöne Bewachung.');
- if(S.room>0||S.f.gitter) s+=h('Neu')+p('Jemand will mir helfen: „Ein Freund“. Er schreibt vom <b>langen Tunnel</b>.');
- if(S.room>0||S.f.fahrplan) s+=p('Das Nachbarabteil gehört <b>Anton Weiss</b>. Ob er der Freund ist?');
- if(S.room>=1){
-  s+=h('Beim Abendessen')
+  +p('<b>Dr. Felix Lenz</b> – Donau-Versicherung. Soll den Diamanten bewachen. Schöne Bewachung.'));
+ if(S.room>0||S.f.gitter) seiten.push(h('Ein Freund?')+p('Jemand will mir helfen: „Ein Freund“. Er schreibt vom <b>langen Tunnel</b>.')
+  +(S.room>0||S.f.fahrplan?p('Das Nachbarabteil gehört <b>Anton Weiss</b>. Ob er der Freund ist?'):''));
+ if(S.room>=1) seiten.push(h('Beim Abendessen')
    +p('Ich saß an <b>Tisch 1, Platz 2</b>. Nach dem Hauptgang bin ich mit Kopfweh ins Abteil gegangen – noch <b>vor dem Dessert</b>. Mein Füller blieb auf dem Tisch liegen!')
    +p('<b>Die Gräfin</b> trinkt nur Champagner. Und dieser kirschrote Lippenstift …')
    +p('<b>Lucia Ferri</b> schont vor dem Auftritt in Triest ihre Stimme: kein Alkohol, nichts Kaltes.')
    +p('<b>Major Hollenstein</b>: Slibowitz und Zigarren, eine nach der anderen.')
    +p('<b>Dr. Lenz</b>: kein Alkohol im Dienst. Und Zucker rührt er nicht an – „wegen der Linie“.')
-   +p('<b>Anton Weiss</b>: trinkt nie Alkohol, nascht aber wie ein Schuljunge.');
-  if(S.room>1||S.f.plan) s+=p('<b>Beim Dessert saß die Gräfin direkt neben meinem Platz – neben meinem Füller!</b> Sie hat mit Lucia Ferri den Platz getauscht.');
-  if(S.room>1||S.f.gelesen) s+=p('Auf dem Löschblatt, in <b>grüner Tinte</b> – meiner Tinte: „Futter für Bijou in den Gepäckwagen. Postschloss: Abfahrt Graz.“');
- }
- return s;
+   +p('<b>Anton Weiss</b>: trinkt nie Alkohol, nascht aber wie ein Schuljunge.'));
+ if(S.room>1||S.f.plan) seiten.push(h('Die Gräfin!')
+   +p('<b>Beim Dessert saß die Gräfin direkt neben meinem Platz – neben meinem Füller!</b> Sie hat mit Lucia Ferri den Platz getauscht.')
+   +(S.room>1||S.f.gelesen?p('Auf dem Löschblatt, in <b>grüner Tinte</b> – meiner Tinte: „Futter für Bijou in den Gepäckwagen. Postschloss: Abfahrt Graz.“'):''));
+ const n=seiten.length, btn=(d,t)=>`<button class="nzBlatt" data-d="${d}" style="min-width:44px;min-height:40px;border-radius:10px;border:1px solid #8a6a3a;background:#efe0bd;color:#5a1e1e;font:700 20px Georgia,serif">${t}</button>`;
+ return `<div class="nzBuch" data-n="${n}" data-s="${n-1}">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;border-bottom:1px solid #b9a27a;padding-bottom:8px;font-style:normal">
+ ${btn(-1,'‹')}<span class="nzSeitenzahl" style="font:13px Georgia,serif;color:#5a4a40">${tf('Seite {0} von {1}',n,n)}</span>${btn(1,'›')}</div>
+ ${seiten.map((x,k)=>`<div class="nzSeite" style="${k===n-1?'':'display:none'}">${x}</div>`).join('')}</div>`;
 }
+// Umblättern im Notizbuch (ein Klick-Handler für das ganze Dokument, nur einmal angemeldet)
+if(!window.__nzBlatt){ window.__nzBlatt=1; document.addEventListener('click',e=>{
+ const b=e.target.closest('.nzBlatt'); if(!b) return; const buch=b.closest('.nzBuch'); const n=+buch.dataset.n;
+ const s=Math.max(0,Math.min(n-1,+buch.dataset.s+(+b.dataset.d))); if(s===+buch.dataset.s) return; buch.dataset.s=s;
+ buch.querySelectorAll('.nzSeite').forEach((x,k)=>x.style.display=k===s?'':'none');
+ buch.querySelector('.nzSeitenzahl').textContent=tf('Seite {0} von {1}',s+1,n); sfx('click');
+ buch.closest('.paper')?.scrollTo?.(0,0); }); }
 
 /* ================= GEGENSTÄNDE ================= */
 const ITEMS={

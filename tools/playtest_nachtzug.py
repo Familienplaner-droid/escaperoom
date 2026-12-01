@@ -67,7 +67,9 @@ with sync_playwright() as p:
     hot('platz2'); msg('Platz2:'); item('zettel2'); item('zettel2'); snap('n_zettel2.png'); close()
     hot('tuer'); snap('n_postschloss.png'); pg.click('#bLockOpen'); pg.wait_for_timeout(200); close(); msg('Schloss 0000:')
     hot('spiess'); msg('Spieß:'); item('rechnungen'); item('rechnungen'); snap('n_bons.png'); close()
-    item('notizbuch'); item('notizbuch'); snap('n_notiz_k2.png'); close()
+    item('notizbuch'); item('notizbuch'); snap('n_notiz_k2.png'); print('Seite:', pg.inner_text('.modal.on .nzSeitenzahl'))
+    pg.click('.modal.on .nzBlatt[data-d="-1"]'); pg.click('.modal.on .nzBlatt[data-d="-1"]'); pg.wait_for_timeout(150)
+    print('Seite:', pg.inner_text('.modal.on .nzSeitenzahl')); snap('n_notiz_k2_s2.png'); close()
     item('notizbuch'); item('rechnungen'); msg('Kombi:')
     hot('platz3'); snap('n_sitzplan_leer.png')
     def setze(p, name):
