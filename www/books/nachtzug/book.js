@@ -68,6 +68,13 @@ function notizHTML(){
  if(S.room>1||S.f.plan) seiten.push(h('Die Gräfin!')
    +p('<b>Beim Dessert saß die Gräfin direkt neben meinem Platz – neben meinem Füller!</b> Sie hat mit Lucia Ferri den Platz getauscht.')
    +(S.room>1||S.f.gelesen?p('Auf dem Löschblatt, in <b>grüner Tinte</b> – meiner Tinte: „Futter für Bijou in den Gepäckwagen. Postschloss: Abfahrt Graz.“'):''));
+ if(S.room>=2&&(S.f.liste||S.f.halsband||S.room>2)){ let t='';
+  if(S.room>2||S.f.halsband) t+=p('<b>Bijou</b>, der Hund der Gräfin, trägt ein rotes Halsband mit einem kleinen <b>Schlüssel</b> und einem funkelnden Glasstein.');
+  if(S.room>2||S.f.liste) t+=p('Gepäckliste: Koffer <b>Nr. 23</b> (Gräfin Varga, nach Triest) <b>21 kg</b> · Koffer <b>Nr. 31</b> (L. Ferri, nach Venedig) <b>9 kg</b>.');
+  if(S.room>2||S.f.w23||S.f.w31) t+=p(tf('Gewogen: Nr. 23 – {0} · Nr. 31 – {1}',S.room>2||S.f.w23?'9 kg':'?',S.room>2||S.f.w31?'21 kg':'?'));
+  if(S.room>2||S.f.beweis) t+=p('<b>Die Anhänger sind vertauscht!</b> Der Koffer „Ferri“ gehört in Wahrheit der Gräfin. Er soll nach Venedig – unter falschem Namen.');
+  if(S.room>2||S.f.telegramm) t+=p('Im Koffer: ein Telegramm von „B.“ aus Triest. Nur Zahlen: <b>4711 · 2316 · 14</b>. Ein Code?');
+  seiten.push(h('Im Gepäckwagen')+t); }
  const n=seiten.length, btn=(d,t)=>`<button class="nzBlatt" data-d="${d}" style="min-width:44px;min-height:40px;border-radius:10px;border:1px solid #8a6a3a;background:#efe0bd;color:#5a1e1e;font:700 20px Georgia,serif">${t}</button>`;
  return `<div class="nzBuch" data-n="${n}" data-s="${n-1}">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;border-bottom:1px solid #b9a27a;padding-bottom:8px;font-style:normal">
@@ -92,6 +99,10 @@ const ITEMS={
  schuhloeffel:{n:'Schuhlöffel',i:'schuhloeffel.png',d:'Ein langer, flacher Schuhlöffel aus Messing. Dünn genug, um unter einer Tür durchzupassen.'},
  zettel2:{n:'Zettel',i:'zettel.png',paper:['Ein Zettel unter deiner Serviette','Fräulein Novak,<br><br>die Tischkarten lügen.<br><br>Fragen Sie sich, wer beim <b>Dessert</b> neben Ihrem Platz saß – neben Ihrem Füller.<br><br>– Ein Freund']},
  rechnungen:{n:'Rechnungen',i:'rechnungen.png',get paper(){ return ['Rechnungen vom Spieß',bonsHTML()]; }},
+ streichhoelzer:{n:'Streichhölzer',i:'streichhoelzer.png',d:'Eine Schachtel Streichhölzer. Noch drei Stück darin.'},
+ wurst:{n:'Wurst',i:'wurst.png',d:'Ein Stück Krakauer aus der Jause des Gepäckschaffners. Duftet kräftig.'},
+ halsband:{n:'Halsband',i:'halsband.png',d:'Bijous rotes Halsband. Daran: ein kleiner Kofferschlüssel und ein tropfenförmiger, funkelnder Stein – Glas, vermutlich.'},
+ telegramm:{n:'Telegramm',i:'telegramm.png',get paper(){ return ['Telegramm',telegrammHTML()]; }},
  loeschblatt:{n:'Löschblatt',i:'loeschblatt.png',get paper(){ return ['Löschblatt',loeschHTML(false)]; }}
 };
 
@@ -267,7 +278,6 @@ const R2={
  intro:['23:52. Der Zug hat den Tunnel verlassen und rollt hinunter ins Mürztal.','Der Speisewagen ist leer. Hinter einem Vorhang schnarcht der Kellner.','Hier lag dein Füller, als du vor dem Dessert gegangen bist. Wer hat ihn genommen?'],
  keep:['notizbuch','fahrplan','puderdose'],
  firstMsg:'Der Speisewagen nach dem Abendessen. Du hast an <b>Tisch 1, Platz 2</b> gesessen – hinten links, am Gang.',
- soon:'Kapitel 3: Der Gepäckwagen – bald verfügbar',
  combos:[{a:'loeschblatt',b:'puderdose',t(){ S.f.gelesen=1; openPaperHTML('Im Spiegel',loeschHTML(true)); render(); return 'Im Spiegel steht da, in grüner Tinte: „Herr Ober – um 1 Uhr bitte Futter für Bijou in den Gepäckwagen. Das Postschloss: <b>Abfahrt Graz</b>! – I. V.“ <b>I. V. – Ilona Varga.</b> Und die Tinte ist grün. Deine Tinte.'; }}],
  comboNo:{
   'fahrplan+rechnungen':'Die Uhrzeiten auf dem Fahrplan helfen dir beim Sitzplan nicht weiter.',
@@ -312,6 +322,132 @@ const R2={
    `<ellipse cx="68" cy="610" rx="120" ry="90" fill="url(#nzWarm2)" class="flicker"/><ellipse cx="1020" cy="560" rx="100" ry="80" fill="url(#nzWarm2)" class="flicker"/>`]; }
 };
 
+/* ================= KAPITEL 3: DER GEPÄCKWAGEN ================= */
+const LISTE=[[7,'Hollenstein, K., Major a. D.','Trieste',32],[12,'Lenz, F., Dr.','Trieste',14],[18,'Post (6 Säcke)','Trieste',120],[23,'Varga, I., Gräfin','Trieste',21],[31,'Ferri, L.','Venezia',9],[40,'Hund „Bijou“ im Korb','Trieste',5],[44,'Fahrrad','Ljubljana',16]];
+const GEWICHT={23:9,31:21};    // was die Koffer wirklich wiegen (Anhänger vertauscht)
+function listeHTML(){
+ const th='style="text-align:left;border-bottom:1.5px solid #3b3a52;padding:3px 4px;font:600 11px Georgia,serif;text-transform:uppercase;color:#3b3a52"';
+ return papier(`<div style="text-align:center;font:700 16px Georgia,serif;color:#2c2b44">${tr('Gepäckliste D 211')}</div>
+ <div style="text-align:center;font:italic 13px Georgia,serif;color:#4a4560;margin-bottom:8px">${tr('Wien Südbahnhof, 21. Oktober 1936')}</div>
+ <table style="width:100%;border-collapse:collapse;font:13.5px/1.3 Georgia,serif;color:#2a2416"><tr><th ${th}>${tr('Nr.')}</th><th ${th}>${tr('Reisender')}</th><th ${th}>${tr('nach')}</th><th ${th} style="text-align:right;border-bottom:1.5px solid #3b3a52;padding:3px 4px;font:600 11px Georgia,serif;color:#3b3a52">kg</th></tr>
+ ${LISTE.map(([n,w,z,kg],k)=>`<tr style="${k%2?'background:#0000000a':''}"><td style="padding:3px 4px">${n}</td><td style="padding:3px 4px">${tr(w)}</td><td style="padding:3px 4px">${z}</td><td style="padding:3px 4px;text-align:right">${kg}</td></tr>`).join('')}</table>
+ <p style="margin:10px 0 0;font:italic 12.5px Georgia,serif;color:#5a4a40">${tr('Gewogen und angehängt: Gepäckmeister J. Pototschnig')}</p>`);
+}
+function telegrammHTML(){
+ const z=['TRIESTE 20 OKT 1936 18H40 =','AN GRAEFIN I VARGA = D 211 WIEN-TRIESTE =','4711 · 2316 · 14 =','B ='];
+ return `<div style="margin:-18px;position:relative;border-radius:6px;overflow:hidden">${img('telegrammblatt.jpg','width:100%;display:block')}
+ <div style="position:absolute;left:8%;right:8%;top:33%;display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+ ${z.map((t,k)=>`<span style="background:#f3e6c4;box-shadow:0 1px 3px #0005;padding:5px 10px;font:700 ${k===2?18:13}px/1.2 'Courier New',monospace;letter-spacing:.06em;color:#222;${k===3?'align-self:flex-end':''}">${tr(t)}</span>`).join('')}</div></div>
+ <p style="margin:26px 0 0;font-style:normal">${tr('Ein Telegramm aus Triest an die Gräfin. Statt Worten nur Zahlen – ein Code.')}</p>`;
+}
+function pruefeBeweis(){
+ if(S.f.beweis||!(S.f.liste&&S.f.w23&&S.f.w31)) return '';
+ S.f.beweis=1; render(); return ' <b>Jetzt ist es klar:</b> Laut Gepäckliste wiegt Nr. 23 (Gräfin) 21 kg und Nr. 31 (Ferri) 9 kg. Auf der Waage ist es genau umgekehrt. <b>Die Anhänger sind vertauscht!</b> Der Koffer mit „Ferri“ gehört der Gräfin.';
+}
+let waageK=23, waagePos=0;
+function openWaage(k){
+ if(k) waageK=k;
+ const body=dialog('Die Waage',`<p class="small" style="margin-top:0">${tf('Koffer Nr. {0} liegt auf der Waage. Schieb das Laufgewicht, bis die Zunge rechts genau waagerecht steht.',waageK)}</p>
+ <div style="position:relative;border-radius:12px;overflow:hidden">${img('waage.jpg','width:100%;display:block')}<div class="nzW1" style="position:absolute;inset:0"></div></div>
+ <div class="nzBalken" style="margin-top:8px;background:#1d1510;border-radius:10px;padding:2px 4px"></div>
+ <div style="display:flex;justify-content:center;gap:6px;margin:10px 0 2px">${[[-5,'◀◀'],[-1,'◀'],[1,'▶'],[5,'▶▶']].map(([d,t])=>`<button class="btn nzWg" data-d="${d}" style="min-width:0;width:60px;min-height:44px;padding:0;margin:0;font-size:15px">${t}</button>`).join('')}</div>
+ <p class="nzWMsg small" style="min-height:2.6em"></p>
+ <button class="btn nzWk2">${tf('Stattdessen Koffer Nr. {0} wiegen',waageK===23?31:23)}</button>`,'Zurück');
+ const ov=body.querySelector('.nzW1'), msg=body.querySelector('.nzWMsg'), balken=body.querySelector('.nzBalken');
+ const X=kg=>22+kg*9;
+ const draw=()=>{ const w=GEWICHT[waageK], d=waagePos-w, ang=Math.max(-24,Math.min(24,d*3));
+  ov.innerHTML=`<svg viewBox="0 0 960 720" style="width:100%;height:100%"><text x="421" y="596" text-anchor="middle" font-family="'Courier New',monospace" font-size="24" font-weight="700" fill="#2a1c08">${waageK}</text></svg>`;
+  const ticks=[...Array(31)].map((_,kg)=>`<line x1="${X(kg)}" y1="${kg%5?46:42}" x2="${X(kg)}" y2="${kg%5?54:58}" stroke="#3a2608" stroke-width="${kg%5?1:1.8}"/>${kg%5?'':`<text x="${X(kg)}" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#f3d98f">${kg}</text>`}`).join('');
+  balken.innerHTML=`<svg viewBox="0 0 360 92" style="width:100%;display:block">
+   <defs><linearGradient id="nzMs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d48a"/><stop offset=".5" stop-color="#c79a3e"/><stop offset="1" stop-color="#8a6420"/></linearGradient></defs>
+   <rect x="12" y="40" width="294" height="20" rx="3" fill="url(#nzMs)" stroke="#4a3410"/>${ticks}
+   <g transform="translate(${X(waagePos)} 50)"><rect x="-9" y="-17" width="18" height="34" rx="3" fill="#6b4a1e" stroke="#f3d98f" stroke-width="1.5"/><polygon points="-5,20 5,20 0,12" fill="#f3d98f"/></g>
+   <line x1="312" y1="50" x2="352" y2="50" stroke="#f3d98f" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="312" cy="50" r="4" fill="#4a3410"/>
+   <g transform="rotate(${ang} 312 50)"><polygon points="312,45 350,50 312,55" fill="#d8382c" stroke="#3a0a06"/></g>
+   <text x="332" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#d8c8a0">${tr('Zunge')}</text></svg>`;
+  if(d===0){ const neu=!S.f['w'+waageK]; S.f['w'+waageK]=1; const t=tf('Die Zunge steht genau waagerecht. Koffer Nr. {0} wiegt <b>{1} kg</b>.',waageK,w); msg.innerHTML=t;
+   if(neu){ const b=pruefeBeweis(); say(t+(b?tr(b):'')); if(b) msg.innerHTML=t+tr(b); } }
+  else msg.textContent=tr(d<0?'Die Zunge zeigt nach oben – das Laufgewicht ist zu leicht eingestellt.':'Die Zunge zeigt nach unten – das Laufgewicht steht zu weit draußen.');
+ };
+ draw();
+ body.onclick=e=>{
+  const b=e.target.closest('.nzWg');
+  if(b){ waagePos=Math.max(0,Math.min(30,waagePos+(+b.dataset.d))); sfx('click'); draw(); return; }
+  if(e.target.closest('.nzWk2')){ openWaage(waageK===23?31:23); }
+ };
+}
+function openWaageWahl(){
+ const body=dialog('Die Waage',`<p>${tr('Welchen Koffer legst du auf die Waage?')}</p>${[23,31].map(k=>`<button class="btn nzWahl" data-k="${k}">${tf('Koffer Nr. {0}',k)}</button>`).join('')}`,'Zurück');
+ body.onclick=e=>{ const b=e.target.closest('.nzWahl'); if(b) openWaage(+b.dataset.k); };
+}
+const dunkel=()=>!S.f.licht;
+const R3={
+ title:'Der Gepäckwagen', chapter:'Kapitel 3', img:A('gepaeck.jpg'), imgFor:f=>A(f.licht?'gepaeck.jpg':'gepaeck_d.jpg'), introImg:A('intro3.jpg'),
+ intro:['0:50. Hinter dir fällt die Tür ins Schloss. Stockdunkel.','Es riecht nach Leder, Kohle und Postsäcken. Irgendwo im Finstern knurrt ein kleiner Hund.','Bijou. Was hat die Gräfin ihm in den Gepäckwagen geschickt?'],
+ keep:['notizbuch','fahrplan','loeschblatt'],
+ firstMsg:'Stockdunkel. Nur durch ein vergittertes Fenster fällt etwas Mondlicht.',
+ soon:'Kapitel 4: Der Salonwagen – bald verfügbar',
+ combos:[],
+ comboNo:{
+  'halsband+wurst':'Bijou hat das Halsband nicht mehr – und die Wurst gehört jetzt ihm.',
+  'fahrplan+telegramm':'Die Zahl 14 … Zeile 14 im Fahrplan wäre Villa Opicina. Aber was bedeuten 4711 und 2316? Dafür fehlt dir noch ein Schlüssel.',
+  'loeschblatt+telegramm':'Zwei Schriftstücke, die beide zur Gräfin führen. Aber der Code bleibt ein Rätsel.',
+  'halsband+notizbuch':'Du notierst: Halsband mit Schlüssel und funkelndem Glasstein.',
+  'notizbuch+telegramm':'Du schreibst die Zahlen ab: 4711 · 2316 · 14. Was sie bedeuten, weißt du noch nicht.'
+ },
+ cuts:[],
+ hot:[
+  {id:'fenster',r:[900,170,128,272],act:()=>'Ein vergittertes Fenster. Draußen Mond, Wald und die Lichter eines Dorfes, das vorbeihuscht.'},
+  {id:'laterne',r:[112,160,120,252],act(){ if(S.f.licht) return 'Die Laterne brennt ruhig und taucht den Wagen in warmes Licht.'; return 'Eine Petroleumlaterne am Haken. Kalt. Du brauchst Feuer.'; },
+   use:{streichhoelzer(){ if(S.f.licht) return 'Die Laterne brennt schon.'; S.f.licht=1; take('streichhoelzer'); sfx('chime'); render(); return 'Ratsch – das Streichholz flammt auf. Der Docht fängt Feuer, und warmes Licht füllt den Wagen: Postsäcke, Kisten, Hutschachteln – und in einem Korb ein kleiner, sehr empörter <b>Pekinese</b>.'; }},
+   no:{loeschblatt:'Das Löschblatt als Fidibus? Es ist ein Beweisstück!'}},
+  {id:'fahrrad',r:[262,226,244,248],act:()=>dunkel()?'Über dir an der Wand: etwas mit Rädern.':'Ein Fahrrad, nach Ljubljana aufgegeben. Für eine Flucht aus dem fahrenden Zug eher ungeeignet.'},
+  {id:'saecke',r:[255,480,300,320],act:()=>dunkel()?'Weiche, schwere Säcke. Post, vermutlich.':'Postsäcke mit Plomben und Kisten. Das Briefgeheimnis ist heilig – und hier ist nichts für dich.'},
+  {id:'tuer',r:[520,262,182,412],act:()=>dunkel()?'Am Ende des Wagens: eine Tür. Sie führt nach vorn.':'Die Stirntür nach vorn – zum Salonwagen der Gräfin. Erst willst du wissen, was die Gräfin hier versteckt hat.'},
+  {id:'pult',r:[35,600,300,300],act:()=>dunkel()?'Das Pult des Gepäckschaffners. Im Mondlicht: eine Blechdose, ein Klemmbrett'+(S.f.streich?'.':' und eine kleine Schachtel.'):'Das Pult des Gepäckmeisters. Er selbst sitzt wohl im Speisewagen beim Kartenspiel.'},
+  {id:'liste',r:[132,545,174,165],act(){ if(dunkel()) return 'Ein Klemmbrett mit einer Liste. Viel zu dunkel zum Lesen.'; S.f.liste=1; openPaperHTML('Gepäckliste',listeHTML()); render(); return 'Die Gepäckliste: Nummer, Reisender, Ziel, Gewicht.'+pruefeBeweis(); }},
+  {id:'jause',r:[44,610,148,130],act(){ if(S.f.wurst) return 'Die Blechdose ist leer. Der Gepäckmeister wird sich wundern.'; if(dunkel()) return 'Eine Blechdose. Du tastest am Verschluss – drinnen riecht es nach Wurst. Aber im Dunkeln willst du nicht herumfummeln.';
+   S.f.wurst=1; give('wurst'); render(); return 'Die Jause des Gepäckmeisters: Brot und ein Stück <b>Wurst</b>. Du nimmst die Wurst. Verzeihung, Herr Gepäckmeister.'; }},
+  {id:'streich',r:[192,700,70,46],vis:()=>!S.f.streich,act(){ S.f.streich=1; give('streichhoelzer'); render(); return 'Eine kleine Schachtel <b>Streichhölzer</b>!'; }},
+  {id:'hutschachteln',r:[708,378,172,150],act:()=>dunkel()?'Runde Umrisse übereinander. Hutschachteln?':'Hutschachteln der Gräfin, mit Wappen. Darin nur Hüte, Federn und Seidenpapier.'},
+  {id:'bijou',r:[712,520,330,230],act(){
+   if(S.f.halsband) return 'Bijou kaut selig an der Wurst. Ohne Halsband sieht er fast zerzaust aus.';
+   if(dunkel()) return 'Aus dem Dunkeln funkeln zwei Augen – und darunter etwas Glitzerndes. Ein leises Knurren.';
+   dialog('Bijou',`<div style="border-radius:12px;overflow:hidden">${img('bijou.jpg','width:100%;display:block')}</div><p>Bijou fletscht die winzigen Zähne. Am roten Halsband baumeln ein kleiner <b>Schlüssel</b> und ein funkelnder <b>Stein</b>. Wenn du die Hand ausstreckst, schnappt er zu.</p>`);
+   return 'Bijou knurrt. An seinem Halsband: ein Schlüssel und ein funkelnder Stein.'; },
+   use:{wurst(){ if(dunkel()) return 'Im Dunkeln willst du ihm die Hand nicht hinhalten.'; S.f.halsband=1; take('wurst'); give('halsband'); sfx('pick'); render();
+    return 'Bijou schnuppert … und schnappt sich die Wurst. Während er glücklich schmatzt, öffnest du vorsichtig die Schnalle und nimmst das <b>Halsband</b> ab. Ein kleiner Kofferschlüssel und ein funkelnder Glasstein hängen daran.'; }},
+   no:{streichhoelzer:'Einem Hund mit Feuer drohen? Niemals.',loeschblatt:'Bijou schnüffelt am Löschblatt und niest.'}},
+  {id:'waage',r:[548,740,497,650],act(){ if(dunkel()) return 'Ein großes eisernes Gestell. Eine Waage? Viel zu dunkel, um etwas abzulesen.'; if(S.f.offen) return 'Die Dezimalwaage. Du weißt jetzt, was du wissen musstest.'; openWaageWahl(); return 'Eine Dezimalwaage für Gepäck, mit Laufgewicht.'; }},
+  {id:'koffer23',r:[258,788,206,384],act(){ if(dunkel()) return 'Zwei dunkle, gleich große Umrisse. Koffer?';
+   return 'Anhänger: <b>Nr. 23 – Gräfin I. Varga – Trieste</b>. Ein brauner Lederkoffer mit Messingecken, abgeschlossen.'; },
+   use:{halsband(){ if(dunkel()) return 'Zu dunkel, um das Schloss zu finden.'; S.f.passt=1; return 'Du steckst den kleinen Schlüssel vom Halsband ins Schloss. Er passt <b>nicht</b>! Seltsam – der Schlüssel der Gräfin passt nicht in den Koffer mit ihrem Namen?'; }},
+   no:{wurst:'Der Koffer hat keinen Hunger.'}},
+  {id:'koffer31',r:[464,788,150,384],vis:()=>!S.f.offen,act(){ if(dunkel()) return 'Zwei dunkle, gleich große Umrisse. Koffer?';
+   return 'Anhänger: <b>Nr. 31 – L. Ferri – Venezia</b>. Genau derselbe Koffer wie der daneben – wie ein Zwilling.'; },
+   use:{halsband(){ if(dunkel()) return 'Zu dunkel, um das Schloss zu finden.';
+    if(!S.f.beweis) return 'Auf dem Anhänger steht „L. Ferri“. Fräulein Ferris Koffer aufschließen? Ohne Beweis wühlst du nicht in fremdem Gepäck – du bist Reporterin, keine Diebin.';
+    S.f.offen=1; S.f.telegramm=1; give('telegramm'); sfx('unlock'); render();
+    dialog('Der Koffer der Gräfin',`<div style="border-radius:12px;overflow:hidden">${img('koffer_offen.jpg','width:100%;display:block')}</div><p>Der Schlüssel dreht sich. Seidenkleider der Gräfin, Abendhandschuhe, ein leeres Samtsäckchen – und obenauf ein <b>Telegramm</b>.</p>`);
+    setTimeout(win,4200);
+    return 'Klick! Der Schlüssel passt. Seide, Handschuhe, ein leeres Samtsäckchen – und ein <b>Telegramm</b> aus Triest. Da rumpelt der Zug: Bremsen quietschen. Die Grenze!'; }},
+   no:{wurst:'Der Koffer hat keinen Hunger.'}},
+  {id:'koffer31o',r:[404,790,300,400],vis:()=>S.f.offen,act:()=>'Der offene Koffer der Gräfin. Seide, Handschuhe, ein leeres Samtsäckchen.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.streich&&!f.licht) return ['Es ist stockdunkel. Was erkennst du im Mondlicht?','Auf dem Pult liegt etwas Kleines.','Nimm die Streichhölzer vom Pult (links).'];
+  if(!f.licht) return ['Du brauchst Licht.','Über dem Pult hängt eine Laterne.','Benutze die Streichhölzer an der Laterne.'];
+  if(!f.halsband) return ['Bijou trägt etwas an seinem Halsband. Aber er schnappt zu.','Hunde lassen sich bestechen. Der Gepäckmeister hat seine Jause auf dem Pult gelassen.','Nimm die Wurst aus der Blechdose und gib sie Bijou.'];
+  if(!f.passt&&!f.beweis) return ['Am Halsband hängt ein Kofferschlüssel. Welcher Koffer gehört der Gräfin?','Probier den Schlüssel am Koffer mit dem Namen der Gräfin.'];
+  if(!f.beweis) return ['Der Schlüssel passt nicht in den Koffer „Varga“. Sind die Anhänger vielleicht vertauscht?','Die Gepäckliste auf dem Pult nennt das Gewicht jedes Koffers. Was wiegen die beiden Koffer wirklich?','Lies die Gepäckliste auf dem Pult und wiege beide Koffer auf der Waage: Nr. 23 wiegt 9 kg, Nr. 31 wiegt 21 kg – genau umgekehrt.'];
+  return ['Jetzt hast du den Beweis: Der Koffer „Ferri“ gehört der Gräfin.','Benutze das Halsband (mit dem Schlüssel) am rechten Koffer, Nr. 31.']; },
+ end:['Kapitel 3 geschafft','Der Zug hält in Spielfeld, an der Grenze. Draußen Stimmen, Laternen, Stiefelschritte – der Zoll kommt zum Gepäckwagen!<br><br>Du steckst das Telegramm ein, behältst das Halsband und huschst durch die Stirntür nach vorn. Vor dir: der Salonwagen der Gräfin. Das Siegel des Schaffners hängt lose am Griff. Die Tür ist nur angelehnt.'],
+ ov(f){ const P=(n,x,y,w,h)=>`<image href="${A(n+'.webp')}" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+  return [`<defs><radialGradient id="nzLat"><stop offset="0" stop-color="#ffc870" stop-opacity=".45"/><stop offset="1" stop-color="#ffc870" stop-opacity="0"/></radialGradient></defs>
+   ${f.licht?(f.streich?P('p_streich',185,695,85,55):'')+(f.wurst?P('p_jause',32,575,208,150):'')+(f.halsband?P('p_hund',755,495,260,210):'')+(f.offen?P('p_koffer',398,778,310,414):''):(f.streich?P('p_streich_d',188,700,60,44):'')}`,
+   f.licht?`<ellipse cx="172" cy="330" rx="170" ry="150" fill="url(#nzLat)" class="flicker"/>`:`<circle cx="862" cy="628" r="9" fill="#fff" opacity=".7" class="flicker"/>`]; }
+};
+
 return {
  id:'nachtzug',
  title:'Nachtzug nach Triest',
@@ -321,7 +457,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2],
+ rooms:[R1,R2,R3],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

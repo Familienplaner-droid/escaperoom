@@ -211,13 +211,15 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 ## Stand
 - Konzept v1 freigegeben (01.12.2026).
 - **Kapitel 1 (Abteil)** eingebaut, vom Nutzer getestet (ok).
-- **Kapitel 2 (Speisewagen)** eingebaut, wartet auf Test des Nutzers.
+- **Kapitel 2 (Speisewagen)** eingebaut. Notizbuch zum Umblättern ergänzt (Nutzerwunsch).
+- **Kapitel 3 (Gepäckwagen)** eingebaut, wartet auf Test des Nutzers. Waage: Waage antippen → Koffer wählen → Laufgewicht schieben
+  (gezeichneter Balken unter dem Bild, Zunge zeigt hoch/runter/waagerecht). Beweis = Gepäckliste gelesen + beide Koffer gewogen.
 - Technik:
-  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), jeweils `<quellordner> www/books/nachtzug/img/`
+  - Bildaufbereitung: `tools/nachtzug_bilder1.py` (Kap. 1), `tools/nachtzug_bilder2.py` (Kap. 2), `tools/nachtzug_bilder3.py` (Kap. 3), jeweils `<quellordner> www/books/nachtzug/img/`
     mit den Bildern in Prompt-Reihenfolge 01, 02, …
-  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1 + 2 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
+  - Durchspiel-Test: `tools/playtest_nachtzug.py http://localhost:8765/` (Kap. 1–3 inkl. Fehlversuchen, Bildschirmfotos `n_*.png`).
   - Fahrplan `FAHRPLAN`/`fahrplanHTML()`, Papier `papier.jpg`. Notizbuch `notizHTML()` hat **Seiten zum Umblättern** (öffnet auf der neuesten); pro Kapitel eine neue Seite anhängen.
-  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
+  - Eigene Oberflächen: `openWecker()` (K1), `openSitzplan()` (K2), `openWaage()` (K3) – Prüfung erst nach vollständiger Eingabe, 5 s Sperre.
     Wichtig: Klick-Handler im Dialog mit `body.onclick=` setzen (nicht addEventListener – der Dialog-Körper wird wiederverwendet).
   - Cover vorläufig = abteil.jpg. i18n-Dateien noch leer (`{}`), Übersetzung erst am Ende.
-- Nächster Schritt: Bild-Prompts Kapitel 3 (Gepäckwagen).
+- Nächster Schritt: Bild-Prompts Kapitel 4 (Salonwagen). Telegrammformular `telegrammblatt.jpg` ist schon da (für K4 wiederverwenden).
