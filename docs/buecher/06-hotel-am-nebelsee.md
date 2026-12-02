@@ -40,7 +40,7 @@ Noten, Zimmernummern, Symbole. Die Leuchtreklame bleibt „HOTEL“ (in allen f�
 Cover: Grand Hotel im Nebel am See, ein einziges Fenster erleuchtet, kleine Silhouette darin.
 Finale: Dachterrasse im Sonnenaufgang, der See klar, ein Notenblatt im Wind.
 
-## Ausgearbeitetes Konzept (Entwurf, wartet auf Freigabe)
+## Ausgearbeitetes Konzept (vom Nutzer freigegeben)
 
 ### Geschichte und Figuren
 - **Du** – Nachname **Brandt**. Der Schlüsselanhänger von Zimmer 13 trägt deinen Namen.
@@ -131,5 +131,7 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
 - Rückmeldung immer erst nach vollständiger Eingabe. Jeder Gegenstand wird gebraucht (Kette oben).
 
 ## Stand
-- Konzept ausgearbeitet (siehe oben), **wartet auf Freigabe** durch den Nutzer.
-- Noch keine Bilder, kein Code.
+- Konzept freigegeben (02.12.2026).
+- Kapitel 1: Bild-Prompts geliefert, warte auf Bilder (Intro, Lobby dunkel/hell/Kabine, Standuhr offen dunkel/hell,
+  Lotte im Spiegel, Schlüsselbrett frontal, Lottes Zeichnung, Sicherung, Uhrschlüssel, Liftschlüssel, Zimmerschlüssel, Notenblatt leer).
+- Noch kein Code.
