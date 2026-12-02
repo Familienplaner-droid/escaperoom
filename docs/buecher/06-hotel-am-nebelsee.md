@@ -138,5 +138,6 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
 - Kapitel 1 vom Nutzer abgenommen.
 - **Kapitel 2 (Zimmer 13): fertig eingebaut**, Durchspiel-Skript deckt Kap. 1+2 ab, fehlerfrei. Bildaufbereitung: `tools/hotel_bilder2.py`.
   Symbole (Mond, Stern, Vogel, Schlüssel, Herz, Blume) und Lottes Spiegelbildchen sind SVG in `book.js`.
-- Offen: Rückmeldung zu Kapitel 2, dann Kapitel 3 (Ballsaal) – Bild-Prompts.
+- Kapitel 2 vom Nutzer abgenommen. Kapitel 3: Bild-Prompts geliefert (Intro Treppe, Ballsaal, Leuchter unten, Vorhang offen dunkel, Bühne mit Kerzenlicht, Taste, Kurbel, Streichhölzer, Kerze, Kerze brennend, Klavierfibel), warte auf Bilder.
+  Plan Kap. 3: 8 weiße Tasten mit Farbaufklebern (SVG), fehlende Tasten = Töne 1, 4, 5 (Aufkleber orange, grün, hellblau).
 - Später nötig: Cover, Finale-Bild, Musik.
