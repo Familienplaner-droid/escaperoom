@@ -1,0 +1,532 @@
+0| de 5 tiras de una partitura. Lleva el sello de Ludmila. En lugar de notas, cada tira muestra un solo signo.
+1|La nota de receta de Ludmila
+2|El dedal de plata de Ludmila. Para ti es cubo, casco y vaso medidor a la vez.
+3|Aguja de coser
+4|Una aguja tan larga como una lanza. Firme y un poco flexible: una buena palanca.
+5|Aguja con hilo
+6|La aguja, enhebrada con el hilo del carrete. El hilo se desenrolla todo lo que quieras.
+7|Frasquito vacío
+8|Un frasquito de muestra con corcho. Para ti es tan grande como una jarra, pero justo puedes cargarlo.
+9|El primer ingrediente de la Poción de crecer. Brilla en verde como un pequeño farolillo.
+10|Tira de partitura (1/5)
+11|Una tira de partitura
+12|Tira de partitura (2/5)
+13|Dos tiras de partitura
+14|Un palillo de la valla de los ratones. Para ti es una vara larga y puntiaguda.
+15|Una almendra garrapiñada, grande como una calabaza y deliciosamente dulce. Un tesoro para un ratón.
+16|El mapa de túneles de Pípa
+17|Un botón de plata con zarcillos en el borde. Brilla como una pequeña luna.
+18|Tira de partitura (3/5)
+19|Tres tiras de partitura
+20|Moneda de cobre
+21|Una vieja moneda de cobre con una corona. Para ti es tan grande como una rueda de carro, y brilla.
+22|Una lente de cristal pulida en un aro de latón. Va en el telescopio.
+23|El tercer ingrediente de la Poción de crecer: polvo de una estrella que cayó del cielo. Centellea con cada movimiento.
+24|La carta de Ludmila
+25|Jakub:<br><br>si estás leyendo esto, algo ha salido mal.<br><br>El <b>Gólem</b> ha despertado. Bajo la ciudad colecciona todo lo que le parece valioso: campanas, candelabros, juguetes. Preparé una Poción menguante para colarme hasta él por la grieta junto a la fuente del <b>Callejón del Oro</b>.<br><br>No está enfadado. Solo se siente solo. Su <b>canción de cuna</b> lo calma. Rompí la partitura y escondí los trozos para que ningún extraño la encuentre. Uno de ellos va con esta carta.<br><br>Korvin conoce el camino.<br><br><i>– L.</i>
+26|Tira de partitura (4/5)
+27|Cuatro tiras de partitura
+28|La pluma de Korvin
+29|El quinto ingrediente: una pluma de cuervo, regalada de buena gana. Brilla en azul y violeta.
+30|Una viruta de madera seca y rizada. Seguro que arde como yesca.
+31|Tu dedal, lleno hasta el borde de agua de la fuente, recogida a medianoche. La luna se refleja en ella. El cuarto ingrediente.
+32|¡La Poción de crecer! Brilla dorada y centellea como un cielo estrellado.
+33|Resto de Poción de crecer
+34|Un resto de Poción de crecer en la redoma. Suficiente para un solo sorbo, para alguien tan pequeño como lo eras tú.
+35|Tira de partitura (5/5)
+36|La última tira de partitura
+37|Yesquero
+38|El yesquero de Ludmila con eslabón y pedernal. Unos golpes, y arde.
+39|Badajo
+40|El badajo de la vieja campana. Pesado, de bronce: perfecto para hacer sonar el metal.
+41|La canción de cuna
+42|La canción de cuna del Gólem
+43|El segundo ingrediente de la Poción de crecer. Dentro de la cuenta hay un diminuto mosquito, desde hace mil años.
+44|El relieve de piedra
+45|Los cuencos cantores
+46|Golpea los cuencos con el badajo. Tras la quinta nota verás si el Gólem reconoce su canción.
+47|Siete cuencos de metales distintos. Con los dedos apenas suenan.
+48|Volver
+49|.alTn span
+50|Un leve «pling». Demasiado bajo: necesitas algo con qué golpear.
+51|Un tono suave. El Gólem duerme profundamente.
+52|El Gólem todavía gruñe. Espera a que se calme.
+53|0 0 24px 6px #ffd98a88
+54|Los ojos del Gólem se apagan. Suspira, hondo como un terremoto… y se duerme.
+55|El Gólem duerme. Sus enormes manos se han deslizado de los tesoros y descansan quietas en su regazo.
+56|El Gólem levanta la cabeza. Sus ojos brillan más, un gruñido profundo retumba por la bóveda. <i>Esa no era su canción.</i>
+57|Una sombra cruza la reja allá arriba. ¡Korvin! «¡Cra! A oscuras no ves lo que importa: ¡enciende una luz, que la noche no es corta!»
+58|«¡Cra! Su canción lo hará dormir, ya se sabe: tocada en el metal de cada estrella, esa es la clave, ¡y no con la mano, que así no cabe!»
+59|«¡Cra! ¡Duerme! Rápido, héroe valiente: ¡trae a la Maestra de vuelta con la gente!»
+60|Las catacumbas del Gólem
+61|Capítulo 5
+62|Fin. ¡Gracias por jugar!
+63|Bajo la fuente baja una escalera, resbaladiza y fría. Escalón a escalón vas descendiendo.
+64|El gruñido se hace más fuerte. Entonces estás en una bóveda… y allí está sentado él.
+65|El Gólem. Grande como una casa, hecho de barro y grietas. Sus ojos relucen en la oscuridad. A su lado, una montaña de tesoros: campanas, candelabros, juguetes.
+66|Y arriba del todo, en un tarro de conserva: una diminuta figura con capa. La Maestra Ludmila.
+67|Las catacumbas. Está casi a oscuras. El Gólem te observa.
+68|¡Cuidado con la redoma!
+69|¿Prender fuego a la poción? Mejor no.
+70|La partitura ya está completa.
+71|Pones las cinco tiras una junto a otra. Los desgarros encajan perfectamente: ¡<b>La canción de cuna</b> del Gólem! Tócala dos veces para leerla.
+72|El Gólem duerme profundamente. Respira despacio, como una montaña que sueña.
+73|El Gólem. Sus ojos te siguen. No está enfadado, más bien alerta. Como un niño que vigila sus tesoros.
+74|Dos ojos ardientes en la oscuridad. Una respiración honda como un pozo.
+75|¿Darle la poción al Gólem? ¿Un gigante que se haga aún más grande? ¡Mejor no!
+76|¿Golpear al Gólem? Levanta la mano como advertencia. Mejor no.
+77|El Gólem no sabe leer. Hay que tocársela.
+78|¿Chispas delante de la cara del Gólem? Gruñe. Guarda eso, rápido.
+79|La antorcha arde con fuerza y proyecta sombras danzantes en las paredes.
+80|Una antorcha en un soporte de hierro. No está encendida.
+81|La antorcha ya está encendida.
+82|Ras – ras – saltan chispas. ¡La antorcha prende! Una luz cálida inunda la bóveda. Ahora lo ves todo: el relieve en la pared, los <b>siete cuencos</b> en la repisa, la vieja campana.
+83|La antorcha necesita fuego, no poción.
+84|¿Golpear la antorcha con el badajo? Así no se encenderá.
+85|Hay algo tallado en la piedra de la pared. Demasiado oscuro para distinguirlo.
+86|El relieve de piedra.
+87|Hay unos cuencos sobre una repisa. A oscuras ni siquiera puedes contar cuántos.
+88|Los cuencos cantores.
+89|A oscuras no aciertas a nada.
+90|La canción hay que tocarla, no enseñarla.
+91|¡Ludmila en el tarro! Golpea el cristal y señala tu redoma. La tapa está sellada con cera roja.
+92|Ludmila está sentada en el tarro, diminuta. Se lleva un dedo a los labios y señala al Gólem. Su mano descansa justo al lado del tarro.
+93|En lo alto del montón de tesoros brilla un tarro. Algo se mueve dentro.
+94|En cuanto estiras la mano, los ojos del Gólem se encienden. Un gruñido profundo. Retrocedes. Primero tiene que dormirse.
+95|Muy despacio coges el tarro del montón de tesoros y acercas la tapa a la antorcha. La cera se derrite, la tapa salta. Ludmila trepa a tu mano… y bebe el último sorbo de Poción de crecer…
+96|¿Romper el tarro? ¡Ludmila está dentro!
+97|¿Derretir la cera con unas chispas? Para eso necesitas una llama de verdad.
+98|Candelabros, un caballito de balancín, monedas, una campana, un soldadito de plomo. Todo lo que el Gólem considera valioso.
+99|Cofres y candelabros. El Gólem de verdad ha recogido todo lo que brilla.
+100|¡La bolsa de Ludmila! Dentro: un <b>yesquero</b> y una tira de papel con su sello: la <b>quinta tira de partitura</b>.
+101|La bolsa de cuero de Ludmila. Ahora vacía.
+102|Bajo la campana volcada está oscuro como boca de lobo. No vas a tantear ahí a ciegas.
+103|A la luz de la antorcha lo ves: el <b>badajo</b> de la vieja campana. Lo sacas.
+104|Una vieja campana de bronce con una grieta. Está tumbada de lado.
+105| Dentro todavía cuelga el <b>badajo</b>.
+106|La escalera que sube a la fuente. Sin Ludmila no vuelves.
+107|En la escalera hay algo que pertenece a Ludmila.
+108|Toca la bolsa de cuero abajo a la izquierda.
+109|Está demasiado oscuro. ¿Qué hay en la bolsa de Ludmila que pueda hacer fuego?
+110|Usa el yesquero en la antorcha.
+111|Tienes cinco tiras de partitura. ¿Van juntas?
+112|Combina la tira de partitura (4/5) con la quinta tira.
+113|Los cuencos necesitan algo con qué golpearlos.
+114|En la vieja campana cuelga algo.
+115|Toca el badajo en la campana volcada abajo a la derecha.
+116|La canción de cuna está formada por cinco signos de planetas. Los cuencos no muestran signos, solo metales.
+117|El relieve de la pared revela qué metal corresponde a cada planeta. Toca la canción en el orden de la partitura.
+118|Plata, cobre, oro, plomo, mercurio: los cuencos 5.º, 6.º, 3.º, 4.º y 7.º empezando por la izquierda.
+119|El Gólem duerme. ¡Ahora, a por Ludmila!
+120|Usa el resto de Poción de crecer en el tarro.
+121|El final
+122|Ludmila crece hasta estar de nuevo frente a ti, alta, severa y con lágrimas en los ojos. «Chico tonto y valiente», dice, y te abraza.<br><br>Juntos le cantáis al Gólem su canción, una y otra vez, y lo guiáis sonámbulo por los túneles hasta el Moldava. Al salir el sol, se tumba junto al Puente de Carlos y ya no se mueve: una piedra entre piedras, con musgo y flores. Ahora protege toda la ciudad.<br><br>Korvin se posa en tu hombro. «¡Cra! Bien está lo que bien acaba, es verdad: ¡y Jakub ya es alquimista de calidad!»
+123|Una casa vecina
+124|Una nota en la puerta del taller
+125|La tabla de colores de las brasas
+126|El horno de vidrio
+127|Las brasas casi se han apagado. Sin leña nueva, aquí no se calienta nada.
+128|Saltas sobre el fuelle. Puf… la ceniza se arremolina. Sin leña no hay fuego.
+129|Más caliente no puede ponerse. Las brasas ya están azules.
+130|Saltas sobre el fuelle. ¡Fuuu! Las brasas se calientan.
+131|Más frío no puede ponerse, o el fuego se apagará.
+132|Tiras de la trampilla. Entra aire frío, las brasas se enfrían.
+133|¿En una redoma fría? Primero tiene que arder el fuego.
+134|La redoma todavía está demasiado caliente. Espera un momento.
+135|Echas el ingrediente en la redoma. Chisporrotea suavemente.
+136|El quinto ingrediente… la poción burbujea…
+137|0 0 30px 10px #ffd86a
+138|¡Oro! La poción brilla dorada y centellea como un cielo estrellado: ¡la <b>Poción de crecer</b>!
+139|La poción se vuelve gris y se desploma con un siseo. <i>No era así.</i> Por suerte tus ingredientes se hunden intactos hasta el fondo y los vuelves a sacar.
+140|Te llevas la redoma a los labios y das un buen trago. Te hacen cosquillas los dedos de los pies… las rodillas… la barriga…
+141|Korvin está en la jaula y sacude los barrotes. «¡Cra! Una canica brillaba tanto… ¡zas!, la puerta se cerró con espanto.» Luego, más bajo: «Los vecinos guardan el código para ti, ya lo ves: ¡cuenta sus velas en la noche, de una en una, como es!»
+142|Korvin está sobre el farol. «¡Cra! Agua de medianoche, de la fuente fresquita: ¡yo te subo, no te agobies, criaturita!»
+143|«¡Cra! La receta dice cuánto calor ha de haber; la tabla de la pared, qué color has de ver.»
+144|El Callejón del Oro
+145|Capítulo 4
+146|Korvin planea sobre los tejados de Praga hasta un callejón estrecho. Te deja sobre los adoquines mojados.
+147|El Callejón del Oro. Aquí viven sopladores de vidrio y orfebres en casitas diminutas y de colores. En el castillo dan las doce.
+148|Del taller del soplador de vidrio sale un resplandor. Dentro hay un horno: justo lo que hace falta para preparar una poción.
+149|Pero apenas te has dado la vuelta, algo se cierra de golpe. Korvin grazna indignado.
+150|El Callejón del Oro. ¿Dónde está Korvin?
+151|Se mezcla en el horno, no en la mano.
+152|Dos ingredientes: se mezcla en el horno, según la receta.
+153|La viruta cabe en el dedal. Pero ahí no va a arder.
+154|La tintura brilla, pero no arde. La viruta sigue fría.
+155|La luna llena sobre el castillo de Praga. En algún lugar una campana da las doce.
+156|Una casita amarillo ocre.
+157|Una casita azul.
+158|Una casita rosa.
+159|Una cabeza de león de bronce. De su boca cae agua chapoteando en la pila de la fuente.
+160|La fuente chapotea. La luna se refleja en el agua.
+161|El borde de la fuente es alto como un muro. Korvin ya está listo: él te subiría.
+162|Para ti, el borde de la fuente es alto como un muro. Liso, mojado, sin agarre. Solo no puedes subir.
+163|Levantas el dedal bien alto. No llega ni de lejos al agua. El borde es demasiado alto.
+164|Korvin te agarra con cuidado con sus garras y te deja en el borde de la fuente. Metes el dedal en el agua: <b>agua de medianoche</b>, con la luna flotando dentro.
+165|Luz verde en la fuente. Bonito. Pero necesitas agua, no luz.
+166|Una farola. Para ti es alta como un campanario.
+167|El candado de la jaula
+168|¡Clac! La puerta de la jaula se abre de golpe. Korvin sale revoloteando y se posa en el farol. Luego se arranca una pluma del pecho y la deja caer flotando a tus pies. «¡Cra! Regalada de buena gana, como dice la receta: ¡el quinto ingrediente, para que todo se cumpla y se complete!»
+169|Golpeas los barrotes con el dedal. Korvin te devuelve los golpes, molesto.
+170|A la luz verde: un candado con tres ruedas de números.
+171|Con una viruta no abrirás ningún candado.
+172|Una pizarra junto a la puerta.
+173|En el escaparate del taller brillan botellas de vidrio de colores a la luz del fuego.
+174|El horno de vidrio.
+175|Te cuelas por la rendija de la puerta. Dentro hay un horno de vidrio: las brasas casi se han apagado.
+176|El fuego ya arde.
+177|Arrastras la viruta por la rendija de la puerta y la empujas entre las brasas. Prende al instante: las brasas vuelven a brillar <b>rojo oscuro</b>.
+178|¿Agua en el horno? Entonces las brasas se apagarán del todo.
+179|¿Agua en el horno? Entonces las brasas se apagarán del todo. El agua va en la redoma.
+180|La pluma va en la redoma, no en el fuego.
+181|Una nota en la puerta del taller.
+182|Sacas del montón una <b>viruta</b> larga y rizada. Para ti es tan grande como un tronco.
+183|Virutas de madera. Con una basta para el horno.
+184|Adoquines mojados. Para ti cada piedra es tan grande como una roca.
+185|Korvin está en la jaula. El candado pide tres números. ¿Qué dice la nota de la puerta del taller?
+186|La nota nombra tres emblemas de casas. Toca las tres casas y cuenta en cuántas ventanas arde una vela.
+187|En la casa rosa arden 5 velas, en la amarilla 4, en la azul 2. El código es 5 4 2.
+188|El cuarto ingrediente es agua con una luna dentro.
+189|La fuente es demasiado alta, pero ahora Korvin está libre.
+190|Usa el dedal en la fuente.
+191|El horno casi se ha apagado.
+192|Usa la viruta en el horno (puerta del taller).
+193|El horno del taller casi se ha apagado. Necesitas leña.
+194|Delante del taller hay un montón de virutas.
+195|Coge una viruta y úsala en el horno.
+196|Todos los ingredientes están aquí. La receta dice el orden y cuántas llamitas.
+197|La tabla junto a la puerta muestra qué color de brasa corresponde a cuántas llamitas. Con el fuelle se calienta, con la trampilla se enfría.
+198|I en naranja, II en blanco, III en azul, IV en rojo oscuro, V en amarillo.
+199|Capítulo 4 superado
+200|Cosquillea, tira, cruje… y de pronto vuelves a estar de pie, grande, en el callejón. El farol ya solo te llega al hombro. La fuente es una fuente, no una montaña.<br><br>Korvin se posa en tu hombro y te pone en la mano una <b>cuarta tira de partitura</b>. «¡Cra! Estaba en la jaula, junto a la canica de cristal; Ludmila la perdió aquí, ¡qué casualidad!»<br><br>En la redoma todavía queda un resto de Poción de crecer. Y bajo la fuente, en lo hondo de la tierra, <b>algo retumba</b>.
+201|La pintura del techo
+202|A través del telescopio
+203|¡Nítido del todo! En medio de la franja de estrellas hay <b>tres planetas</b> uno junto a otro: uno rojo, uno con un anillo y uno grande y rayado con cuatro lunas pequeñas.
+204|Korvin está sobre el globo celeste y se ahueca las plumas. «¡Cra! Un cuervo ayuda con gusto, pero no gratis, ¡qué va!: ¡primero tráeme algo brillante, y luego ya se verá!»
+205|«¡Cra! Como los viajeros del cielo se ven, de izquierda a derecha en la caja ponlos también.»
+206|Korvin salta del globo y se agacha en el suelo delante de ti. «¡Cra! ¡Sube, pequeñín, no tengas miedo: al Callejón del Oro, antes del alba y sin enredo!»
+207|El observatorio
+208|Capítulo 3
+209|Levantas la tabla del suelo y sales trepando.
+210|El observatorio. En lo más alto de la torre, bajo una cúpula de madera. Aquí pasaba Ludmila cada noche despejada.
+211|El enorme telescopio apunta a la cúpula, pero está cerrada. Solo arde una pequeña lámpara de aceite.
+212|En algún lugar de aquí está el tercer ingrediente: polvo de estrellas.
+213|El observatorio. Korvin ya espera sobre el globo celeste.
+214|A través de la lente, la luz verde parece enorme. Bonito, pero inútil.
+215|La moneda no cabe en el dedal. Para ti es tan grande como una rueda de carro.
+216|Iluminada de verde, la moneda brilla aún más bonita. A Korvin le encantaría.
+217|Dos ingredientes. La mezcla viene después, según la receta.
+218|La cúpula está en sombra profunda. ¿Hay algo pintado ahí arriba? No distingues nada.
+219|La pintura del techo a la luz de la luna.
+220|La trampilla de la cúpula está abierta. Detrás: estrellas, muchísimas estrellas. Y la luna.
+221|Una trampilla en la cúpula. <b>Cerrada.</b> Una cuerda baja desde ella hasta la gran rueda de la pared.
+222|La gran rueda está quieta. La trampilla está abierta.
+223|Una enorme rueda dentada con una cuerda que sube hasta la trampilla de la cúpula. Un pesado <b>trinquete</b> de hierro está metido entre los dientes. No puedes levantarlo ni un poquito.
+224|Te subes a los radios de la rueda. Tu peso no basta… así que saltas, radio a radio. Cric, cric: la rueda gira, la cuerda se tensa y arriba <b>la trampilla de la cúpula se abre</b>. ¡Entra la luz de la luna a raudales!
+225|La rueda no quiere monedas. Pero quizá conozcas a alguien a quien le encanta lo que brilla…
+226|¿Golpear el trinquete con el dedal? Pling. No se mueve.
+227|Te subes a la espalda de Korvin y te agarras a sus plumas. Despliega las alas… ¡y se impulsa hacia la cúpula abierta!
+228|A Korvin le brillan los ojos. «¡Cra! ¡No es oro, pero brilla!» Agarra la moneda, vuela hasta la rueda y saca con el pico el pesado <b>trinquete</b>. Clonc.
+229|«¡Cra! ¿Leer? ¿Yo? Lee tú, que yo vuelo.»
+230|«¡Cra! Dorada…» Korvin mira fijamente la cuenta. La guardas enseguida. La necesitas tú.
+231|«¡Cra! No pienso beber nada verde nunca más.»
+232|Korvin estornuda. El polvo de estrellas hace cosquillas.
+233|Korvin se mira en la lente. Se encuentra guapísimo.
+234|Korvin se pone el dedal en la cabeza. No le queda bien.
+235|Un globo celeste con constelaciones doradas: una osa, un escorpión, un caballo alado. Para ti es grande como una casa.
+236|Por la ventanita ves los tejados de Praga y el castillo. Todo duerme.
+237|El extremo del telescopio, justo a tu altura. Pero al ocular <b>le falta la lente</b>. Solo un aro de latón vacío.
+238|Miras por él… y ves tablas de madera. Claro, la cúpula sigue cerrada.
+239|Miras por el telescopio.
+240|Colocas la lente en el aro de latón y la enroscas bien. Clic. El telescopio vuelve a estar completo.
+241| Lástima que apunte a una trampilla cerrada.
+242|¿Luz verde en el telescopio? Las estrellas brillan solas.
+243|La moneda no es una lente.
+244|Un imponente telescopio de latón sobre un trípode. Apunta hacia la trampilla de la cúpula. No puedes moverlo ni un milímetro; por suerte, está bien orientado.
+245|El escritorio de Ludmila. Seguro que sus mapas estelares están ahí arriba. Fuera de tu alcance.
+246|Debajo del escritorio: polvo y una araña muerta. Nada más.
+247|Debajo del escritorio está <b>oscuro como boca de lobo</b>. Ni siquiera llega la luz de la luna.
+248|Ahí ya no hay nada.
+249|En el resplandor verde destella algo redondo: ¡una <b>lente de ocular</b>! A Ludmila se le debió de caer rodando al limpiar.
+250|¿Escarbar a oscuras con el dedal? Ni siquiera ves dónde cavas.
+251|Una pequeña lámpara de aceite. Arde tranquila. Demasiado pesada para llevarla, y su luz no llega debajo del escritorio.
+252|La caja del astrolabio está abierta. Vacía.
+253|El astrolabio de Ludmila
+254|Clic, clic, clic. ¡La tapa se abre de golpe! Dentro: un frasquito de <b>polvo de estrellas</b> y una <b>carta</b> con el sello de Ludmila.
+255|Una caja redonda como un astrolabio. Tres ventanas con anillos giratorios llenos de signos de planetas.
+256|La caja no tiene ranura para monedas.
+257|Golpeas la tapa con el dedal. Suena hueca. Hay algo dentro.
+258|Un montón de arena revuelto. Ya no hay nada.
+259|Arena del reloj de arena roto. Entre los granos destella algo. Pero hay <b>esquirlas de cristal</b> por todas partes: mejor no escarbar con las manos.
+260|Ya no hay nada.
+261|Usando el dedal como pala, cavas con cuidado entre las esquirlas. Clonc: ¡una <b>moneda de cobre</b>!
+262|A la luz verde centellean las esquirlas de cristal. Y debajo, algo redondo.
+263|Un reloj de arena roto. Seguro que a Ludmila no se le cayó a propósito.
+264|Korvin quiere algo brillante. En la arena del reloj roto destella algo.
+265|Con las manos es demasiado peligroso: esquirlas de cristal.
+266|Usa el dedal en el montón de arena.
+267|Korvin quiere algo brillante.
+268|Dale a Korvin la moneda de cobre.
+269|El trinquete ya no está. ¿Qué mantiene todavía cerrada la cúpula?
+270|Toca la gran rueda de la pared.
+271|Al telescopio le falta la lente. ¿Adónde habrá rodado?
+272|Debajo del escritorio está demasiado oscuro. ¿Qué brilla por aquí?
+273|Ilumina debajo del escritorio con la tintura esmeralda.
+274|La lente va en el telescopio.
+275|Usa la lente en el ocular, el extremo del telescopio.
+276|El astrolabio pide tres planetas. ¿Cuáles están en el cielo esta noche?
+277|Mira por el telescopio: tres planetas uno junto a otro. La pintura del techo muestra qué signo corresponde a cada uno.
+278|De izquierda a derecha: el planeta rojo, el planeta con el anillo, el planeta con las cuatro lunas.
+279|Tienes el tercer ingrediente. ¿Cómo sales de aquí?
+280|Toca a Korvin.
+281|Capítulo 3 superado
+282|Korvin te lleva a través de la cúpula hacia la noche. Bajo tus pies brillan los tejados de Praga, el Moldava, el Puente de Carlos.<br><br>En la carta de Ludmila había una tercera <b>tira de partitura</b>. Ya tienes tres signos.<br><br>Korvin se inclina en una curva y baja hacia un callejón estrecho de casitas diminutas y de colores. El <b>Callejón del Oro</b>. Abajo chapotea una fuente.
+283|El mapa de los túneles de ratones de Pípa. Abajo, la entrada junto a la aldea; arriba, la salida, donde hay una estrella dibujada. Cada túnel está marcado con un signo de ratón.
+284|Dibujado con tiza por patas de ratón: tres signos, con una cabeza de rata debajo de cada uno. Y debajo, una rata tachada.
+285|El mapa de túneles
+286|Desde aquí no hay ningún túnel que lleve allí.
+287|Todavía estás sin aliento. Espera un momento.
+288|Tu camino aún no termina en la estrella.
+289|Echas a andar: a la derecha, hacia arriba, a la izquierda, cada vez más lejos. Ni un susurro, ni un bufido. Solo silencio. Y entonces: luz de estrellas sobre ti.
+290|Echas a andar… ¡en un túnel oyes garras arañando y ves brillar ojos rojos! Corres de vuelta tan rápido como puedes… y sales otra vez junto a la corteza de queso.
+291|Pípa limpia su mostrador. «¡Bienvenido, grandullón! Pípa intercambia; Pípa nunca regala nada. El <b>mapa de túneles</b>, a cambio de algo <b>dulce</b>. La <b>cuenta de ámbar</b> (y la llave del túnel), a cambio de algo <b>brillante</b>.»
+292|Pípa se frota las patitas. «La cuenta de ámbar y la llave del túnel, grandullón, a cambio de algo <b>brillante</b>. Plata, a ser posible.»
+293|«Buen viaje, grandullón. Y recuerda: dónde vive la rata está en nuestra pizarra.»
+294|Un ojo negro brilla por la rendija del revestimiento. ¡Korvin! «¡Cra! Los ratones lo pintan en la pizarra, a oscuras, ya ves: dónde brillan en los túneles los ojos de rata, de una vez.»
+295|«¡Cra! Quien a Pípa nada brillante le trae, ¡se queda junto al queso apestoso, que mal le cae!»
+296|«¡Cra! Yo vuelo por fuera, arriba te espero. ¡No corras donde la rata, que es mal compañero!»
+297|Los túneles de los ratones
+298|Capítulo 2
+299|La ratonera es cálida y huele a queso y a cera de vela.
+300|Detrás del revestimiento de la pared hay toda una aldea: casas de cajas de cerillas, farolillos con luciérnagas, una tienda en una cáscara de nuez.
+301|Desde aquí, los túneles de los ratones recorren las paredes hasta el observatorio. Pero los ratones susurran que una rata vive en algunos túneles.
+302|¡Una aldea de ratones! Mira a tu alrededor. Tu tintura esmeralda ilumina los rincones oscuros.
+303|Una almendra en un pincho. Rica, pero Pípa la quiere entera.
+304|El botón cabe en el dedal. Bonito. Pero no sirve de nada.
+305|A la luz verde, el botón brilla aún más bonito.
+306|Verde y oro. Dos ingredientes, pero la mezcla viene después.
+307|A la luz verde ves bien el mapa. Pero no dice qué túneles son peligrosos.
+308|En el rincón oscuro cuelga algo gris de un clavo. Demasiado oscuro para ver más.
+309|La pizarra de aviso de los ratones
+310|La pizarra de aviso de los ratones.
+311|En el resplandor verde distingues una <b>pizarra</b>. Patas de ratón han dibujado en ella con tiza.
+312|A oscuras palpas la pared con el dedal. Pling. Una superficie lisa y fría.
+313|A Korvin le encantaría el botón. «¡Cra! ¡Dámelo!» Mejor no.
+314|«¡Cra! Qué dorada…» Korvin chasquea el pico con codicia. Guardas la cuenta enseguida.
+315|Una casa hecha de tres cajas de cerillas. Detrás de la ventana se ríen unos ratoncitos. «¡Un gigante, un gigante!» Bueno, para ellos lo eres.
+316|Sacas un <b>palillo</b> de la valla de los ratones. Ya se tambaleaba.
+317|Una valla de palillos. Ahora con un hueco.
+318|Un farolillo hecho con un tarro. Dentro hay una luciérnaga que brilla. Te saluda con la mano… o eso crees.
+319|Pípa, la comerciante.
+320|A Pípa le tiemblan los bigotes. «¡Una almendra garrapiñada! ¿De la trampa? Eres valiente, grandullón.» Te da un <b>mapa de túneles</b> enrollado. «Con esto encontrarás el camino hacia arriba. Pero no todos los túneles son seguros…»
+321|¡Tienes el <b>mapa de túneles</b>! Tócalo dos veces en el inventario.
+322|«¡Plata! ¡Qué bonita! Pero primero el mapa, a cambio de algo dulce, grandullón. Pípa hace las cosas de una en una.»
+323|«¡Plata! ¡Plata de verdad!» Pípa la muerde y sonríe radiante. Te da la <b>cuenta de ámbar</b> y abre la verja del túnel. Luego saca una tira de papel de debajo del mostrador: «Esto lo perdió aquí tu maestra. Anoche. Era igual de pequeña que tú.»
+324|¡La <b>cuenta de ámbar</b>, el ingrediente II! Y una segunda <b>tira de partitura</b>. La verja del túnel está abierta.
+325|«¡Uy, cómo brilla!» Pípa olisquea. «Pero eso lo necesitas tú, grandullón. Pípa sabe ver esas cosas.»
+326|«Dedales ya tengo tres.»
+327|«Pípa no sabe leer. Contar, sí.»
+328|«¿Palillos? Ahí fuera hay una valla entera.»
+329|«Pípa no come papel.»
+330|«El mapa ya es tuyo. Pípa no hace devoluciones.»
+331|En el mostrador brilla una gran <b>cuenta de ámbar</b>. ¡Es idéntica al ingrediente II de tu nota de receta! «Las patas quietas, grandullón», dice Pípa. «Solo a cambio de algo brillante.»
+332|La tienda de Pípa: media cáscara de nuez sobre un carrete de hilo. Botones, semillas, una cuenta de cristal azul.
+333|Una verja de cerillas delante de un túnel empinado que sube. Está cerrada con un candadito hecho de un alfiler doblado. «La llave la tiene Pípa», chilla un ratoncito.
+334|Detrás: un laberinto de túneles. Sin mapa te perderás.
+335|¿Qué camino tomas?
+336|La verja todavía está cerrada.
+337|A la luz verde solo ves: túneles, túneles, túneles. Necesitas un mapa.
+338|Detrás de la verja: un túnel empinado que sube.
+339|¿Hurgar en el candado con el palillo? El candado está hecho de un alfiler doblado y es sorprendentemente resistente.
+340|La verja está cerrada con llave, no atascada.
+341|La trampa se ha cerrado de golpe. Menos mal que no estás dentro.
+342|¡Una ratonera! Sobre la plancha hay una <b>almendra garrapiñada</b>. Para cogerla tendrías que subirte a la plancha… y entonces: ¡CLAC! Mejor no con las manos.
+343|La trampa ya está cerrada.
+344|Empujas la plancha con el palillo. <b>¡CLAC!</b> El arco cae de golpe y parte el palillo. La <b>almendra garrapiñada</b> rueda hasta tus pies.
+345|¿Tirar el dedal sobre la plancha? Es demasiado ligero, la trampa ni se entera.
+346|A la luz verde, la trampa parece aún más malvada.
+347|¿Tocar la plancha con la nota? Demasiado ligera.
+348|Una vieja corteza de queso. Huele tan fuerte que te lloran los ojos.
+349|Una tubería que gotea. Plic… plic… plic… justo dentro de la taza de abajo.
+350|Una taza llena de agua fría y negra. Ya vaciada.
+351|En el fondo de la taza brilla algo plateado. Demasiado hondo para bucear: el agua está helada.
+352|Una taza de té llena hasta el borde de agua negra. Aquí está tan oscuro que no ves el fondo.
+353|En el fondo brilla el botón de plata.
+354|Sostienes la tintura sobre el agua. Cae luz verde dentro… ¡y en el fondo <b>brilla algo plateado</b>!
+355|Ya no queda nada dentro.
+356|¿Sacar agua? ¿Para qué? Ni siquiera ves qué hay en la taza.
+357|Sacas agua y más agua, dedal tras dedal, hasta que te duelen los brazos. Entonces ya puedes meter la mano: ¡un <b>botón de plata</b>!
+358|Remueves el agua. El palillo es demasiado corto para la taza tan honda.
+359|En la ratonera hay algo dulce. Con las manos es peligroso.
+360|Haz saltar la trampa desde lejos.
+361|Usa el palillo en la ratonera.
+362|Pípa quiere algo dulce por el mapa. ¿Dónde hay algo dulce por aquí?
+363|En la ratonera hay una almendra garrapiñada. Necesitas algo largo para hacer saltar la trampa.
+364|Saca un palillo de la valla y úsalo en la trampa.
+365|Pípa cambia el mapa por algo dulce.
+366|Dale a Pípa la almendra garrapiñada.
+367|Pípa quiere algo brillante.
+368|Dale a Pípa el botón de plata.
+369|Pípa quiere algo brillante. Puede que haya algo en un rincón oscuro.
+370|Ilumina la taza de té con la tintura esmeralda.
+371|El botón está en el fondo de la taza. El agua es demasiado honda.
+372|Vacía la taza. ¿Con qué?
+373|Usa el dedal en la taza de té.
+374|No todos los túneles son seguros. ¿Quién sabe dónde vive la rata?
+375|Korvin habla de una pizarra en la oscuridad. Algo cuelga en el rincón de arriba a la izquierda.
+376|Ilumina la pizarra de arriba a la izquierda con la tintura esmeralda.
+377|En el mapa, cada túnel lleva un signo. La pizarra dice qué signos pertenecen a la rata.
+378|Evita todos los túneles con triángulo, rombo u ola. Hay exactamente un camino que solo pasa por círculo, cuadrado y pata.
+379|Desde la entrada, arriba a la derecha (círculo), más arriba (cuadrado), a la izquierda (pata), a la izquierda (círculo), arriba (cuadrado), hacia la estrella (pata).
+380|Capítulo 2 superado
+381|El último túnel termina bajo una tabla del suelo. Empujas con fuerza… y sales al <b>observatorio</b>. Sobre ti se curva la cúpula, y por una rendija cae la luz de la luna sobre el enorme telescopio.<br><br>Korvin está sobre el globo celeste. «¡Cra! Dos ingredientes ya tienes, ¡bien hecho! El tercero está en las estrellas: cayó del cielo, derecho.»
+382|Las tinturas de Ludmila
+383|La tintura brilla en el crisol.
+384|Toca una botella: un dedal lleno al crisol. Tras la tercera medida verás si la mezcla es correcta.
+385|Las botellas son enormes. Sin algo para medir no puedes verter nada.
+386|box-shadow:0 0 26px 8px #36ff95aa
+387|.alMas span
+388|El crisol todavía echa espuma. Espera a que se calme.
+389|Inclinas la botella, llenas el dedal y lo viertes en el crisol. El líquido es oscuro, casi negro.
+390|La tercera medida. El crisol empieza a burbujear…
+391|¡La mezcla se vuelve <b>verde esmeralda</b> y empieza a brillar!
+392|En el crisol brilla ahora <b>tintura esmeralda</b>: ¡el primer ingrediente! Necesitas un recipiente para llevártela.
+393|Sube una espuma gris que huele a huevos podridos. <i>Esa no era la mezcla correcta.</i> Vacías el crisol.
+394|«¡Cra! Pequeño como un escarabajo, pobre chiquillo: en el libro grande hay una nota, ¡míralo, sencillo!»
+395|«¡Cra! La Maestra escribe con tinta de luna: donde arde la vela, no se lee ninguna.»
+396|«¡Cra! Un signo, un dedal, ni más ni menos. Si mezclas bien, todo saldrá bueno.»
+397|«¡Cra! Luz verde en tu mano, bien a la vista: ¡ilumina el borde de la mesa, que es la pista!»
+398|«¡Cra! Te llevaría, pero he de confesar: ¡alguien tan pequeño es un bocado sin igual!» Chasquea el pico, avergonzado. Prefieres bajar tú solo.
+399|El laboratorio
+400|Capítulo 1
+401|Un estruendo. Cristal que se rompe. Luego todo se vuelve verde.
+402|Eres Jakub, aprendiz de la alquimista Ludmila. Hace un momento te estabas tomando el té de la mañana, de una botella verde que olía a menta.
+403|Ahora estás de pie sobre el banco de trabajo. La vela es alta como una torre, el dedal grande como un cubo. Eres más pequeño que un pulgar.
+404|Ni rastro de la Maestra Ludmila. Solo su cuervo Korvin te mira desde arriba.
+405|¡Eres diminuto! Toca las cosas del banco de trabajo para examinarlas.
+406|Dedal puesto, aguja dentro: ya coserás más tarde.
+407|¿Sacar agua? Primero necesitas algo que meter dentro.
+408|¿Mojar la aguja en la tintura? Entonces será verde. Nada más.
+409|Un hilo luminoso sería bonito. Pero no sirve de nada.
+410|En el resplandor verde, la nota se lee de maravilla. Pero sigue diciendo lo mismo.
+411|¿Echar la tintura en el dedal? Está mejor guardada en el frasquito.
+412|Hurgar en el frasquito con la aguja no sirve de nada. Está vacío.
+413|La esfera armilar de Ludmila. Desde aquí abajo parece una jaula gigante hecha de anillos.
+414|Los postigos están cerrados. Por las rendijas asoma el azul del amanecer. Demasiado lejos para ti.
+415|Korvin examina la aguja. «¡Cra! Si me pinchas, te picoteo yo.»
+416|Korvin golpea el dedal con el pico. ¡Pling! Le parece muy gracioso.
+417|«¡Cra! No pienso beber nada verde nunca más. Jamás de los jamases.»
+418|Korvin mira dentro del frasquito vacío y luego te mira con reproche.
+419|Korvin no lee. Korvin rima.
+420|La botella verde de la que bebiste. En el cuello hay una etiqueta con la letra de Ludmila: <b>«Poción menguante – ¡NO BEBER!»</b> Demasiado tarde.
+421|La botella está vacía. Por suerte.
+422|De la Poción menguante no queda nada. Y de verdad que no necesitas más.
+423|El libro de recetas de Ludmila. Cada página es más grande que tu cama. No puedes pasar ni una sola.
+424| Abajo asoma una <b>nota</b>.
+425|Tiras con todas tus fuerzas y la nota se desliza fuera del libro: <b>la nota de receta de Ludmila</b>. Tócala dos veces en el inventario para leerla.
+426|La vela está apagada. Sube un fino hilo de humo.
+427|La vela es tres veces más alta que tú. Su llama es la única luz cálida de la habitación.
+428|La vela ya está apagada.
+429|Subes el dedal a rastras por el candelero y lo pones sobre la llama. <i>Pff.</i> Oscuridad. Lo vuelves a quitar… ¡y en las etiquetas de las botellas <b>se iluminan signos</b>!
+430|¿Meter la aguja en la llama? Entonces la aguja estará caliente, y la vela seguirá ardiendo.
+431|El hilo se prendería. Mejor no.
+432|El cuello del frasquito es demasiado estrecho para la llama.
+433|¿Quemar la nota de Ludmila? ¡Ni hablar!
+434|La vela está apagada. La tintura brilla, pero no arde.
+435|Cinco botellas oscuras. En la oscuridad brillan signos en las etiquetas.
+436|Cinco botellas oscuras con tinturas. Las etiquetas están <b>en blanco</b>. Qué raro: Ludmila suele etiquetarlo todo.
+437|Elige una botella.
+438|Primero hay que mezclar la tintura. El frasquito lo necesitarás después.
+439|Golpeas las botellas con la aguja. Pling, pling. Están llenas.
+440|Un crisol vacío con el borde verde.
+441|En el crisol brilla la <b>tintura esmeralda</b>. Necesitas un recipiente para llevártela.
+442|Un crisol vacío de barro. En él mezcla Ludmila sus tinturas.
+443|El crisol está vacío. Primero hay que echar algo.
+444|Metes el frasquito en el crisol y lo tapas con el corcho. La <b>tintura esmeralda</b> brilla en tu mano como un pequeño farolillo verde.
+445|En el dedal, la tintura se derramaría a cada paso. Necesitas algo con corcho.
+446|La balanza se ha volcado. Los platillos están vacíos, la pesa está al lado.
+447|Una balanza de tendero de latón. En el <b>platillo de arriba</b> hay un frasquito, demasiado alto para ti. En el de abajo hay una pesa de latón, más pesada que tú.
+448|¿Poner el dedal en el platillo de abajo? Así solo pesará más.
+449|La balanza no necesita luz, sino fuerza.
+450|Apoyas los pies contra el cojín y tiras. ¡Plop! La <b>aguja de coser</b> es tuya, larga como una lanza.
+451|Un acerico de terciopelo rojo. Blando como un sofá. Te echarías una siestecita encima.
+452|Haces rodar el <b>dedal</b> hasta ti y lo pones de pie. Es tan grande como un cubo.
+453|Un carrete de hilo grande como un barril. El extremo del hilo está suelto sobre la mesa.
+454|Pasas el extremo del hilo por el ojo de la aguja y haces un nudo firme. Ahora tienes una <b>aguja con hilo</b>, y el hilo del carrete no se acaba nunca.
+455|¿Enrollar el hilo en el dedal? Eso hace un ovillo, no una cuerda.
+456|En el resplandor verde: hilo blanco, muchísimo hilo blanco.
+457|Muy abajo, el suelo y la ratonera. Justo delante de ti: una profunda <b>grieta</b> en la madera del borde de la mesa.
+458|Bajo el borde de la mesa: profundidad negra. Ni siquiera ves hasta dónde llega.
+459|La vela solo ilumina el tablero de la mesa. Bajo el borde se abre una <b>profundidad negra</b>. No vas a bajar ahí a ciegas.
+460|El camino hacia abajo se ve. Ahora solo te falta una cuerda.
+461|Sostienes la tintura luminosa sobre el borde. La luz verde cae al vacío: muy abajo está el suelo, y allí la ratonera. Y justo delante de tus pies se abre una profunda <b>grieta</b> en la madera.
+462|¿Dónde? Está tan oscuro que no ves dónde podría sujetarse la aguja.
+463|Clavas la aguja bien hondo en la grieta. Queda firme. Luego agarras el hilo y te descuelgas, mano tras mano, cada vez más abajo…
+464|La aguja aguantaría en la grieta, pero ¿por dónde bajarías luego?
+465|A oscuras, pinchas el aire con la aguja.
+466|¿Tirar el dedal abajo? Pling… pling… pling. Y luego ha desaparecido.
+467|¿La nota como paracaídas? Bonita idea. Mejor no.
+468|El frasquito vacío no brilla.
+469|Muy abajo, en el revestimiento de la pared: una ratonera. Dentro parpadea una lucecita.
+470|Hay algo metido en el gran libro de recetas.
+471|Toca la nota que asoma por abajo del libro de recetas.
+472|El frasquito de la balanza está demasiado alto. El platillo de abajo pesa demasiado para ti.
+473|Con una palanca larga y fina podrías empujar la pesa fuera. Mira el acerico.
+474|Saca la aguja del acerico y úsala en la balanza.
+475|El frasquito está demasiado alto. El platillo de abajo pesa demasiado.
+476|La aguja es una buena palanca.
+477|Usa la aguja en la balanza.
+478|Las etiquetas de las botellas de Ludmila están en blanco. ¿Qué rima Korvin sobre su tinta?
+479|La tinta de luna solo se ve a oscuras. ¿Cómo apagas la vela?
+480|Usa el dedal en la vela.
+481|La tinta de luna solo se ve a oscuras. Junto al acerico hay algo que puede sofocar una llama.
+482|Coge el dedal y úsalo en la vela.
+483|Lee la nota de receta: ¿qué signos aparecen en el primer ingrediente?
+484|Cada signo es un dedal lleno, de la botella en la que brilla el mismo signo.
+485|Dos veces de la botella del medio, una vez de la botella de la izquierda del todo.
+486|La tintura brilla en el crisol. Necesitas un recipiente con corcho.
+487|Usa el frasquito en el crisol.
+488|Bajo el borde de la mesa está oscuro como boca de lobo. ¿Qué brilla por aquí?
+489|Acerca la tintura esmeralda al borde de la mesa.
+490|¿Cómo baja de una mesa alguien más pequeño que un pulgar?
+491|Para ti, un hilo es una cuerda. Enhébralo.
+492|Usa la aguja en el carrete de hilo.
+493|La grieta del borde sujetará una aguja.
+494|Usa la aguja con hilo en el borde de la mesa.
+495|Capítulo 1 superado
+496|Abajo ya te espera Korvin. Deja algo a tus pies: una <b>tira de papel</b> con el sello de Ludmila. En lugar de notas, solo lleva un único signo.<br><br>«¡Cra! Una canción, una canción, rota en pedazos: el Gólem, el Gólem… no olvides sus lazos.»<br><br>De la ratonera sale luz. Y suaves chillidos.
+497|La balanza ya se ha volcado.
+498|Metes la aguja debajo de la pesa… ¡y se cae del platillo con estruendo! La balanza se inclina y el <b>frasquito</b> rueda hasta tus pies.
+499|La alquimista de Praga
+500|Praga, 1601. Una poción que salió mal, un cuervo que habla en rima… y de repente eres más pequeño que un pulgar.
+501|Toca las cosas para examinarlas.
+502|Dedal
+503|Tintura esmeralda
+504|Palillo
+505|Almendra garrapiñada
+506|Mapa de túneles
+507|Botón de plata
+508|Lente de ocular
+509|Polvo de estrellas
+510|Viruta de madera
+511|Agua de medianoche
+512|Poción de crecer
+513|Cuenta de ámbar
+514|Fantasía
+515|contra la Poción menguante
+516|Cada signo en I: un dedal lleno de la botella correspondiente.
+517|Las llamitas: así de caliente debe estar el fuego cuando el ingrediente entra en la poción.
+518|Toca los cruces uno tras otro, desde la entrada (abajo) hasta la estrella (arriba). Luego «En marcha».
+519|Empezar de nuevo
+520|En marcha
+521|A la luz de la luna brilla la vieja pintura del techo: siete cuerpos celestes en marcos dorados, cada uno con su signo.
+522|Gira la ruedecita hasta que la imagen esté nítida.
+523|El emblema sobre la puerta.
+524|Echas la cabeza hacia atrás. En algunas ventanas arden velas.
+525|¿El candado de mi jaula? Nunca olvido los tres números. Simplemente cuento las velas en las ventanas de mis vecinos, siempre en este orden:
+526|– El soplador de vidrio
+527|Pintado con tiza en la pizarra: cuántas llamitas, de qué color es la brasa.
+528|Saltar sobre el fuelle: más calor. Abrir la trampilla de la derecha: menos calor. Tocar los ingredientes de abajo: a la redoma.
+529|Bajo la imagen de la ciudad, tallados en la piedra: siete signos. Debajo de cada uno, un disco redondo de metal.
+530|La quinta tira, de la bolsa de Ludmila. Encaja perfectamente con las otras cuatro.
+531|Cinco tiras, una partitura. De arriba abajo: la canción de cuna del Gólem. En lugar de notas, signos.

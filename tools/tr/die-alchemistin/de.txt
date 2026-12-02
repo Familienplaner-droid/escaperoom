@@ -1,0 +1,532 @@
+0| von 5 Streifen eines Notenblatts. Ludmilas Siegel ist darauf. Statt Noten steht auf jedem Streifen nur ein Zeichen.
+1|Ludmilas Rezeptzettel
+2|Ludmilas silberner Fingerhut. Für dich ist er Eimer, Helm und Messbecher zugleich.
+3|Nähnadel
+4|Eine Nähnadel, so lang wie ein Speer. Fest und ein bisschen biegsam – ein guter Hebel.
+5|Nadel mit Faden
+6|Die Nadel, eingefädelt mit dem Faden der Garnrolle. Der Faden rollt sich ab, so lang du willst.
+7|Leeres Fläschchen
+8|Ein Probierfläschchen mit Korken. Für dich ist es so groß wie eine Kanne – aber du kannst es gerade noch tragen.
+9|Die erste Zutat für den Wachstrank. Sie leuchtet grün wie eine kleine Laterne.
+10|Notenstreifen (1/5)
+11|Ein Notenstreifen
+12|Notenstreifen (2/5)
+13|Zwei Notenstreifen
+14|Ein Zahnstocher aus dem Mäusezaun. Für dich ein langer, spitzer Stab.
+15|Eine Zuckermandel, groß wie ein Kürbis und herrlich süß. Für eine Maus ein Schatz.
+16|Pípas Gangkarte
+17|Ein Silberknopf mit Ranken am Rand. Er glänzt wie ein kleiner Mond.
+18|Notenstreifen (3/5)
+19|Drei Notenstreifen
+20|Kupfermünze
+21|Eine alte Kupfermünze mit einer Krone. Für dich so groß wie ein Wagenrad – und sie glänzt.
+22|Eine geschliffene Glaslinse in einem Messingring. Sie gehört ins Fernrohr.
+23|Die dritte Zutat für den Wachstrank: Staub von einem Stern, der vom Himmel gefallen ist. Er funkelt bei jeder Bewegung.
+24|Ludmilas Brief
+25|Jakub,<br><br>wenn du das liest, ist etwas schiefgegangen.<br><br>Der <b>Golem</b> ist erwacht. Er sammelt unter der Stadt alles, was ihm wertvoll scheint – Glocken, Kerzenleuchter, Kinderspielzeug. Ich habe einen Schrumpftrank gebraut, um durch den Spalt am Brunnen in der <b>Goldmachergasse</b> zu ihm hinunterzuschlüpfen.<br><br>Wütend ist er nicht. Nur einsam. Sein <b>Wiegenlied</b> beruhigt ihn. Ich habe das Notenblatt zerrissen und die Stücke versteckt, damit kein Fremder es findet. Eines liegt bei diesem Brief.<br><br>Korvin kennt den Weg.<br><br><i>– L.</i>
+26|Notenstreifen (4/5)
+27|Vier Notenstreifen
+28|Korvins Feder
+29|Die fünfte Zutat: eine Rabenfeder, freiwillig geschenkt. Sie schimmert blau und violett.
+30|Ein trockener, gekringelter Holzspan. Brennt bestimmt wie Zunder.
+31|Dein Fingerhut, randvoll mit Brunnenwasser, um Mitternacht geschöpft. Darin spiegelt sich der Mond. Die vierte Zutat.
+32|Der Wachstrank! Er leuchtet golden und funkelt wie ein Sternenhimmel.
+33|Rest Wachstrank
+34|Ein Rest Wachstrank in der Phiole. Genug für einen einzigen Schluck – für jemanden, der so klein ist, wie du es warst.
+35|Notenstreifen (5/5)
+36|Der letzte Notenstreifen
+37|Zunderkästchen
+38|Ludmilas Zunderkästchen mit Feuerstahl und Feuerstein. Ein paar Schläge, und es brennt.
+39|Glockenklöppel
+40|Der Klöppel aus der alten Glocke. Schwer, aus Bronze – damit bringt man Metall zum Klingen.
+41|Das Wiegenlied
+42|Das Wiegenlied des Golems
+43|Die zweite Zutat für den Wachstrank. In der Perle steckt eine winzige Mücke, seit tausend Jahren.
+44|Das Steinrelief
+45|Die Klangschalen
+46|Schlag die Schalen mit dem Klöppel an. Nach dem fünften Ton zeigt sich, ob der Golem sein Lied erkennt.
+47|Sieben Schalen aus verschiedenen Metallen. Mit bloßen Fingern klingen sie kaum.
+48|Zurück
+49|.alTn span
+50|Ein leises Pling. Viel zu leise – du brauchst etwas zum Anschlagen.
+51|Ein sanfter Ton. Der Golem schläft tief.
+52|Der Golem grollt noch. Warte, bis er sich beruhigt hat.
+53|0 0 24px 6px #ffd98a88
+54|Die Augen des Golems werden matt. Er seufzt, tief wie ein Erdbeben – und schläft ein.
+55|Der Golem schläft. Seine riesigen Hände sind von den Schätzen gerutscht und ruhen still in seinem Schoß.
+56|Der Golem hebt den Kopf. Seine Augen glühen heller, ein tiefes Grollen rollt durch das Gewölbe. <i>Das war nicht sein Lied.</i>
+57|Durch das Gitter hoch oben fällt ein Schatten. Korvin! „Krah! Im Dunkeln siehst du nicht, was zählt – mach Licht, bevor dir alles fehlt!“
+58|„Krah! Sein Lied macht ihn müd, das ist bekannt – gespielt auf dem Metall, das zu jedem Stern gehört, nicht aus der Hand!“
+59|„Krah! Er schläft! Jetzt schnell, du Held – hol die Meisterin zurück in die Welt!“
+60|Die Katakomben des Golems
+61|Kapitel 5
+62|Ende. Danke fürs Spielen!
+63|Unter dem Brunnen führt eine Treppe hinab, glitschig und kalt. Stufe um Stufe steigst du hinunter.
+64|Das Grollen wird lauter. Dann stehst du in einem Gewölbe – und dort sitzt er.
+65|Der Golem. Groß wie ein Haus, aus Lehm und Rissen. Seine Augen glimmen im Dunkeln. Neben ihm ein Berg aus Schätzen: Glocken, Leuchter, Spielzeug.
+66|Und ganz oben, in einem Einmachglas: eine winzige Gestalt im Umhang. Meisterin Ludmila.
+67|Die Katakomben. Es ist fast dunkel. Der Golem beobachtet dich.
+68|Vorsicht mit der Phiole!
+69|Den Trank anzünden? Lieber nicht.
+70|Das Notenblatt ist schon vollständig.
+71|Du legst die fünf Streifen aneinander. Die Risse passen genau: <b>Das Wiegenlied</b> des Golems! Tippe es zweimal an, um es zu lesen.
+72|Der Golem schläft tief und fest. Er atmet langsam, wie ein Berg, der träumt.
+73|Der Golem. Seine Augen folgen dir. Er ist nicht wütend – eher wachsam. Wie ein Kind, das seine Schätze hütet.
+74|Zwei glühende Augen im Dunkeln. Ein Atmen, tief wie ein Brunnen.
+75|Dem Golem den Trank geben? Ein Riese, der noch größer wird – lieber nicht!
+76|Den Golem anschlagen? Er hebt warnend die Hand. Lieber nicht.
+77|Der Golem kann nicht lesen. Man muss es ihm vorspielen.
+78|Funken vor dem Gesicht des Golems? Er grollt. Schnell weg damit.
+79|Die Fackel brennt hell und wirft tanzende Schatten an die Wände.
+80|Eine Fackel in einer eisernen Halterung. Sie ist nicht angezündet.
+81|Die Fackel brennt schon.
+82|Ratsch – ratsch – Funken springen. Die Fackel fängt Feuer! Warmes Licht flutet das Gewölbe. Jetzt siehst du alles: das Relief an der Wand, die <b>sieben Schalen</b> auf dem Sims, die alte Glocke.
+83|Die Fackel braucht Feuer, keinen Trank.
+84|Mit dem Klöppel gegen die Fackel? Davon wird sie nicht hell.
+85|An der Wand ist etwas in den Stein gehauen. Zu dunkel, um es zu erkennen.
+86|Das Steinrelief.
+87|Auf einem Sims stehen Schalen. Im Dunkeln kannst du nicht einmal zählen, wie viele.
+88|Die Klangschalen.
+89|Im Dunkeln triffst du nichts.
+90|Das Lied muss man spielen, nicht vorzeigen.
+91|Ludmila im Glas! Sie klopft gegen die Scheibe und zeigt auf deine Phiole. Der Deckel ist mit rotem Wachs versiegelt.
+92|Im Glas sitzt Ludmila, winzig klein. Sie legt einen Finger an die Lippen und deutet auf den Golem. Seine Hand liegt direkt neben dem Glas.
+93|Oben auf dem Schatzberg glänzt ein Glas. Darin bewegt sich etwas.
+94|Kaum streckst du die Hand aus, glühen die Augen des Golems auf. Ein tiefes Grollen. Du weichst zurück. Er muss erst schlafen.
+95|Ganz leise nimmst du das Glas vom Schatzberg und hältst den Deckel an die Fackel. Das Wachs schmilzt, der Deckel springt auf. Ludmila klettert auf deine Hand – und trinkt den letzten Schluck Wachstrank …
+96|Das Glas zerschlagen? Ludmila sitzt darin!
+97|Das Wachs mit ein paar Funken schmelzen? Dafür brauchst du eine richtige Flamme.
+98|Kerzenleuchter, ein Schaukelpferd, Münzen, eine Glocke, ein Zinnsoldat. Alles, was der Golem für wertvoll hält.
+99|Truhen und Leuchter. Der Golem hat wirklich alles gesammelt, was glänzt.
+100|Ludmilas Tasche! Darin: ein <b>Zunderkästchen</b> und ein Papierstreifen mit ihrem Siegel – der <b>fünfte Notenstreifen</b>.
+101|Ludmilas Ledertasche. Jetzt leer.
+102|Unter der umgekippten Glocke ist es stockfinster. Da tastest du nicht blind herum.
+103|Im Fackelschein siehst du ihn: den <b>Klöppel</b> der alten Glocke. Du ziehst ihn heraus.
+104|Eine alte Bronzeglocke mit einem Riss. Sie liegt auf der Seite.
+105| Darin hängt noch der <b>Klöppel</b>.
+106|Die Treppe hinauf zum Brunnen. Ohne Ludmila gehst du nicht zurück.
+107|Auf der Treppe liegt etwas, das Ludmila gehört.
+108|Tippe auf die Ledertasche unten links.
+109|Es ist zu dunkel. Was in Ludmilas Tasche kann Feuer machen?
+110|Benutze das Zunderkästchen an der Fackel.
+111|Du hast fünf Notenstreifen. Gehören sie zusammen?
+112|Kombiniere den Notenstreifen (4/5) mit dem fünften Streifen.
+113|Die Schalen brauchen etwas zum Anschlagen.
+114|In der alten Glocke hängt etwas.
+115|Tippe auf den Klöppel in der umgekippten Glocke unten rechts.
+116|Das Wiegenlied besteht aus fünf Planetenzeichen. Die Schalen zeigen keine Zeichen, nur Metalle.
+117|Das Relief an der Wand verrät, welches Metall zu welchem Planeten gehört. Spiel das Lied in der Reihenfolge des Notenblatts.
+118|Silber, Kupfer, Gold, Blei, Quecksilber – die 5., 6., 3., 4. und 7. Schale von links.
+119|Der Golem schläft. Jetzt zu Ludmila!
+120|Benutze den Rest Wachstrank am Glas.
+121|Das Ende
+122|Ludmila wächst, bis sie wieder vor dir steht, groß, streng und mit Tränen in den Augen. „Du dummer, mutiger Junge“, sagt sie und drückt dich an sich.<br><br>Gemeinsam singt ihr dem Golem sein Lied, wieder und wieder, und führt ihn schlafwandelnd durch die Gänge hinaus zur Moldau. Als die Sonne aufgeht, legt er sich an die Karlsbrücke und rührt sich nicht mehr: ein Stein unter Steinen, mit Moos und Blumen. Er hütet jetzt die ganze Stadt.<br><br>Korvin landet auf deiner Schulter. „Krah! Ende gut, alles gut – und Jakub hat jetzt Alchemistenmut!“
+123|Ein Nachbarhaus
+124|Ein Zettel an der Werkstatttür
+125|Die Glutfarben-Tafel
+126|Der Glasofen
+127|Die Glut ist fast erloschen. Ohne neues Brennholz wird hier nichts heiß.
+128|Du springst auf den Blasebalg. Pfff – Asche wirbelt auf. Ohne Brennholz gibt es kein Feuer.
+129|Heißer geht es nicht. Die Glut ist schon blau.
+130|Du springst auf den Blasebalg. Fauch! Die Glut wird heißer.
+131|Kühler geht es nicht, sonst geht das Feuer aus.
+132|Du ziehst an der Klappe. Kalte Luft strömt hinein, die Glut wird kühler.
+133|In eine kalte Phiole? Erst muss das Feuer brennen.
+134|Die Phiole ist noch zu heiß. Warte einen Moment.
+135|Du wirfst die Zutat in die Phiole. Es zischt leise.
+136|Die fünfte Zutat … der Trank brodelt …
+137|0 0 30px 10px #ffd86a
+138|Gold! Der Trank leuchtet golden und funkelt wie ein Sternenhimmel: der <b>Wachstrank</b>!
+139|Der Trank wird grau und fällt zischend in sich zusammen. <i>Das stimmte nicht.</i> Zum Glück sinken deine Zutaten unversehrt zu Boden – du fischst sie wieder heraus.
+140|Du hebst die Phiole an die Lippen und trinkst einen großen Schluck. Es kribbelt in den Zehen … in den Knien … im Bauch …
+141|Korvin sitzt im Vogelkäfig und rüttelt am Gitter. „Krah! Eine Murmel glänzte so schön – zack, war die Tür zu!“ Dann leiser: „Die Nachbarn halten den Code für dich bereit: Zähl ihre Kerzen in der Dunkelheit!“
+142|Korvin sitzt auf der Laterne. „Krah! Mitternachtswasser, frisch vom Brunnen – ich heb dich hinauf, dann wird’s gelingen!“
+143|„Krah! Das Rezept sagt, wie heiß es sein muss – die Tafel an der Wand, welche Farbe das ist.“
+144|Die Goldmachergasse
+145|Kapitel 4
+146|Korvin gleitet über die Dächer von Prag hinunter in eine schmale Gasse. Er setzt dich auf dem nassen Pflaster ab.
+147|Die Goldmachergasse. Hier wohnen Glasbläser und Goldschmiede in winzigen, bunten Häusern. Von der Burg schlägt es Mitternacht.
+148|Aus der Werkstatt des Glasbläsers glimmt Licht. Darin steht ein Ofen – genau richtig, um einen Trank zu brauen.
+149|Doch kaum hast du dich umgedreht, schnappt etwas zu. Korvin krächzt empört.
+150|Die Goldmachergasse. Wo ist Korvin?
+151|Gemischt wird im Ofen, nicht in der Hand.
+152|Zwei Zutaten – gemischt wird im Ofen, nach Rezept.
+153|Der Holzspan passt in den Fingerhut. Brennen tut er da aber nicht.
+154|Die Tinktur leuchtet, aber sie brennt nicht. Der Span bleibt kalt.
+155|Der Vollmond über der Prager Burg. Von irgendwo schlägt eine Glocke zwölf.
+156|Ein ockergelbes Häuschen.
+157|Ein blaues Häuschen.
+158|Ein rosa Häuschen.
+159|Ein bronzener Löwenkopf. Aus seinem Maul plätschert Wasser in das Brunnenbecken.
+160|Der Brunnen plätschert. Im Wasser spiegelt sich der Mond.
+161|Der Brunnenrand ist hoch wie eine Mauer. Korvin hockt schon bereit: Er würde dich hinaufheben.
+162|Der Brunnenrand ist für dich hoch wie eine Mauer. Glatt, nass, kein Halt. Da kommst du allein nicht hinauf.
+163|Du hältst den Fingerhut hoch. Er reicht nicht annähernd bis zum Wasser. Der Rand ist viel zu hoch.
+164|Korvin packt dich vorsichtig mit den Krallen und setzt dich auf den Brunnenrand. Du tauchst den Fingerhut ins Wasser: <b>Mitternachtswasser</b>, und der Mond schwimmt darin.
+165|Grünes Licht im Brunnen. Hübsch. Aber du brauchst Wasser, nicht Licht.
+166|Eine Straßenlaterne. Für dich so hoch wie ein Kirchturm.
+167|Das Käfigschloss
+168|Klack! Die Käfigtür springt auf. Korvin flattert heraus und landet auf der Laterne. Dann zupft er sich eine Feder aus der Brust und lässt sie dir vor die Füße segeln. „Krah! Freiwillig geschenkt, so steht’s im Rezept – die fünfte Zutat, damit es klappt!“
+169|Du klopfst mit dem Fingerhut gegen das Gitter. Korvin klopft genervt zurück.
+170|Im grünen Licht: ein Schloss mit drei Zahlenrädchen.
+171|Mit einem Holzspan bekommst du kein Schloss auf.
+172|Eine Schiefertafel neben der Tür.
+173|Im Werkstattfenster glühen bunte Glasflaschen im Feuerschein.
+174|Der Glasofen.
+175|Du schlüpfst durch den Türspalt. Drinnen steht ein Glasofen – die Glut ist fast erloschen.
+176|Das Feuer brennt schon.
+177|Du schleppst den Holzspan durch den Türspalt und schiebst ihn in die Glut. Er fängt sofort Feuer – die Glut glüht wieder <b>dunkelrot</b>.
+178|Wasser in den Ofen? Dann ist die Glut ganz aus.
+179|Wasser in den Ofen? Dann ist die Glut ganz aus. Das Wasser gehört in die Phiole.
+180|Die Feder gehört in die Phiole, nicht ins Feuer.
+181|Ein Zettel an der Werkstatttür.
+182|Du ziehst einen langen, gekringelten <b>Holzspan</b> aus dem Haufen. Für dich ist er so groß wie ein Baumstamm.
+183|Holzspäne. Einer reicht für den Ofen.
+184|Nasses Kopfsteinpflaster. Jeder Stein ist für dich so groß wie ein Felsbrocken.
+185|Korvin sitzt im Käfig. Das Schloss will drei Zahlen. Was steht auf dem Zettel an der Werkstatttür?
+186|Der Zettel nennt drei Hauszeichen. Tippe die drei Häuser an und zähle, in wie vielen Fenstern eine Kerze brennt.
+187|Im rosa Haus brennen 5 Kerzen, im gelben 4, im blauen 2. Der Code ist 5 4 2.
+188|Die vierte Zutat ist Wasser mit einem Mond darin.
+189|Der Brunnen ist zu hoch – aber Korvin ist jetzt frei.
+190|Benutze den Fingerhut am Brunnen.
+191|Der Ofen ist fast aus.
+192|Benutze den Holzspan am Ofen (Werkstatttür).
+193|Der Ofen in der Werkstatt ist fast aus. Du brauchst Brennholz.
+194|Vor der Werkstatt liegt ein Haufen Holzspäne.
+195|Nimm einen Holzspan und benutze ihn am Ofen.
+196|Alle Zutaten sind da. Das Rezept sagt die Reihenfolge und wie viele Flämmchen.
+197|Die Tafel neben der Tür zeigt, welche Glutfarbe zu wie vielen Flämmchen gehört. Mit dem Blasebalg wird es heißer, mit der Klappe kühler.
+198|I bei Orange, II bei Weiß, III bei Blau, IV bei Dunkelrot, V bei Gelb.
+199|Kapitel 4 geschafft
+200|Es kribbelt, es zieht, es knackt – und dann stehst du wieder groß in der Gasse. Die Laterne reicht dir nur noch bis zur Schulter. Der Brunnen ist ein Brunnen, kein Berg.<br><br>Korvin landet auf deiner Schulter und legt dir einen <b>vierten Notenstreifen</b> in die Hand. „Krah! Lag im Käfig, bei der Murmel – Ludmila hat ihn verloren, beim Gemurmel.“<br><br>In der Phiole ist noch ein Rest Wachstrank. Und unter dem Brunnen, tief in der Erde, <b>grollt es</b>.
+201|Das Deckengemälde
+202|Durchs Fernrohr
+203|Gestochen scharf! Mitten im Sternenband stehen <b>drei Planeten</b> nebeneinander: ein roter, einer mit einem Ring und ein großer, gestreifter mit vier kleinen Monden.
+204|Korvin sitzt auf dem Himmelsglobus und plustert sich auf. „Krah! Ein Rabe hilft gern, doch nicht umsonst: Erst bring mir was Glänzendes – das ist meine Kunst!“
+205|„Krah! Wie die Wanderer am Himmel stehn, so lass sie im Kästchen von links nach rechts gehn.“
+206|Korvin hüpft vom Globus und duckt sich vor dir auf den Boden. „Krah! Steig auf, kleiner Wicht – zur Goldmachergasse, bevor’s wird licht!“
+207|Die Sternwarte
+208|Kapitel 3
+209|Du stemmst die Bodendiele hoch und kletterst hinaus.
+210|Die Sternwarte. Ganz oben im Turm, unter einer hölzernen Kuppel. Hier hat Ludmila jede klare Nacht verbracht.
+211|Das riesige Fernrohr zeigt zur Kuppel – doch die ist geschlossen. Nur eine kleine Öllampe brennt.
+212|Irgendwo hier liegt die dritte Zutat: Sternenstaub.
+213|Die Sternwarte. Korvin wartet schon auf dem Himmelsglobus.
+214|Durch die Linse wirkt das grüne Licht riesig. Hübsch, aber nutzlos.
+215|Die Münze passt nicht in den Fingerhut. Sie ist für dich so groß wie ein Wagenrad.
+216|Grün beleuchtet glänzt die Münze noch schöner. Korvin würde sie lieben.
+217|Zwei Zutaten. Gemischt wird später – nach Rezept.
+218|Die Kuppel liegt im tiefen Schatten. Ist da oben etwas gemalt? Du erkennst nichts.
+219|Das Deckengemälde im Mondlicht.
+220|Die Kuppelklappe steht offen. Dahinter: Sterne, so viele Sterne. Und der Mond.
+221|Eine Klappe in der Kuppel. <b>Geschlossen.</b> Ein Seil führt von ihr hinunter zu dem großen Rad an der Wand.
+222|Das große Rad steht still. Die Klappe ist offen.
+223|Ein riesiges Zahnrad mit einem Seil, das hinauf zur Kuppelklappe führt. Eine schwere eiserne <b>Sperrklinke</b> steckt zwischen den Zähnen. Du kannst sie nicht einmal ein bisschen anheben.
+224|Du kletterst auf die Speichen des Rads. Dein Gewicht reicht nicht … also springst du, Speiche um Speiche. Knarr – knarr – das Rad dreht sich, das Seil spannt sich, und oben schwingt die <b>Kuppelklappe auf</b>! Mondlicht flutet herein.
+225|Das Rad will keine Münze. Aber vielleicht kennst du jemanden, der Glänzendes liebt …
+226|Mit dem Fingerhut gegen die Klinke klopfen? Pling. Sie rührt sich nicht.
+227|Du kletterst auf Korvins Rücken und hältst dich an seinen Federn fest. Er breitet die Flügel aus – und stößt sich ab, hinauf zur offenen Kuppel!
+228|Korvins Augen funkeln. „Krah! Gold ist’s nicht, doch es glänzt!“ Er schnappt sich die Münze, fliegt hinüber zum Rad und hebt mit dem Schnabel die schwere <b>Sperrklinke</b> heraus. Klonk.
+229|„Krah! Lesen? Ich? Lies du, ich flieg.“
+230|„Krah! Golden …“ Korvin starrt die Perle an. Du steckst sie schnell weg. Die brauchst du selbst.
+231|„Krah! Ich trink nichts Grünes mehr.“
+232|Korvin niest. Sternenstaub kitzelt.
+233|Korvin betrachtet sich in der Linse. Er findet sich sehr schön.
+234|Korvin setzt sich den Fingerhut auf den Kopf. Er steht ihm nicht.
+235|Ein Himmelsglobus mit goldenen Sternbildern: ein Bär, ein Skorpion, ein geflügeltes Pferd. Für dich so groß wie ein Haus.
+236|Durch das kleine Fenster siehst du die Dächer von Prag und die Burg. Alles schläft.
+237|Das Ende des Fernrohrs – genau auf deiner Höhe. Aber im Okular <b>fehlt die Linse</b>. Nur ein leerer Messingring.
+238|Du schaust hindurch … und siehst Holzbretter. Die Kuppel ist ja noch zu.
+239|Du schaust durchs Fernrohr.
+240|Du hebst die Linse in den Messingring und drehst sie fest. Klick. Das Fernrohr ist wieder ganz.
+241| Nur zeigt es leider auf eine geschlossene Klappe.
+242|Grünes Licht ins Fernrohr? Die Sterne leuchten von selbst.
+243|Die Münze ist keine Linse.
+244|Ein gewaltiges Messing-Fernrohr auf einem Dreibein. Es zeigt hinauf zur Kuppelklappe. Bewegen kannst du es keinen Millimeter – zum Glück steht es richtig.
+245|Ludmilas Schreibpult. Ganz oben liegen bestimmt ihre Sternkarten. Für dich unerreichbar.
+246|Unter dem Pult: Staub und eine tote Spinne. Sonst nichts.
+247|Unter dem Pult ist es <b>stockdunkel</b>. Nicht einmal das Mondlicht reicht hier hinein.
+248|Da liegt nichts mehr.
+249|Im grünen Schein blitzt etwas Rundes: eine <b>Okular-Linse</b>! Sie muss Ludmila beim Putzen hinuntergerollt sein.
+250|Im Dunkeln mit dem Fingerhut herumschaufeln? Du siehst nicht einmal, wo du gräbst.
+251|Eine kleine Öllampe. Sie brennt ruhig. Zu schwer zum Tragen – und unter das Pult reicht ihr Licht nicht.
+252|Das Astrolabium-Kästchen steht offen. Leer.
+253|Ludmilas Astrolabium
+254|Klick – klick – klick. Der Deckel springt auf! Darin: ein Fläschchen <b>Sternenstaub</b> und ein <b>Brief</b> mit Ludmilas Siegel.
+255|Ein rundes Kästchen wie ein Astrolabium. Drei Fenster mit drehbaren Ringen voller Planetenzeichen.
+256|Das Kästchen hat keinen Münzschlitz.
+257|Mit dem Fingerhut klopfst du auf den Deckel. Hohl. Da ist etwas drin.
+258|Ein zerwühlter Sandhaufen. Nichts mehr drin.
+259|Sand aus der zerbrochenen Sanduhr. Zwischen den Körnern blitzt etwas. Aber überall liegen <b>Glassplitter</b> – mit bloßen Händen wühlst du da lieber nicht.
+260|Da ist nichts mehr.
+261|Mit dem Fingerhut als Schaufel gräbst du dich vorsichtig zwischen den Splittern durch. Klonk – eine <b>Kupfermünze</b>!
+262|Im grünen Licht funkeln die Glassplitter. Und darunter etwas Rundes.
+263|Eine zerbrochene Sanduhr. Ludmila hat sie bestimmt nicht absichtlich fallen lassen.
+264|Korvin will etwas Glänzendes. Im Sand der zerbrochenen Sanduhr blitzt etwas.
+265|Mit bloßen Händen ist es zu gefährlich – Glassplitter.
+266|Benutze den Fingerhut am Sandhaufen.
+267|Korvin will etwas Glänzendes.
+268|Gib Korvin die Kupfermünze.
+269|Die Sperrklinke ist weg. Was hält die Kuppel noch zu?
+270|Tippe auf das große Rad an der Wand.
+271|Dem Fernrohr fehlt die Linse. Wo könnte sie hingerollt sein?
+272|Unter dem Pult ist es zu dunkel. Was leuchtet hier?
+273|Leuchte mit der Smaragdtinktur unter das Pult.
+274|Die Linse gehört ins Fernrohr.
+275|Benutze die Linse am Okular – dem Ende des Fernrohrs.
+276|Das Astrolabium will drei Planeten. Welche stehen heute Nacht am Himmel?
+277|Schau durchs Fernrohr: drei Planeten nebeneinander. Das Deckengemälde zeigt, welches Zeichen zu welchem gehört.
+278|Von links nach rechts: der rote Planet, der Planet mit dem Ring, der Planet mit den vier Monden.
+279|Du hast die dritte Zutat. Wie kommst du hier heraus?
+280|Tippe auf Korvin.
+281|Kapitel 3 geschafft
+282|Korvin trägt dich durch die Kuppel hinaus in die Nacht. Unter dir glitzern die Dächer von Prag, die Moldau, die Karlsbrücke.<br><br>In Ludmilas Brief steckte ein dritter <b>Notenstreifen</b>. Drei Zeichen hast du jetzt.<br><br>Korvin legt sich in die Kurve, hinunter zu einer schmalen Gasse mit winzigen, bunten Häusern. Die <b>Goldmachergasse</b>. Unten plätschert ein Brunnen.
+283|Pípas Karte der Mäusegänge. Unten der Eingang beim Dorf, oben der Ausgang – dort ist ein Stern gemalt. Jeder Gang ist mit einem Mäusezeichen markiert.
+284|Mit Kreide gemalt, von Mäusepfoten: drei Zeichen, unter jedem ein Rattenkopf. Und darunter eine durchgestrichene Ratte.
+285|Die Gangkarte
+286|Von hier führt kein Gang dorthin.
+287|Du bist noch ganz außer Atem. Warte einen Moment.
+288|Dein Weg endet noch nicht am Stern.
+289|Du läufst los – rechts, hinauf, nach links, immer weiter. Kein Rascheln, kein Fauchen. Nur Stille. Und dann: Sternenlicht über dir.
+290|Du läufst los … in einem Gang hörst du Krallen kratzen und rote Augen funkeln! Du rennst zurück, so schnell du kannst – und kommst bei der Käserinde wieder heraus.
+291|Pípa wischt über ihre Theke. „Willkommen, Riesling! Pípa tauscht – Pípa schenkt nie. Die <b>Gangkarte</b> gibt’s für etwas <b>Süßes</b>. Die <b>Bernsteinperle</b> – und den Schlüssel zum Tunnel – für etwas <b>Glänzendes</b>.“
+292|Pípa reibt sich die Pfoten. „Die Bernsteinperle und der Tunnelschlüssel, Riesling – für etwas <b>Glänzendes</b>. Silber, am liebsten.“
+293|„Gute Reise, Riesling. Und denk dran: Wo die Ratte wohnt, steht an unserer Tafel.“
+294|Durch den Spalt in der Vertäfelung blitzt ein schwarzes Auge. Korvin! „Krah! Die Mäuse malen’s an die Tafel dort im Dunkeln: wo Rattenaugen in den Gängen funkeln.“
+295|„Krah! Wer Pípa nichts Glänzendes bringt, der bleibt, wo die Käserinde stinkt.“
+296|„Krah! Ich flieg außen herum und warte oben. Lauf nicht, wo die Ratten toben!“
+297|Die Mäusegänge
+298|Kapitel 2
+299|Das Mauseloch ist warm und riecht nach Käse und Kerzenwachs.
+300|Hinter der Wandvertäfelung liegt ein ganzes Dorf: Häuser aus Streichholzschachteln, Laternen mit Glühwürmchen, ein Laden in einer Walnussschale.
+301|Von hier aus führen die Mäusegänge durch die Wände bis hinauf in die Sternwarte. Aber die Mäuse flüstern von einer Ratte, die in manchen Gängen wohnt.
+302|Ein Mäusedorf! Schau dich um. Deine Smaragdtinktur leuchtet in dunklen Ecken.
+303|Eine Mandel am Spieß. Lecker – aber Pípa will sie im Ganzen.
+304|Der Knopf passt in den Fingerhut. Hübsch. Bringt aber nichts.
+305|Im grünen Licht glänzt der Knopf noch schöner.
+306|Grün und Gold. Zwei Zutaten – aber gemischt wird erst später.
+307|Im grünen Licht siehst du die Karte gut. Welche Gänge gefährlich sind, steht aber nicht darauf.
+308|In der finsteren Ecke hängt etwas Graues an einem Nagel. Viel zu dunkel, um mehr zu erkennen.
+309|Die Warntafel der Mäuse
+310|Die Warntafel der Mäuse.
+311|Im grünen Schein erkennst du eine <b>Schiefertafel</b>. Mäusepfoten haben mit Kreide darauf gemalt.
+312|Im Dunkeln tastest du mit dem Fingerhut an der Wand herum. Pling. Eine glatte, kalte Fläche.
+313|Korvin hätte den Knopf zu gern. „Krah! Gib her!“ Lieber nicht.
+314|„Krah! So schön golden …“ Korvin klappert gierig mit dem Schnabel. Du steckst die Perle schnell weg.
+315|Ein Haus aus drei Streichholzschachteln. Hinter dem Fenster kichern Mäusekinder. „Ein Riese, ein Riese!“ – na ja, für sie bist du einer.
+316|Du ziehst einen <b>Zahnstocher</b> aus dem Mäusezaun. Er wackelte sowieso.
+317|Ein Zaun aus Zahnstochern. Jetzt mit Lücke.
+318|Eine Laterne aus einem Glas. Darin sitzt ein Glühwürmchen und leuchtet. Es winkt dir zu – glaubst du.
+319|Pípa, die Händlerin.
+320|Pípas Schnurrhaare zittern. „Eine Zuckermandel! Aus der Falle? Du bist mutig, Riesling.“ Sie gibt dir eine eingerollte <b>Gangkarte</b>. „Damit findest du nach oben. Aber nicht jeder Gang ist sicher …“
+321|Du hast die <b>Gangkarte</b>! Tippe sie im Inventar zweimal an.
+322|„Silber! Schön! Aber zuerst die Karte – für etwas Süßes, Riesling. Pípa macht eins nach dem anderen.“
+323|„Silber! Echtes Silber!“ Pípa beißt hinein und strahlt. Sie gibt dir die <b>Bernsteinperle</b> und schließt das Tunneltor auf. Dann zieht sie einen Papierstreifen unter der Theke hervor: „Hat deine Meisterin hier verloren. Gestern Nacht. Sie war genauso klein wie du.“
+324|Die <b>Bernsteinperle</b> – Zutat II! Und ein zweiter <b>Notenstreifen</b>. Das Tunneltor steht offen.
+325|„Hui, das leuchtet!“ Pípa schnuppert. „Aber das brauchst du selbst, Riesling. Pípa sieht so was.“
+326|„Fingerhüte hab ich schon drei.“
+327|„Lesen kann Pípa nicht. Rechnen schon.“
+328|„Zahnstocher? Davon steht ein ganzer Zaun da draußen.“
+329|„Papier frisst Pípa nicht.“
+330|„Die Karte gehört jetzt dir. Pípa tauscht nicht zurück.“
+331|Auf der Theke glänzt eine große <b>Bernsteinperle</b>. Sie sieht genau aus wie Zutat II auf deinem Rezeptzettel! „Finger weg, Riesling“, sagt Pípa. „Nur gegen etwas Glänzendes.“
+332|Pípas Laden: eine halbe Walnussschale auf einer Garnrolle. Knöpfe, Samen, eine blaue Glasperle.
+333|Ein Tor aus Streichhölzern vor einem steilen Tunnel nach oben. Es ist mit einem kleinen Schloss aus einer gebogenen Nadel zu. „Den Schlüssel hat Pípa“, piepst ein Mäusekind.
+334|Dahinter: ein Gewirr aus Gängen. Ohne Karte verläufst du dich.
+335|Welchen Weg nimmst du?
+336|Das Tor ist noch zu.
+337|Im grünen Licht siehst du nur: Gänge, Gänge, Gänge. Du brauchst eine Karte.
+338|Hinter dem Tor: ein steiler Gang nach oben.
+339|Mit dem Zahnstocher im Schloss herumstochern? Das Schloss ist aus einer Nadel gebogen und erstaunlich stabil.
+340|Das Tor ist verschlossen, nicht verstopft.
+341|Die Falle ist zugeschnappt. Gut, dass du nicht drinsteckst.
+342|Eine Mausefalle! Auf der Klappe liegt eine <b>Zuckermandel</b>. Um sie zu holen, müsstest du auf die Klappe steigen – und dann: SCHNAPP. Lieber nicht mit den Händen.
+343|Die Falle ist schon zu.
+344|Du stupst mit dem Zahnstocher auf die Klappe. <b>SCHNAPP!</b> Der Bügel kracht herunter und zerbricht den Zahnstocher. Die <b>Zuckermandel</b> kullert dir vor die Füße.
+345|Den Fingerhut auf die Klappe werfen? Er ist zu leicht, die Falle merkt es nicht.
+346|Im grünen Licht sieht die Falle noch gemeiner aus.
+347|Mit dem Zettel auf die Klappe tippen? Viel zu leicht.
+348|Eine alte Käserinde. Sie riecht so streng, dass dir die Augen tränen.
+349|Ein undichtes Rohr. Tropf … tropf … tropf … direkt in die Tasse darunter.
+350|Eine Tasse voll kaltem, schwarzem Wasser. Leer gefischt.
+351|Am Grund der Tasse glänzt etwas Silbernes. Viel zu tief zum Tauchen – das Wasser ist eiskalt.
+352|Eine Teetasse, randvoll mit schwarzem Wasser. Es ist so dunkel hier, dass du nicht auf den Grund sehen kannst.
+353|Am Grund glänzt der Silberknopf.
+354|Du hältst die Tinktur über das Wasser. Grünes Licht fällt hinein – und am Grund <b>glänzt etwas Silbernes</b>!
+355|Da ist nichts mehr drin.
+356|Wasser schöpfen – aber wozu? Du siehst nicht einmal, was in der Tasse ist.
+357|Du schöpfst und schöpfst, Fingerhut um Fingerhut, bis dir die Arme wehtun. Dann kannst du hineinlangen: ein <b>Silberknopf</b>!
+358|Du stocherst im Wasser. Der Zahnstocher ist zu kurz für die tiefe Tasse.
+359|In der Mausefalle liegt etwas Süßes. Mit den Händen ist das gefährlich.
+360|Löse die Falle aus der Ferne aus.
+361|Benutze den Zahnstocher an der Mausefalle.
+362|Pípa will für die Karte etwas Süßes. Wo gibt es hier Süßes?
+363|In der Mausefalle liegt eine Zuckermandel. Du brauchst etwas Langes, um die Falle auszulösen.
+364|Zieh einen Zahnstocher aus dem Zaun und benutze ihn an der Falle.
+365|Pípa tauscht die Karte gegen etwas Süßes.
+366|Gib Pípa die Zuckermandel.
+367|Pípa will etwas Glänzendes.
+368|Gib Pípa den Silberknopf.
+369|Pípa will etwas Glänzendes. In einer dunklen Ecke könnte etwas liegen.
+370|Leuchte mit der Smaragdtinktur in die Teetasse.
+371|Am Grund der Tasse liegt der Knopf. Das Wasser ist zu tief.
+372|Schöpf die Tasse aus. Womit?
+373|Benutze den Fingerhut an der Teetasse.
+374|Nicht jeder Gang ist sicher. Wer weiß, wo die Ratte wohnt?
+375|Korvin spricht von einer Tafel im Dunkeln. Oben links in der Ecke hängt etwas.
+376|Leuchte mit der Smaragdtinktur auf die Tafel oben links.
+377|Auf der Karte trägt jeder Gang ein Zeichen. Die Tafel sagt, welche Zeichen zur Ratte gehören.
+378|Meide alle Gänge mit Dreieck, Raute und Welle. Es gibt genau einen Weg nur über Kreis, Quadrat und Pfote.
+379|Vom Eingang rechts hoch (Kreis), weiter hoch (Quadrat), nach links (Pfote), nach links (Kreis), hoch (Quadrat), zum Stern (Pfote).
+380|Kapitel 2 geschafft
+381|Der letzte Gang endet unter einer Bodendiele. Du stemmst dich dagegen – und kletterst hinaus in die <b>Sternwarte</b>. Über dir wölbt sich die Kuppel, und durch einen Spalt fällt Mondlicht auf das riesige Fernrohr.<br><br>Auf dem Himmelsglobus sitzt Korvin. „Krah! Zwei Zutaten hast du schon. Die dritte liegt bei den Sternen – sie fiel vom Himmel, das weiß ich schon.“
+382|Ludmilas Tinkturen
+383|Im Tiegel leuchtet die Tinktur.
+384|Tippe eine Flasche an: ein Fingerhut voll in den Tiegel. Nach dem dritten Maß zeigt sich, ob die Mischung stimmt.
+385|Die Flaschen sind riesig. Ohne etwas zum Abmessen kannst du nichts ausgießen.
+386|box-shadow:0 0 26px 8px #36ff95aa
+387|.alMas span
+388|Der Tiegel schäumt noch. Warte, bis er sich beruhigt hat.
+389|Du kippst die Flasche, füllst den Fingerhut und gießt ihn in den Tiegel. Die Flüssigkeit ist dunkel, fast schwarz.
+390|Das dritte Maß. Der Tiegel beginnt zu blubbern …
+391|Die Mischung färbt sich <b>smaragdgrün</b> und beginnt zu leuchten!
+392|Im Tiegel leuchtet jetzt <b>Smaragdtinktur</b> – die erste Zutat! Du brauchst ein Gefäß, um sie mitzunehmen.
+393|Grauer Schaum quillt hoch und riecht nach faulen Eiern. <i>Das war nicht die richtige Mischung.</i> Du kippst den Tiegel aus.
+394|„Krah! Klein wie ein Käfer, du armer Wicht – im großen Buch steckt ein Zettel. Siehst du ihn nicht?“
+395|„Krah! Die Meisterin schreibt mit Tinte aus Mondlicht – wo die Kerze brennt, da liest man sie nicht.“
+396|„Krah! Ein Zeichen – ein Fingerhut. Mischst du richtig, wird alles gut.“
+397|„Krah! Grünes Licht in deiner Hand – leuchte hinab am Tischesrand!“
+398|„Krah! Ich würd dich ja tragen, doch eins ist klar: Wer so klein ist, wird schnell Rabenfutter – Gefahr!“ Er klappert verlegen mit dem Schnabel. Du kletterst lieber selbst.
+399|Das Laboratorium
+400|Kapitel 1
+401|Ein Krachen. Glas klirrt. Dann wird alles grün.
+402|Du bist Jakub, Lehrling der Alchemistin Ludmila. Eben hast du noch deinen Morgentee getrunken – aus einer grünen Flasche, die nach Minze roch.
+403|Jetzt stehst du auf der Werkbank. Die Kerze ist hoch wie ein Turm, der Fingerhut groß wie ein Eimer. Du bist kleiner als ein Daumen.
+404|Von Meisterin Ludmila keine Spur. Nur ihr Rabe Korvin schaut von oben auf dich herab.
+405|Du bist winzig! Tippe auf Dinge auf der Werkbank, um sie zu untersuchen.
+406|Fingerhut auf, Nadel rein – nähen kannst du später.
+407|Wasser schöpfen? Erst brauchst du etwas, das hineinsoll.
+408|Die Nadel in die Tinktur tauchen? Dann ist sie grün. Sonst nichts.
+409|Ein leuchtender Faden wäre hübsch. Hilft aber nicht.
+410|Im grünen Schein liest sich der Zettel wunderbar. Es steht aber dasselbe darauf.
+411|Die Tinktur in den Fingerhut kippen? Im Fläschchen ist sie besser aufgehoben.
+412|Mit der Nadel ins Fläschchen stochern bringt nichts. Es ist leer.
+413|Ludmilas Armillarsphäre. Von hier unten sieht sie aus wie ein riesiger Käfig aus Ringen.
+414|Die Fensterläden sind zu. Durch die Ritzen dämmert es blau. Viel zu weit weg für dich.
+415|Korvin beäugt die Nadel. „Krah! Piekst du mich, pick ich dich.“
+416|Korvin klopft mit dem Schnabel gegen den Fingerhut. Pling! Er findet das sehr lustig.
+417|„Krah! Ich trink nichts Grünes mehr. Nie, nie mehr.“
+418|Korvin schaut ins leere Fläschchen und dann vorwurfsvoll dich an.
+419|Korvin liest nicht. Korvin reimt.
+420|Die grüne Flasche, aus der du getrunken hast. Am Hals klebt ein Etikett in Ludmilas Schrift: <b>„Schrumpftrank – NICHT TRINKEN!“</b> Zu spät.
+421|Die Flasche ist leer. Zum Glück.
+422|Vom Schrumpftrank ist nichts mehr übrig. Und mehr davon brauchst du wirklich nicht.
+423|Ludmilas Rezeptbuch. Jede Seite ist größer als dein Bett. Umblättern kannst du keine einzige.
+424| Unten ragt ein <b>Zettel</b> heraus.
+425|Du ziehst mit aller Kraft – der Zettel rutscht aus dem Buch: <b>Ludmilas Rezeptzettel</b>. Tippe ihn im Inventar zweimal an, um ihn zu lesen.
+426|Die Kerze ist aus. Ein dünner Rauchfaden steigt auf.
+427|Die Kerze ist dreimal so hoch wie du. Ihre Flamme ist das einzige warme Licht im Raum.
+428|Die Kerze ist schon aus.
+429|Du schleppst den Fingerhut den Kerzenhalter hinauf und stülpst ihn über die Flamme. <i>Pff.</i> Dunkel. Du nimmst ihn wieder herunter – und auf den Etiketten der Flaschen <b>leuchten Zeichen</b> auf!
+430|Die Nadel in die Flamme halten? Dann ist die Nadel heiß – und die Kerze brennt weiter.
+431|Der Faden würde Feuer fangen. Lieber nicht.
+432|Der Hals des Fläschchens ist zu schmal für die Flamme.
+433|Ludmilas Zettel verbrennen? Bloß nicht!
+434|Die Kerze ist aus. Die Tinktur leuchtet, aber sie brennt nicht.
+435|Fünf dunkle Flaschen. Im Dunkeln leuchten auf den Etiketten Zeichen.
+436|Fünf dunkle Flaschen mit Tinkturen. Die Etiketten sind <b>leer</b>. Seltsam – Ludmila beschriftet sonst alles.
+437|Wähle eine Flasche.
+438|Erst muss die Tinktur gemischt werden. Das Fläschchen brauchst du danach.
+439|Du klopfst mit der Nadel gegen die Flaschen. Pling, pling. Sie sind voll.
+440|Ein leerer Tiegel mit grünem Rand.
+441|Im Tiegel leuchtet die <b>Smaragdtinktur</b>. Du brauchst ein Gefäß, um sie mitzunehmen.
+442|Ein leerer Tiegel aus Ton. Darin mischt Ludmila ihre Tinkturen.
+443|Der Tiegel ist leer. Erst muss etwas hinein.
+444|Du tauchst das Fläschchen in den Tiegel und korkst es zu. Die <b>Smaragdtinktur</b> leuchtet in deiner Hand wie eine kleine grüne Laterne.
+445|Im Fingerhut würde die Tinktur bei jedem Schritt herausschwappen. Du brauchst etwas mit Korken.
+446|Die Waage ist umgekippt. Die Schalen sind leer, das Gewicht liegt daneben.
+447|Eine Krämerwaage aus Messing. In der <b>oberen Schale</b> steht ein Fläschchen – viel zu hoch für dich. In der unteren liegt ein Messinggewicht, schwerer als du.
+448|Den Fingerhut in die untere Schale legen? Dann wird sie nur noch schwerer.
+449|Die Waage braucht kein Licht, sondern Kraft.
+450|Du stemmst die Füße gegen das Kissen und ziehst. Plopp! Die <b>Nähnadel</b> gehört dir – lang wie ein Speer.
+451|Ein Nadelkissen aus rotem Samt. Weich wie ein Sofa. Du würdest am liebsten kurz darauf schlafen.
+452|Du rollst den <b>Fingerhut</b> zu dir herüber und stellst ihn auf. Er ist so groß wie ein Eimer.
+453|Eine Garnrolle, so groß wie ein Fass. Das Fadenende liegt lose auf dem Tisch.
+454|Du fädelst das Fadenende durch das Nadelöhr und knotest es fest. Jetzt hast du eine <b>Nadel mit Faden</b> – und der Faden auf der Rolle reicht ewig.
+455|Den Faden in den Fingerhut wickeln? Das gibt ein Knäuel, kein Seil.
+456|Im grünen Schein: weißer Faden, sehr viel weißer Faden.
+457|Weit unten der Boden und das Mauseloch. Direkt vor dir: eine tiefe <b>Ritze</b> im Holz der Tischkante.
+458|Unter der Tischkante: schwarze Tiefe. Du siehst nicht einmal, wie weit es hinuntergeht.
+459|Die Kerze beleuchtet nur die Tischplatte. Unter der Kante gähnt <b>schwarze Tiefe</b>. Da kletterst du nicht blind hinunter.
+460|Der Weg nach unten ist zu sehen. Jetzt brauchst du nur noch ein Seil.
+461|Du hältst die leuchtende Tinktur über die Kante. Grünes Licht fällt in die Tiefe: Weit unten ist der Boden, dort das Mauseloch. Und direkt vor deinen Füßen klafft eine tiefe <b>Ritze</b> im Holz.
+462|Wohin damit? Es ist so dunkel, dass du nicht siehst, wo die Nadel halten könnte.
+463|Du rammst die Nadel tief in die Ritze. Sie sitzt fest. Dann packst du den Faden und lässt dich hinab – Hand über Hand, immer tiefer …
+464|Die Nadel würde in der Ritze halten – aber woran willst du dann hinunterklettern?
+465|Im Dunkeln stocherst du mit der Nadel ins Leere.
+466|Den Fingerhut hinunterwerfen? Pling … pling … pling. Und dann ist er weg.
+467|Den Zettel als Fallschirm? Netter Gedanke. Lieber nicht.
+468|Das leere Fläschchen leuchtet nicht.
+469|Ganz unten in der Wandvertäfelung: ein Mauseloch. Darin flackert ein winziges Licht.
+470|Im großen Rezeptbuch steckt etwas.
+471|Tippe auf den Zettel, der unten aus dem Rezeptbuch ragt.
+472|Das Fläschchen auf der Waage steht zu hoch. Die untere Schale ist zu schwer für dich.
+473|Mit einem langen, dünnen Hebel könntest du das Gewicht herausschieben. Schau aufs Nadelkissen.
+474|Nimm die Nadel aus dem Nadelkissen und benutze sie an der Waage.
+475|Das Fläschchen steht zu hoch. Die untere Schale ist zu schwer.
+476|Die Nadel ist ein guter Hebel.
+477|Benutze die Nadel an der Waage.
+478|Die Etiketten auf Ludmilas Flaschen sind leer. Was reimt Korvin über ihre Tinte?
+479|Mondtinte sieht man nur im Dunkeln. Wie löschst du die Kerze?
+480|Benutze den Fingerhut an der Kerze.
+481|Mondtinte sieht man nur im Dunkeln. Neben dem Nadelkissen liegt etwas, das eine Flamme ersticken kann.
+482|Nimm den Fingerhut und benutze ihn an der Kerze.
+483|Lies den Rezeptzettel: Welche Zeichen stehen bei der ersten Zutat?
+484|Jedes Zeichen ist ein Fingerhut voll – aus der Flasche, auf der dasselbe Zeichen leuchtet.
+485|Zweimal aus der mittleren Flasche, einmal aus der Flasche ganz links.
+486|Die Tinktur leuchtet im Tiegel. Du brauchst ein Gefäß mit Korken.
+487|Benutze das Fläschchen am Tiegel.
+488|Unter der Tischkante ist es stockdunkel. Was leuchtet hier?
+489|Halte die Smaragdtinktur an die Tischkante.
+490|Wie kommt jemand, der kleiner als ein Daumen ist, von einem Tisch herunter?
+491|Ein Faden ist für dich ein Seil. Fädle ihn ein.
+492|Benutze die Nadel an der Garnrolle.
+493|Die Ritze an der Kante hält eine Nadel fest.
+494|Benutze die Nadel mit Faden an der Tischkante.
+495|Kapitel 1 geschafft
+496|Unten wartet schon Korvin. Er legt dir etwas vor die Füße: einen <b>Papierstreifen</b> mit Ludmilas Siegel. Statt Noten steht nur ein einziges Zeichen darauf.<br><br>„Krah! Ein Lied, ein Lied, in Stücke gerissen – der Golem, der Golem … das solltest du wissen.“<br><br>Aus dem Mauseloch dringt Licht. Und leises Piepsen.
+497|Die Waage ist schon gekippt.
+498|Du stemmst die Nadel unter das Gewicht – es poltert aus der Schale! Die Waage kippt, und das <b>Fläschchen</b> rollt dir vor die Füße.
+499|Die Alchemistin von Prag
+500|Prag, 1601. Ein missglückter Trank, ein Rabe, der in Reimen spricht – und du bist plötzlich kleiner als ein Daumen.
+501|Tippe auf Dinge, um sie zu untersuchen.
+502|Fingerhut
+503|Smaragdtinktur
+504|Zahnstocher
+505|Zuckermandel
+506|Gangkarte
+507|Silberknopf
+508|Okular-Linse
+509|Sternenstaub
+510|Holzspan
+511|Mitternachtswasser
+512|Wachstrank
+513|Bernsteinperle
+514|Fantasy
+515|gegen den Schrumpftrank
+516|Jedes Zeichen bei I: ein Fingerhut voll aus der passenden Flasche.
+517|Die Flämmchen: so heiß muss das Feuer sein, wenn die Zutat in den Trank kommt.
+518|Tippe die Kreuzungen nacheinander an, vom Eingang (unten) bis zum Stern (oben). Dann „Losgehen“.
+519|Von vorn
+520|Losgehen
+521|Im Mondlicht leuchtet das alte Deckengemälde: sieben Himmelskörper in goldenen Rahmen, jeder mit seinem Zeichen.
+522|Dreh am Rädchen, bis das Bild scharf ist.
+523|Das Schild über der Tür.
+524|Du legst den Kopf in den Nacken. In manchen Fenstern brennen Kerzen.
+525|Mein Käfigschloss? Die drei Zahlen vergesse ich nie. Ich zähle einfach die Kerzen in den Fenstern meiner Nachbarn – immer in dieser Reihenfolge:
+526|– Der Glasbläser
+527|Mit Kreide an die Tafel gemalt: Wie viele Flämmchen – welche Farbe hat die Glut.
+528|Auf den Blasebalg springen: heißer. Die Klappe rechts öffnen: kühler. Zutaten unten antippen: in die Phiole.
+529|Unter dem Bild der Stadt, in den Stein gehauen: sieben Zeichen. Unter jedem eine runde Scheibe aus Metall.
+530|Der fünfte Streifen, aus Ludmilas Tasche. Er passt genau an die anderen vier.
+531|Fünf Streifen, ein Notenblatt. Von oben nach unten: das Wiegenlied des Golems. Statt Noten – Zeichen.

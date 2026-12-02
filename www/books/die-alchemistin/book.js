@@ -291,7 +291,7 @@ const R4={
   {id:'pflaster',r:[230,1100,856,348],act:()=>'Nasses Kopfsteinpflaster. Jeder Stein ist für dich so groß wie ein Felsbrocken.'}
  ],
  hint(){ const f=S.f;
-  if(!f.frei) return ['Korvin sitzt im Käfig. Das Schloss will drei Zahlen. Was steht auf dem Zettel an der Werkstatttür?','Der Zettel nennt drei Hauszeichen. Tippe die drei Häuser an und zähle, in wie vielen Fenstern eine Kerze brennt.',`Haus ${sym('merkur')} (rosa): 5, Haus ${sym('venus')} (gelb): 4, Haus ${sym('saturn')} (blau): 2. Der Code ist 5 4 2.`];
+  if(!f.frei) return ['Korvin sitzt im Käfig. Das Schloss will drei Zahlen. Was steht auf dem Zettel an der Werkstatttür?','Der Zettel nennt drei Hauszeichen. Tippe die drei Häuser an und zähle, in wie vielen Fenstern eine Kerze brennt.','Im rosa Haus brennen 5 Kerzen, im gelben 4, im blauen 2. Der Code ist 5 4 2.'];
   if(!has('wasser')) return ['Die vierte Zutat ist Wasser mit einem Mond darin.','Der Brunnen ist zu hoch – aber Korvin ist jetzt frei.','Benutze den Fingerhut am Brunnen.'];
   if(!f.holz) return f.span?['Der Ofen ist fast aus.','Benutze den Holzspan am Ofen (Werkstatttür).']:['Der Ofen in der Werkstatt ist fast aus. Du brauchst Brennholz.','Vor der Werkstatt liegt ein Haufen Holzspäne.','Nimm einen Holzspan und benutze ihn am Ofen.'];
   return ['Alle Zutaten sind da. Das Rezept sagt die Reihenfolge und wie viele Flämmchen.','Die Tafel neben der Tür zeigt, welche Glutfarbe zu wie vielen Flämmchen gehört. Mit dem Blasebalg wird es heißer, mit der Klappe kühler.','I bei Orange, II bei Weiß, III bei Blau, IV bei Dunkelrot, V bei Gelb.']; },
@@ -385,7 +385,7 @@ const R3={
    if(!f.klinke){ if(!f.muenze) return ['Korvin will etwas Glänzendes. Im Sand der zerbrochenen Sanduhr blitzt etwas.','Mit bloßen Händen ist es zu gefährlich – Glassplitter.','Benutze den Fingerhut am Sandhaufen.']; return ['Korvin will etwas Glänzendes.','Gib Korvin die Kupfermünze.']; }
    return ['Die Sperrklinke ist weg. Was hält die Kuppel noch zu?','Tippe auf das große Rad an der Wand.']; }
   if(!f.linse){ if(!f.lfund) return ['Dem Fernrohr fehlt die Linse. Wo könnte sie hingerollt sein?','Unter dem Pult ist es zu dunkel. Was leuchtet hier?','Leuchte mit der Smaragdtinktur unter das Pult.']; return ['Die Linse gehört ins Fernrohr.','Benutze die Linse am Okular – dem Ende des Fernrohrs.']; }
-  if(!f.astro) return ['Das Astrolabium will drei Planeten. Welche stehen heute Nacht am Himmel?','Schau durchs Fernrohr: drei Planeten nebeneinander. Das Deckengemälde zeigt, welches Zeichen zu welchem gehört.',`Von links nach rechts: ${sym('mars')} ${sym('saturn')} ${sym('jupiter')} (rot, mit Ring, mit vier Monden).`];
+  if(!f.astro) return ['Das Astrolabium will drei Planeten. Welche stehen heute Nacht am Himmel?','Schau durchs Fernrohr: drei Planeten nebeneinander. Das Deckengemälde zeigt, welches Zeichen zu welchem gehört.','Von links nach rechts: der rote Planet, der Planet mit dem Ring, der Planet mit den vier Monden.'];
   return ['Du hast die dritte Zutat. Wie kommst du hier heraus?','Tippe auf Korvin.']; },
  end:['Kapitel 3 geschafft','Korvin trägt dich durch die Kuppel hinaus in die Nacht. Unter dir glitzern die Dächer von Prag, die Moldau, die Karlsbrücke.<br><br>In Ludmilas Brief steckte ein dritter <b>Notenstreifen</b>. Drei Zeichen hast du jetzt.<br><br>Korvin legt sich in die Kurve, hinunter zu einer schmalen Gasse mit winzigen, bunten Häusern. Die <b>Goldmachergasse</b>. Unten plätschert ein Brunnen.'],
  ov(f){ return [`
@@ -439,7 +439,7 @@ function openWeg(){
  let weg=['S'];
  const body=dialog('Die Gangkarte',`<p class="small" style="margin-top:0">Tippe die Kreuzungen nacheinander an, vom Eingang (unten) bis zum Stern (oben). Dann „Losgehen“.</p>
   <div class="alMap" style="position:relative;max-width:250px;margin:0 auto;background:#d9b77e url(${A('pergament.jpg')}) center/cover;border-radius:8px;padding:8px 12px"></div>
-  <div style="display:flex;gap:8px;justify-content:center;margin-top:10px"><button class="btn" id="alNeu" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Neu</button><button class="btn pri" id="alGo" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Losgehen</button></div>
+  <div style="display:flex;gap:8px;justify-content:center;margin-top:10px"><button class="btn" id="alNeu" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Von vorn</button><button class="btn pri" id="alGo" style="flex:1;min-width:0;width:auto;padding-left:6px;padding-right:6px">Losgehen</button></div>
   <p class="alMsg small" style="min-height:2.6em;text-align:center"></p>`,'Zurück');
  const map=body.querySelector('.alMap'), msg=body.querySelector('.alMsg');
  const draw=()=>{ map.innerHTML=karteSVG(weg)+Object.entries(KN).filter(([k])=>k!=='S').map(([k,[x,y]])=>`<button class="alKn" data-k="${k}" aria-label="${k}" style="position:absolute;left:calc(12px + (100% - 24px)*${(x-24)/300});top:calc(8px + (100% - 16px)*${(y-24)/420});width:calc((100% - 24px)*${48/300});aspect-ratio:1;border-radius:50%;background:none;border:0;cursor:pointer"></button>`).join(''); };
@@ -623,7 +623,7 @@ const R1={
   if(!f.waage&&!f.nadel) return ['Das Fläschchen auf der Waage steht zu hoch. Die untere Schale ist zu schwer für dich.','Mit einem langen, dünnen Hebel könntest du das Gewicht herausschieben. Schau aufs Nadelkissen.','Nimm die Nadel aus dem Nadelkissen und benutze sie an der Waage.'];
   if(!f.waage) return ['Das Fläschchen steht zu hoch. Die untere Schale ist zu schwer.','Die Nadel ist ein guter Hebel.','Benutze die Nadel an der Waage.'];
   if(!f.dark) return f.hut?['Die Etiketten auf Ludmilas Flaschen sind leer. Was reimt Korvin über ihre Tinte?','Mondtinte sieht man nur im Dunkeln. Wie löschst du die Kerze?','Benutze den Fingerhut an der Kerze.']:['Die Etiketten auf Ludmilas Flaschen sind leer. Was reimt Korvin über ihre Tinte?','Mondtinte sieht man nur im Dunkeln. Neben dem Nadelkissen liegt etwas, das eine Flamme ersticken kann.','Nimm den Fingerhut und benutze ihn an der Kerze.'];
-  if(!f.mix) return ['Lies den Rezeptzettel: Welche Zeichen stehen bei der ersten Zutat?','Jedes Zeichen ist ein Fingerhut voll – aus der Flasche, auf der dasselbe Zeichen leuchtet.',`Zweimal aus der Flasche mit ${sym('merkur')} (Mitte), einmal aus der mit ${sym('venus')} (ganz links).`];
+  if(!f.mix) return ['Lies den Rezeptzettel: Welche Zeichen stehen bei der ersten Zutat?','Jedes Zeichen ist ein Fingerhut voll – aus der Flasche, auf der dasselbe Zeichen leuchtet.','Zweimal aus der mittleren Flasche, einmal aus der Flasche ganz links.'];
   if(!f.tink) return ['Die Tinktur leuchtet im Tiegel. Du brauchst ein Gefäß mit Korken.','Benutze das Fläschchen am Tiegel.'];
   if(!f.ritze) return ['Unter der Tischkante ist es stockdunkel. Was leuchtet hier?','Halte die Smaragdtinktur an die Tischkante.'];
   if(!has('nadelfaden')) return ['Wie kommt jemand, der kleiner als ein Daumen ist, von einem Tisch herunter?','Ein Faden ist für dich ein Seil. Fädle ihn ein.','Benutze die Nadel an der Garnrolle.'];

@@ -202,4 +202,9 @@ Kein Reim ist je der einzige Hinweis, keine Lösung hängt an einem Wort, Buchst
   - Golem schläft: eigenes Raumbild kata_s.jpg (nachgeliefert, Quelle 12.png). Klöppel-Patch p_kloeppel passt auf alle drei Raumbilder.
   - Abweichung vom Konzept: Fackel wird nicht als Gegenstand mitgenommen (Wegretuschieren sah schlecht aus).
 - **Buch inhaltlich komplett.** Cover gesetzt.
-- Offen: Übersetzungen EN/FR/ES/PT (i18n-Dateien noch leer; Reime frei nachdichten, Kernaussagen siehe oben), Bestätigung des Nutzers nach Test.
+- **Übersetzungen EN/FR/ES/PT fertig** (03.12.2026): `tools/tr/die-alchemistin/<sprache>.txt`, gebaut mit `python3 tools/buch_i18n.py build die-alchemistin en fr es pt`
+  (0 fehlend, 0 Tag-Abweichungen). Texte aus Template-Strings stehen in `www/books/die-alchemistin/i18n_extra.json`.
+  Alle Korvin-Reime pro Sprache frei nachgedichtet (Kernaussagen erhalten). Pípas Anrede „Riesling“: EN big fella, FR mon géant, ES grandullón, PT grandalhão.
+  Lösungshinweise mit Symbolen wurden zu ganzen Sätzen ohne eingebettete Symbole umgebaut (sonst nicht übersetzbar).
+  Jede Sprache mit `tools/playtest_alch.py <url> <sprache>` komplett durchgespielt: keine Fehler, `__trMiss` leer.
+- Offen: nur noch Rückmeldung des Nutzers nach dem Test.

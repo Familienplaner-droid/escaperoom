@@ -1,0 +1,532 @@
+0| sur 5 bandes d'une partition. Le sceau de Ludmila y figure. Au lieu de notes, chaque bande ne porte qu'un seul signe.
+1|Le billet de recette de Ludmila
+2|Le dé à coudre en argent de Ludmila. Pour toi, c'est à la fois un seau, un casque et un verre doseur.
+3|Aiguille à coudre
+4|Une aiguille aussi longue qu'une lance. Solide et un peu souple – un bon levier.
+5|Aiguille et fil
+6|L'aiguille, enfilée avec le fil de la bobine. Le fil se déroule aussi loin que tu veux.
+7|Fiole vide
+8|Une petite fiole d'échantillon avec un bouchon. Pour toi, elle est grande comme une cruche – mais tu arrives tout juste à la porter.
+9|Le premier ingrédient de la Potion de croissance. Elle brille en vert comme une petite lanterne.
+10|Bande de partition (1/5)
+11|Une bande de partition
+12|Bande de partition (2/5)
+13|Deux bandes de partition
+14|Un cure-dent de la clôture des souris. Pour toi, c'est un long bâton pointu.
+15|Une dragée aux amandes, grosse comme une citrouille et délicieusement sucrée. Un trésor pour une souris.
+16|La carte des galeries de Pípa
+17|Un bouton d'argent avec des vrilles sur le bord. Il brille comme une petite lune.
+18|Bande de partition (3/5)
+19|Trois bandes de partition
+20|Pièce de cuivre
+21|Une vieille pièce de cuivre ornée d'une couronne. Pour toi, elle est grande comme une roue de charrette – et elle brille.
+22|Une lentille de verre polie dans un anneau de laiton. Elle va dans la lunette.
+23|Le troisième ingrédient de la Potion de croissance : la poussière d'une étoile tombée du ciel. Elle scintille au moindre mouvement.
+24|La lettre de Ludmila
+25|Jakub,<br><br>si tu lis ceci, c'est que quelque chose a mal tourné.<br><br>Le <b>Golem</b> s'est réveillé. Sous la ville, il collectionne tout ce qui lui semble précieux – des cloches, des chandeliers, des jouets d'enfants. J'ai préparé une Potion de rétrécissement pour me glisser jusqu'à lui par la fente près de la fontaine de la <b>ruelle d'Or</b>.<br><br>Il n'est pas méchant. Seulement seul. Sa <b>berceuse</b> le calme. J'ai déchiré la partition et caché les morceaux pour qu'aucun inconnu ne la trouve. L'un d'eux est joint à cette lettre.<br><br>Korvin connaît le chemin.<br><br><i>– L.</i>
+26|Bande de partition (4/5)
+27|Quatre bandes de partition
+28|La plume de Korvin
+29|Le cinquième ingrédient : une plume de corbeau, offerte de bon cœur. Elle chatoie de bleu et de violet.
+30|Un copeau de bois sec et tout bouclé. Il brûlera sûrement comme de l'amadou.
+31|Ton dé à coudre, rempli à ras bord d'eau de fontaine puisée à minuit. La lune s'y reflète. Le quatrième ingrédient.
+32|La Potion de croissance ! Elle brille d'un éclat doré et scintille comme un ciel étoilé.
+33|Reste de Potion de croissance
+34|Un reste de Potion de croissance dans la fiole. Assez pour une seule gorgée – pour quelqu'un d'aussi petit que tu l'étais.
+35|Bande de partition (5/5)
+36|La dernière bande de partition
+37|Boîte à briquet
+38|La boîte à briquet de Ludmila, avec le briquet d'acier et le silex. Quelques coups, et ça s'enflamme.
+39|Battant de cloche
+40|Le battant de la vieille cloche. Lourd, en bronze – parfait pour faire chanter le métal.
+41|La berceuse
+42|La berceuse du Golem
+43|Le deuxième ingrédient de la Potion de croissance. Un minuscule moucheron est pris dans la perle depuis mille ans.
+44|Le relief de pierre
+45|Les bols chantants
+46|Frappe les bols avec le battant. Après la cinquième note, tu sauras si le Golem reconnaît sa chanson.
+47|Sept bols faits de métaux différents. Avec les doigts nus, ils sonnent à peine.
+48|Retour
+49|.alTn span
+50|Un petit « ping ». Bien trop faible – il te faut quelque chose pour frapper.
+51|Un son doux. Le Golem dort profondément.
+52|Le Golem gronde encore. Attends qu'il se calme.
+53|0 0 24px 6px #ffd98a88
+54|Les yeux du Golem s'éteignent. Il soupire, profond comme un tremblement de terre – et s'endort.
+55|Le Golem dort. Ses énormes mains ont glissé des trésors et reposent tranquillement sur ses genoux.
+56|Le Golem lève la tête. Ses yeux brillent plus fort, un grondement sourd roule à travers la voûte. <i>Ce n'était pas sa chanson.</i>
+57|Une ombre passe à travers la grille tout là-haut. Korvin ! « Croa ! Dans le noir, tu ne vois rien de ce qui compte – fais de la lumière, et vite, sans honte ! »
+58|« Croa ! Sa chanson l'endort, c'est connu – jouée sur le métal de chaque astre, bien entendu, pas avec la main, mais avec ce qu'il faut, c'est convenu ! »
+59|« Croa ! Il dort ! Vite, mon héros, ramène la Maîtresse, il est grand temps, plutôt que trop tôt ! »
+60|Les catacombes du Golem
+61|Chapitre 5
+62|Fin. Merci d'avoir joué !
+63|Sous la fontaine, un escalier descend, glissant et froid. Marche après marche, tu descends.
+64|Le grondement se fait plus fort. Puis tu te retrouves dans une voûte – et il est là, assis.
+65|Le Golem. Grand comme une maison, fait d'argile et de fissures. Ses yeux luisent dans le noir. À côté de lui, une montagne de trésors : des cloches, des chandeliers, des jouets.
+66|Et tout en haut, dans un bocal de conserve : une minuscule silhouette en cape. Maîtresse Ludmila.
+67|Les catacombes. Il fait presque noir. Le Golem t'observe.
+68|Attention à la fiole !
+69|Mettre le feu à la potion ? Mieux vaut pas.
+70|La partition est déjà complète.
+71|Tu poses les cinq bandes côte à côte. Les déchirures s'emboîtent parfaitement : <b>La berceuse</b> du Golem ! Touche-la deux fois pour la lire.
+72|Le Golem dort à poings fermés. Il respire lentement, comme une montagne qui rêve.
+73|Le Golem. Ses yeux te suivent. Il n'est pas en colère – plutôt sur ses gardes. Comme un enfant qui veille sur ses trésors.
+74|Deux yeux brûlants dans le noir. Une respiration profonde comme un puits.
+75|Donner la potion au Golem ? Un géant qui deviendrait encore plus grand – surtout pas !
+76|Frapper le Golem ? Il lève la main en guise d'avertissement. Mieux vaut pas.
+77|Le Golem ne sait pas lire. Il faut la lui jouer.
+78|Des étincelles devant le visage du Golem ? Il gronde. Vite, range ça.
+79|La torche brûle vivement et projette des ombres dansantes sur les murs.
+80|Une torche dans un support en fer. Elle n'est pas allumée.
+81|La torche brûle déjà.
+82|Cric – crac – les étincelles jaillissent. La torche prend feu ! Une lumière chaude inonde la voûte. Maintenant tu vois tout : le relief sur le mur, les <b>sept bols</b> sur la corniche, la vieille cloche.
+83|La torche a besoin de feu, pas de potion.
+84|Taper sur la torche avec le battant ? Ça ne l'allumera pas.
+85|Quelque chose est sculpté dans la pierre du mur. Trop sombre pour le distinguer.
+86|Le relief de pierre.
+87|Des bols sont posés sur une corniche. Dans le noir, tu ne peux même pas les compter.
+88|Les bols chantants.
+89|Dans le noir, tu ne toucheras rien.
+90|La chanson doit être jouée, pas montrée.
+91|Ludmila dans le bocal ! Elle frappe contre la vitre et montre ta fiole. Le couvercle est scellé à la cire rouge.
+92|Ludmila est assise dans le bocal, minuscule. Elle pose un doigt sur ses lèvres et désigne le Golem. Sa main repose juste à côté du bocal.
+93|Tout en haut du tas de trésors, un bocal brille. Quelque chose bouge à l'intérieur.
+94|À peine tends-tu la main que les yeux du Golem s'embrasent. Un grondement sourd. Tu recules. Il faut d'abord qu'il dorme.
+95|Tout doucement, tu prends le bocal sur le tas de trésors et tu approches le couvercle de la torche. La cire fond, le couvercle saute. Ludmila grimpe sur ta main – et boit la dernière gorgée de Potion de croissance …
+96|Briser le bocal ? Ludmila est dedans !
+97|Faire fondre la cire avec quelques étincelles ? Il te faut une vraie flamme pour ça.
+98|Des chandeliers, un cheval à bascule, des pièces, une cloche, un soldat de plomb. Tout ce que le Golem trouve précieux.
+99|Des coffres et des chandeliers. Le Golem a vraiment ramassé tout ce qui brille.
+100|La sacoche de Ludmila ! Dedans : une <b>boîte à briquet</b> et une bande de papier avec son sceau – la <b>cinquième bande de partition</b>.
+101|La sacoche en cuir de Ludmila. Vide à présent.
+102|Sous la cloche renversée, il fait noir comme dans un four. Tu ne vas pas tâtonner là-dedans à l'aveugle.
+103|À la lueur de la torche, tu le vois : le <b>battant</b> de la vieille cloche. Tu le retires.
+104|Une vieille cloche de bronze fêlée. Elle est couchée sur le côté.
+105| Le <b>battant</b> pend encore à l'intérieur.
+106|L'escalier qui remonte vers la fontaine. Tu ne repartiras pas sans Ludmila.
+107|Sur l'escalier, il y a quelque chose qui appartient à Ludmila.
+108|Touche la sacoche en cuir en bas à gauche.
+109|Il fait trop sombre. Qu'y a-t-il dans la sacoche de Ludmila qui puisse faire du feu ?
+110|Utilise la boîte à briquet sur la torche.
+111|Tu as cinq bandes de partition. Vont-elles ensemble ?
+112|Combine la bande de partition (4/5) avec la cinquième bande.
+113|Les bols ont besoin de quelque chose pour être frappés.
+114|Quelque chose pend dans la vieille cloche.
+115|Touche le battant dans la cloche renversée en bas à droite.
+116|La berceuse se compose de cinq signes de planètes. Les bols ne montrent pas de signes, seulement des métaux.
+117|Le relief sur le mur révèle quel métal appartient à quelle planète. Joue la chanson dans l'ordre de la partition.
+118|Argent, cuivre, or, plomb, mercure – les 5e, 6e, 3e, 4e et 7e bols en partant de la gauche.
+119|Le Golem dort. Maintenant, vers Ludmila !
+120|Utilise le reste de Potion de croissance sur le bocal.
+121|La fin
+122|Ludmila grandit jusqu'à se tenir de nouveau devant toi, grande, sévère et les larmes aux yeux. « Espèce de garçon fou et courageux », dit-elle en te serrant dans ses bras.<br><br>Ensemble, vous chantez au Golem sa chanson, encore et encore, et vous le guidez, somnambule, à travers les galeries jusqu'à la Vltava. Au lever du soleil, il se couche contre le pont Charles et ne bouge plus : une pierre parmi les pierres, couverte de mousse et de fleurs. Désormais, il veille sur toute la ville.<br><br>Korvin se pose sur ton épaule. « Croa ! Tout est bien qui finit bien, c'est certain – et Jakub est un vrai alchimiste, demain comme ce matin ! »
+123|Une maison voisine
+124|Un billet sur la porte de l'atelier
+125|Le tableau des couleurs de braise
+126|Le four du verrier
+127|Les braises sont presque éteintes. Sans nouveau bois, rien ne chauffera ici.
+128|Tu sautes sur le soufflet. Pfff – la cendre tourbillonne. Sans bois, pas de feu.
+129|Impossible de chauffer davantage. Les braises sont déjà bleues.
+130|Tu sautes sur le soufflet. Fouuu ! Les braises chauffent.
+131|Impossible de refroidir davantage, sinon le feu s'éteint.
+132|Tu tires sur le clapet. De l'air froid entre, les braises refroidissent.
+133|Dans une fiole froide ? Il faut d'abord que le feu brûle.
+134|La fiole est encore trop chaude. Attends un instant.
+135|Tu jettes l'ingrédient dans la fiole. Ça grésille doucement.
+136|Le cinquième ingrédient … la potion bouillonne …
+137|0 0 30px 10px #ffd86a
+138|De l'or ! La potion brille d'un éclat doré et scintille comme un ciel étoilé : la <b>Potion de croissance</b> !
+139|La potion devient grise et retombe en sifflant. <i>Ce n'était pas ça.</i> Heureusement, tes ingrédients tombent au fond intacts – tu les repêches.
+140|Tu portes la fiole à tes lèvres et bois une grande gorgée. Ça picote dans les orteils … dans les genoux … dans le ventre …
+141|Korvin est dans la cage à oiseaux et secoue les barreaux. « Croa ! Une bille brillait si fort – clac, la porte s'est fermée, quel mauvais sort ! » Puis, plus bas : « Les voisins gardent le code pour toi, bien caché : compte leurs bougies dans la nuit tombée ! »
+142|Korvin est perché sur la lanterne. « Croa ! De l'eau de minuit, fraîche de la fontaine – je te soulève, ce n'est pas la peine ! »
+143|« Croa ! La recette dit quelle chaleur il faut – le tableau au mur dit quelle couleur, c'est le plus beau. »
+144|La ruelle d'Or
+145|Chapitre 4
+146|Korvin plane au-dessus des toits de Prague et descend dans une ruelle étroite. Il te dépose sur les pavés mouillés.
+147|La ruelle d'Or. Des verriers et des orfèvres vivent ici dans de minuscules maisons colorées. Au château, minuit sonne.
+148|Une lumière luit dans l'atelier du verrier. À l'intérieur se trouve un four – parfait pour préparer une potion.
+149|Mais à peine t'es-tu retourné que quelque chose se referme d'un coup sec. Korvin croasse, indigné.
+150|La ruelle d'Or. Où est Korvin ?
+151|On mélange dans le four, pas dans la main.
+152|Deux ingrédients – on mélange dans le four, selon la recette.
+153|Le copeau rentre dans le dé à coudre. Mais il n'y brûlera pas.
+154|La teinture brille, mais elle ne brûle pas. Le copeau reste froid.
+155|La pleine lune au-dessus du château de Prague. Quelque part, une cloche sonne douze coups.
+156|Une petite maison jaune ocre.
+157|Une petite maison bleue.
+158|Une petite maison rose.
+159|Une tête de lion en bronze. De sa gueule, l'eau clapote dans le bassin de la fontaine.
+160|La fontaine clapote. La lune se reflète dans l'eau.
+161|Le bord de la fontaine est haut comme un mur. Korvin est déjà prêt : il te soulèverait.
+162|Pour toi, le bord de la fontaine est haut comme un mur. Lisse, mouillé, aucune prise. Tu n'y arriveras pas seul.
+163|Tu lèves le dé à coudre bien haut. Il n'arrive même pas près de l'eau. Le bord est bien trop haut.
+164|Korvin t'attrape délicatement avec ses griffes et te pose sur le bord de la fontaine. Tu plonges le dé à coudre dans l'eau : de l'<b>eau de minuit</b>, avec la lune qui flotte dedans.
+165|De la lumière verte dans la fontaine. Joli. Mais il te faut de l'eau, pas de la lumière.
+166|Un réverbère. Pour toi, il est haut comme un clocher.
+167|Le cadenas de la cage
+168|Clac ! La porte de la cage s'ouvre d'un coup. Korvin s'envole et se pose sur la lanterne. Puis il s'arrache une plume de la poitrine et la laisse descendre jusqu'à tes pieds. « Croa ! Offerte de bon cœur, comme dit la recette – le cinquième ingrédient, la voilà, c'est chouette ! »
+169|Tu frappes les barreaux avec le dé à coudre. Korvin frappe en retour, agacé.
+170|À la lumière verte : un cadenas à trois molettes chiffrées.
+171|Avec un copeau de bois, tu n'ouvriras pas de cadenas.
+172|Une ardoise à côté de la porte.
+173|Dans la vitrine de l'atelier, des flacons de verre colorés luisent à la lueur du feu.
+174|Le four du verrier.
+175|Tu te glisses par l'entrebâillement de la porte. À l'intérieur se trouve un four de verrier – les braises sont presque éteintes.
+176|Le feu brûle déjà.
+177|Tu traînes le copeau par l'entrebâillement et tu le pousses dans les braises. Il prend feu aussitôt – les braises rougeoient de nouveau, <b>rouge sombre</b>.
+178|De l'eau dans le four ? Alors les braises s'éteindront complètement.
+179|De l'eau dans le four ? Alors les braises s'éteindront complètement. L'eau va dans la fiole.
+180|La plume va dans la fiole, pas dans le feu.
+181|Un billet sur la porte de l'atelier.
+182|Tu tires un long <b>copeau</b> tout bouclé du tas. Pour toi, il est gros comme un tronc d'arbre.
+183|Des copeaux de bois. Un seul suffit pour le four.
+184|Des pavés mouillés. Pour toi, chaque pierre est grosse comme un rocher.
+185|Korvin est dans la cage. Le cadenas veut trois chiffres. Que dit le billet sur la porte de l'atelier ?
+186|Le billet mentionne trois enseignes de maisons. Touche les trois maisons et compte à combien de fenêtres brûle une bougie.
+187|Dans la maison rose brûlent 5 bougies, dans la jaune 4, dans la bleue 2. Le code est 5 4 2.
+188|Le quatrième ingrédient est de l'eau avec une lune dedans.
+189|La fontaine est trop haute – mais Korvin est libre maintenant.
+190|Utilise le dé à coudre sur la fontaine.
+191|Le four est presque éteint.
+192|Utilise le copeau sur le four (porte de l'atelier).
+193|Le four de l'atelier est presque éteint. Il te faut du bois.
+194|Devant l'atelier, il y a un tas de copeaux de bois.
+195|Prends un copeau et utilise-le sur le four.
+196|Tous les ingrédients sont là. La recette indique l'ordre et le nombre de petites flammes.
+197|Le tableau à côté de la porte montre quelle couleur de braise correspond à combien de petites flammes. Le soufflet chauffe, le clapet refroidit.
+198|I à l'orange, II au blanc, III au bleu, IV au rouge sombre, V au jaune.
+199|Chapitre 4 terminé
+200|Ça picote, ça tire, ça craque – et te voilà de nouveau grand dans la ruelle. La lanterne ne t'arrive plus qu'à l'épaule. La fontaine est une fontaine, pas une montagne.<br><br>Korvin se pose sur ton épaule et dépose une <b>quatrième bande de partition</b> dans ta main. « Croa ! Elle était dans la cage, près de la bille qui brille – Ludmila l'a perdue en passant par la ville. »<br><br>Il reste encore un peu de Potion de croissance dans la fiole. Et sous la fontaine, au fond de la terre, <b>ça gronde</b>.
+201|La peinture du plafond
+202|À travers la lunette
+203|Parfaitement net ! Au milieu de la bande d'étoiles, <b>trois planètes</b> se tiennent côte à côte : une rouge, une avec un anneau et une grande rayée avec quatre petites lunes.
+204|Korvin est perché sur le globe céleste et se gonfle les plumes. « Croa ! Un corbeau aide volontiers, mais pas gratuitement : apporte-moi d'abord quelque chose de brillant ! »
+205|« Croa ! Comme les vagabonds du ciel sont placés, de gauche à droite, dans la boîte il faut les tourner. »
+206|Korvin saute du globe et s'accroupit devant toi sur le sol. « Croa ! Monte vite, petit lutin – vers la ruelle d'Or, avant le matin ! »
+207|L'observatoire
+208|Chapitre 3
+209|Tu soulèves la latte du plancher et tu sors en grimpant.
+210|L'observatoire. Tout en haut de la tour, sous une coupole en bois. Ludmila y passait chaque nuit claire.
+211|L'immense lunette est pointée vers la coupole – mais celle-ci est fermée. Seule une petite lampe à huile brûle.
+212|Quelque part ici se trouve le troisième ingrédient : la poussière d'étoile.
+213|L'observatoire. Korvin attend déjà sur le globe céleste.
+214|À travers la lentille, la lumière verte paraît immense. Joli, mais inutile.
+215|La pièce ne rentre pas dans le dé à coudre. Pour toi, elle est grande comme une roue de charrette.
+216|Éclairée en vert, la pièce brille encore plus joliment. Korvin l'adorerait.
+217|Deux ingrédients. Le mélange viendra plus tard – selon la recette.
+218|La coupole est plongée dans l'ombre. Y a-t-il quelque chose de peint là-haut ? Tu ne distingues rien.
+219|La peinture du plafond au clair de lune.
+220|La trappe de la coupole est ouverte. Derrière : des étoiles, tant d'étoiles. Et la lune.
+221|Une trappe dans la coupole. <b>Fermée.</b> Une corde en descend jusqu'à la grande roue sur le mur.
+222|La grande roue est immobile. La trappe est ouverte.
+223|Une immense roue dentée avec une corde qui monte jusqu'à la trappe de la coupole. Un lourd <b>cliquet</b> de fer est coincé entre les dents. Tu n'arrives pas à le soulever, même un tout petit peu.
+224|Tu grimpes sur les rayons de la roue. Ton poids ne suffit pas … alors tu sautes, de rayon en rayon. Crac – crac – la roue tourne, la corde se tend, et là-haut la <b>trappe de la coupole s'ouvre</b> ! Le clair de lune entre à flots.
+225|La roue ne veut pas de pièce. Mais tu connais peut-être quelqu'un qui adore ce qui brille …
+226|Frapper le cliquet avec le dé à coudre ? Ping. Il ne bouge pas.
+227|Tu grimpes sur le dos de Korvin et tu t'agrippes à ses plumes. Il déploie ses ailes – et s'élance vers la coupole ouverte !
+228|Les yeux de Korvin pétillent. « Croa ! Ce n'est pas de l'or, mais ça brille ! » Il attrape la pièce, vole jusqu'à la roue et soulève du bec le lourd <b>cliquet</b>. Clonk.
+229|« Croa ! Lire ? Moi ? Lis, toi, moi je vole. »
+230|« Croa ! Doré … » Korvin fixe la perle. Tu la ranges vite. Tu en as besoin toi-même.
+231|« Croa ! Je ne bois plus rien de vert. »
+232|Korvin éternue. La poussière d'étoile, ça chatouille.
+233|Korvin s'admire dans la lentille. Il se trouve très beau.
+234|Korvin se pose le dé à coudre sur la tête. Ça ne lui va pas.
+235|Un globe céleste aux constellations dorées : une ourse, un scorpion, un cheval ailé. Pour toi, il est grand comme une maison.
+236|Par la petite fenêtre, tu vois les toits de Prague et le château. Tout dort.
+237|Le bout de la lunette – juste à ta hauteur. Mais dans l'oculaire, <b>il manque la lentille</b>. Juste un anneau de laiton vide.
+238|Tu regardes à travers … et tu vois des planches de bois. La coupole est encore fermée, évidemment.
+239|Tu regardes dans la lunette.
+240|Tu soulèves la lentille dans l'anneau de laiton et tu la visses bien. Clic. La lunette est de nouveau entière.
+241| Seulement, elle est pointée sur une trappe fermée, hélas.
+242|De la lumière verte dans la lunette ? Les étoiles brillent toutes seules.
+243|La pièce n'est pas une lentille.
+244|Une puissante lunette de laiton sur un trépied. Elle est pointée vers la trappe de la coupole. Tu ne peux pas la bouger d'un millimètre – heureusement, elle est bien orientée.
+245|Le pupitre de Ludmila. Ses cartes du ciel sont sûrement posées tout en haut. Hors de ta portée.
+246|Sous le pupitre : de la poussière et une araignée morte. Rien d'autre.
+247|Sous le pupitre, il fait <b>noir comme dans un four</b>. Même le clair de lune n'arrive pas jusqu'ici.
+248|Il n'y a plus rien là.
+249|Dans la lueur verte, quelque chose de rond scintille : une <b>lentille d'oculaire</b> ! Ludmila a dû la laisser rouler là en faisant le ménage.
+250|Fouiller dans le noir avec le dé à coudre ? Tu ne vois même pas où tu creuses.
+251|Une petite lampe à huile. Elle brûle calmement. Trop lourde à porter – et sa lumière n'atteint pas le dessous du pupitre.
+252|La boîte-astrolabe est ouverte. Vide.
+253|L'astrolabe de Ludmila
+254|Clic – clic – clic. Le couvercle s'ouvre ! Dedans : une fiole de <b>poussière d'étoile</b> et une <b>lettre</b> scellée du sceau de Ludmila.
+255|Une boîte ronde comme un astrolabe. Trois fenêtres avec des anneaux rotatifs pleins de signes de planètes.
+256|La boîte n'a pas de fente pour les pièces.
+257|Tu frappes sur le couvercle avec le dé à coudre. Ça sonne creux. Il y a quelque chose dedans.
+258|Un tas de sable tout retourné. Plus rien dedans.
+259|Du sable du sablier brisé. Quelque chose brille entre les grains. Mais il y a des <b>éclats de verre</b> partout – mieux vaut ne pas fouiller à mains nues.
+260|Il n'y a plus rien.
+261|Avec le dé à coudre comme pelle, tu creuses prudemment entre les éclats. Clonk – une <b>pièce de cuivre</b> !
+262|À la lumière verte, les éclats de verre scintillent. Et dessous, quelque chose de rond.
+263|Un sablier brisé. Ludmila ne l'a certainement pas fait tomber exprès.
+264|Korvin veut quelque chose de brillant. Quelque chose brille dans le sable du sablier brisé.
+265|À mains nues, c'est trop dangereux – des éclats de verre.
+266|Utilise le dé à coudre sur le tas de sable.
+267|Korvin veut quelque chose de brillant.
+268|Donne la pièce de cuivre à Korvin.
+269|Le cliquet n'est plus là. Qu'est-ce qui maintient encore la coupole fermée ?
+270|Touche la grande roue sur le mur.
+271|Il manque la lentille à la lunette. Où a-t-elle pu rouler ?
+272|Il fait trop sombre sous le pupitre. Qu'est-ce qui brille ici ?
+273|Éclaire sous le pupitre avec la teinture d'émeraude.
+274|La lentille va dans la lunette.
+275|Utilise la lentille sur l'oculaire – le bout de la lunette.
+276|L'astrolabe veut trois planètes. Lesquelles sont dans le ciel cette nuit ?
+277|Regarde dans la lunette : trois planètes côte à côte. La peinture du plafond montre quel signe correspond à laquelle.
+278|De gauche à droite : la planète rouge, la planète avec l'anneau, la planète avec les quatre lunes.
+279|Tu as le troisième ingrédient. Comment sortir d'ici ?
+280|Touche Korvin.
+281|Chapitre 3 terminé
+282|Korvin t'emporte à travers la coupole dans la nuit. Sous toi scintillent les toits de Prague, la Vltava, le pont Charles.<br><br>Dans la lettre de Ludmila se trouvait une troisième <b>bande de partition</b>. Tu as maintenant trois signes.<br><br>Korvin s'incline dans un virage et descend vers une ruelle étroite aux minuscules maisons colorées. La <b>ruelle d'Or</b>. En bas, une fontaine clapote.
+283|La carte des galeries des souris de Pípa. En bas, l'entrée près du village ; en haut, la sortie – une étoile y est dessinée. Chaque galerie est marquée d'un signe de souris.
+284|Dessinés à la craie, par des pattes de souris : trois signes, une tête de rat sous chacun. Et en dessous, un rat barré.
+285|La carte des galeries
+286|Aucune galerie ne mène là d'ici.
+287|Tu es encore tout essoufflé. Attends un instant.
+288|Ton chemin ne s'arrête pas encore à l'étoile.
+289|Tu te mets en route – à droite, vers le haut, à gauche, toujours plus loin. Pas un bruissement, pas un feulement. Seulement le silence. Et puis : la lumière des étoiles au-dessus de toi.
+290|Tu te mets en route … dans une galerie, tu entends des griffes gratter et tu vois briller des yeux rouges ! Tu cours en arrière aussi vite que possible – et tu ressors près de la croûte de fromage.
+291|Pípa essuie son comptoir. « Bienvenue, mon géant ! Pípa échange – Pípa ne donne jamais rien. La <b>carte des galeries</b>, c'est contre quelque chose de <b>sucré</b>. La <b>perle d'ambre</b> – et la clé du tunnel – contre quelque chose de <b>brillant</b>. »
+292|Pípa se frotte les pattes. « La perle d'ambre et la clé du tunnel, mon géant – contre quelque chose de <b>brillant</b>. De l'argent, de préférence. »
+293|« Bon voyage, mon géant. Et n'oublie pas : où vit le rat, c'est écrit sur notre tableau. »
+294|Un œil noir brille à travers la fente du lambris. Korvin ! « Croa ! Les souris l'ont dessiné sur le tableau, dans le noir : où brillent les yeux des rats dans les couloirs ! »
+295|« Croa ! Qui n'apporte rien de brillant à Pípa reste ici, près du fromage qui pue, et voilà ! »
+296|« Croa ! Je fais le tour dehors et j'attends là-haut. Ne cours pas où rôdent les rats, c'est trop chaud ! »
+297|Les galeries des souris
+298|Chapitre 2
+299|Le trou de souris est chaud et sent le fromage et la cire de bougie.
+300|Derrière le lambris se trouve tout un village : des maisons en boîtes d'allumettes, des lanternes à lucioles, une boutique dans une coquille de noix.
+301|D'ici, les galeries des souris traversent les murs jusqu'à l'observatoire. Mais les souris chuchotent qu'un rat vit dans certaines galeries.
+302|Un village de souris ! Regarde autour de toi. Ta teinture d'émeraude éclaire les coins sombres.
+303|Une amande en brochette. Délicieux – mais Pípa la veut entière.
+304|Le bouton rentre dans le dé à coudre. Joli. Mais ça ne sert à rien.
+305|À la lumière verte, le bouton brille encore plus joliment.
+306|Du vert et de l'or. Deux ingrédients – mais le mélange viendra plus tard.
+307|À la lumière verte, tu vois bien la carte. Mais elle n'indique pas quelles galeries sont dangereuses.
+308|Dans le coin sombre, quelque chose de gris pend à un clou. Bien trop sombre pour en voir plus.
+309|Le tableau d'alerte des souris
+310|Le tableau d'alerte des souris.
+311|Dans la lueur verte, tu distingues une <b>ardoise</b>. Des pattes de souris y ont dessiné à la craie.
+312|Dans le noir, tu tâtes le mur avec le dé à coudre. Ping. Une surface lisse et froide.
+313|Korvin adorerait le bouton. « Croa ! Donne ! » Mieux vaut pas.
+314|« Croa ! Si joliment doré … » Korvin claque du bec avec gourmandise. Tu ranges vite la perle.
+315|Une maison faite de trois boîtes d'allumettes. Derrière la fenêtre, des souriceaux gloussent. « Un géant, un géant ! » – bon, pour eux, tu en es un.
+316|Tu retires un <b>cure-dent</b> de la clôture des souris. Il branlait de toute façon.
+317|Une clôture en cure-dents. Maintenant avec un trou.
+318|Une lanterne faite d'un bocal. Une luciole y est assise et brille. Elle te fait signe – du moins, c'est ce que tu crois.
+319|Pípa, la marchande.
+320|Les moustaches de Pípa frémissent. « Une dragée aux amandes ! Du piège ? Tu es courageux, mon géant. » Elle te tend une <b>carte des galeries</b> enroulée. « Avec ça, tu trouveras le chemin vers le haut. Mais toutes les galeries ne sont pas sûres … »
+321|Tu as la <b>carte des galeries</b> ! Touche-la deux fois dans l'inventaire.
+322|« De l'argent ! Joli ! Mais d'abord la carte – contre quelque chose de sucré, mon géant. Pípa fait une chose après l'autre. »
+323|« De l'argent ! Du vrai argent ! » Pípa mord dedans et rayonne. Elle te donne la <b>perle d'ambre</b> et déverrouille la grille du tunnel. Puis elle sort une bande de papier de sous le comptoir : « Ta maîtresse l'a perdue ici. La nuit dernière. Elle était aussi petite que toi. »
+324|La <b>perle d'ambre</b> – l'ingrédient II ! Et une deuxième <b>bande de partition</b>. La grille du tunnel est ouverte.
+325|« Oh, ça brille ! » Pípa renifle. « Mais ça, tu en as besoin toi-même, mon géant. Pípa voit ce genre de chose. »
+326|« Des dés à coudre, j'en ai déjà trois. »
+327|« Pípa ne sait pas lire. Compter, si. »
+328|« Des cure-dents ? Il y en a toute une clôture dehors. »
+329|« Pípa ne mange pas de papier. »
+330|« La carte est à toi maintenant. Pípa ne reprend rien. »
+331|Sur le comptoir brille une grosse <b>perle d'ambre</b>. Elle ressemble exactement à l'ingrédient II de ton billet de recette ! « Pas touche, mon géant », dit Pípa. « Seulement contre quelque chose de brillant. »
+332|La boutique de Pípa : une demi-coquille de noix sur une bobine de fil. Des boutons, des graines, une perle de verre bleue.
+333|Une grille en allumettes devant un tunnel raide qui monte. Elle est fermée par un petit cadenas fait d'une épingle tordue. « C'est Pípa qui a la clé », couine un souriceau.
+334|Derrière : un dédale de galeries. Sans carte, tu vas te perdre.
+335|Quel chemin prends-tu ?
+336|La grille est encore fermée.
+337|À la lumière verte, tu ne vois que : des galeries, des galeries, des galeries. Il te faut une carte.
+338|Derrière la grille : un tunnel raide qui monte.
+339|Fouiller dans le cadenas avec le cure-dent ? Le cadenas est fait d'une épingle tordue et étonnamment solide.
+340|La grille est verrouillée, pas bouchée.
+341|Le piège s'est refermé. Heureusement que tu n'es pas dedans.
+342|Une tapette à souris ! Sur la palette, il y a une <b>dragée aux amandes</b>. Pour la prendre, il faudrait monter sur la palette – et alors : CLAC. Mieux vaut ne pas utiliser les mains.
+343|Le piège est déjà refermé.
+344|Tu pousses la palette avec le cure-dent. <b>CLAC !</b> L'arceau s'abat et brise le cure-dent. La <b>dragée aux amandes</b> roule jusqu'à tes pieds.
+345|Lancer le dé à coudre sur la palette ? Il est trop léger, le piège ne remarque rien.
+346|À la lumière verte, le piège a l'air encore plus méchant.
+347|Toucher la palette avec le billet ? Bien trop léger.
+348|Une vieille croûte de fromage. Elle sent si fort que tu en as les larmes aux yeux.
+349|Un tuyau qui fuit. Plic … plic … plic … droit dans la tasse en dessous.
+350|Une tasse pleine d'eau noire et froide. Vidée.
+351|Au fond de la tasse brille quelque chose d'argenté. Bien trop profond pour plonger – l'eau est glacée.
+352|Une tasse de thé remplie à ras bord d'eau noire. Il fait si sombre ici que tu ne vois pas le fond.
+353|Au fond brille le bouton d'argent.
+354|Tu tiens la teinture au-dessus de l'eau. Une lumière verte y tombe – et au fond <b>brille quelque chose d'argenté</b> !
+355|Il n'y a plus rien dedans.
+356|Écoper l'eau – mais pour quoi faire ? Tu ne vois même pas ce qu'il y a dans la tasse.
+357|Tu écopes et tu écopes, dé à coudre après dé à coudre, jusqu'à en avoir mal aux bras. Puis tu peux plonger la main : un <b>bouton d'argent</b> !
+358|Tu remues l'eau. Le cure-dent est trop court pour la tasse profonde.
+359|Il y a quelque chose de sucré dans la tapette. Avec les mains, c'est dangereux.
+360|Déclenche le piège à distance.
+361|Utilise le cure-dent sur la tapette.
+362|Pípa veut quelque chose de sucré pour la carte. Où trouver du sucré ici ?
+363|Il y a une dragée aux amandes dans la tapette. Il te faut quelque chose de long pour déclencher le piège.
+364|Retire un cure-dent de la clôture et utilise-le sur le piège.
+365|Pípa échange la carte contre quelque chose de sucré.
+366|Donne la dragée aux amandes à Pípa.
+367|Pípa veut quelque chose de brillant.
+368|Donne le bouton d'argent à Pípa.
+369|Pípa veut quelque chose de brillant. Quelque chose pourrait se trouver dans un coin sombre.
+370|Éclaire la tasse de thé avec la teinture d'émeraude.
+371|Le bouton est au fond de la tasse. L'eau est trop profonde.
+372|Vide la tasse. Avec quoi ?
+373|Utilise le dé à coudre sur la tasse de thé.
+374|Toutes les galeries ne sont pas sûres. Qui sait où vit le rat ?
+375|Korvin parle d'un tableau dans le noir. Quelque chose pend dans le coin en haut à gauche.
+376|Éclaire le tableau en haut à gauche avec la teinture d'émeraude.
+377|Sur la carte, chaque galerie porte un signe. Le tableau indique quels signes appartiennent au rat.
+378|Évite toutes les galeries avec un triangle, un losange ou une vague. Il existe exactement un chemin qui ne passe que par le cercle, le carré et la patte.
+379|De l'entrée, en haut à droite (cercle), encore en haut (carré), à gauche (patte), à gauche (cercle), en haut (carré), vers l'étoile (patte).
+380|Chapitre 2 terminé
+381|La dernière galerie se termine sous une latte de plancher. Tu pousses dessus – et tu sors dans l'<b>observatoire</b>. La coupole s'arrondit au-dessus de toi, et par une fente, le clair de lune tombe sur l'immense lunette.<br><br>Korvin est perché sur le globe céleste. « Croa ! Deux ingrédients, tu les as déjà, c'est bien. Le troisième est chez les étoiles – tombé du ciel, ce n'est pas rien. »
+382|Les teintures de Ludmila
+383|La teinture brille dans le creuset.
+384|Touche un flacon : un dé à coudre plein dans le creuset. Après la troisième mesure, tu sauras si le mélange est bon.
+385|Les flacons sont énormes. Sans rien pour mesurer, tu ne peux rien verser.
+386|box-shadow:0 0 26px 8px #36ff95aa
+387|.alMas span
+388|Le creuset mousse encore. Attends qu'il se calme.
+389|Tu penches le flacon, remplis le dé à coudre et le verses dans le creuset. Le liquide est sombre, presque noir.
+390|La troisième mesure. Le creuset commence à bouillonner …
+391|Le mélange devient <b>vert émeraude</b> et se met à briller !
+392|De la <b>teinture d'émeraude</b> brille maintenant dans le creuset – le premier ingrédient ! Il te faut un récipient pour l'emporter.
+393|Une mousse grise monte et sent l'œuf pourri. <i>Ce n'était pas le bon mélange.</i> Tu vides le creuset.
+394|« Croa ! Petit comme un scarabée, pauvre petit bonhomme – dans le grand livre, il y a un billet, regarde comme ! »
+395|« Croa ! La Maîtresse écrit à l'encre de lune – là où brûle la bougie, tu n'en liras aucune. »
+396|« Croa ! Un signe – un dé à coudre plein. Mélange bien, et tout ira bien. »
+397|« Croa ! Lumière verte dans ta main – éclaire le bord, tu verras le chemin ! »
+398|« Croa ! Je te porterais bien, mais je te le dis tout bas : si petit, pour un corbeau, tu es un vrai repas ! » Il claque du bec, gêné. Tu préfères descendre toi-même.
+399|Le laboratoire
+400|Chapitre 1
+401|Un fracas. Du verre se brise. Puis tout devient vert.
+402|Tu es Jakub, apprenti de l'alchimiste Ludmila. Il y a un instant, tu buvais encore ton thé du matin – dans une bouteille verte qui sentait la menthe.
+403|Maintenant, tu te tiens sur l'établi. La bougie est haute comme une tour, le dé à coudre grand comme un seau. Tu es plus petit qu'un pouce.
+404|Aucune trace de Maîtresse Ludmila. Seul son corbeau Korvin te regarde d'en haut.
+405|Tu es minuscule ! Touche les objets sur l'établi pour les examiner.
+406|Dé à coudre en place, aiguille dedans – tu coudras plus tard.
+407|Puiser de l'eau ? D'abord, il te faut quelque chose à mettre dedans.
+408|Tremper l'aiguille dans la teinture ? Elle sera verte. Rien de plus.
+409|Un fil lumineux, ce serait joli. Mais ça ne sert à rien.
+410|Dans la lueur verte, le billet se lit à merveille. Mais il dit toujours la même chose.
+411|Verser la teinture dans le dé à coudre ? Elle est mieux gardée dans la fiole.
+412|Fouiller dans la fiole avec l'aiguille ne sert à rien. Elle est vide.
+413|La sphère armillaire de Ludmila. D'ici, en bas, elle ressemble à une cage géante faite d'anneaux.
+414|Les volets sont fermés. Par les fentes, l'aube bleue pointe. Bien trop loin pour toi.
+415|Korvin examine l'aiguille. « Croa ! Tu me piques, je te pique ! »
+416|Korvin tape du bec sur le dé à coudre. Ping ! Il trouve ça très drôle.
+417|« Croa ! Je ne bois plus rien de vert. Plus jamais, jamais. »
+418|Korvin regarde dans la fiole vide, puis te regarde d'un air de reproche.
+419|Korvin ne lit pas. Korvin rime.
+420|La bouteille verte dans laquelle tu as bu. Sur son col, une étiquette de la main de Ludmila : <b>« Potion de rétrécissement – NE PAS BOIRE ! »</b> Trop tard.
+421|La bouteille est vide. Heureusement.
+422|Il ne reste plus rien de la Potion de rétrécissement. Et tu n'en as vraiment pas besoin de plus.
+423|Le livre de recettes de Ludmila. Chaque page est plus grande que ton lit. Tu ne peux pas en tourner une seule.
+424| Un <b>billet</b> dépasse en bas.
+425|Tu tires de toutes tes forces – le billet glisse hors du livre : <b>le billet de recette de Ludmila</b>. Touche-le deux fois dans l'inventaire pour le lire.
+426|La bougie est éteinte. Un mince filet de fumée s'élève.
+427|La bougie est trois fois plus haute que toi. Sa flamme est la seule lumière chaude de la pièce.
+428|La bougie est déjà éteinte.
+429|Tu hisses le dé à coudre le long du bougeoir et tu le poses sur la flamme. <i>Pff.</i> Noir. Tu le retires – et sur les étiquettes des flacons, <b>des signes s'illuminent</b> !
+430|Tenir l'aiguille dans la flamme ? Alors l'aiguille sera chaude – et la bougie continuera de brûler.
+431|Le fil prendrait feu. Mieux vaut pas.
+432|Le col de la fiole est trop étroit pour la flamme.
+433|Brûler le billet de Ludmila ? Surtout pas !
+434|La bougie est éteinte. La teinture brille, mais elle ne brûle pas.
+435|Cinq flacons sombres. Dans le noir, des signes brillent sur les étiquettes.
+436|Cinq flacons sombres remplis de teintures. Les étiquettes sont <b>vides</b>. Étrange – d'habitude, Ludmila étiquette tout.
+437|Choisis un flacon.
+438|Il faut d'abord mélanger la teinture. Tu auras besoin de la fiole après.
+439|Tu tapotes les flacons avec l'aiguille. Ping, ping. Ils sont pleins.
+440|Un creuset vide avec un bord vert.
+441|La <b>teinture d'émeraude</b> brille dans le creuset. Il te faut un récipient pour l'emporter.
+442|Un creuset vide en terre cuite. Ludmila y mélange ses teintures.
+443|Le creuset est vide. Il faut d'abord y mettre quelque chose.
+444|Tu plonges la fiole dans le creuset et tu la rebouches. La <b>teinture d'émeraude</b> brille dans ta main comme une petite lanterne verte.
+445|Dans le dé à coudre, la teinture déborderait à chaque pas. Il te faut quelque chose avec un bouchon.
+446|La balance est renversée. Les plateaux sont vides, le poids est posé à côté.
+447|Une balance de marchand en laiton. Dans le <b>plateau du haut</b>, il y a une fiole – bien trop haut pour toi. Dans celui du bas, il y a un poids en laiton, plus lourd que toi.
+448|Mettre le dé à coudre dans le plateau du bas ? Il n'en serait que plus lourd.
+449|La balance n'a pas besoin de lumière, mais de force.
+450|Tu cales tes pieds contre le coussin et tu tires. Plop ! L'<b>aiguille à coudre</b> est à toi – longue comme une lance.
+451|Un coussin à épingles en velours rouge. Moelleux comme un canapé. Tu ferais bien une petite sieste dessus.
+452|Tu fais rouler le <b>dé à coudre</b> jusqu'à toi et tu le redresses. Il est grand comme un seau.
+453|Une bobine de fil grosse comme un tonneau. Le bout du fil traîne sur la table.
+454|Tu passes le bout du fil dans le chas de l'aiguille et tu fais un nœud solide. Tu as maintenant une <b>aiguille et du fil</b> – et le fil sur la bobine n'en finit pas.
+455|Enrouler le fil dans le dé à coudre ? Ça fait une pelote, pas une corde.
+456|Dans la lueur verte : du fil blanc, beaucoup, beaucoup de fil blanc.
+457|Tout en bas, le sol et le trou de souris. Juste devant toi : une profonde <b>fente</b> dans le bois du bord de la table.
+458|Sous le bord de la table : un gouffre noir. Tu ne vois même pas jusqu'où il descend.
+459|La bougie n'éclaire que le plateau de la table. Sous le bord s'ouvre un <b>gouffre noir</b>. Tu ne vas pas descendre là-dedans à l'aveugle.
+460|On voit le chemin vers le bas. Il ne te manque plus qu'une corde.
+461|Tu tiens la teinture lumineuse au-dessus du bord. La lumière verte plonge dans le vide : tout en bas, le sol, et là, le trou de souris. Et juste devant tes pieds s'ouvre une profonde <b>fente</b> dans le bois.
+462|Où ça ? Il fait si sombre que tu ne vois pas où l'aiguille pourrait tenir.
+463|Tu enfonces l'aiguille profondément dans la fente. Elle tient bon. Puis tu attrapes le fil et tu te laisses descendre – une main après l'autre, toujours plus bas …
+464|L'aiguille tiendrait dans la fente – mais à quoi descendrais-tu ensuite ?
+465|Dans le noir, tu piques l'aiguille dans le vide.
+466|Jeter le dé à coudre en bas ? Ping … ping … ping. Et puis il a disparu.
+467|Le billet comme parachute ? Jolie idée. Mieux vaut pas.
+468|La fiole vide ne brille pas.
+469|Tout en bas dans le lambris : un trou de souris. Une minuscule lumière y vacille.
+470|Quelque chose est coincé dans le grand livre de recettes.
+471|Touche le billet qui dépasse en bas du livre de recettes.
+472|La fiole sur la balance est trop haut. Le plateau du bas est trop lourd pour toi.
+473|Avec un long levier fin, tu pourrais pousser le poids dehors. Regarde le coussin à épingles.
+474|Prends l'aiguille dans le coussin à épingles et utilise-la sur la balance.
+475|La fiole est trop haut. Le plateau du bas est trop lourd.
+476|L'aiguille est un bon levier.
+477|Utilise l'aiguille sur la balance.
+478|Les étiquettes des flacons de Ludmila sont vides. Que dit la rime de Korvin sur son encre ?
+479|L'encre de lune ne se voit que dans le noir. Comment éteindre la bougie ?
+480|Utilise le dé à coudre sur la bougie.
+481|L'encre de lune ne se voit que dans le noir. À côté du coussin à épingles, il y a quelque chose qui peut étouffer une flamme.
+482|Prends le dé à coudre et utilise-le sur la bougie.
+483|Lis le billet de recette : quels signes figurent à côté du premier ingrédient ?
+484|Chaque signe vaut un dé à coudre plein – du flacon sur lequel brille le même signe.
+485|Deux fois du flacon du milieu, une fois du flacon tout à gauche.
+486|La teinture brille dans le creuset. Il te faut un récipient avec un bouchon.
+487|Utilise la fiole sur le creuset.
+488|Sous le bord de la table, il fait noir comme dans un four. Qu'est-ce qui brille ici ?
+489|Tiens la teinture d'émeraude au bord de la table.
+490|Comment quelqu'un de plus petit qu'un pouce descend-il d'une table ?
+491|Pour toi, un fil est une corde. Enfile-le.
+492|Utilise l'aiguille sur la bobine de fil.
+493|La fente au bord retiendra une aiguille.
+494|Utilise l'aiguille et le fil sur le bord de la table.
+495|Chapitre 1 terminé
+496|Korvin t'attend déjà en bas. Il dépose quelque chose à tes pieds : une <b>bande de papier</b> avec le sceau de Ludmila. Au lieu de notes, il n'y a qu'un seul signe dessus.<br><br>« Croa ! Une chanson, une chanson, déchirée en morceaux – le Golem, le Golem … retiens bien ces mots. »<br><br>De la lumière sort du trou de souris. Et de petits couinements.
+497|La balance est déjà renversée.
+498|Tu glisses l'aiguille sous le poids – il dégringole du plateau ! La balance bascule, et la <b>fiole</b> roule jusqu'à tes pieds.
+499|L'Alchimiste de Prague
+500|Prague, 1601. Une potion ratée, un corbeau qui parle en rimes – et soudain, tu es plus petit qu'un pouce.
+501|Touche les objets pour les examiner.
+502|Dé à coudre
+503|Teinture d'émeraude
+504|Cure-dent
+505|Dragée aux amandes
+506|Carte des galeries
+507|Bouton d'argent
+508|Lentille d'oculaire
+509|Poussière d'étoile
+510|Copeau de bois
+511|Eau de minuit
+512|Potion de croissance
+513|Perle d'ambre
+514|Fantasy
+515|contre la Potion de rétrécissement
+516|Chaque signe au I : un dé à coudre plein du flacon correspondant.
+517|Les petites flammes : la chaleur que doit avoir le feu quand l'ingrédient entre dans la potion.
+518|Touche les carrefours l'un après l'autre, de l'entrée (en bas) jusqu'à l'étoile (en haut). Puis « En route ».
+519|Recommencer
+520|En route
+521|Au clair de lune, la vieille peinture du plafond s'illumine : sept corps célestes dans des cadres dorés, chacun avec son signe.
+522|Tourne la molette jusqu'à ce que l'image soit nette.
+523|L'enseigne au-dessus de la porte.
+524|Tu lèves la tête. Des bougies brûlent à certaines fenêtres.
+525|Le cadenas de ma cage ? Je n'oublie jamais les trois chiffres. Je compte simplement les bougies aux fenêtres de mes voisins – toujours dans cet ordre :
+526|– Le verrier
+527|Dessiné à la craie sur le tableau : combien de petites flammes – quelle couleur ont les braises.
+528|Sauter sur le soufflet : plus chaud. Ouvrir le clapet à droite : plus froid. Toucher les ingrédients en bas : dans la fiole.
+529|Sous l'image de la ville, taillés dans la pierre : sept signes. Sous chacun, un disque de métal rond.
+530|La cinquième bande, tirée de la sacoche de Ludmila. Elle s'ajuste parfaitement aux quatre autres.
+531|Cinq bandes, une partition. De haut en bas : la berceuse du Golem. Au lieu de notes – des signes.
