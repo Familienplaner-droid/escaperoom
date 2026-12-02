@@ -75,15 +75,14 @@ Gegenstände: zeichnungL, zeichnungR, zeichnung, sicherung, uhrschluessel, lifts
 Ziel: Tür, die hinter dir zufiel. Spezial: Puppenhaus (Miniatur des Hotels; was du darin änderst, passiert im echten Raum). Licht, Kombi, Symbolschloss.
 1. Puppenhaus öffnen (Spezialansicht). 2. Mini-Vorhänge in Mini-Zimmer 13 aufziehen → die echten Vorhänge
    gehen auf, Mondlicht flutet den Raum (Bildwechsel).
-3. Unter dem Bett (vorher stockdunkel) → **Spieluhrschlüssel**. 4. Spieluhr vom Kaminsims nehmen.
-5. Kombi Spieluhr + Schlüssel → sie spielt Lottes Melodie; Lotte erscheint im Spiegel, haucht ihn von innen an,
+3. Unter dem Bett (vorher stockdunkel) → **Spieluhrschlüssel**. 4.–5. Spieluhr bleibt auf dem Kaminsims (Wegretuschieren sah schlecht aus); Schlüssel dort benutzen → sie spielt Lottes Melodie; Lotte erscheint im Spiegel, haucht ihn von innen an,
    ihr Finger malt 4 Kinderbildchen mit Pfeilen: **Fenster → Bett → Schrank → Tür** (SVG).
 6. Möbel antippen: jedes trägt ein geschnitztes Symbol (Fenstergriff Mond, Bettpfosten Stern, Schrank Vogel,
    Tür Schlüssel; Köder: Nachttisch Herz, Kommode Blume).
 7. Lottes Kinderkoffer, 4 Symbolringe (je 6 Symbole): **Mond, Stern, Vogel, Schlüssel**
    (Hinweise: Spiegel = Reihenfolge der Möbel, Möbel = Symbole). Inhalt: **Puppe**, **Notenblatt 2**.
 8. Puppe ins Mini-Bett im Puppenhaus → Lotte lacht, die echte Tür springt auf.
-Gegenstände: spieluhrschluessel, spieluhr, puppe, notenblatt2 (→ Kap. 3).
+Gegenstände: spieluhrschluessel, puppe, notenblatt2 (→ Kap. 3). (Keine Inventar-Kombi in diesem Kapitel.)
 
 ### Kapitel 3 – Der Ballsaal (ca. 11 Schritte)
 Ziel: Lottes Liedanfang auf dem Flügel spielen. Spezial: Klaviatur (Melodie). Kombi, Licht (dunkle Bühne).
@@ -136,5 +135,8 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   Bildaufbereitung: `tools/hotel_bilder1.py`. Buch ist in `www/books/index.js` angemeldet (Cover vorläufig `lobby.jpg`).
   Lottes Lied ist in `book.js` als `SONG` festgelegt (Töne 0–7 = weiße Tasten), Notenblätter werden per SVG gezeichnet (`sheetHTML(n)`).
 - i18n: leere Platzhalter-Dateien (Übersetzung erst am Ende).
-- Kapitel 1 vom Nutzer abgenommen. Kapitel 2: Bild-Prompts geliefert (Flur-Intro, Zimmer dunkel, Mondlicht, Spiegel mit Lotte, Spiegel beschlagen, Koffer offen, Puppenhaus zu/Vorhänge offen, Spieluhr, Spieluhrschlüssel, Puppe), warte auf Bilder.
+- Kapitel 1 vom Nutzer abgenommen.
+- **Kapitel 2 (Zimmer 13): fertig eingebaut**, Durchspiel-Skript deckt Kap. 1+2 ab, fehlerfrei. Bildaufbereitung: `tools/hotel_bilder2.py`.
+  Symbole (Mond, Stern, Vogel, Schlüssel, Herz, Blume) und Lottes Spiegelbildchen sind SVG in `book.js`.
+- Offen: Rückmeldung zu Kapitel 2, dann Kapitel 3 (Ballsaal) – Bild-Prompts.
 - Später nötig: Cover, Finale-Bild, Musik.

@@ -28,7 +28,10 @@ const ITEMS={
  sicherung:{n:'Sicherung',i:'sicherung.png',d:'Eine alte Schraubsicherung aus Porzellan. Der rote Punkt zeigt: Sie ist heil.'},
  uhrschluessel:{n:'Uhrschlüssel',i:'uhrschluessel.png',d:'Ein kleiner Messingschlüssel mit Flügelgriff. So einer gehört zu einer großen Uhr.'},
  liftschluessel:{n:'Liftschlüssel',i:'liftschluessel.png',d:'Ein schwerer Messingschlüssel mit Vierkant und roter Quaste. Für das Bedienpult eines Aufzugs.'},
- notenblatt1:{n:'Notenblatt 1',i:'notenblatt.png',paper:['Notenblatt 1',sheetHTML(1)+'Ein Notenblatt, mit Bleistift von Kinderhand beschrieben. Vier Noten – und oben in der Ecke eine große, rote <b>1</b>.']}
+ notenblatt1:{n:'Notenblatt 1',i:'notenblatt.png',paper:['Notenblatt 1',sheetHTML(1)+'Ein Notenblatt, mit Bleistift von Kinderhand beschrieben. Vier Noten – und oben in der Ecke eine große, rote <b>1</b>.']},
+ spieluhrschluessel:{n:'Spieluhrschlüssel',i:'spieluhrschluessel.png',d:'Ein winziger Aufziehschlüssel aus Silber, mit einem Griff in Herzform.'},
+ puppe:{n:'Lottes Puppe',i:'puppe.png',d:'Eine alte Porzellanpuppe im hellblauen Kleid, mit roter Haarschleife – genau wie Lotte im Spiegel. Sie ist oft geliebt worden: Die Knie sind ganz abgewetzt.'},
+ notenblatt2:{n:'Notenblatt 2',i:'notenblatt.png',paper:['Notenblatt 2',sheetHTML(2)+'Wieder Lottes Bleistiftnoten. Oben in der Ecke eine rote <b>2</b>. Es geht weiter, wo Blatt 1 aufhört.']}
 };
 
 /* ================= KAPITEL 1: DIE LOBBY ================= */
@@ -132,7 +135,6 @@ const R1={
   if(!f.cabin) return ['Die Kabine steht oben im Haus.','Drück den Rufknopf rechts neben dem Aufzug.'];
   return ['Die Kabine ist da. Das Pult will einen Schlüssel.','Benutze den Liftschlüssel am Aufzug.']; },
  end:['Kapitel 1 geschafft','Der Aufzug hält im ersten Stock. Ein langer Flur, rosa Tapeten, und ganz am Ende eine Tür mit einer goldenen <b>13</b>.<br><br>Der Schlüssel passt. Als du eintrittst, hörst du hinter dir ein Kichern – und die Tür fällt ins Schloss.<br><br>Das Notenblatt in deiner Hand ist mit Kinderschrift beschrieben. Ein Lied. Nur der Anfang.'],
- soon:'Kapitel 2: Zimmer 13 – bald verfügbar',
  ov(f){
   // kleine Schlüssel am Schlüsselbrett im Raumbild
   let keys=''; for(let k=1;k<=12;k++) if(!EMPTY.includes(k)){ const [x,y]=hookRoom(k); keys+=`<image href="${A('zimmerschluessel.png')}" x="${x-11}" y="${y-3}" width="22" height="22" transform="rotate(${(k*37%11)-5} ${x} ${y})"/>`; }
@@ -148,6 +150,122 @@ const R1={
   ${f.power?`<rect width="${W}" height="${H}" fill="url(#chan)" class="flicker" style="animation-duration:5s"/>`:''}`]; }
 };
 
+/* ================= KAPITEL 2: ZIMMER 13 ================= */
+// Geschnitzte Zeichen (SVG, Feld 0..100)
+const SYM={
+ mond:'<path d="M62 10a42 42 0 1 0 28 70A34 34 0 1 1 62 10z"/>',
+ stern:'<path d="M50 6l12.4 27.6 30 3.2-22.5 20.3 6.4 29.6L50 71.5 23.7 86.7l6.4-29.6L7.6 36.8l30-3.2z"/>',
+ vogel:'<path d="M16 68C14 48 30 38 44 40c2-14 12-22 24-20 6 1 10 5 12 10l14 3-13 6c3 16-4 30-20 36-12 4-26 2-34-1L10 88l6-20z"/><path d="M30 52c10 2 20 10 22 20" fill="none" stroke="#0005" stroke-width="4" stroke-linecap="round"/><circle cx="68" cy="30" r="3.4" fill="#0006" stroke="none"/>',
+ schluessel:'<circle cx="30" cy="50" r="18" fill="none" stroke-width="10"/><path d="M47 45h46v10H47zM74 55h9v16h-9zM86 55h7v12h-7z"/>',
+ herz:'<path d="M50 88C18 64 6 48 6 32 6 18 17 8 30 8c9 0 16 5 20 12 4-7 11-12 20-12 13 0 24 10 24 24 0 16-12 32-44 56z"/>',
+ blume:'<circle cx="50" cy="24" r="16"/><circle cx="76" cy="44" r="16"/><circle cx="66" cy="74" r="16"/><circle cx="34" cy="74" r="16"/><circle cx="24" cy="44" r="16"/><circle cx="50" cy="50" r="12" fill="#0005"/>'
+};
+const SYM_ORDER=['mond','stern','vogel','schluessel','herz','blume'];
+const symSvg=(k,col='#e8c98a',sz='1.7em')=>`<svg viewBox="0 0 100 100" style="width:${sz};height:${sz};vertical-align:-.5em;fill:${col};stroke:${col}">${SYM[k]}</svg>`;
+const carved=(t,k)=>t+' '+symSvg(k);
+const KOFFER_CODE=['mond','stern','vogel','schluessel'];   // Fenster → Bett → Schrank → Tür
+// Lottes Fingerbildchen im beschlagenen Spiegel (Koordinaten im Spiegel-Ausschnitt 130×426)
+const MIRROR_ICONS={
+ fenster:'<rect x="9" y="5" width="26" height="34" rx="2"/><path d="M22 5v34M9 22h26M4 3c4 10 4 26 2 38M40 3c-4 10-4 26-2 38"/>',
+ bett:'<path d="M6 40V6M38 40V6M4 6h36M6 26h32v8H6zM10 26v-5c4-3 9-3 12 0 3-3 8-3 12 0v5"/>',
+ schrank:'<rect x="9" y="3" width="26" height="38" rx="1.5"/><path d="M22 3v38"/><circle cx="18.5" cy="22" r="1.6"/><circle cx="25.5" cy="22" r="1.6"/>',
+ tuer:'<path d="M11 41V12a11 9 0 0 1 22 0v29z"/><circle cx="28" cy="27" r="2"/>'
+};
+function mirrorDrawing(){
+ const ys=[100,180,260,340];
+ const ic=['fenster','bett','schrank','tuer'].map((k,i)=>`<g transform="translate(43 ${ys[i]-22})">${MIRROR_ICONS[k]}</g>`).join('');
+ const ar=[140,220,300].map(y=>`<path d="M65 ${y-9}v16M59 ${y+2}l6 6 6-6"/>`).join('');
+ return `<defs><filter id="fog" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+ <g fill="none" stroke="#fffdf6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".78" filter="url(#fog)">${ic}${ar}</g>`;
+}
+function openMirror(){
+ dialog('Der beschlagene Spiegel',`<div style="position:relative;width:min(38%,150px);margin:0 auto">${img('spiegel_nebel.webp')}<svg viewBox="0 0 130 426" style="position:absolute;inset:0;width:100%;height:100%">${mirrorDrawing()}</svg></div><p>Lotte hat mit dem Finger in den Hauch gemalt: vier kleine Bilder, mit Pfeilen verbunden.</p>`);
+}
+function musicBox(){ const f=[659.25,783.99,880,783.99]; f.forEach((n,k)=>{ tone(n,1.1,'sine',.08,.2+k*.55); tone(n*2,.4,'sine',.02,.2+k*.55); }); tone(659.25,1.6,'sine',.04,2.6); }
+// Puppenhaus (Nahansicht 720×960, Koordinaten in Prozent)
+function openDollhouse(){
+ const f=S.f, src=f.moon?'puppenhaus_mond.jpg':'puppenhaus.jpg';
+ const bt=(cls,x,y,w,h)=>`<button class="${cls}" aria-label="" style="position:absolute;left:${x/7.2}%;top:${y/9.6}%;width:${w/7.2}%;height:${h/9.6}%;background:none;border:0;padding:0;cursor:pointer"></button>`;
+ const doll=f.doll?`<img src="${A('puppe.png')}" alt="" style="position:absolute;left:${455/7.2}%;top:${346/9.6}%;width:${44/7.2}%;transform:rotate(-78deg);filter:brightness(.85) drop-shadow(0 2px 2px #0008)">`:'';
+ const body=dialog('Das Puppenhaus',`<div class="dh" style="position:relative;max-width:330px;margin:0 auto">${img(src)}${doll}
+  ${bt('dhRoom',390,250,235,180)}${bt('dhBall',105,250,280,180)}${bt('dhLobby',105,440,520,200)}${bt('dhKeller',105,655,520,190)}${bt('dhDach',100,60,520,160)}${bt('dhBed',420,300,100,110)}${bt('dhCurt',515,265,80,110)}
+ </div><p class="dhTxt">Das ganze Hotel im Kleinen – jedes Zimmer liebevoll nachgebaut. Oben rechts: ein Zimmer mit Himmelbett. <b>Zimmer 13.</b></p>`);
+ body.querySelector('.dh').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const t=body.querySelector('.dhTxt'); const c=b.className;
+  if(c==='dhCurt') return dollCurtain(t);
+  if(c==='dhBed') return dollBed(t);
+  t.innerHTML=tr({dhRoom:'Das kleine Zimmer 13: Himmelbett, Kleiderschrank, Kommode – alles wie hier.',dhBall:'Ein winziger Ballsaal mit einem schwarzen Flügel. Der Deckel ist offen.',dhLobby:'Die Lobby im Kleinen. Am Schlüsselbrett hängen winzige Schlüssel.',dhKeller:'Der Keller: ein kupferner Kessel, Wäscheleinen voller Laken, eine Mangel.',dhDach:'Das Dach: ein Wasserturm und ein Leuchtschild mit vielen kleinen Glühbirnen.'}[c]); sfx('click'); });
+}
+function dollCurtain(t){ const f=S.f;
+ if(f.moon){ t.innerHTML=tr('Die Mini-Vorhänge sind offen.'); return; }
+ f.moon=1; sfx('slide'); render(); openDollhouse();
+ say('Du ziehst die winzigen Vorhänge auf – und hinter dir rauscht Stoff. <b>Die echten Vorhänge</b> gleiten auseinander! Mondlicht fällt ins Zimmer.');
+}
+function dollBed(t){ const f=S.f;
+ if(f.doll) return;
+ if(!has('puppe')){ t.innerHTML=tr('Ein winziges Himmelbett mit Spitzendecke. Es ist leer – als fehlte jemand darin.'); sfx('click'); return; }
+ placeDoll();
+}
+function placeDoll(){ const f=S.f; f.doll=1; take('puppe'); openDollhouse(); giggle(); sfx('door'); render();
+ say('Du legst Lottes Puppe in das kleine Himmelbett. Sie passt genau. Ein glückliches Lachen – und hinter dir <b>springt die Zimmertür auf</b>.');
+ setTimeout(()=>{ closeDialog(); win(); },3800);
+}
+
+const R2={
+ title:'Zimmer 13', chapter:'Kapitel 2', introImg:A('intro2.jpg'),
+ img:A('zimmer.jpg'),
+ intro:['Zimmer 13. Hinter dir fällt die Tür ins Schloss – und von innen hat sie kein Schlüsselloch.','Eine Kerze brennt auf dem Nachttisch. Das Himmelbett ist gemacht, als hätte jemand gerade erst die Decke glattgestrichen.','Und auf dem Tisch steht ein Puppenhaus. Es sieht genauso aus wie das Hotel.'],
+ firstMsg:'Hier hat Lotte gewohnt. Schau dich um.',
+ keep:['notenblatt1'],
+ combos:[],
+ comboNo:{'puppe+spieluhrschluessel':'Die Puppe hat kein Uhrwerk.','notenblatt1+spieluhrschluessel':'Ein Schlüssel und ein Notenblatt – das ergibt nichts.'},
+ cuts:[
+  {r:[0,0,W,H],kind:'reveal slow',src:A('zimmer_mond.jpg'),on:f=>f.moon},
+  {r:[100,115,145,440],kind:'reveal slow',src:A('zimmer_nebel.jpg'),on:f=>f.mirror&&!f.ghost},
+  {r:[100,115,145,440],kind:'reveal slow',src:A('zimmer_lotte.jpg'),on:f=>f.ghost},
+  {r:[462,770,185,190],kind:'reveal',src:A('zimmer_koffer.jpg'),on:f=>f.koffer}
+ ],
+ hot:[
+  {id:'tuer',r:[0,0,116,1448],no:{spieluhrschluessel:'Viel zu klein – und diese Tür hat innen gar kein Schlüsselloch.',puppe:'Die Puppe will nicht hinaus. Sie will nach Hause.'},
+   act:()=>carved('Die Tür ist zu. Die Klinke rührt sich nicht – als hielte jemand sie von außen fest. Oben in den Türrahmen ist ein Zeichen geschnitzt:','schluessel')},
+  {id:'spiegel',r:[110,125,125,425],act(){ const f=S.f; if(f.ghost) return 'Lotte! Sie lächelt dich aus dem Nebel an, legt einen Finger an den Spiegel …'; if(f.mirror){ openMirror(); return 'Im beschlagenen Spiegel sind Lottes Fingerbilder.'; } return 'Ein ovaler Spiegel in goldenem Rahmen. Darin nur dein eigenes Gesicht – blass im Kerzenlicht.'; }},
+  {id:'spieluhr',r:[128,545,104,75],no:{puppe:'Die Puppe passt nicht in die Spieluhr.'},
+   act:()=>S.f.box?'Die Spieluhr ist abgelaufen. Die kleine Tänzerin steht still.':'Eine hölzerne Spieluhr mit gemalten Rosen. Vorne ist ein kleines Loch für einen Aufziehschlüssel.',
+   use:{spieluhrschluessel(){ const f=S.f; f.box=1; take('spieluhrschluessel'); musicBox(); f.ghost=1;
+     setTimeout(()=>{ S.f.ghost=0; S.f.mirror=1; render(); say('Lotte ist fort. Aber der Spiegel bleibt beschlagen – und darin sind <b>Bilder</b>, mit dem Finger gemalt.'); },6500);
+     return 'Du ziehst die Spieluhr auf. Eine zarte Melodie erklingt – die Melodie von deinem Notenblatt! Der Spiegel darüber beschlägt von innen … und darin erscheint <b>ein Mädchen</b>.'; }}},
+  {id:'kamin',r:[115,620,150,395],act:()=>'Ein kalter Kamin. Im Rost liegt alte Asche, sonst nichts.'},
+  {id:'nachttisch',r:[256,595,94,230],act:()=>carved('Ein Nachttisch mit brennender Kerze. Die Schublade ist leer. Vorne ist ein Zeichen eingeschnitzt:','herz')},
+  {id:'bett',r:[325,235,440,530],act:()=>carved('Ein Himmelbett mit Spitzendecke, rosa Vorhänge ringsum. In den Bettpfosten ist ein Zeichen geschnitzt:','stern')},
+  {id:'unterbett',r:[395,768,300,95],act(){ const f=S.f; if(!f.moon) return 'Unter dem Bett ist es stockdunkel. Das Kerzenlicht reicht nicht bis dahin – und ins Schwarze greifen willst du lieber nicht.';
+    if(!f.key){ f.key=1; give('spieluhrschluessel'); return 'Jetzt fällt das Mondlicht bis unter das Bett. Da glänzt etwas: ein winziger <b>Aufziehschlüssel</b> mit Herzgriff.'; } return 'Unter dem Bett liegt nur noch Staub.'; }},
+  {id:'koffer',r:[476,838,160,115],no:{spieluhrschluessel:'Der Koffer hat kein Schlüsselloch – nur vier Drehrädchen mit Zeichen.'},
+   act(){ if(S.f.koffer) return 'Lottes Kinderkoffer ist offen und leer.';
+    openLock({title:'Lottes Kinderkoffer',vals:SYM_ORDER,show:k=>symSvg(k,'#f1dfb6','30px'),code:KOFFER_CODE,start:[4,4,4,4],
+     ok(){ S.f.koffer=1; give('puppe'); give('notenblatt2'); say('Klick – der Deckel springt auf! Darin liegen <b>Lottes Puppe</b> und ein <b>Notenblatt</b>.'); render(); }});
+    return 'Ein kleiner Kinderkoffer. Statt Zahlen haben die vier Rädchen am Schloss <b>Zeichen</b>.'; }},
+  {id:'fenster',r:[700,160,272,478],act:()=>S.f.moon?carved('Draußen Nebel und ein voller Mond. Im Mondlicht siehst du: In den Fenstergriff ist ein Zeichen geschnitzt:','mond'):'Schwere Samtvorhänge. Sie bewegen sich keinen Zentimeter – als wären sie festgenäht. Dahinter muss das Fenster sein.'},
+  {id:'kommode',r:[765,640,185,172],act:()=>carved('Eine Kommode. Die Schubladen sind leer. Vorne ist ein Zeichen eingeschnitzt:','blume')},
+  {id:'schrank',r:[955,180,131,600],act:()=>carved('Ein hoher Kleiderschrank. Drinnen hängen nur leere Bügel – und ein kleines rotes Kinderkleid. Auf der Tür ist ein Zeichen geschnitzt:','vogel')},
+  {id:'puppenhaus',r:[795,780,291,310],no:{spieluhrschluessel:'Das Puppenhaus hat kein Uhrwerk.'},act(){ openDollhouse(); return 'Du klappst die Vorderseite des Puppenhauses auf.'; },
+   use:{puppe(){ placeDoll(); return ''; }}},
+  {id:'tisch',r:[715,1095,371,300],act:()=>'Ein alter Tisch voller Spinnweben. Nur das Puppenhaus darauf ist ganz sauber – als würde es jemand jeden Tag abstauben.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.moon) return ['Es ist sehr dunkel hier. Vielleicht hilft Licht von draußen.','Die echten Vorhänge klemmen. Aber im Puppenhaus gibt es ein Zimmer, das genauso aussieht wie dieses …','Öffne das Puppenhaus und zieh im kleinen Zimmer 13 die Mini-Vorhänge auf.'];
+  if(!f.key) return ['Das Mondlicht reicht jetzt bis unter das Bett.','Schau unter das Bett.'];
+  if(!f.box) return ['Ein kleiner Schlüssel mit Herzgriff …','Zieh die Spieluhr auf dem Kaminsims damit auf.'];
+  if(!f.mirror) return ['Warte einen Moment. Schau in den Spiegel.','Lotte zeigt sich im Spiegel. Gleich verschwindet sie wieder.'];
+  if(!f.koffer) return ['Lotte hat dir etwas in den Spiegel gemalt.','Schau dir die Bilder im Spiegel an. Dann such an genau diesen Möbeln die geschnitzten Zeichen.','Fenster: Mond – Bett: Stern – Schrank: Vogel – Tür: Schlüssel. Stell den Koffer so ein.'];
+  return ['Die Puppe gehört ins Bett. Aber in welches?','Leg die Puppe ins kleine Himmelbett im Puppenhaus.']; },
+ end:['Kapitel 2 geschafft','Die Tür von Zimmer 13 steht offen. Draußen im Flur flackern die Wandlampen auf – eine nach der anderen, bis hinunter zur großen Treppe. Als wollte dir jemand den Weg zeigen.<br><br>Von unten, aus dem Ballsaal, klingt ein einzelner Klavierton herauf.'],
+ soon:'Kapitel 3: Der Ballsaal – bald verfügbar',
+ ov(f){
+  return ['',`<defs><radialGradient id="cand2"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient><radialGradient id="glint2"><stop offset="0" stop-color="#f4f8ff"/><stop offset="1" stop-color="#f4f8ff" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="307" cy="625" r="70" fill="url(#cand2)" class="flicker"/>
+  ${f.moon&&!f.key?`<image href="${A('spieluhrschluessel.png')}" x="650" y="815" width="34" height="34" transform="rotate(70 667 832)" style="filter:brightness(.75)"/><circle class="glint" cx="664" cy="826" r="9" fill="url(#glint2)"/>`:''}
+  ${f.mirror&&!f.ghost?`<g transform="translate(108 122)">${mirrorDrawing()}</g>`:''}`]; }
+};
+
 return {
  id:'hotel-am-nebelsee',
  title:'Das Hotel am Nebelsee',
@@ -157,7 +275,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1],
+ rooms:[R1,R2],
  firstMsg:'Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }
