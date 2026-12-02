@@ -44,7 +44,14 @@ const ITEMS={
  tasteO:{n:'Taste (orange)',i:'taste_orange.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>oranger</b> Punkt.'},
  tasteH:{n:'Taste (hellblau)',i:'taste_hellblau.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>hellblauer</b> Punkt.'},
  tasteD:{n:'Taste (dunkelblau)',i:'taste_dunkelblau.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>dunkelblauer</b> Punkt.'},
- notenblatt3:{n:'Notenblatt 3',i:'notenblatt.png',paper:['Notenblatt 3',sheetHTML(3)+'Lag im Flügel. Eine rote <b>3</b> in der Ecke. Hier geht das Lied weiter – das hat noch niemand gespielt.']}
+ notenblatt3:{n:'Notenblatt 3',i:'notenblatt.png',paper:['Notenblatt 3',sheetHTML(3)+'Lag im Flügel. Eine rote <b>3</b> in der Ecke. Hier geht das Lied weiter – das hat noch niemand gespielt.']},
+ waeschestange:{n:'Wäschestange',i:'waeschestange.png',d:'Eine lange Holzstange mit eisernem Haken. Damit hat man früher hohe Wäscheleinen heruntergezogen.'},
+ schuppenschluessel:{n:'Schuppenschlüssel',i:'schuppenschluessel.png',d:'Ein großer, rostiger Eisenschlüssel mit einem Stück Seil daran.'},
+ schaufel:{n:'Kohlenschaufel',i:'schaufel.png',d:'Eine alte Kohlenschaufel. Leer.'},
+ schaufelKohle:{n:'Schaufel mit Kohle',i:'schaufel_kohle.png',d:'Die Schaufel ist voll mit schwarzer Kohle.'},
+ zeitung:{n:'Zeitung',i:'zeitung.png',d:'Eine alte, vergilbte Zeitung vom Oktober 1958. Auf dem Foto: das Hotel, mit Fahnen und Lichtern.'},
+ fidibus:{n:'Fidibus',i:'fidibus.png',d:'Ein zusammengedrehter Zeitungsstreifen, der brennt. Schnell – er hält nicht lange!'},
+ notenblatt4:{n:'Notenblatt 4',i:'notenblatt.png',paper:['Notenblatt 4',sheetHTML(4)+'Glatt gebügelt von der Mangel – und kein bisschen verwischt. Eine rote <b>4</b> in der Ecke.']}
 };
 
 /* ================= KAPITEL 1: DIE LOBBY ================= */
@@ -367,8 +374,88 @@ const R3={
   if(!f.fibel) return ['Wer Klavier lernt, hat ein Übungsbuch.','Schau in die Klavierbank.'];
   return ['Lottes Lied steht auf deinen Notenblättern 1 und 2.','Die Klavierfibel zeigt, welche Note zu welcher Farbe gehört. Spiel die acht Noten von Blatt 1 und dann Blatt 2.','Farben: Gelb, Hellblau, Dunkelblau, Hellblau – Gelb, Orange, Rot, Orange.']; },
  end:['Kapitel 3 geschafft','Die letzten Töne hängen noch in der Luft, da öffnet sich hinten auf der Bühne die schmale Tür. Dahinter führt eine steile Personaltreppe nach unten. Warme, feuchte Luft steigt herauf – es riecht nach Seife und Kohle.<br><br>Lotte hat mitgespielt. Und im Flügel lag <b>Notenblatt 3</b>: der Teil des Liedes, den nie jemand gehört hat.'],
- soon:'Kapitel 4: Wäscherei und Keller – bald verfügbar',
  ov(f){ return ['',f.lit?`<defs><radialGradient id="cand3"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs><circle cx="746" cy="735" r="75" fill="url(#cand3)" class="flicker"/>`:'']; }
+};
+
+/* ================= KAPITEL 4: WÄSCHEREI UND KELLER ================= */
+const LIFT_CODE=['1','2','8','5'];   // Druck 12, Temperatur 85 (laut Heizerbuch: erst Druck, dann Temperatur)
+// Manometer: Nahbild 900×675, Zifferblätter bei (249|208) und (650|208)
+function gauge(cx,cy,max,step,minor,val,unit){
+ const ang=v=>(-135+270*v/max)*Math.PI/180, P=(v,r)=>[cx+r*Math.sin(ang(v)),cy-r*Math.cos(ang(v))];
+ let t='';
+ for(let v=0;v<=max+1e-6;v+=minor){ const major=Math.abs(v/step-Math.round(v/step))<1e-6, [x1,y1]=P(v,major?100:106), [x2,y2]=P(v,116);
+  t+=`<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke-width="${major?3.2:1.6}"/>`;
+  if(major){ const [tx,ty]=P(v,80); t+=`<text x="${tx.toFixed(1)}" y="${(ty+8).toFixed(1)}" text-anchor="middle" stroke="none" fill="#2b1c10" font-family="Georgia,serif" font-size="22" font-weight="700">${v}</text>`; } }
+ const [nx,ny]=P(val,104);
+ return `<g stroke="#2b1c10" fill="none">${t}</g><text x="${cx}" y="${cy+58}" text-anchor="middle" fill="#5a3a20" font-family="Georgia,serif" font-size="22" font-style="italic">${unit}</text>
+  <path d="M${cx} ${cy}L${nx.toFixed(1)} ${ny.toFixed(1)}" stroke="#8e1b12" stroke-width="5" stroke-linecap="round" style="transition:all 1.5s"/><circle cx="${cx}" cy="${cy}" r="11" fill="#3a2614"/>`;
+}
+function openGauges(){ const hot=S.f.fire;
+ dialog('Die Anzeigen am Kessel',`<div style="position:relative">${img('manometer.jpg')}<svg viewBox="0 0 900 675" style="position:absolute;inset:0;width:100%;height:100%">${gauge(249,208,20,5,1,hot?12:0,'bar')}${gauge(650,208,120,30,5,hot?85:0,'°C')}</svg></div><p>${hot?'Der Kessel arbeitet. Links der <b>Druck</b>, rechts die <b>Temperatur</b>.':'Links der Druck, rechts die Temperatur. Beide Zeiger stehen auf null – der Kessel ist kalt.'}</p>`);
+}
+function openLogbook(){
+ openPaperHTML('Das Heizerbuch','<i>Kesselbuch – Grand Hotel</i><br><br>29.10.1958 – Kessel gereinigt.<br>30.10.1958 – Mangel klemmt wieder. Muss geölt werden.<br><b>31.10.1958 – Neuer Code für den Wäscheaufzug: erst der Druck, dann die Temperatur. Bei vollem Feuer an den Anzeigen ablesen.</b><br><br>Darunter, in krakeliger Kinderschrift: <i>Lotte war hier!</i> und ein kleines Herz.');
+}
+function k4win(){ say('Das Gitter des Wäscheaufzugs gleitet zur Seite. Du kletterst hinein, die Kette rasselt – und es geht <b>nach oben</b>.'); sfx('door'); setTimeout(win,3200); }
+
+const R4={
+ title:'Die Wäscherei', chapter:'Kapitel 4', introImg:A('intro4.jpg'),
+ img:A('keller_000000.jpg'),
+ imgFor:f=>A(`keller_${f.line?1:0}${f.door?1:0}${f.pole?1:0}${f.shov?1:0}${f.fire?1:0}${f.mang?1:0}.jpg`),
+ intro:['Die schmale Treppe führt hinab in den Keller. Warm ist es hier, feucht, und es riecht nach Seife.','Die Wäscherei des Hotels: ein kupferner Kessel, eine alte Mangel, Laken an einer Leine – als wäre der letzte Waschtag gestern gewesen.','Hinter dir fällt die Tür zur Treppe zu. Irgendwo zwischen den Laken kichert jemand.'],
+ firstMsg:'Die Wäscherei. Ganz rechts an der Wand: ein kleiner Wäscheaufzug.',
+ keep:['notenblatt1','notenblatt2','notenblatt3','fibel','streich'],
+ combos:[
+  {a:'streich',b:'zeitung',t:()=>{ take('zeitung'); take('streich'); give('fidibus'); return 'Du drehst die Zeitung zu einem festen Strang und zündest ihn mit dem letzten Streichholz an. Ein <b>Fidibus</b> – er brennt!'; }}
+ ],
+ comboNo:{'schaufel+zeitung':'Zeitung auf der Schaufel bringt nichts. Erst Kohle holen.','schaufelKohle+streich':'Kohle fängt nicht so einfach Feuer. Du brauchst etwas, das gut brennt.','fidibus+schaufelKohle':'Erst die Kohle in den Kessel – dann anzünden.'},
+ cuts:[{r:[330,130,590,450],kind:'reveal slow',src:A('keller_lotte.jpg'),on:f=>f.ghost}],
+ hot:[
+  {id:'stange',r:[6,278,124,780],vis:()=>!S.f.pole,act(){ S.f.pole=1; give('waeschestange'); return 'Eine lange <b>Wäschestange</b> mit Haken. Du nimmst sie mit.'; }},
+  {id:'kessel',r:[95,320,285,665],no:{schaufel:'Die Schaufel ist leer. Erst Kohle holen.',zeitung:'Die Zeitung allein brennt nicht von selbst.',streich:'Ein Streichholz in einen kalten Kessel voller Nichts? Erst Kohle, dann etwas zum Anzünden.',waeschestange:'Mit der Stange stocherst du in der leeren Feuerung. Da ist nichts.'},
+   act(){ const f=S.f; if(f.fire) return 'Das Feuer prasselt, der Kessel summt. Oben zischt Dampf aus dem Ventil.'; if(f.coal) return 'Kohle liegt in der Feuerung. Jetzt fehlt nur noch etwas zum Anzünden.'; return 'Ein riesiger kupferner Kessel. Die Feuerung unten ist kalt und leer.'; },
+   use:{schaufelKohle(){ S.f.coal=1; take('schaufelKohle'); sfx('slide'); return 'Du öffnest die Feuerklappe und schüttest die Kohle hinein. Die Schaufel stellst du in die Ecke.'; },
+    fidibus(){ const f=S.f; if(!f.coal) return 'Der Fidibus brennt – aber in der leeren Feuerung hat das Feuer nichts, woran es sich festhalten kann. Erst Kohle!';
+     f.fire=1; take('fidibus'); tone(70,2.4,'triangle',.07); sfx('door'); return 'Du hältst den brennenden Fidibus an die Kohle. Erst knistert es, dann <b>prasselt ein Feuer</b>! Der Kessel beginnt zu summen, oben zischt Dampf.'; }}},
+  {id:'buch',r:[118,448,98,170],act(){ openLogbook(); return 'Ein abgegriffenes Heft hängt an einem Nagel am Kessel.'; }},
+  {id:'manometer',r:[225,195,130,115],act(){ openGauges(); return S.f.fire?'Die Zeiger stehen nicht mehr auf null.':'Zwei runde Anzeigen über dem Kessel.'; }},
+  {id:'schaufel',r:[352,632,118,355],vis:()=>!S.f.shov,act(){ S.f.shov=1; give('schaufel'); return 'Du nimmst die <b>Kohlenschaufel</b>.'; }},
+  {id:'leine',r:[345,145,560,420],no:{schuppenschluessel:'An der Leine hängt nur Wäsche.'},
+   act:()=>S.f.line?'Die Laken hängen jetzt tief. Sie riechen nach Seife – und ein ganz kleines bisschen nach Rosen.':'Eine Wäscheleine, hoch unter der Decke. Zwischen den Laken hängt eine dunkle <b>Arbeitsjacke</b>. Viel zu hoch zum Greifen.',
+   use:{waeschestange(){ const f=S.f; if(f.line) return 'Die Leine hängt schon unten.'; f.line=1; give('schuppenschluessel'); sfx('slide'); f.ghost=1; giggle(); setTimeout(()=>{ S.f.ghost=0; render(); },3800);
+     return 'Du hakst die Stange in die Leine und ziehst sie herunter. Die Jacke rutscht dir in die Arme – in der Tasche klimpert ein <b>rostiger Schlüssel</b>. Und hinter einem Laken … ein kleiner Schatten mit Haarschleife.'; }}},
+  {id:'tuer',r:[592,455,215,390],no:{schaufel:'Die Tür ist noch zu.',waeschestange:'Die Tür ist abgeschlossen.'},
+   act:()=>S.f.door?'Der Bootsschuppen: schwarzes Wasser, ein altes Ruderboot, Nebel – und ein Haufen <b>Kohle</b> auf den Planken.':'Eine alte Holztür mit Vorhängeschloss. Dahinter hörst du leise Wasser plätschern.',
+   use:{schuppenschluessel(){ S.f.door=1; take('schuppenschluessel'); sfx('unlock'); return 'Das Schloss knirscht – dann springt es auf. Hinter der Tür: der <b>Bootsschuppen</b>. Nebel, schwarzes Seewasser, ein Ruderboot. Und auf den Planken ein Haufen <b>Kohle</b>.'; },
+    schaufel(){ if(!S.f.door) return 'Die Tür ist noch zu.'; take('schaufel'); give('schaufelKohle'); sfx('slide'); return 'Du schaufelst die Schaufel voll mit <b>Kohle</b>.'; }}},
+  {id:'aufzug',r:[915,172,158,505],no:{waeschestange:'Das Gitter rührt sich nicht – es ist abgeschlossen.'},
+   act(){ const f=S.f; if(f.lift){ if(!f.nb4) return 'Das Gitter ist offen. Aber hier unten wartet noch etwas auf dich – Lotte lässt dich noch nicht gehen.'; return ''; }
+    openLock({title:'Der Wäscheaufzug',vals:['0','1','2','3','4','5','6','7','8','9'],show:c=>`<span style="font:700 28px/1 Georgia,serif;color:#f1dfb6">${c}</span>`,code:LIFT_CODE,start:[0,0,0,0],
+     ok(){ S.f.lift=1; render(); if(S.f.nb4) k4win(); else say(S.f.fire?'Klick – das Schloss ist offen! Aber bevor du einsteigst: Die Mangel rattert – als wollte dir jemand noch etwas zeigen.':'Klick – das Schloss ist offen! Aber hinter den Laken kichert es leise. Hier unten wartet noch etwas auf dich.'); }});
+    return 'Ein kleiner Wäscheaufzug mit Scherengitter – gerade groß genug für einen Menschen. Am Gitter: ein Schloss mit <b>vier Zahlenrädern</b>.'; }},
+  {id:'mangel',r:[558,665,522,585],act(){ const f=S.f; if(f.mang) return 'Die Mangel steht still. Das Laken liegt ordentlich gefaltet auf dem Brett.';
+    if(!f.fire) return 'Eine große Dampfmangel. Zwischen den Walzen klemmt ein Laken. Ohne Dampf bewegt sich hier nichts.';
+    f.mang=1; f.nb4=1; give('notenblatt4'); sfx('slide'); tone(90,1.8,'sawtooth',.03);
+    if(f.lift) setTimeout(k4win,2600);
+    return 'Mit Dampf drehen sich die Walzen! Das Laken gleitet heraus und faltet sich – und darin steckt, glatt gebügelt: <b>Notenblatt 4</b>.'; }},
+  {id:'korb',r:[0,1112,325,336],act(){ const f=S.f; if(f.paper) return 'Nur noch alte Zeitungen. Eine reicht.'; f.paper=1; give('zeitung'); return 'Im Wäschekorb liegt ein Stapel alter Zeitungen. Du nimmst eine mit.'; }},
+  {id:'gully',r:[378,1068,115,50],act:()=>'Ein Abfluss im Boden. Von tief unten gluckert Seewasser.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.line&&!f.pole) return ['Die Jacke an der Leine hängt viel zu hoch.','In der Ecke links lehnt eine lange Stange mit Haken.'];
+  if(!f.line) return ['Mit dem Haken kommst du an die Leine.','Benutze die Wäschestange an der Wäscheleine.'];
+  if(!f.door) return ['Ein rostiger Schlüssel …','Schließ damit die Holztür hinten auf.'];
+  if(!f.coal&&!f.shov) return ['Im Bootsschuppen liegt Kohle. Womit holst du sie?','Nimm die Schaufel, die am Kessel lehnt.'];
+  if(!f.coal&&!has('schaufelKohle')) return ['Die Schaufel ist bereit.','Benutze die Schaufel an der offenen Schuppentür.'];
+  if(!f.coal) return ['Eine Schaufel voll Kohle.','Schütte die Kohle in den Kessel.'];
+  if(!f.fire&&!has('fidibus')&&!f.paper) return ['Kohle brennt nicht von allein. Du brauchst etwas zum Anzünden.','Im Wäschekorb liegen alte Zeitungen.'];
+  if(!f.fire&&!has('fidibus')) return ['Zeitung und Streichhölzer …','Kombiniere die Zeitung mit den Streichhölzern.'];
+  if(!f.fire) return ['Das Papier brennt – schnell!','Halte den Fidibus in den Kessel.'];
+  if(!f.mang) return ['Der Kessel macht Dampf. Was hier läuft mit Dampf?','Schau dir die Mangel an.'];
+  return ['Der Wäscheaufzug hat ein Zahlenschloss.','Lies das Heizerbuch am Kessel. Dann schau auf die Anzeigen.','Druck 12, Temperatur 85: Der Code ist 1 – 2 – 8 – 5.']; },
+ end:['Kapitel 4 geschafft','Der Wäscheaufzug rattert nach oben, Stockwerk um Stockwerk. Früher fuhr er die frische Wäsche aufs Dach, zum Trocknen im Wind.<br><br>Dann hält er. Kalte Nachtluft, Nebel – und irgendwo über dir glimmt schwach ein rotes Schild.'],
+ soon:'Kapitel 5: Die Dachterrasse – bald verfügbar',
+ ov(f){ return ['',f.fire?`<defs><radialGradient id="fire4"><stop offset="0" stop-color="#ff9a3a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient></defs><circle cx="230" cy="840" r="190" fill="url(#fire4)" class="flicker"/>`:'']; }
 };
 
 return {
@@ -380,7 +467,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3],
+ rooms:[R1,R2,R3,R4],
  firstMsg:'Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

@@ -144,5 +144,10 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   Klaviatur = SVG (`pianoSVG`), 8 weiße Tasten, Aufkleberfarben `KEYCOL`; fehlend: Töne 1/4/5 (orange/hellblau/dunkelblau).
   Melodie Kap. 3 = SONG[1]+SONG[2]. Klavierfibel = Notenlinie mit 8 farbigen Noten (`fibelHTML`).
   Weiter mitgenommen: notenblatt1–3, fibel, streich (→ Kap. 4).
-- Kapitel 3 vom Nutzer abgenommen. Kapitel 4: Bild-Prompts geliefert (Intro Treppe, Keller, Leine unten, Schuppentür offen, Kessel brennt, Mangel frei, Lotte hinter Laken, Manometer-Nahansicht, Wäschestange, Schuppenschlüssel, Schaufel, Schaufel mit Kohle, Zeitung, Fidibus), warte auf Bilder.
+- Kapitel 3 vom Nutzer abgenommen.
+- **Kapitel 4 (Wäscherei): fertig eingebaut**, Durchspiel-Skript deckt Kap. 1–4 ab, fehlerfrei. Bildaufbereitung: `tools/hotel_bilder4.py`
+  setzt alle Zustandsbilder `keller_<Leine><Tür><Stange weg><Schaufel weg><Feuer><Mangel>.jpg` aus Differenzmasken zusammen
+  (Zusatzbilder „ohne Werkzeug“ und „Feuer ohne Werkzeug“ vom Nutzer). Manometer = SVG (`gauge`), Druck 12 bar, 85 °C → Code 1285.
+  Der Aufzug fährt erst, wenn Notenblatt 4 geholt ist. Mitgenommen nach Kap. 5: waeschestange, notenblatt1–4, fibel.
+- Offen: Rückmeldung zu Kapitel 4, dann Kapitel 5 (Dachterrasse + Finale) – Bild-Prompts. Danach: Cover, Übersetzungen (en/fr/es/pt).
 - Später nötig: Cover, Finale-Bild, Musik.
