@@ -22,6 +22,18 @@ function staffSVG(notes,{colors=false,label='',x0=230,dx=125}={}){
  return `<div style="position:relative;max-width:360px;margin:0 auto 10px">${img('noten_blatt.webp')}<svg viewBox="0 0 760 546" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3b2a1c" stroke-width="2.2" fill="none" opacity=".85">${lines}</g><g stroke="#2a1c12" fill="none" stroke-linecap="round">${heads}<path d="M700 200v156M692 200v156" stroke-width="2.4" opacity=".8"/></g>${lab}</svg></div>`;
 }
 const sheetHTML=n=>staffSVG(SONG[n],{label:n});
+// Lottes letzte Zeichnung (Kap. 5): Leuchtschild → fünf Schloss-Kästchen mit 1…5 Lichtblitzen (verrät keine Buchstaben)
+function drawing5(){
+ const flash=(x,y)=>`<path transform="translate(${x} ${y}) scale(1.5)" d="M0 -11l3 8 9-2-7 6 5 8-8-4-3 9-2-9-9 3 6-7-7-6 9 1z" fill="#f2b52c" stroke="#a5620f" stroke-width="1.2"/>`;
+ let boxes=''; for(let i=0;i<5;i++){ const x=150+i*115; boxes+=`<rect x="${x-36}" y="292" width="72" height="80" rx="9" fill="none" stroke="#2c4f9a" stroke-width="6"/>`;
+  for(let j=0;j<=i;j++){ const row=Math.floor(j/2), col=j%2, inRow=Math.min(2,i+1-row*2); boxes+=flash(x+(inRow===1?0:(col?18:-18)), 406+row*36); } }
+ return `<div style="position:relative;max-width:360px;margin:0 auto 10px">${img('noten_blatt.webp')}<svg viewBox="0 0 760 546" style="position:absolute;inset:0;width:100%;height:100%" font-family="Comic Sans MS,cursive">
+  <rect x="215" y="60" width="330" height="110" rx="10" fill="none" stroke="#7a3a1a" stroke-width="5"/>
+  <text x="380" y="148" text-anchor="middle" font-size="86" font-weight="700" fill="#c8281e" letter-spacing="10">HOTEL</text>
+  <g stroke="#e0a21a" stroke-width="5" stroke-linecap="round"><path d="M200 70l-30-18M190 115h-34M200 160l-30 18M560 70l30-18M570 115h34M560 160l30 18"/></g>
+  <path d="M380 185v80" stroke="#c8281e" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M362 248l18 22 18-22" stroke="#c8281e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  ${boxes}<path d="M690 470c-12-16-34-4-22 14l22 22 22-22c12-18-10-30-22-14z" fill="#e06a8a" opacity=".8"/></svg></div>`;
+}
 const fibelHTML=()=>staffSVG([0,1,2,3,4,5,6,7],{colors:true,x0:130,dx:72});
 
 /* ================= GEGENSTÄNDE ================= */
@@ -51,7 +63,10 @@ const ITEMS={
  schaufelKohle:{n:'Schaufel mit Kohle',i:'schaufel_kohle.png',d:'Die Schaufel ist voll mit schwarzer Kohle.'},
  zeitung:{n:'Zeitung',i:'zeitung.png',d:'Eine alte, vergilbte Zeitung vom Oktober 1958. Auf dem Foto: das Hotel, mit Fahnen und Lichtern.'},
  fidibus:{n:'Fidibus',i:'fidibus.png',d:'Ein zusammengedrehter Zeitungsstreifen, der brennt. Schnell – er hält nicht lange!'},
- notenblatt4:{n:'Notenblatt 4',i:'notenblatt.png',paper:['Notenblatt 4',sheetHTML(4)+'Glatt gebügelt von der Mangel – und kein bisschen verwischt. Eine rote <b>4</b> in der Ecke.']}
+ notenblatt4:{n:'Notenblatt 4',i:'notenblatt.png',paper:['Notenblatt 4',sheetHTML(4)+'Glatt gebügelt von der Mangel – und kein bisschen verwischt. Eine rote <b>4</b> in der Ecke.']},
+ zange:{n:'Zange',i:'zange.png',d:'Ein alter Seitenschneider mit roten Griffen. Damit lässt sich Draht durchknipsen.'},
+ zeichnung5:{n:'Lottes letzte Zeichnung',i:'notenblatt.png',paper:['Lottes letzte Zeichnung',drawing5()+'Oben das Leuchtschild, darunter fünf Kästchen – wie die Rädchen am Schloss des Pianinos. Unter jedem Kästchen hat Lotte kleine Lichtblitze gemalt: unter dem ersten <b>einen</b>, unter dem zweiten <b>zwei</b> … bis <b>fünf</b>.']},
+ notenblatt5:{n:'Notenblatt 5',i:'notenblatt.png',paper:['Notenblatt 5',sheetHTML(5)+'Das letzte Blatt, mit einer roten <b>5</b>. Am Ende der Notenlinie: ein doppelter Strich. Hier endet Lottes Lied.']}
 };
 
 /* ================= KAPITEL 1: DIE LOBBY ================= */
@@ -291,30 +306,35 @@ const pianoTone=(k,d=0,v=.12)=>{ tone(FREQ[k],1.1,'triangle',v,d); tone(FREQ[k]*
 const MELODY=[...SONG[1],...SONG[2]];
 const MISSING={1:'tasteO',4:'tasteH',5:'tasteD'};
 let played=[];
-function pianoSVG(){ const f=S.f;
+// Klaviatur (Kap. 3: Flügel mit Lücken, Kap. 5: Pianino). cfg: {melody, missing, onWin}
+function pianoSVG(cfg){ const f=S.f, miss=cfg.missing||{};
  let w='',b='';
- for(let k=0;k<8;k++){ const x=40+k*90, miss=MISSING[k]&&!f['in_'+MISSING[k]];
-  if(miss) w+=`<g class="pk" data-k="g${k}"><rect x="${x+2}" y="60" width="86" height="220" fill="#140c07"/><rect x="${x+6}" y="64" width="78" height="10" fill="#7a1d1d"/></g>`;
+ for(let k=0;k<8;k++){ const x=40+k*90, gap=miss[k]&&!f['in_'+miss[k]];
+  if(gap) w+=`<g class="pk" data-k="g${k}"><rect x="${x+2}" y="60" width="86" height="220" fill="#140c07"/><rect x="${x+6}" y="64" width="78" height="10" fill="#7a1d1d"/></g>`;
   else w+=`<g class="pk" data-k="${k}" style="cursor:pointer"><rect x="${x+2}" y="60" width="86" height="220" rx="5" fill="#efe4c8" stroke="#6b5534" stroke-width="2"/><circle cx="${x+45}" cy="238" r="15" fill="${KEYCOL[k]}" stroke="#3a2a18" stroke-width="2"/></g>`; }
  for(const k of [0,1,3,4,5]){ const x=40+(k+1)*90-27; b+=`<g class="pk" data-k="s${k}"><rect x="${x}" y="60" width="54" height="130" rx="4" fill="#15110e" stroke="#000"/></g>`; }
- const dots=MELODY.map((_,i)=>`<circle cx="${400-7*22+i*44}" cy="28" r="9" fill="${i<played.length?'#f3d18a':'none'}" stroke="#f3d18a" stroke-width="2"/>`).join('');
+ const n=cfg.melody.length, sp=Math.min(44,700/n);
+ const dots=cfg.melody.map((_,i)=>`<circle cx="${400-(n-1)*sp/2+i*sp}" cy="28" r="${Math.min(9,sp/2.6)}" fill="${i<played.length?'#f3d18a':'none'}" stroke="#f3d18a" stroke-width="2"/>`).join('');
  return `<svg class="piano" viewBox="0 0 800 300" style="width:100%;display:block;touch-action:manipulation"><rect width="800" height="300" rx="10" fill="#2a160c"/><rect x="30" y="52" width="740" height="236" fill="#0d0805"/>${w}${b}${dots}</svg>`;
 }
-function openPiano(){
- const all=Object.values(MISSING).every(i=>S.f['in_'+i]);
- played=[];
- const body=dialog('Der Flügel',`<div class="pianoWrap">${pianoSVG()}</div><p class="pTxt">${all?'Alle Tasten sind da. Tippe die Tasten an, um zu spielen. Nach acht Tönen hörst du, ob es Lottes Lied war.':'Drei weiße Tasten fehlen – dort klaffen dunkle Lücken. Auf den anderen Tasten kleben bunte Punkte.'}</p>`);
+function openKeys(title,cfg,hintAll,hintMissing){
+ const miss=cfg.missing||{}, all=Object.values(miss).every(i=>S.f['in_'+i]);
+ played=[]; let locked=!!cfg.prelude;
+ const body=dialog(title,`<div class="pianoWrap">${pianoSVG(cfg)}</div><p class="pTxt">${all?hintAll:hintMissing}</p>`);
  const wrap=body.querySelector('.pianoWrap'), txt=body.querySelector('.pTxt');
- wrap.addEventListener('click',e=>{ const g=e.target.closest('.pk'); if(!g||S.f.played) return; const k=g.dataset.k;
+ if(cfg.prelude){ txt.innerHTML=tr(cfg.prelude.text); cfg.prelude.notes.forEach((k,i)=>pianoTone(k,.3+i*.42,.09)); setTimeout(()=>{ locked=false; txt.innerHTML=tr(hintAll); },300+cfg.prelude.notes.length*420+400); }
+ wrap.addEventListener('click',e=>{ const g=e.target.closest('.pk'); if(!g||cfg.done()) return; const k=g.dataset.k;
   if(k[0]==='g'){ txt.innerHTML=tr('Hier fehlt eine Taste.'); sfx('no'); return; }
   if(k[0]==='s'){ tone(110,.4,'triangle',.05); return; }
-  if(!all){ pianoTone(+k); return; }
-  pianoTone(+k); played.push(+k); wrap.innerHTML=pianoSVG();
-  if(played.length<MELODY.length) return;
-  if(played.join()===MELODY.join()){ setTimeout(pianoWin,700); }
-  else { setTimeout(()=>{ tone(196,.6,'sawtooth',.04); tone(207.65,.6,'sawtooth',.04); played=[]; wrap.innerHTML=pianoSVG(); txt.innerHTML=tr('Hm. Das klingt nicht wie Lottes Lied. Versuch es noch einmal von vorn.'); },500); }
+  if(!all||locked){ pianoTone(+k); return; }
+  pianoTone(+k); played.push(+k); wrap.innerHTML=pianoSVG(cfg);
+  if(played.length<cfg.melody.length) return;
+  if(played.join()===cfg.melody.join()){ setTimeout(cfg.onWin,700); }
+  else { setTimeout(()=>{ tone(196,.6,'sawtooth',.04); tone(207.65,.6,'sawtooth',.04); played=[]; wrap.innerHTML=pianoSVG(cfg); txt.innerHTML=tr('Hm. Das klingt nicht wie Lottes Lied. Versuch es noch einmal von vorn.'); },500); }
  });
 }
+const FLUEGEL={melody:MELODY,missing:MISSING,done:()=>S.f.played,onWin:()=>pianoWin()};
+function openPiano(){ openKeys('Der Flügel',FLUEGEL,'Alle Tasten sind da. Tippe die Tasten an, um zu spielen. Nach acht Tönen hörst du, ob es Lottes Lied war.','Drei weiße Tasten fehlen – dort klaffen dunkle Lücken. Auf den anderen Tasten kleben bunte Punkte.'); }
 function pianoWin(){ const f=S.f; f.played=1;
  MELODY.forEach((k,i)=>{ pianoTone(k,i*.42,.1); pianoTone(Math.max(0,k-2),i*.42,.05); });
  closeDialog(); give('notenblatt3'); sfx('chime'); render();
@@ -454,8 +474,79 @@ const R4={
   if(!f.mang) return ['Der Kessel macht Dampf. Was hier läuft mit Dampf?','Schau dir die Mangel an.'];
   return ['Der Wäscheaufzug hat ein Zahlenschloss.','Lies das Heizerbuch am Kessel. Dann schau auf die Anzeigen.','Druck 12, Temperatur 85: Der Code ist 1 – 2 – 8 – 5.']; },
  end:['Kapitel 4 geschafft','Der Wäscheaufzug rattert nach oben, Stockwerk um Stockwerk. Früher fuhr er die frische Wäsche aufs Dach, zum Trocknen im Wind.<br><br>Dann hält er. Kalte Nachtluft, Nebel – und irgendwo über dir glimmt schwach ein rotes Schild.'],
- soon:'Kapitel 5: Die Dachterrasse – bald verfügbar',
  ov(f){ return ['',f.fire?`<defs><radialGradient id="fire4"><stop offset="0" stop-color="#ff9a3a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient></defs><circle cx="230" cy="840" r="190" fill="url(#fire4)" class="flicker"/>`:'']; }
+};
+
+/* ================= KAPITEL 5: DIE DACHTERRASSE ================= */
+const BLINK={H:2,O:5,T:1,E:4,L:3};                    // so oft blinkt jeder Buchstabe
+const PIANINO_CODE=['T','H','L','E','O'];             // sortiert nach Blinkzahl (Lottes Zeichnung)
+const FINALE=[...SONG[3],...SONG[4],...SONG[5]];
+// Leuchtbuchstaben im Turmblick (900×675): Position der Einzel-Ebenen turm_X.png
+const TURM={H:[298,216,105,130],O:[378,215,101,131],T:[453,216,99,130],E:[530,216,97,130],L:[603,216,100,132]};
+function openTower(){ const f=S.f;
+ const L=Object.entries(TURM).map(([k,[x,y,w,h]])=>`<img class="tl tl${k}" src="${A('turm_'+k+'.png')}" alt="" style="position:absolute;left:${x/9}%;top:${y/6.75}%;width:${w/9}%;opacity:${f.lit?1:0};transition:opacity .12s">`).join('');
+ const sheet=!f.nb5?`<button class="tNb" aria-label="" style="position:absolute;left:62%;top:66%;width:13%;height:17%;background:url(${A('notenblatt.png')}) center/contain no-repeat;border:0;transform:rotate(-14deg);filter:drop-shadow(0 3px 3px #000a)"></button>`:'';
+ const body=dialog('Auf dem Wasserturm',`<div class="tw" style="position:relative">${img('turmblick.jpg')}${L}${sheet}</div><p class="tTxt">${f.lit?'Über dem Nebel siehst du das Schild ganz klar. Die Buchstaben leuchten – aber einer nach dem anderen <b>blinkt</b>. Schau genau hin.':'Hier oben bist du über dem Nebel. Vor dir ragt das Leuchtschild heraus – dunkel.'}</p>`);
+ const b=body.querySelector('.tNb'); if(b) b.onclick=()=>{ S.f.nb5=1; give('notenblatt5'); b.remove(); sfx('pick'); body.querySelector('.tTxt').innerHTML=tr('Am Geländer hatte sich ein Blatt verfangen: <b>Notenblatt 5</b> – das letzte!'); render(); };
+ if(!f.lit) return;
+ // Ablauf: jeder Buchstabe geht der Reihe nach N-mal kurz aus, dann lange Pause
+ const seq=[]; for(const k of 'HOTEL'){ for(let i=0;i<BLINK[k];i++){ seq.push([k,0],[k,1]); } seq.push(['',1],['',1],['',1]); } for(let i=0;i<5;i++) seq.push(['',1]);
+ let step=0; const tw=body.querySelector('.tw');
+ const timer=setInterval(()=>{ if(!document.body.contains(tw)||!tw.isConnected||!tw.closest('.modal.on')){ clearInterval(timer); return; }
+  const [k,on]=seq[step%seq.length]; if(k){ tw.querySelector('.tl'+k).style.opacity=on; if(!on) tone(1800,.03,'square',.01); } step++; },330);
+}
+const PIANINO={melody:FINALE,done:()=>S.f.fin,onWin:()=>finale(),prelude:{notes:MELODY,text:'Bevor du eine Taste berührst, senken sich die Tasten wie von selbst: <b>Lotte spielt den Anfang</b>. Dann hört sie auf – und wartet auf dich.'}};
+function finale(){ const f=S.f; f.fin=1;
+ [...MELODY,...FINALE].forEach((k,i)=>{ pianoTone(k,i*.38,.09); pianoTone(Math.max(0,k-2),i*.38,.045); });
+ closeDialog(); sfx('chime'); render();
+ say('Zum ersten Mal klingt Lottes Lied <b>ganz</b> – bis zum letzten Ton. Neben dir sitzt ein Mädchen mit roter Schleife auf der Klavierbank und spielt mit. Sie lacht.');
+ setTimeout(win,9000);
+}
+
+const R5={
+ title:'Die Dachterrasse', chapter:'Kapitel 5', introImg:A('intro5.jpg'),
+ img:A('dach_0000.jpg'),
+ imgFor:f=>A(`dach_${f.box?1:0}${f.lit?1:0}${f.ladder?1:0}${f.pia?1:0}.jpg`),
+ intro:['Der Wäscheaufzug hält ganz oben. Du stehst auf dem Dach des Hotels – mitten im Nebel.','Ein Musikpavillon voller Rosen, ein alter Wasserturm, ein riesiges Leuchtschild. Im Pavillon steht ein kleines Klavier, ein Pianino.','Lottes Lied hat fünf Teile. Vier davon hast du. Hier oben, irgendwo, muss das Ende sein.'],
+ firstMsg:'Das Dach. Hier wollte Lotte ihr Lied zu Ende spielen.',
+ keep:['waeschestange','notenblatt1','notenblatt2','notenblatt3','notenblatt4','fibel'],
+ combos:[],
+ comboNo:{'waeschestange+zange':'Damit baust du nichts Sinnvolles.','fibel+notenblatt5':'Leg sie nebeneinander – die Fibel verrät, welche Farbe zu welcher Note gehört.'},
+ cuts:[],
+ hot:[
+  {id:'pavillon',r:[0,20,440,560],act(){ const f=S.f; if(f.z5) return 'Ein Musikpavillon aus weißem Eisen, umrankt von Rosen. Die Lampe darin brennt – wer hat sie angezündet?';
+    f.z5=1; give('zeichnung5'); return 'Ein Musikpavillon aus weißem Eisen. An einer der Säulen steckt eine <b>Kinderzeichnung</b>. Lottes letzte.'; }},
+  {id:'pianino',r:[86,580,220,225],no:{zange:'Das Schloss ist aus Messing – mit der Zange machst du nur das Pianino kaputt.',waeschestange:'Mit Gewalt geht hier nichts.'},
+   act(){ const f=S.f;
+    if(f.pia){ if(!f.fin) openKeys('Das Pianino',PIANINO,'Jetzt du: Spiel weiter, wo Lotte aufgehört hat. Nach zwölf Tönen hörst du, ob es stimmt.','');  return f.fin?'Das Pianino ist still. Das Lied ist zu Ende gespielt.':'Das Pianino ist offen.'; }
+    openLock({title:'Das Pianino',vals:['H','O','T','E','L'],show:c=>`<span style="font:700 30px/1 Georgia,serif;color:#f1dfb6">${c}</span>`,code:PIANINO_CODE,start:[0,0,0,0,0],
+     ok(){ S.f.pia=1; sfx('unlock'); say('Das Schloss klickt auf. Du klappst den Tastendeckel hoch – auf den Tasten kleben dieselben bunten Punkte wie unten im Ballsaal.'); render(); }});
+    return 'Ein kleines Pianino. Der Tastendeckel ist zu – mit einem Schloss aus <b>fünf Buchstabenrädchen</b>: H, O, T, E, L.'; }},
+  {id:'schild',r:[445,430,400,190],act:()=>S.f.lit?'Das Schild leuchtet rot. Einzelne Buchstaben flackern – aber von hier unten, durch den Nebel, kannst du nicht erkennen, welche.':'Ein riesiges Leuchtschild: <b>HOTEL</b>. Hunderte Glühbirnen – alle dunkel.'},
+  {id:'turm',r:[860,60,226,770],no:{zange:'Hier gibt es keinen Draht.'},
+   act(){ const f=S.f; if(!f.ladder) return 'Ein hoher Wasserturm aus Holz. Die eiserne Leiter ist <b>hochgeklappt</b> – die unterste Sprosse hängt weit über deinem Kopf.';
+    openTower(); return 'Du kletterst die Leiter hinauf, Sprosse für Sprosse – bis über den Nebel.'; },
+   use:{waeschestange(){ const f=S.f; if(f.ladder) return 'Die Leiter ist schon unten.'; f.ladder=1; take('waeschestange'); sfx('slide'); return 'Du hakst die Wäschestange in die unterste Sprosse und ziehst. Mit lautem Rasseln gleitet die <b>Leiter</b> herunter.'; }}},
+  {id:'kasten',r:[140,870,235,260],no:{waeschestange:'Der Draht ist zu fest gewickelt. Du brauchst etwas zum Durchknipsen.'},
+   act(){ const f=S.f; if(f.lit) return 'Der Hebel steht oben. Im Kasten summt es leise.';
+    if(!f.box) return 'Ein Schaltkasten. Die Tür ist mit dickem <b>Draht</b> zugebunden – ganz fest, viele Male herumgewickelt.';
+    f.lit=1; sfx('door'); tone(60,1.4,'sawtooth',.03); return 'Du drückst den schweren Hebel nach oben. Es knackt und summt – und hinter dir flammt <b>das Leuchtschild</b> auf, rot im Nebel.'; },
+   use:{zange(){ const f=S.f; if(f.box) return 'Der Draht ist schon durch.'; f.box=1; take('zange'); sfx('click'); return 'Knips – knips – knips. Der Draht fällt ab, die Tür des Schaltkastens schwingt auf. Jetzt noch der <b>Hebel</b>.'; }}},
+  {id:'kiste',r:[722,1005,350,320],act(){ const f=S.f; if(f.tool) return 'Schraubenschlüssel, eine Dose, ein Lappen. Nichts mehr, was du brauchst.'; f.tool=1; give('zange'); return 'Eine rostige Werkzeugkiste. Zwischen Schraubenschlüsseln liegt eine <b>Zange</b> mit roten Griffen.'; }},
+  {id:'mond',r:[660,40,120,110],act:()=>'Der Vollmond. Er scheint durch den Nebel wie durch Milchglas.'}
+ ],
+ hint(){ const f=S.f;
+  if(!f.box&&!f.tool) return ['Der Schaltkasten ist mit Draht zugebunden.','In der Werkzeugkiste rechts findest du etwas zum Durchknipsen.'];
+  if(!f.box) return ['Eine Zange …','Knips damit den Draht am Schaltkasten durch.'];
+  if(!f.lit) return ['Der Schaltkasten ist offen.','Tippe noch einmal auf den Schaltkasten und leg den Hebel um.'];
+  if(!f.ladder) return ['Von hier unten siehst du das Schild nur durch den Nebel.','Die Leiter am Wasserturm ist hochgeklappt. Die Wäschestange hat einen Haken.'];
+  if(!f.nb5) return ['Die Leiter ist unten.','Klettere auf den Wasserturm. Am Geländer hängt etwas.'];
+  if(!f.z5) return ['Im Pavillon steckt etwas an einer Säule.','Tippe auf den Pavillon.'];
+  if(!f.pia) return ['Das Pianino hat ein Buchstabenschloss.','Lottes Zeichnung: Ins erste Kästchen gehört der Buchstabe, der einmal blinkt, ins zweite der, der zweimal blinkt … Zähl es oben auf dem Wasserturm nach.','T blinkt 1×, H 2×, L 3×, E 4×, O 5×. Der Code ist T – H – L – E – O.'];
+  return ['Lotte hat den Anfang gespielt. Jetzt du.','Spiel die Noten von Blatt 3, 4 und 5 – die Fibel verrät die Farben.','Gelb, Hellblau, Dunkelblau, Rosa – Lila, Dunkelblau, Hellblau, Gelb – Orange, Gelb, Orange, Rot.']; },
+ end:['Das Ende','Mit dem letzten Ton reißt der Nebel auf. Über dem See geht die Sonne auf, rosa und golden, und das Wasser liegt ganz still.<br><br>Lotte steht im Pavillon und winkt dir zu. Sie lächelt – und wird mit jedem Sonnenstrahl ein bisschen durchsichtiger, bis nur noch das Licht da ist.<br><br>Im Pianino liegt ein altes Foto: zwei Mädchen vor dem Hotel, Hand in Hand. Auf der Rückseite steht in Kinderschrift: <i>Lotte und Grete, Sommer 1958.</i><br><br>Grete. So hieß deine Großmutter.<br><br><img src="'+A('foto.webp')+'" alt="" style="display:block;width:62%;max-width:240px;margin:10px auto;transform:rotate(-3deg);box-shadow:0 6px 16px #000a">'],
+ soon:'Ende. Danke fürs Spielen!', endImg:A('finale.jpg'), last:true,
+ ov(f){ return ['',f.lit?`<defs><radialGradient id="neon5"><stop offset="0" stop-color="#ff3b2e" stop-opacity=".22"/><stop offset="1" stop-color="#ff3b2e" stop-opacity="0"/></radialGradient></defs><ellipse cx="645" cy="500" rx="260" ry="150" fill="url(#neon5)" class="flicker"/>`:'']; }
 };
 
 return {
@@ -463,11 +554,11 @@ return {
  title:'Das Hotel am Nebelsee',
  genre:'Grusel',
  tagline:'Ein verlassenes Hotel im Nebel. Ein Zimmerschlüssel mit deinem Namen. Und ein kleines Mädchen, das seit 1958 auf dich wartet.',
- cover:A('lobby.jpg'),
+ cover:A('cover.jpg'),
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4],
+ rooms:[R1,R2,R3,R4,R5],
  firstMsg:'Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

@@ -40,7 +40,7 @@ Noten, Zimmernummern, Symbole. Die Leuchtreklame bleibt „HOTEL“ (in allen f�
 Cover: Grand Hotel im Nebel am See, ein einziges Fenster erleuchtet, kleine Silhouette darin.
 Finale: Dachterrasse im Sonnenaufgang, der See klar, ein Notenblatt im Wind.
 
-## Ausgearbeitetes Konzept (vom Nutzer freigegeben)
+## Ausgearbeitetes Konzept (vom Nutzer freigegeben; Abweichungen siehe „Stand“)
 
 ### Geschichte und Figuren
 - **Du** – Nachname **Brandt**. Der Schlüsselanhänger von Zimmer 13 trägt deinen Namen.
@@ -149,6 +149,11 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   setzt alle Zustandsbilder `keller_<Leine><Tür><Stange weg><Schaufel weg><Feuer><Mangel>.jpg` aus Differenzmasken zusammen
   (Zusatzbilder „ohne Werkzeug“ und „Feuer ohne Werkzeug“ vom Nutzer). Manometer = SVG (`gauge`), Druck 12 bar, 85 °C → Code 1285.
   Der Aufzug fährt erst, wenn Notenblatt 4 geholt ist. Mitgenommen nach Kap. 5: waeschestange, notenblatt1–4, fibel.
-- Kapitel 4 vom Nutzer abgenommen. Kapitel 5: Bild-Prompts geliefert (Intro, Dach, Schild an, Leiter unten, Schaltkasten offen, Pianino offen, Blick vom Wasserturm, Finale, Foto, Zange), warte auf Bilder.
-  Plan: Lottes Zeichnung und Blinkpunkte = SVG; Cover = Original-Intro-Bild Kap. 1. Danach: Übersetzungen (en/fr/es/pt).
+- Kapitel 4 vom Nutzer abgenommen.
+- **Kapitel 5 (Dachterrasse + Finale): fertig eingebaut. Das ganze Buch ist durchspielbar**; `tools/playtest_hotel.py` spielt Kap. 1–5 fehlerfrei durch.
+  Bildaufbereitung: `tools/hotel_bilder5.py` (Zustände `dach_<Kasten><Licht><Leiter><Pianino>.jpg`, Leuchtbuchstaben als Ebenen `turm_X.png`).
+  Blinkzahlen `BLINK` (T1 H2 L3 E4 O5) → Pianino-Code THLEO; Lottes letzte Zeichnung = SVG (`drawing5`).
+  Finale: Lotte spielt Blatt 1+2 vor, Spieler spielt Blatt 3–5 (12 Töne). Endbild `finale.jpg`, Foto im Endtext. Cover = `cover.jpg` (Intro-Bild Kap. 1).
+- Klaviatur-Code ist gemeinsam für Kap. 3 und 5 (`openKeys`).
+- Offen: Rückmeldung zum ganzen Buch, danach Übersetzungen (en/fr/es/pt; i18n-Dateien sind noch leer).
 - Später nötig: Cover, Finale-Bild, Musik.
