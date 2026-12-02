@@ -136,5 +136,5 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   Bildaufbereitung: `tools/hotel_bilder1.py`. Buch ist in `www/books/index.js` angemeldet (Cover vorläufig `lobby.jpg`).
   Lottes Lied ist in `book.js` als `SONG` festgelegt (Töne 0–7 = weiße Tasten), Notenblätter werden per SVG gezeichnet (`sheetHTML(n)`).
 - i18n: leere Platzhalter-Dateien (Übersetzung erst am Ende).
-- Offen: Rückmeldung des Nutzers zu Kapitel 1, dann Kapitel 2 (Bild-Prompts).
+- Kapitel 1 vom Nutzer abgenommen. Kapitel 2: Bild-Prompts geliefert (Flur-Intro, Zimmer dunkel, Mondlicht, Spiegel mit Lotte, Spiegel beschlagen, Koffer offen, Puppenhaus zu/Vorhänge offen, Spieluhr, Spieluhrschlüssel, Puppe), warte auf Bilder.
 - Später nötig: Cover, Finale-Bild, Musik.
