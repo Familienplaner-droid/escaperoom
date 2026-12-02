@@ -144,5 +144,5 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   Klaviatur = SVG (`pianoSVG`), 8 weiße Tasten, Aufkleberfarben `KEYCOL`; fehlend: Töne 1/4/5 (orange/hellblau/dunkelblau).
   Melodie Kap. 3 = SONG[1]+SONG[2]. Klavierfibel = Notenlinie mit 8 farbigen Noten (`fibelHTML`).
   Weiter mitgenommen: notenblatt1–3, fibel, streich (→ Kap. 4).
-- Offen: Rückmeldung zu Kapitel 3, dann Kapitel 4 (Wäscherei/Keller) – Bild-Prompts.
+- Kapitel 3 vom Nutzer abgenommen. Kapitel 4: Bild-Prompts geliefert (Intro Treppe, Keller, Leine unten, Schuppentür offen, Kessel brennt, Mangel frei, Lotte hinter Laken, Manometer-Nahansicht, Wäschestange, Schuppenschlüssel, Schaufel, Schaufel mit Kohle, Zeitung, Fidibus), warte auf Bilder.
 - Später nötig: Cover, Finale-Bild, Musik.
