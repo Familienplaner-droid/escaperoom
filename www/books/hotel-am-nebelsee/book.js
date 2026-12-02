@@ -11,14 +11,18 @@ const img=(src,st='')=>`<img src="${A(src)}" alt="" style="display:block;width:1
    Auf jedem Notenblatt stehen vier Töne. Notennamen werden nirgends gezeigt (sprachneutral). */
 const SONG={1:[2,4,5,4],2:[2,1,0,1],3:[2,4,5,7],4:[6,5,4,2],5:[1,2,1,0]};
 // Notenblatt als Bild: Papier + Notenlinien + Lottes Bleistiftnoten (SVG, 760×546)
-function sheetHTML(n){
- const y0=330, st=13;                     // unterste Linie, halber Linienabstand
+const KEYCOL=['#d23b2f','#ee8a1f','#f2cf2c','#4caa45','#5bb6e8','#2f53b8','#8b4fc1','#ef7fb4'];  // Lottes Aufkleber
+function staffSVG(notes,{colors=false,label='',x0=230,dx=125}={}){
+ const y0=330, st=13;
  const lines=[0,1,2,3,4].map(k=>`<path d="M70 ${y0-k*26}H700"/>`).join('');
- const notes=SONG[n].map((p,k)=>{ const x=230+k*125, y=y0+26-p*st;
+ const heads=notes.map((p,k)=>{ const x=x0+k*dx, y=y0+26-p*st, fill=colors?KEYCOL[p]:'#2a1c12';
    const ledger=p===0?`<path d="M${x-22} ${y}h44" stroke-width="2.6"/>`:'';
-   return `${ledger}<ellipse cx="${x}" cy="${y}" rx="13" ry="9.5" transform="rotate(-22 ${x} ${y})" fill="#2a1c12" stroke="none"/><path d="M${x+11.5} ${y-3}V${y-78}" stroke-width="3"/>`; }).join('');
- return `<div style="position:relative;max-width:360px;margin:0 auto 10px">${img('noten_blatt.webp')}<svg viewBox="0 0 760 546" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3b2a1c" stroke-width="2.2" fill="none" opacity=".85">${lines}</g><g stroke="#2a1c12" fill="none" stroke-linecap="round">${notes}<path d="M700 200v156M692 200v156" stroke-width="2.4" opacity=".8"/></g><text x="96" y="150" font-family="Comic Sans MS,cursive" font-size="64" fill="#8a2a1e" opacity=".85">${n}</text><circle cx="114" cy="130" r="40" fill="none" stroke="#8a2a1e" stroke-width="3" opacity=".6"/></svg></div>`;
+   return `${ledger}<ellipse cx="${x}" cy="${y}" rx="13" ry="9.5" transform="rotate(-22 ${x} ${y})" fill="${fill}" stroke="${colors?'#2a1c12':'none'}" stroke-width="2"/><path d="M${x+11.5} ${y-3}V${y-78}" stroke-width="3"/>`; }).join('');
+ const lab=label?`<text x="96" y="150" font-family="Comic Sans MS,cursive" font-size="64" fill="#8a2a1e" opacity=".85">${label}</text><circle cx="114" cy="130" r="40" fill="none" stroke="#8a2a1e" stroke-width="3" opacity=".6"/>`:'';
+ return `<div style="position:relative;max-width:360px;margin:0 auto 10px">${img('noten_blatt.webp')}<svg viewBox="0 0 760 546" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3b2a1c" stroke-width="2.2" fill="none" opacity=".85">${lines}</g><g stroke="#2a1c12" fill="none" stroke-linecap="round">${heads}<path d="M700 200v156M692 200v156" stroke-width="2.4" opacity=".8"/></g>${lab}</svg></div>`;
 }
+const sheetHTML=n=>staffSVG(SONG[n],{label:n});
+const fibelHTML=()=>staffSVG([0,1,2,3,4,5,6,7],{colors:true,x0:130,dx:72});
 
 /* ================= GEGENSTÄNDE ================= */
 const ITEMS={
@@ -31,7 +35,16 @@ const ITEMS={
  notenblatt1:{n:'Notenblatt 1',i:'notenblatt.png',paper:['Notenblatt 1',sheetHTML(1)+'Ein Notenblatt, mit Bleistift von Kinderhand beschrieben. Vier Noten – und oben in der Ecke eine große, rote <b>1</b>.']},
  spieluhrschluessel:{n:'Spieluhrschlüssel',i:'spieluhrschluessel.png',d:'Ein winziger Aufziehschlüssel aus Silber, mit einem Griff in Herzform.'},
  puppe:{n:'Lottes Puppe',i:'puppe.png',d:'Eine alte Porzellanpuppe im hellblauen Kleid, mit roter Haarschleife – genau wie Lotte im Spiegel. Sie ist oft geliebt worden: Die Knie sind ganz abgewetzt.'},
- notenblatt2:{n:'Notenblatt 2',i:'notenblatt.png',paper:['Notenblatt 2',sheetHTML(2)+'Wieder Lottes Bleistiftnoten. Oben in der Ecke eine rote <b>2</b>. Es geht weiter, wo Blatt 1 aufhört.']}
+ notenblatt2:{n:'Notenblatt 2',i:'notenblatt.png',paper:['Notenblatt 2',sheetHTML(2)+'Wieder Lottes Bleistiftnoten. Oben in der Ecke eine rote <b>2</b>. Es geht weiter, wo Blatt 1 aufhört.']},
+ fibel:{n:'Klavierfibel',i:'fibel.png',paper:['Lottes Klavierfibel',fibelHTML()+'Ein Übungsbuch für Kinder. Auf der ersten Seite stehen acht Noten, von unten nach oben – und jede hat Lotte mit Buntstift ausgemalt. <b>Genau in den Farben der Aufkleber auf den Tasten.</b>']},
+ kurbel:{n:'Kurbel',i:'kurbel.png',d:'Die Kurbel des Grammophons. Am Ende ein Vierkant.'},
+ streich:{n:'Streichhölzer',i:'streich.png',d:'Eine alte Schachtel Streichhölzer. Ein paar sind noch drin.'},
+ kerze:{n:'Kerze',i:'kerze.png',d:'Ein Kerzenstummel vom Kronleuchter. Der Docht ist noch gut.'},
+ kerzeAn:{n:'Brennende Kerze',i:'kerze_an.png',d:'Die Kerze brennt. Ein kleines, warmes Licht.'},
+ tasteO:{n:'Taste (orange)',i:'taste_orange.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>oranger</b> Punkt.'},
+ tasteH:{n:'Taste (hellblau)',i:'taste_hellblau.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>hellblauer</b> Punkt.'},
+ tasteD:{n:'Taste (dunkelblau)',i:'taste_dunkelblau.png',d:'Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>dunkelblauer</b> Punkt.'},
+ notenblatt3:{n:'Notenblatt 3',i:'notenblatt.png',paper:['Notenblatt 3',sheetHTML(3)+'Lag im Flügel. Eine rote <b>3</b> in der Ecke. Hier geht das Lied weiter – das hat noch niemand gespielt.']}
 };
 
 /* ================= KAPITEL 1: DIE LOBBY ================= */
@@ -258,12 +271,104 @@ const R2={
   if(!f.koffer) return ['Lotte hat dir etwas in den Spiegel gemalt.','Schau dir die Bilder im Spiegel an. Dann such an genau diesen Möbeln die geschnitzten Zeichen.','Fenster: Mond – Bett: Stern – Schrank: Vogel – Tür: Schlüssel. Stell den Koffer so ein.'];
   return ['Die Puppe gehört ins Bett. Aber in welches?','Leg die Puppe ins kleine Himmelbett im Puppenhaus.']; },
  end:['Kapitel 2 geschafft','Die Tür von Zimmer 13 steht offen. Draußen im Flur flackern die Wandlampen auf – eine nach der anderen, bis hinunter zur großen Treppe. Als wollte dir jemand den Weg zeigen.<br><br>Von unten, aus dem Ballsaal, klingt ein einzelner Klavierton herauf.'],
- soon:'Kapitel 3: Der Ballsaal – bald verfügbar',
  ov(f){
   return ['',`<defs><radialGradient id="cand2"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient><radialGradient id="glint2"><stop offset="0" stop-color="#f4f8ff"/><stop offset="1" stop-color="#f4f8ff" stop-opacity="0"/></radialGradient></defs>
   <circle cx="307" cy="625" r="70" fill="url(#cand2)" class="flicker"/>
   ${f.moon&&!f.key?`<image href="${A('spieluhrschluessel.png')}" x="650" y="815" width="34" height="34" transform="rotate(70 667 832)" style="filter:brightness(.75)"/><circle class="glint" cx="664" cy="826" r="9" fill="url(#glint2)"/>`:''}
   ${f.mirror&&!f.ghost?`<g transform="translate(108 122)">${mirrorDrawing()}</g>`:''}`]; }
+};
+
+/* ================= KAPITEL 3: DER BALLSAAL ================= */
+const FREQ=[261.63,293.66,329.63,349.23,392,440,493.88,523.25];
+const pianoTone=(k,d=0,v=.12)=>{ tone(FREQ[k],1.1,'triangle',v,d); tone(FREQ[k]*2,.5,'sine',v/4,d); };
+const MELODY=[...SONG[1],...SONG[2]];
+const MISSING={1:'tasteO',4:'tasteH',5:'tasteD'};
+let played=[];
+function pianoSVG(){ const f=S.f;
+ let w='',b='';
+ for(let k=0;k<8;k++){ const x=40+k*90, miss=MISSING[k]&&!f['in_'+MISSING[k]];
+  if(miss) w+=`<g class="pk" data-k="g${k}"><rect x="${x+2}" y="60" width="86" height="220" fill="#140c07"/><rect x="${x+6}" y="64" width="78" height="10" fill="#7a1d1d"/></g>`;
+  else w+=`<g class="pk" data-k="${k}" style="cursor:pointer"><rect x="${x+2}" y="60" width="86" height="220" rx="5" fill="#efe4c8" stroke="#6b5534" stroke-width="2"/><circle cx="${x+45}" cy="238" r="15" fill="${KEYCOL[k]}" stroke="#3a2a18" stroke-width="2"/></g>`; }
+ for(const k of [0,1,3,4,5]){ const x=40+(k+1)*90-27; b+=`<g class="pk" data-k="s${k}"><rect x="${x}" y="60" width="54" height="130" rx="4" fill="#15110e" stroke="#000"/></g>`; }
+ const dots=MELODY.map((_,i)=>`<circle cx="${400-7*22+i*44}" cy="28" r="9" fill="${i<played.length?'#f3d18a':'none'}" stroke="#f3d18a" stroke-width="2"/>`).join('');
+ return `<svg class="piano" viewBox="0 0 800 300" style="width:100%;display:block;touch-action:manipulation"><rect width="800" height="300" rx="10" fill="#2a160c"/><rect x="30" y="52" width="740" height="236" fill="#0d0805"/>${w}${b}${dots}</svg>`;
+}
+function openPiano(){
+ const all=Object.values(MISSING).every(i=>S.f['in_'+i]);
+ played=[];
+ const body=dialog('Der Flügel',`<div class="pianoWrap">${pianoSVG()}</div><p class="pTxt">${all?'Alle Tasten sind da. Tippe die Tasten an, um zu spielen. Nach acht Tönen hörst du, ob es Lottes Lied war.':'Drei weiße Tasten fehlen – dort klaffen dunkle Lücken. Auf den anderen Tasten kleben bunte Punkte.'}</p>`);
+ const wrap=body.querySelector('.pianoWrap'), txt=body.querySelector('.pTxt');
+ wrap.addEventListener('click',e=>{ const g=e.target.closest('.pk'); if(!g||S.f.played) return; const k=g.dataset.k;
+  if(k[0]==='g'){ txt.innerHTML=tr('Hier fehlt eine Taste.'); sfx('no'); return; }
+  if(k[0]==='s'){ tone(110,.4,'triangle',.05); return; }
+  if(!all){ pianoTone(+k); return; }
+  pianoTone(+k); played.push(+k); wrap.innerHTML=pianoSVG();
+  if(played.length<MELODY.length) return;
+  if(played.join()===MELODY.join()){ setTimeout(pianoWin,700); }
+  else { setTimeout(()=>{ tone(196,.6,'sawtooth',.04); tone(207.65,.6,'sawtooth',.04); played=[]; wrap.innerHTML=pianoSVG(); txt.innerHTML=tr('Hm. Das klingt nicht wie Lottes Lied. Versuch es noch einmal von vorn.'); },500); }
+ });
+}
+function pianoWin(){ const f=S.f; f.played=1;
+ MELODY.forEach((k,i)=>{ pianoTone(k,i*.42,.1); pianoTone(Math.max(0,k-2),i*.42,.05); });
+ closeDialog(); give('notenblatt3'); sfx('chime'); render();
+ say('Kaum ist der letzte Ton verklungen, spielen <b>unsichtbare Hände</b> mit – leise, ganz vorsichtig. Lotte! Dann klappt der Deckel des Flügels auf, und darin liegt <b>Notenblatt 3</b>. Hinten auf der Bühne knarrt die schmale Tür.');
+ setTimeout(win,7500);
+}
+
+const R3={
+ title:'Der Ballsaal', chapter:'Kapitel 3', introImg:A('intro3.jpg'),
+ img:A('ballsaal.jpg'),
+ imgFor:f=>A(f.low?(f.lit?'ballsaal_unten_licht.jpg':f.open?'ballsaal_unten_offen.jpg':'ballsaal_unten.jpg'):(f.open?'ballsaal_offen.jpg':'ballsaal.jpg')),
+ intro:['Du folgst den flackernden Lampen die große Treppe hinunter.','Die Flügeltüren des Ballsaals stehen einen Spalt offen. Drinnen: Mondlicht, Staub, ein schwarzer Flügel.','Als du eintrittst, schlägt jemand eine einzelne Taste an. Dann ist es still. Niemand ist zu sehen.'],
+ firstMsg:'Der Ballsaal. Hier wollte Lotte ihr Lied spielen.',
+ keep:['notenblatt1','notenblatt2'],
+ combos:[
+  {a:'kerze',b:'streich',t:()=>{ take('kerze'); give('kerzeAn'); return 'Du zündest die Kerze an. Ein kleines, warmes Licht. Die Streichhölzer steckst du wieder ein.'; }}
+ ],
+ comboNo:{'kurbel+streich':'Damit lässt sich nichts anzünden.','kerze+kurbel':'Eine Kerze zum Kurbeln? Eher nicht.','fibel+notenblatt1':'Leg sie nebeneinander – die Fibel verrät, welche Farbe zu welcher Note gehört.','fibel+notenblatt2':'Leg sie nebeneinander – die Fibel verrät, welche Farbe zu welcher Note gehört.'},
+ cuts:[{r:[848,936,84,72],kind:'reveal',src:A('ballsaal_ohnekurbel.jpg'),on:f=>f.kurbel}],
+ hot:[
+  {id:'leuchter',r:[150,170,330,310],vis:()=>!S.f.low,no:{kurbel:'Der Kronleuchter hängt viel zu hoch. Aber irgendwo muss das Seil ja enden …'},act:()=>'Ein riesiger Kronleuchter, grau vor Staub. Zwischen den Kristallen blitzt etwas Weißes – aber er hängt viel zu hoch.'},
+  {id:'leuchterUnten',r:[300,815,305,330],vis:()=>S.f.low,act(){ const f=S.f; if(f.gotB) return 'Der Kronleuchter hängt knapp über dem Parkett. Ein paar Kristalle klirren leise.';
+    f.gotB=1; give('tasteH'); give('kerze'); return 'Zwischen den Kristallen steckt eine <b>Klaviertaste</b> mit hellblauem Punkt! Und einen <b>Kerzenstummel</b> kannst du aus seiner Fassung ziehen.'; }},
+  {id:'winde',r:[935,395,145,170],no:{kerze:'Die Winde braucht eine Kurbel, kein Licht.',streich:'Die Winde braucht eine Kurbel, kein Licht.'},
+   act:()=>S.f.low?'Das Seil ist ganz abgerollt.':'Eine eiserne Seilwinde. Das Seil läuft hinauf zur Decke – bis zum Kronleuchter. Die Kurbel fehlt, nur ein <b>Vierkant</b> ragt heraus.',
+   use:{kurbel(){ const f=S.f; f.low=1; take('kurbel'); sfx('slide'); tone(80,1.6,'triangle',.06); return 'Die Kurbel passt genau auf den Vierkant. Knarrend rollt das Seil ab – und der Kronleuchter <b>senkt sich</b>, Stück für Stück, bis er knapp über dem Boden hängt.'; }}},
+  {id:'grammophon',r:[695,775,215,215],act(){ const f=S.f; if(f.kurbel) return 'Das Grammophon ist stumm – die Feder ist gebrochen, und die Kurbel hast du.';
+    f.kurbel=1; give('kurbel'); return 'Ein Grammophon. Du drehst an der Kurbel, aber drinnen knackt es nur: Die Feder ist gebrochen. Die <b>Kurbel</b> lässt sich abziehen – du nimmst sie mit.'; }},
+  {id:'tischchen',r:[680,990,240,270],act:()=>'Ein Beistelltisch mit Marmorplatte, voller Spinnweben.'},
+  {id:'garderobe',r:[925,615,161,720],act(){ const f=S.f; if(f.coat) return 'Der Frack des Kapellmeisters. Die Taschen sind leer.';
+    f.coat=1; give('tasteO'); give('streich'); return 'Ein Frack, wie ihn Kapellmeister tragen. In der Tasche: eine <b>Klaviertaste</b> mit orangem Punkt – und eine Schachtel <b>Streichhölzer</b>.'; }},
+  {id:'fluegel',r:[0,690,350,345],no:{kurbel:'Der Flügel hat nichts zum Kurbeln.',kerze:'Kein Platz für eine Kerze – und Wachs auf dem Flügel? Lieber nicht.',kerzeAn:'Kein Platz für eine Kerze – und Wachs auf dem Flügel? Lieber nicht.'},
+   act(){ openPiano(); return S.f.played?'Der Flügel schweigt jetzt. Aber er klingt noch nach.':'Ein schwarzer Flügel. Der Deckel ist offen.'; },
+   use:Object.fromEntries(Object.values(MISSING).map(i=>[i,()=>{ S.f['in_'+i]=1; take(i); sfx('click'); const n=Object.values(MISSING).filter(x=>S.f['in_'+x]).length;
+    return n<3?`Die Taste rastet in ihre Lücke ein. (${n} von 3)`:'Klick – die letzte Taste sitzt! Der Flügel ist wieder vollständig.'; }]))},
+  {id:'bank',r:[160,1045,232,215],act(){ const f=S.f; if(f.fibel) return 'Die Klavierbank ist leer.'; f.fibel=1; give('fibel'); return 'Du hebst den Sitz der Klavierbank an. Darin liegt ein Kinderbuch: <b>Lottes Klavierfibel</b>.'; }},
+  {id:'fenster',r:[0,415,555,300],act:()=>'Hohe Fenster. Draußen treibt der Nebel über den See, der Mond schimmert hindurch.'},
+  {id:'vorhang',r:[590,360,320,425],vis:()=>!S.f.open,act(){ S.f.open=1; sfx('slide'); return 'Du ziehst den schweren Samtvorhang zur Seite. Dahinter: <b>nichts als Schwärze</b>.'; }},
+  {id:'buehne',r:[590,360,320,425],vis:()=>S.f.open,no:{kerze:'Die Kerze brennt ja nicht.',streich:'Ein Streichholz allein brennt nur ein paar Sekunden. Du brauchst etwas, das länger leuchtet.'},
+   act:()=>S.f.lit?'Die Kerze flackert auf der Bühne. Ein Kinderstuhl, ein Notenständer – und hinten eine schmale Tür.':'Die Bühne ist stockdunkel. Du siehst nicht einmal den Boden.',
+   use:{kerzeAn(){ S.f.lit=1; take('kerzeAn'); sfx('click'); return 'Du stellst die brennende Kerze vorne auf die Bühne. Ihr Licht reicht bis nach hinten: ein <b>kleiner Stuhl</b>, ein Notenständer, eine schmale <b>Tür</b>.'; }}},
+  {id:'stuhl',r:[612,665,78,100],vis:()=>S.f.lit,act(){ const f=S.f; if(f.gotC) return 'Ein Kinderstuhl. Hier hat Lotte gesessen und zugehört, wenn die Kapelle spielte.';
+    f.gotC=1; give('tasteD'); return 'Unter dem kleinen Stuhl liegt die letzte <b>Klaviertaste</b> – mit dunkelblauem Punkt.'; }},
+  {id:'buehnentuer',r:[650,610,70,105],vis:()=>S.f.lit,act:()=>S.f.played?'Die Tür steht offen.':'Eine schmale Tür ohne Klinke und ohne Schlüsselloch. Ins Holz ist ein kleiner <b>Flügel</b> geritzt.'},
+  {id:'pult',r:[785,610,75,120],vis:()=>S.f.lit,act:()=>'Ein Notenständer in Kindergröße. Leer.'}
+ ],
+ hint(){ const f=S.f; const ins=Object.values(MISSING).filter(x=>f['in_'+x]).length;
+  if(!f.coat) return ['Drei Tasten fehlen am Flügel. Lotte hat sie im Saal versteckt.','Schau in die Taschen des Fracks an der Garderobe.'];
+  if(!f.kurbel&&!f.low) return ['Hoch oben am Kronleuchter blitzt etwas.','Der Kronleuchter hängt an einem Seil, das Seil an einer Winde. Und die Winde braucht eine Kurbel – das Grammophon hat eine.'];
+  if(!f.low) return ['Die Kurbel passt nicht nur ans Grammophon.','Benutze die Kurbel an der Seilwinde rechts an der Wand.'];
+  if(!f.gotB) return ['Der Kronleuchter ist unten.','Tippe auf den Kronleuchter.'];
+  if(!f.open) return ['Und hinter dem Bühnenvorhang?','Zieh den Bühnenvorhang auf.'];
+  if(!f.lit&&!has('kerzeAn')) return ['Auf der Bühne ist es stockdunkel.','Kombiniere die Kerze mit den Streichhölzern.'];
+  if(!f.lit) return ['Die Kerze brennt.','Stell die brennende Kerze auf die Bühne.'];
+  if(!f.gotC) return ['Im Kerzenlicht siehst du einen kleinen Stuhl.','Schau dir den Kinderstuhl auf der Bühne an.'];
+  if(ins<3) return ['Du hast alle drei Tasten.','Setz die Tasten in den Flügel ein.'];
+  if(!f.fibel) return ['Wer Klavier lernt, hat ein Übungsbuch.','Schau in die Klavierbank.'];
+  return ['Lottes Lied steht auf deinen Notenblättern 1 und 2.','Die Klavierfibel zeigt, welche Note zu welcher Farbe gehört. Spiel die acht Noten von Blatt 1 und dann Blatt 2.','Farben: Gelb, Hellblau, Dunkelblau, Hellblau – Gelb, Orange, Rot, Orange.']; },
+ end:['Kapitel 3 geschafft','Die letzten Töne hängen noch in der Luft, da öffnet sich hinten auf der Bühne die schmale Tür. Dahinter führt eine steile Personaltreppe nach unten. Warme, feuchte Luft steigt herauf – es riecht nach Seife und Kohle.<br><br>Lotte hat mitgespielt. Und im Flügel lag <b>Notenblatt 3</b>: der Teil des Liedes, den nie jemand gehört hat.'],
+ soon:'Kapitel 4: Wäscherei und Keller – bald verfügbar',
+ ov(f){ return ['',f.lit?`<defs><radialGradient id="cand3"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs><circle cx="746" cy="735" r="75" fill="url(#cand3)" class="flicker"/>`:'']; }
 };
 
 return {
@@ -275,7 +380,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2],
+ rooms:[R1,R2,R3],
  firstMsg:'Tippe auf Dinge im Raum, um sie zu untersuchen.'
 };
 }

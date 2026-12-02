@@ -138,6 +138,11 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
 - Kapitel 1 vom Nutzer abgenommen.
 - **Kapitel 2 (Zimmer 13): fertig eingebaut**, Durchspiel-Skript deckt Kap. 1+2 ab, fehlerfrei. Bildaufbereitung: `tools/hotel_bilder2.py`.
   Symbole (Mond, Stern, Vogel, Schlüssel, Herz, Blume) und Lottes Spiegelbildchen sind SVG in `book.js`.
-- Kapitel 2 vom Nutzer abgenommen. Kapitel 3: Bild-Prompts geliefert (Intro Treppe, Ballsaal, Leuchter unten, Vorhang offen dunkel, Bühne mit Kerzenlicht, Taste, Kurbel, Streichhölzer, Kerze, Kerze brennend, Klavierfibel), warte auf Bilder.
-  Plan Kap. 3: 8 weiße Tasten mit Farbaufklebern (SVG), fehlende Tasten = Töne 1, 4, 5 (Aufkleber orange, grün, hellblau).
+- Kapitel 2 vom Nutzer abgenommen.
+- **Kapitel 3 (Ballsaal): fertig eingebaut**, Durchspiel-Skript deckt Kap. 1–3 ab, fehlerfrei. Bildaufbereitung: `tools/hotel_bilder3.py`
+  (setzt „Leuchter unten + Vorhang offen/Kerze“ selbst zusammen, Seil bleibt erhalten; Kurbel per Inpainting entfernt).
+  Klaviatur = SVG (`pianoSVG`), 8 weiße Tasten, Aufkleberfarben `KEYCOL`; fehlend: Töne 1/4/5 (orange/hellblau/dunkelblau).
+  Melodie Kap. 3 = SONG[1]+SONG[2]. Klavierfibel = Notenlinie mit 8 farbigen Noten (`fibelHTML`).
+  Weiter mitgenommen: notenblatt1–3, fibel, streich (→ Kap. 4).
+- Offen: Rückmeldung zu Kapitel 3, dann Kapitel 4 (Wäscherei/Keller) – Bild-Prompts.
 - Später nötig: Cover, Finale-Bild, Musik.
