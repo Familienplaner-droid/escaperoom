@@ -59,11 +59,11 @@ Ziel: Aufzug in den 1. Stock. Spezial: Schlüsselbrett-Ansicht. Code, Kombiniere
 1. Tresen: Schlüssel 13 verschwindet (Kichern, Licht flackert). Dort liegt **Zeichnung (linke Hälfte)**:
    Schlüsselbrett, vier Haken durchgekreuzt, Pfeil.
 2. Gästebuch (auf dem Tresen): darin steckt **Zeichnung (rechte Hälfte)**: Pfeil → Portierschublade, kleine Uhren.
-   Letzte Seite 31.10.1958: Ankünfte mit Uhrzeit – Zi. 6 (16:10), Zi. 2 (17:30), Zi. 9 (18:05),
-   Zi. 4 (19:20), Zi. 3 (20:00), Zi. 7 (20:45), Zi. 13 Familie Brandt (21:30).
+   Letzte Seite 31.10.1958: Ankünfte mit Uhrzeit – Zi. 6 (16:10), Zi. 9 (17:30), Zi. 2 (18:05),
+   Zi. 11 (19:20), Zi. 3 (20:00), Zi. 8 (20:45), Zi. 13 Familie Brandt (21:30).
 3. Kombi Hälften → **Lottes Zeichnung**: „fehlende Schlüssel → Schublade, sortiert nach Uhrzeit“.
-4. Schlüsselbrett (Spezialansicht, Nummern als SVG): leer sind die Haken **2, 4, 7, 9** (6 und 3 hängen).
-5. Portierschublade, 4-stellig: **2947** (Hinweise: Zeichnung = Methode, Brett = welche, Gästebuch = Reihenfolge).
+4. Schlüsselbrett (Spezialansicht, Nummern als SVG): leer sind die Haken **2, 8, 9, 11** (so hat Lotte sie gemalt; 6 und 3 hängen).
+5. Portierschublade, 4 Rädchen mit 1–12: **9 – 2 – 11 – 8** (Hinweise: Zeichnung = welche + Methode, Brett = Nummern, Gästebuch = Reihenfolge).
    Inhalt: **Sicherung**, **Uhrschlüssel**.
 6. Standuhr + Uhrschlüssel: Glastür auf, Uhr schlägt 13-mal → **Liftschlüssel** (hing am Pendel).
 7. Sicherungskasten + Sicherung → 8. Hauptschalter: Kronleuchter an (Bildwechsel), Aufzug hat Strom.
@@ -125,13 +125,16 @@ Finale: Nebel weicht, Morgensonne über dem klaren See. Im Pianino ein Foto: Lot
 Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt4).
 
 ### Geprüft
-- Jede Lösung hat ≥ 2 Hinweise: 2947 (Zeichnung + Brett + Gästebuch), Symbole (Spiegel + Möbel),
+- Jede Lösung hat ≥ 2 Hinweise: 9-2-11-8 (Zeichnung + Brett + Gästebuch), Symbole (Spiegel + Möbel),
   Melodie 1 (Notenblätter + Fibel + Aufkleber), 1285 (Heizerbuch + Manometer), THLEO (Blinken + Zeichnung),
   Melodie 2 (Notenblätter + Fibel).
 - Rückmeldung immer erst nach vollständiger Eingabe. Jeder Gegenstand wird gebraucht (Kette oben).
 
 ## Stand
 - Konzept freigegeben (02.12.2026).
-- Kapitel 1: Bild-Prompts geliefert, warte auf Bilder (Intro, Lobby dunkel/hell/Kabine, Standuhr offen dunkel/hell,
-  Lotte im Spiegel, Schlüsselbrett frontal, Lottes Zeichnung, Sicherung, Uhrschlüssel, Liftschlüssel, Zimmerschlüssel, Notenblatt leer).
-- Noch kein Code.
+- **Kapitel 1 (Lobby): fertig eingebaut**, Durchspiel-Skript `tools/playtest_hotel.py` läuft fehlerfrei (360×640).
+  Bildaufbereitung: `tools/hotel_bilder1.py`. Buch ist in `www/books/index.js` angemeldet (Cover vorläufig `lobby.jpg`).
+  Lottes Lied ist in `book.js` als `SONG` festgelegt (Töne 0–7 = weiße Tasten), Notenblätter werden per SVG gezeichnet (`sheetHTML(n)`).
+- i18n: leere Platzhalter-Dateien (Übersetzung erst am Ende).
+- Offen: Rückmeldung des Nutzers zu Kapitel 1, dann Kapitel 2 (Bild-Prompts).
+- Später nötig: Cover, Finale-Bild, Musik.
