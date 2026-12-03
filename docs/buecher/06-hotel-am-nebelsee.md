@@ -155,5 +155,10 @@ Gegenstände: zange, notenblatt5, (waeschestange, fibel, notenblatt3, notenblatt
   Blinkzahlen `BLINK` (T1 H2 L3 E4 O5) → Pianino-Code THLEO; Lottes letzte Zeichnung = SVG (`drawing5`).
   Finale: Lotte spielt Blatt 1+2 vor, Spieler spielt Blatt 3–5 (12 Töne). Endbild `finale.jpg`, Foto im Endtext. Cover = `cover.jpg` (Intro-Bild Kap. 1).
 - Klaviatur-Code ist gemeinsam für Kap. 3 und 5 (`openKeys`).
-- Offen: Rückmeldung zum ganzen Buch, danach Übersetzungen (en/fr/es/pt; i18n-Dateien sind noch leer).
+- **Übersetzungen fertig** (en/fr/es/pt, je 448 Texte, 0 fehlend, 0 Tag-Abweichungen). Quellen: `tools/tr/hotel-am-nebelsee/<sprache>.txt`,
+  zusätzliche Schlüssel in `www/books/hotel-am-nebelsee/i18n_extra.json`. Jede Sprache komplett durchgespielt
+  (`playtest_hotel.py <url> <sprache>`); `__trMiss` meldet nur Fehlalarme (Name „Brückner“, pt. Wort „das“).
+  Titel: The Hotel by the Misty Lake / L'Hôtel du lac des Brumes / El hotel del lago de la Niebla / O Hotel do Lago das Brumas.
+  Hinweis: Nach Textänderungen in book.js `buch_i18n.py keys` + Übersetzung der neuen Nummern + `build` ausführen.
+- Buch ist fertig. Offen nur noch: Rückmeldung des Nutzers.
 - Später nötig: Cover, Finale-Bild, Musik.

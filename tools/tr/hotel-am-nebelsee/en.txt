@@ -1,0 +1,448 @@
+0|Half a drawing
+1|Half a drawing
+2|max-width:230px;margin:0 auto 10px
+3|A child's crayon drawing, torn right down the middle. A key board – four hooks are crossed out in red. An arrow points to the right … and ends at the tear.
+4|Other half
+5|The other half
+6|An arrow that starts at the tear and points to a drawer. Below it, two clocks. At the top, a girl with a red hair ribbon smiles at you.
+7|Lotte's drawing
+8|margin:0 auto 10px
+9|Now it makes a picture: the crossed-out hooks on the key board lead to the drawer. And under the arrow there are four clocks in a row – each one shows a later time than the one before.
+10|An old porcelain screw-in fuse. The red dot shows: it still works.
+11|Clock key
+12|A small brass key with a winged handle. A key like this belongs to a big clock.
+13|Lift key
+14|A heavy brass key with a square end and a red tassel. For a lift's control panel.
+15|Sheet music 1
+16|A sheet of music, written on in pencil by a child's hand. Four notes – and in the corner a big red <b>1</b>.
+17|Music box key
+18|A tiny silver winding key with a heart-shaped handle.
+19|Lotte's doll
+20|An old porcelain doll in a light-blue dress with a red hair ribbon – just like Lotte in the mirror. She has been loved a lot: her knees are quite worn.
+21|Sheet music 2
+22|Lotte's pencil notes again. In the corner a red <b>2</b>. It goes on where sheet 1 ends.
+23|Lotte's piano primer
+24|A practice book for children. On the first page there are eight notes, from bottom to top – and Lotte has coloured each one in with crayon. <b>In exactly the colours of the stickers on the keys.</b>
+25|The gramophone's crank. A square end at the tip.
+26|Matches
+27|An old box of matches. There are still a few inside.
+28|A candle stub from the chandelier. The wick is still good.
+29|Lit candle
+30|The candle is burning. A small, warm light.
+31|Key (orange)
+32|A loose piano key. On the ivory there's an <b>orange</b> dot.
+33|Key (light blue)
+34|A loose piano key. On the ivory there's a <b>light-blue</b> dot.
+35|Key (dark blue)
+36|A loose piano key. On the ivory there's a <b>dark-blue</b> dot.
+37|Sheet music 3
+38|It was inside the grand piano. A red <b>3</b> in the corner. Here the song continues – nobody has ever played this part.
+39|Laundry pole
+40|A long wooden pole with an iron hook. People used it to pull down high washing lines.
+41|Shed key
+42|A big, rusty iron key with a piece of rope tied to it.
+43|An old coal shovel. Empty.
+44|Shovel of coal
+45|The shovel is full of black coal.
+46|An old, yellowed newspaper from October 1958. In the photo: the hotel, with flags and lights.
+47|A twisted strip of newspaper, burning. Quick – it won't last long!
+48|Sheet music 4
+49|Pressed smooth by the mangle – and not smudged a bit. A red <b>4</b> in the corner.
+50|Old wire cutters with red handles. Good for snipping through wire.
+51|Lotte's last drawing
+52|At the top the illuminated sign, below it five little boxes – like the wheels on the upright piano's lock. Under each box Lotte has drawn little flashes of light: under the first <b>one</b>, under the second <b>two</b> … up to <b>five</b>.
+53|Sheet music 5
+54|The last sheet, with a red <b>5</b>. At the end of the staff: a double bar line. This is where Lotte's song ends.
+55|The key board
+56|The guestbook
+57|<b>31 October 1958 – Arrivals</b><table style="border-collapse:collapse;margin:8px 0 10px;font-size:.95em">
+58|Mr and Mrs Albers
+59|Dr Kessler
+60|Miss Ostrowski
+61|The Winter family
+62|Mr Brückner
+63|Mr Lindqvist
+64|The Brandt family, with their daughters Lotte and Grete
+65|<i>Underneath, written in a hurry:</i> “Fog and flooding! All guests please leave by midnight. The hotel is closing.”<br><br>
+66|Brandt … That's <b>your</b> surname.
+67|The Lobby
+68|Chapter 1
+69|Fog. So thick that the headlights only light up a grey wall. Then a jolt – and the engine goes quiet.
+70|On the shore of the lake stands a huge hotel. Abandoned for decades. And yet: there's light in the lobby.
+71|The door is open. Candles flicker on the reception desk, as if someone has been waiting for you. Next to the bell lies a key. On the tag: “Room 13 – Brandt”.
+72|Your name.
+73|Behind you the door clicks shut. Very softly, somewhere in the building, a child giggles.
+74|Where are you? Tap things in the lobby to examine them.
+75|The torn edges fit together perfectly. Now you have <b>Lotte's whole drawing</b>. Tap it twice to look at it.
+76|A fuse you can wind up? No.
+77|Two keys, two completely different locks.
+78|Lotte didn't draw a fuse.
+79|The chandelier is lit. Hundreds of crystals scatter little points of light across the walls.
+80|A huge chandelier, grey with dust and cobwebs. It is dark.
+81|The lift key is far too big for the clock's tiny lock.
+82|The clock runs on a pendulum, not on electricity.
+83|The glass door of the grandfather clock is open. The pendulum is swinging again – tick … tock …
+84|A tall grandfather clock. It has stopped. Behind the glass door, on the pendulum, <b>something metal glints</b>. The door is locked – a tiny keyhole.
+85|The door is already open.
+86|The little key fits. The glass door swings open – on the pendulum hangs a <b>lift key</b> with a red tassel. The moment you take it off, the pendulum starts to swing. The clock strikes … and strikes … <b>thirteen times</b>.
+87|The lift key doesn't belong on the board.
+88|That doesn't belong on any of these hooks.
+89|The key board behind the desk.
+90|There she is. A girl with a hair ribbon, as see-through as fog. She smiles – and she's gone.
+91|Only your own reflection. But for a moment there was someone else. You're quite sure.
+92|A tall mirror in a gold frame. The glass is cloudy and stained.
+93|The reception desk, dark wood, scratched. Nobody has welcomed guests here for decades.
+94|The drawer has no keyhole – only four number wheels.
+95|The porter's drawer is empty.
+96|The porter's drawer
+97|Click! The drawer slides open. Inside: a <b>fuse</b> and a small <b>clock key</b>.
+98|The night porter's drawer. Instead of a keyhole: <b>four wheels</b> with the numbers 1 to 12 – like the rooms on the key board.
+99|Between the last pages there's <b>half a sheet of paper</b>. One edge is torn.
+100|The guestbook. The last page is from 31 October 1958.
+101|Ding! … From somewhere comes a soft giggle in reply.
+102|Ding! The sound echoes through the empty lobby. Nobody comes.
+103|You reach for the key – and all the candles flicker at once. A giggle, very close. And the key is <b>gone</b>. Where it lay, there's now a <b>torn piece of paper</b>.
+104|You take the paper: <b>half a child's drawing</b>.
+105|Two candles, freshly lit. Who did that?
+106|A candlestick. The wax is still soft.
+107|There's nothing to wind up here.
+108|The fuse box has no keyhole.
+109|The fuse box hums softly. The lever is set to ON.
+110|A fuse box with a big lever. Inside, three sockets for fuses – <b>one is empty</b>. You can pull the lever, but without the third fuse everything stays dark.
+111|You pull the heavy lever. A crack, then a hum – and the <b>chandelier blazes up</b>! Above the lift, the floor indicator twitches.
+112|You screw the fuse into the empty socket. It sits tight. Now the <b>lever</b>.
+113|The needle points to <b>G</b> – ground floor.
+114|The floor indicator. The needle points all the way up. The cabin is somewhere high up in the building.
+115|Much too small for the control panel.
+116|The fuse belongs in the fuse box.
+117|The cabin is here. Wood-panelled, a little lamp glowing. There's no key in the <b>control panel</b> – “Lift staff only”.
+118|An old lift with a folding gate. Behind it, only the dark shaft. Without electricity nothing moves here.
+119|The gate is closed, the shaft empty. The cabin is upstairs. Next to the gate there's a <b>call button</b>.
+120|The control panel is inside the cabin – and the cabin is still upstairs.
+121|The control panel is inside the cabin. And without electricity it isn't going anywhere.
+122|You put the key into the panel and turn it. The gate closes, the cabin jolts – upwards. Something is lying on the floor: the <b>key for Room 13</b>. And a <b>sheet of music</b>.
+123|The cabin is already here.
+124|You press the call button. Nothing. No power.
+125|The cabin is on its way …
+126|Rumbling, squeaking – then the cabin stops. The folding gate opens.
+127|You press the call button. High up in the shaft, something begins to rumble …
+128|A luggage trolley with old suitcases. On one there's a faded label: “Venice 1957”. The suitcases are empty – the guests left without them.
+129|A velvet armchair in faded rose. There's a small dip in the seat – as if a child had been sitting in it just a moment ago.
+130|An umbrella stand with black gentlemen's umbrellas. And right at the back, a small red child's umbrella.
+131|Something with your name on it is lying on the desk.
+132|Tap the key next to the bell.
+133|Where the key was, there's now something else.
+134|Take the paper from the desk.
+135|That's only half a drawing. Where could the other half be?
+136|Look in the guestbook on the desk.
+137|Two halves …
+138|Combine the two halves in your inventory.
+139|Lotte drew how to open the drawer.
+140|Which hooks on the key board are empty? And in what order did those guests arrive? That's in the guestbook.
+141|The empty hooks are 2, 8, 9 and 11. Sorted by arrival time: 9 – 2 – 11 – 8.
+142|Something glints in the grandfather clock.
+143|Open the clock's glass door with the clock key.
+144|No lift runs without electricity.
+145|A fuse is missing in the fuse box next to the lift.
+146|The fuse is in.
+147|Tap the fuse box and pull the lever.
+148|The cabin is upstairs.
+149|Press the call button to the right of the lift.
+150|The cabin is here. The panel wants a key.
+151|Use the lift key on the lift.
+152|Chapter 1 complete
+153|The lift stops on the first floor. A long corridor, pink wallpaper, and right at the end a door with a golden <b>13</b>.<br><br>The key fits. As you step inside, you hear a giggle behind you – and the door clicks shut.<br><br>The sheet of music in your hand is covered in a child's writing. A song. Only the beginning.
+154|The misted mirror
+155|The dollhouse
+156|The little Room 13: four-poster bed, wardrobe, chest of drawers – everything just like here.
+157|A tiny ballroom with a black grand piano. The lid is open.
+158|The lobby in miniature. Tiny keys hang on the key board.
+159|The cellar: a copper boiler, washing lines full of sheets, a mangle.
+160|The roof: a water tower and an illuminated sign with lots of little light bulbs.
+161|The mini curtains are open.
+162|You pull open the tiny curtains – and behind you, fabric rustles. <b>The real curtains</b> slide apart! Moonlight falls into the room.
+163|A tiny four-poster bed with a lace cover. It's empty – as if someone were missing from it.
+164|You lay Lotte's doll in the little four-poster bed. She fits perfectly. A happy laugh – and behind you <b>the door of the room springs open</b>.
+165|Room 13
+166|Chapter 2
+167|Room 13. Behind you the door clicks shut – and on the inside it has no keyhole.
+168|A candle burns on the bedside table. The four-poster bed is made, as if someone had only just smoothed the cover.
+169|And on the table stands a dollhouse. It looks exactly like the hotel.
+170|This is where Lotte stayed. Have a look around.
+171|The doll has no clockwork.
+172|A key and a sheet of music – that doesn't make anything.
+173|Much too small – and this door has no keyhole on the inside anyway.
+174|The doll doesn't want to go out. She wants to go home.
+175|The door is shut. The handle won't move – as if someone were holding it from outside. A symbol is carved into the top of the door frame:
+176|Lotte! She smiles at you out of the mist and puts a finger on the mirror …
+177|Lotte's finger drawings are in the misted mirror.
+178|An oval mirror in a gold frame. In it, only your own face – pale in the candlelight.
+179|The doll doesn't fit into the music box.
+180|The music box has run down. The little dancer stands still.
+181|A wooden music box with painted roses. At the front there's a small hole for a winding key.
+182|Lotte is gone. But the mirror stays misted – and in it there are <b>pictures</b>, drawn with a finger.
+183|You wind up the music box. A delicate melody plays – the melody from your sheet of music! The mirror above it mists over from the inside … and in it appears <b>a girl</b>.
+184|A cold fireplace. Old ash in the grate, nothing else.
+185|A bedside table with a burning candle. The drawer is empty. A symbol is carved into the front:
+186|A four-poster bed with a lace cover, pink curtains all around. A symbol is carved into the bedpost:
+187|It's pitch dark under the bed. The candlelight doesn't reach that far – and you'd rather not reach into the blackness.
+188|Now the moonlight reaches under the bed. Something glints there: a tiny <b>winding key</b> with a heart-shaped handle.
+189|There's only dust left under the bed.
+190|The suitcase has no keyhole – only four dials with symbols.
+191|Lotte's child's suitcase is open and empty.
+192|Lotte's child's suitcase
+193|Click – the lid springs open! Inside are <b>Lotte's doll</b> and a <b>sheet of music</b>.
+194|A small child's suitcase. Instead of numbers, the four wheels on its lock have <b>symbols</b>.
+195|Outside, fog and a full moon. In the moonlight you can see: a symbol is carved into the window handle:
+196|Heavy velvet curtains. They won't move an inch – as if they were sewn in place. The window must be behind them.
+197|A chest of drawers. The drawers are empty. A symbol is carved into the front:
+198|A tall wardrobe. Inside there are only empty hangers – and a small red child's dress. A symbol is carved into the door:
+199|The dollhouse has no clockwork.
+200|You fold open the front of the dollhouse.
+201|An old table covered in cobwebs. Only the dollhouse on it is perfectly clean – as if someone dusted it every day.
+202|It's very dark in here. Maybe light from outside would help.
+203|The real curtains are stuck. But in the dollhouse there's a room that looks exactly like this one …
+204|Open the dollhouse and pull open the mini curtains in the little Room 13.
+205|The moonlight now reaches under the bed.
+206|Look under the bed.
+207|A little key with a heart-shaped handle …
+208|Use it to wind up the music box on the mantelpiece.
+209|Wait a moment. Look in the mirror.
+210|Lotte appears in the mirror. She'll vanish again in a moment.
+211|Lotte has drawn something for you in the mirror.
+212|Look at the pictures in the mirror. Then look for the carved symbols on exactly those pieces of furniture.
+213|Window: moon – bed: star – wardrobe: bird – door: key. Set the suitcase lock to that.
+214|The doll belongs in bed. But which bed?
+215|Put the doll in the little four-poster bed in the dollhouse.
+216|Chapter 2 complete
+217|The door of Room 13 stands open. Out in the corridor the wall lamps flicker on – one after another, all the way down to the grand staircase. As if someone wanted to show you the way.<br><br>From below, from the ballroom, a single piano note drifts up.
+218|A key is missing here.
+219|Hm. That doesn't sound like Lotte's song. Try again from the beginning.
+220|The grand piano
+221|All the keys are there. Tap the keys to play. After eight notes you'll hear whether it was Lotte's song.
+222|Three white keys are missing – there are dark gaps where they should be. On the other keys there are coloured dots.
+223|The last note has barely faded when <b>invisible hands</b> join in – softly, very carefully. Lotte! Then the lid of the grand piano opens, and inside lies <b>sheet music 3</b>. At the back of the stage, the narrow door creaks.
+224|The Ballroom
+225|Chapter 3
+226|You follow the flickering lamps down the grand staircase.
+227|The double doors of the ballroom stand ajar. Inside: moonlight, dust, a black grand piano.
+228|As you step in, someone strikes a single key. Then it's quiet. There's nobody to be seen.
+229|The ballroom. This is where Lotte wanted to play her song.
+230|You light the candle. A small, warm light. You put the matches back in your pocket.
+231|You can't light anything with that.
+232|A candle you can crank? Probably not.
+233|Put them side by side – the primer shows which colour belongs to which note.
+234|The chandelier hangs much too high. But the rope must end somewhere …
+235|A huge chandelier, grey with dust. Something white flashes between the crystals – but it hangs much too high.
+236|The chandelier hangs just above the parquet. A few crystals tinkle softly.
+237|Stuck between the crystals is a <b>piano key</b> with a light-blue dot! And you can pull a <b>candle stub</b> out of its holder.
+238|The winch needs a crank, not light.
+239|The rope is fully unwound.
+240|An iron rope winch. The rope runs up to the ceiling – all the way to the chandelier. The crank is missing, only a <b>square peg</b> sticks out.
+241|The crank fits the square peg exactly. Creaking, the rope unwinds – and the chandelier <b>comes down</b>, bit by bit, until it hangs just above the floor.
+242|The gramophone is silent – the spring is broken, and you have the crank.
+243|A gramophone. You turn the crank, but inside there's only a crack: the spring is broken. The <b>crank</b> comes off – you take it with you.
+244|A side table with a marble top, covered in cobwebs.
+245|The bandleader's tailcoat. The pockets are empty.
+246|A tailcoat, the kind bandleaders wear. In the pocket: a <b>piano key</b> with an orange dot – and a box of <b>matches</b>.
+247|The grand piano has nothing to crank.
+248|No room for a candle – and wax on the piano? Better not.
+249|The grand piano is silent now. But it still seems to ring.
+250|A black grand piano. The lid is open.
+251|The key clicks into its gap. ({0} of 3)
+252|Click – the last key is in! The grand piano is complete again.
+253|The piano bench is empty.
+254|You lift the seat of the piano bench. Inside lies a children's book: <b>Lotte's piano primer</b>.
+255|Tall windows. Outside, the fog drifts over the lake, the moon shimmering through it.
+256|You pull the heavy velvet curtain aside. Behind it: <b>nothing but blackness</b>.
+257|The candle isn't even lit.
+258|A single match only burns for a few seconds. You need something that shines longer.
+259|The candle flickers on the stage. A child's chair, a music stand – and at the back a narrow door.
+260|The stage is pitch dark. You can't even see the floor.
+261|You put the lit candle at the front of the stage. Its light reaches all the way to the back: a <b>little chair</b>, a music stand, a narrow <b>door</b>.
+262|A child's chair. Lotte used to sit here and listen when the band played.
+263|Under the little chair lies the last <b>piano key</b> – with a dark-blue dot.
+264|The door is open.
+265|A narrow door with no handle and no keyhole. A small <b>grand piano</b> is scratched into the wood.
+266|A child-sized music stand. Empty.
+267|Three keys are missing from the grand piano. Lotte has hidden them in the hall.
+268|Look in the pockets of the tailcoat on the coat stand.
+269|Something glints high up on the chandelier.
+270|The chandelier hangs on a rope, the rope on a winch. And the winch needs a crank – the gramophone has one.
+271|The crank doesn't only fit the gramophone.
+272|Use the crank on the rope winch on the right-hand wall.
+273|The chandelier is down.
+274|Tap the chandelier.
+275|And behind the stage curtain?
+276|Pull open the stage curtain.
+277|It's pitch dark on the stage.
+278|Combine the candle with the matches.
+279|The candle is lit.
+280|Put the lit candle on the stage.
+281|In the candlelight you can see a little chair.
+282|Look at the child's chair on the stage.
+283|You have all three keys.
+284|Put the keys into the grand piano.
+285|Anyone learning the piano has a practice book.
+286|Look inside the piano bench.
+287|Lotte's song is on your sheets of music 1 and 2.
+288|The piano primer shows which note belongs to which colour. Play the eight notes from sheet 1 and then sheet 2.
+289|Colours: yellow, light blue, dark blue, light blue – yellow, orange, red, orange.
+290|Chapter 3 complete
+291|The last notes are still hanging in the air when the narrow door at the back of the stage opens. Behind it, a steep staff staircase leads down. Warm, damp air rises up – it smells of soap and coal.<br><br>Lotte played along. And inside the grand piano lay <b>sheet music 3</b>: the part of the song nobody has ever heard.
+292|The boiler gauges
+293|The boiler is working. On the left the <b>pressure</b>, on the right the <b>temperature</b>.
+294|On the left the pressure, on the right the temperature. Both needles are at zero – the boiler is cold.
+295|The stoker's logbook
+296|<i>Boiler log – Grand Hotel</i><br><br>29.10.1958 – Boiler cleaned.<br>30.10.1958 – Mangle jammed again. Needs oiling.<br><b>31.10.1958 – New code for the laundry lift: first the pressure, then the temperature. Read them off the gauges when the fire is going full.</b><br><br>Underneath, in a child's wobbly writing: <i>Lotte was here!</i> and a little heart.
+297|The gate of the laundry lift slides aside. You climb in, the chain rattles – and you go <b>up</b>.
+298|The Laundry
+299|Chapter 4
+300|The narrow staircase leads down into the cellar. It's warm here, damp, and it smells of soap.
+301|The hotel laundry: a copper boiler, an old mangle, sheets on a line – as if the last washday had been yesterday.
+302|Behind you the door to the stairs swings shut. Somewhere between the sheets, someone giggles.
+303|The laundry. On the far right wall: a small laundry lift.
+304|You twist the newspaper into a tight spill and light it with the last match. A <b>paper spill</b> – it's burning!
+305|Newspaper on the shovel does nothing. Get coal first.
+306|Coal doesn't catch fire that easily. You need something that burns well.
+307|First the coal into the boiler – then light it.
+308|A long <b>laundry pole</b> with a hook. You take it with you.
+309|The shovel is empty. Get coal first.
+310|The newspaper won't catch fire by itself.
+311|A match in a cold boiler full of nothing? Coal first, then something to light it with.
+312|You poke around in the empty firebox with the pole. There's nothing there.
+313|The fire crackles, the boiler hums. Steam hisses from the valve on top.
+314|There's coal in the firebox. Now all that's missing is something to light it.
+315|A huge copper boiler. The firebox at the bottom is cold and empty.
+316|You open the fire door and tip the coal in. You put the shovel in the corner.
+317|The paper spill is burning – but in the empty firebox the fire has nothing to hold on to. Coal first!
+318|You hold the burning spill to the coal. First it crackles, then <b>a fire roars up</b>! The boiler starts to hum, steam hisses at the top.
+319|A well-thumbed notebook hangs on a nail on the boiler.
+320|The needles are no longer at zero.
+321|Two round gauges above the boiler.
+322|You take the <b>coal shovel</b>.
+323|There's only laundry on the line.
+324|The sheets hang low now. They smell of soap – and just a tiny bit of roses.
+325|A washing line, high up under the ceiling. Between the sheets hangs a dark <b>work jacket</b>. Much too high to reach.
+326|The line is already down.
+327|You hook the pole into the line and pull it down. The jacket slides into your arms – in the pocket a <b>rusty key</b> jingles. And behind one of the sheets … a small shadow with a hair ribbon.
+328|The door is still closed.
+329|The door is locked.
+330|The boathouse: black water, an old rowing boat, fog – and a heap of <b>coal</b> on the planks.
+331|An old wooden door with a padlock. Behind it you can hear water lapping softly.
+332|The lock grinds – then it springs open. Behind the door: the <b>boathouse</b>. Fog, black lake water, a rowing boat. And on the planks a heap of <b>coal</b>.
+333|You fill the shovel with <b>coal</b>.
+334|The gate won't budge – it's locked.
+335|The gate is open. But something down here is still waiting for you – Lotte won't let you go yet.
+336|The laundry lift
+337|Click – the lock is open! But before you get in: the mangle is rattling – as if someone wanted to show you something.
+338|Click – the lock is open! But behind the sheets someone giggles softly. Something down here is still waiting for you.
+339|A small laundry lift with a folding gate – just big enough for one person. On the gate: a lock with <b>four number wheels</b>.
+340|The mangle stands still. The sheet lies neatly folded on the board.
+341|A big steam mangle. A sheet is jammed between the rollers. Without steam nothing moves here.
+342|With steam the rollers turn! The sheet slides out and folds itself – and tucked inside, pressed smooth: <b>sheet music 4</b>.
+343|Only old newspapers left. One is enough.
+344|In the laundry basket there's a pile of old newspapers. You take one with you.
+345|A drain in the floor. Lake water gurgles far below.
+346|The jacket on the line hangs much too high.
+347|In the left corner there's a long pole with a hook leaning against the wall.
+348|With the hook you can reach the line.
+349|Use the laundry pole on the washing line.
+350|A rusty key …
+351|Use it to unlock the wooden door at the back.
+352|There's coal in the boathouse. What can you carry it with?
+353|Take the shovel leaning against the boiler.
+354|The shovel is ready.
+355|Use the shovel at the open shed door.
+356|A shovel full of coal.
+357|Tip the coal into the boiler.
+358|Coal doesn't burn by itself. You need something to light it.
+359|There are old newspapers in the laundry basket.
+360|Newspaper and matches …
+361|Combine the newspaper with the matches.
+362|The paper is burning – quick!
+363|Hold the paper spill in the boiler.
+364|The boiler is making steam. What down here runs on steam?
+365|Take a look at the mangle.
+366|The laundry lift has a number lock.
+367|Read the stoker's logbook on the boiler. Then look at the gauges.
+368|Pressure 12, temperature 85: the code is 1 – 2 – 8 – 5.
+369|Chapter 4 complete
+370|The laundry lift rattles upwards, floor after floor. It used to carry the fresh washing up to the roof, to dry in the wind.<br><br>Then it stops. Cold night air, fog – and somewhere above you a red sign glows faintly.
+371|On the water tower
+372|Above the fog you can see the sign quite clearly. The letters are lit – but one after another, they <b>blink</b>. Watch carefully.
+373|Up here you're above the fog. In front of you the illuminated sign rises out of it – dark.
+374|A sheet had caught on the railing: <b>sheet music 5</b> – the last one!
+375|Before you touch a key, the keys go down all by themselves: <b>Lotte is playing the beginning</b>. Then she stops – and waits for you.
+376|For the first time Lotte's song sounds <b>complete</b> – right to the last note. Next to you on the piano bench sits a girl with a red ribbon, playing along. She laughs.
+377|The Roof Terrace
+378|Chapter 5
+379|The laundry lift stops at the very top. You're standing on the roof of the hotel – in the middle of the fog.
+380|A music pavilion full of roses, an old water tower, a huge illuminated sign. In the pavilion stands a small piano, an upright piano.
+381|Lotte's song has five parts. You have four of them. Somewhere up here, the ending must be.
+382|The roof. This is where Lotte wanted to finish playing her song.
+383|You can't build anything useful from that.
+384|A music pavilion of white iron, covered in roses. The lamp inside is burning – who lit it?
+385|A music pavilion of white iron. A <b>child's drawing</b> is tucked into one of the columns. Lotte's last.
+386|The lock is made of brass – with the wire cutters you'd only break the piano.
+387|Force won't get you anywhere here.
+388|The upright piano
+389|Now you: carry on where Lotte stopped. After twelve notes you'll hear whether it's right.
+390|The upright piano is silent. The song has been played to the end.
+391|The upright piano is open.
+392|The lock clicks open. You lift the key lid – the keys have the same coloured dots as down in the ballroom.
+393|A small upright piano. The key lid is shut – with a lock of <b>five letter wheels</b>: H, O, T, E, L.
+394|The sign glows red. Some of the letters flicker – but from down here, through the fog, you can't tell which.
+395|A huge illuminated sign: <b>HOTEL</b>. Hundreds of light bulbs – all dark.
+396|There's no wire here.
+397|A tall wooden water tower. The iron ladder is <b>folded up</b> – the lowest rung hangs far above your head.
+398|You climb up the ladder, rung by rung – until you're above the fog.
+399|The ladder is already down.
+400|You hook the laundry pole into the lowest rung and pull. With a loud rattle the <b>ladder</b> slides down.
+401|The wire is wound too tightly. You need something to cut through it.
+402|The lever is up. The box hums softly.
+403|A switch box. Its door is tied shut with thick <b>wire</b> – very tight, wound round many times.
+404|You push the heavy lever up. A crack and a hum – and behind you <b>the illuminated sign</b> blazes up, red in the fog.
+405|The wire is already cut.
+406|Snip – snip – snip. The wire falls away, and the door of the switch box swings open. Now the <b>lever</b>.
+407|Spanners, a tin, a rag. Nothing else you need.
+408|A rusty toolbox. Among the spanners lies a pair of <b>wire cutters</b> with red handles.
+409|The full moon. It shines through the fog as if through frosted glass.
+410|The switch box is tied shut with wire.
+411|In the toolbox on the right you'll find something to cut through it.
+412|Wire cutters …
+413|Use them to cut the wire on the switch box.
+414|The switch box is open.
+415|Tap the switch box again and push the lever.
+416|From down here you can only see the sign through the fog.
+417|The ladder on the water tower is folded up. The laundry pole has a hook.
+418|The ladder is down.
+419|Climb the water tower. Something is hanging on the railing.
+420|Something is tucked into a column in the pavilion.
+421|Tap the pavilion.
+422|The upright piano has a letter lock.
+423|Lotte's drawing: the first box gets the letter that blinks once, the second box the one that blinks twice … Count them from up on the water tower.
+424|T blinks 1×, H 2×, L 3×, E 4×, O 5×. The code is T – H – L – E – O.
+425|Lotte has played the beginning. Now it's your turn.
+426|Play the notes from sheets 3, 4 and 5 – the primer tells you the colours.
+427|Yellow, light blue, dark blue, pink – purple, dark blue, light blue, yellow – orange, yellow, orange, red.
+428|The End
+429|With the last note the fog tears open. The sun rises over the lake, pink and golden, and the water lies perfectly still.<br><br>Lotte stands in the pavilion and waves to you. She smiles – and with every ray of sunlight she becomes a little more see-through, until there's only light left.<br><br>Inside the upright piano lies an old photo: two girls in front of the hotel, hand in hand. On the back, in a child's writing: <i>Lotte and Grete, summer 1958.</i><br><br>Grete. That was your grandmother's name.<br><br><img src="
+430|" alt="" style="display:block;width:62%;max-width:240px;margin:10px auto;transform:rotate(-3deg);box-shadow:0 6px 16px #000a">
+431|The end. Thank you for playing!
+432|The Hotel by the Misty Lake
+433|An abandoned hotel in the fog. A room key with your name on it. And a little girl who has been waiting for you since 1958.
+434|Tap things in the room to examine them.
+435|Fuse
+436|Piano primer
+437|Crank
+438|Candle
+439|Coal shovel
+440|Newspaper
+441|Paper spill
+442|Wire cutters
+443|Spooky
+444|Twelve hooks. A room key still hangs on most of them – <b>four hooks are empty</b>. There's no hook for Room 13 at all.
+445|Lotte has drawn in the mist with her finger: four little pictures, joined by arrows.
+446|The whole hotel in miniature – every room lovingly recreated. Top right: a room with a four-poster bed. <b>Room 13.</b>
+447|Rm.

@@ -1,0 +1,448 @@
+0|Moitié de dessin
+1|La moitié d'un dessin
+2|max-width:230px;margin:0 auto 10px
+3|Un dessin d'enfant aux crayons de cire, déchiré en plein milieu. Un tableau à clés – quatre crochets sont barrés en rouge. Une flèche part vers la droite … et s'arrête à la déchirure.
+4|Autre moitié
+5|L'autre moitié
+6|Une flèche qui part de la déchirure et montre un tiroir. En dessous, deux horloges. En haut, une fillette avec un nœud rouge dans les cheveux te sourit.
+7|Le dessin de Lotte
+8|margin:0 auto 10px
+9|Maintenant, l'image a un sens : les crochets barrés du tableau à clés mènent au tiroir. Et sous la flèche, il y a quatre horloges en rang – chacune indique une heure plus tardive que la précédente.
+10|Un vieux fusible à visser en porcelaine. Le point rouge le montre : il fonctionne.
+11|Clé d'horloge
+12|Une petite clé en laiton avec une poignée à ailettes. Une clé comme celle-ci va avec une grande horloge.
+13|Clé d'ascenseur
+14|Une lourde clé en laiton à bout carré, avec un pompon rouge. Pour le tableau de commande d'un ascenseur.
+15|Partition 1
+16|Une feuille de musique, écrite au crayon par une main d'enfant. Quatre notes – et dans le coin, un grand <b>1</b> rouge.
+17|Clé de boîte à musique
+18|Une minuscule clé de remontage en argent, avec une poignée en forme de cœur.
+19|La poupée de Lotte
+20|Une vieille poupée de porcelaine en robe bleu clair, avec un nœud rouge dans les cheveux – exactement comme Lotte dans le miroir. On l'a beaucoup aimée : ses genoux sont tout usés.
+21|Partition 2
+22|Encore les notes au crayon de Lotte. Dans le coin, un <b>2</b> rouge. Ça continue là où la feuille 1 s'arrête.
+23|La méthode de piano de Lotte
+24|Un cahier d'exercices pour enfants. Sur la première page, il y a huit notes, de bas en haut – et Lotte les a toutes coloriées au crayon. <b>Exactement des couleurs des pastilles sur les touches.</b>
+25|La manivelle du gramophone. Au bout, un carré.
+26|Allumettes
+27|Une vieille boîte d'allumettes. Il en reste encore quelques-unes.
+28|Un bout de bougie du lustre. La mèche est encore bonne.
+29|Bougie allumée
+30|La bougie brûle. Une petite lumière chaude.
+31|Touche (orange)
+32|Une touche de piano détachée. Sur l'ivoire, il y a une pastille <b>orange</b>.
+33|Touche (bleu clair)
+34|Une touche de piano détachée. Sur l'ivoire, il y a une pastille <b>bleu clair</b>.
+35|Touche (bleu foncé)
+36|Une touche de piano détachée. Sur l'ivoire, il y a une pastille <b>bleu foncé</b>.
+37|Partition 3
+38|Elle était dans le piano à queue. Un <b>3</b> rouge dans le coin. Ici, la chanson continue – personne n'a jamais joué ce passage.
+39|Perche à linge
+40|Une longue perche en bois avec un crochet en fer. Autrefois, on s'en servait pour descendre les cordes à linge trop hautes.
+41|Clé du hangar
+42|Une grosse clé en fer rouillée, avec un bout de corde attaché.
+43|Une vieille pelle à charbon. Vide.
+44|Pelle de charbon
+45|La pelle est pleine de charbon noir.
+46|Un vieux journal jauni d'octobre 1958. Sur la photo : l'hôtel, avec des drapeaux et des lumières.
+47|Une bande de journal roulée, qui brûle. Vite – elle ne tiendra pas longtemps !
+48|Partition 4
+49|Lissée par la calandre – et pas du tout effacée. Un <b>4</b> rouge dans le coin.
+50|Une vieille pince coupante aux poignées rouges. Parfaite pour couper du fil de fer.
+51|Le dernier dessin de Lotte
+52|En haut, l'enseigne lumineuse, en dessous cinq petites cases – comme les molettes du cadenas du piano droit. Sous chaque case, Lotte a dessiné de petits éclairs : sous la première <b>un</b>, sous la deuxième <b>deux</b> … jusqu'à <b>cinq</b>.
+53|Partition 5
+54|La dernière feuille, avec un <b>5</b> rouge. Au bout de la portée : une double barre. C'est ici que finit la chanson de Lotte.
+55|Le tableau à clés
+56|Le livre d'or
+57|<b>31 octobre 1958 – Arrivées</b><table style="border-collapse:collapse;margin:8px 0 10px;font-size:.95em">
+58|M. et Mme Albers
+59|Dr Kessler
+60|Mlle Ostrowski
+61|Famille Winter
+62|M. Brückner
+63|M. Lindqvist
+64|Famille Brandt, avec leurs filles Lotte et Grete
+65|<i>En dessous, écrit à la hâte :</i> « Brouillard et inondation ! Tous les clients sont priés de partir avant minuit. L'hôtel ferme. »<br><br>
+66|Brandt … C'est <b>ton</b> nom de famille.
+67|Le hall
+68|Chapitre 1
+69|Le brouillard. Si épais que les phares n'éclairent plus qu'un mur gris. Puis une secousse – et le moteur se tait.
+70|Au bord du lac se dresse un immense hôtel. Abandonné depuis des dizaines d'années. Et pourtant : il y a de la lumière dans le hall.
+71|La porte est ouverte. Des bougies vacillent sur le comptoir de la réception, comme si quelqu'un t'attendait. À côté de la sonnette, il y a une clé. Sur l'étiquette : « Chambre 13 – Brandt ».
+72|Ton nom.
+73|Derrière toi, la porte se referme. Tout doucement, quelque part dans la maison, un enfant rit.
+74|Où es-tu ? Touche les objets du hall pour les examiner.
+75|Les bords déchirés s'emboîtent parfaitement. Tu as maintenant <b>tout le dessin de Lotte</b>. Touche-le deux fois pour le regarder.
+76|Un fusible à remonter ? Non.
+77|Deux clés, deux serrures complètement différentes.
+78|Lotte n'a pas dessiné de fusible.
+79|Le lustre est allumé. Des centaines de cristaux projettent de petits points de lumière sur les murs.
+80|Un immense lustre, gris de poussière et de toiles d'araignée. Il est éteint.
+81|La clé d'ascenseur est bien trop grosse pour la minuscule serrure de l'horloge.
+82|L'horloge marche avec un balancier, pas à l'électricité.
+83|La porte vitrée de l'horloge est ouverte. Le balancier oscille de nouveau – tic … tac …
+84|Une grande horloge de parquet. Elle est arrêtée. Derrière la porte vitrée, sur le balancier, <b>quelque chose de métallique brille</b>. La porte est fermée à clé – une minuscule serrure.
+85|La porte est déjà ouverte.
+86|La petite clé entre. La porte vitrée s'ouvre – sur le balancier pend une <b>clé d'ascenseur</b> avec un pompon rouge. À peine l'as-tu décrochée que le balancier se met à osciller. L'horloge sonne … et sonne … <b>treize fois</b>.
+87|La clé d'ascenseur n'a rien à faire sur le tableau.
+88|Elle ne va sur aucun de ces crochets.
+89|Le tableau à clés derrière le comptoir.
+90|La voilà. Une fillette avec un nœud dans les cheveux, transparente comme le brouillard. Elle sourit – et disparaît.
+91|Seulement ton propre reflet. Mais pendant un instant, il y avait quelqu'un d'autre. Tu en es sûr.
+92|Un grand miroir au cadre doré. Le verre est terne et taché.
+93|Le comptoir de la réception, en bois sombre, rayé. Personne n'a accueilli de clients ici depuis des dizaines d'années.
+94|Le tiroir n'a pas de serrure – seulement quatre molettes à chiffres.
+95|Le tiroir du portier est vide.
+96|Le tiroir du portier
+97|Clic ! Le tiroir s'ouvre. Dedans : un <b>fusible</b> et une petite <b>clé d'horloge</b>.
+98|Le tiroir du portier de nuit. Au lieu d'une serrure : <b>quatre molettes</b> avec les nombres de 1 à 12 – comme les chambres du tableau à clés.
+99|Entre les dernières pages, il y a <b>une moitié de feuille</b>. Un des bords est déchiré.
+100|Le livre d'or. La dernière page date du 31 octobre 1958.
+101|Ding ! … Quelque part, un petit rire répond.
+102|Ding ! Le son résonne dans le hall vide. Personne ne vient.
+103|Tu tends la main vers la clé – et toutes les bougies vacillent d'un coup. Un rire, tout près. Et la clé a <b>disparu</b>. À sa place, il y a maintenant un <b>papier déchiré</b>.
+104|Tu prends le papier : la <b>moitié d'un dessin d'enfant</b>.
+105|Deux bougies, tout juste allumées. Qui a fait ça ?
+106|Un chandelier. La cire est encore molle.
+107|Il n'y a rien à remonter ici.
+108|Le boîtier à fusibles n'a pas de serrure.
+109|Le boîtier à fusibles bourdonne doucement. Le levier est sur MARCHE.
+110|Un boîtier à fusibles avec un grand levier. Dedans, trois emplacements pour des fusibles – <b>l'un est vide</b>. Tu peux abaisser le levier, mais sans le troisième fusible, tout reste noir.
+111|Tu abaisses le lourd levier. Un craquement, puis un bourdonnement – et le <b>lustre s'allume</b> ! Au-dessus de l'ascenseur, l'indicateur d'étage tressaille.
+112|Tu visses le fusible dans l'emplacement vide. Il tient. Maintenant, le <b>levier</b>.
+113|L'aiguille indique <b>RDC</b> – le rez-de-chaussée.
+114|L'indicateur d'étage. L'aiguille est tout en haut. La cabine est quelque part dans les étages.
+115|Bien trop petite pour le tableau de commande.
+116|Le fusible va dans le boîtier à fusibles.
+117|La cabine est là. Lambrissée, une petite lampe allumée. Il n'y a pas de clé dans le <b>tableau de commande</b> – « Réservé au liftier ».
+118|Un vieil ascenseur à grille pliante. Derrière, seulement la cage sombre. Sans électricité, rien ne bouge ici.
+119|La grille est fermée, la cage vide. La cabine est en haut. À côté de la grille, il y a un <b>bouton d'appel</b>.
+120|Le tableau de commande est dans la cabine – et elle est encore en haut.
+121|Le tableau de commande est dans la cabine. Et sans électricité, elle ne va nulle part.
+122|Tu mets la clé dans le tableau et tu la tournes. La grille se ferme, la cabine démarre d'une secousse – vers le haut. Quelque chose est posé par terre : la <b>clé de la chambre 13</b>. Et une <b>partition</b>.
+123|La cabine est déjà là.
+124|Tu appuies sur le bouton d'appel. Rien. Pas de courant.
+125|La cabine arrive …
+126|Grondements, grincements – puis la cabine s'arrête. La grille pliante s'ouvre.
+127|Tu appuies sur le bouton d'appel. Tout en haut de la cage, quelque chose se met à gronder …
+128|Un chariot à bagages avec de vieilles valises. Sur l'une d'elles, une étiquette passée : « Venise 1957 ». Les valises sont vides – les clients sont partis sans elles.
+129|Un fauteuil en velours rose passé. Il y a un petit creux dans l'assise – comme si un enfant venait tout juste de s'y asseoir.
+130|Un porte-parapluies avec des parapluies noirs pour hommes. Et tout au fond, un petit parapluie rouge d'enfant.
+131|Il y a quelque chose avec ton nom sur le comptoir.
+132|Touche la clé à côté de la sonnette.
+133|Là où était la clé, il y a maintenant autre chose.
+134|Prends le papier sur le comptoir.
+135|Ce n'est que la moitié d'un dessin. Où pourrait être l'autre moitié ?
+136|Regarde dans le livre d'or sur le comptoir.
+137|Deux moitiés …
+138|Combine les deux moitiés dans l'inventaire.
+139|Lotte a dessiné comment ouvrir le tiroir.
+140|Quels crochets du tableau à clés sont vides ? Et dans quel ordre ces clients sont-ils arrivés ? C'est écrit dans le livre d'or.
+141|Les crochets vides sont 2, 8, 9 et 11. Triés par heure d'arrivée : 9 – 2 – 11 – 8.
+142|Quelque chose brille dans l'horloge.
+143|Ouvre la porte vitrée de l'horloge avec la clé d'horloge.
+144|Pas d'ascenseur sans électricité.
+145|Il manque un fusible dans le boîtier à côté de l'ascenseur.
+146|Le fusible est en place.
+147|Touche le boîtier à fusibles et abaisse le levier.
+148|La cabine est en haut.
+149|Appuie sur le bouton d'appel à droite de l'ascenseur.
+150|La cabine est là. Le tableau veut une clé.
+151|Utilise la clé d'ascenseur sur l'ascenseur.
+152|Chapitre 1 terminé
+153|L'ascenseur s'arrête au premier étage. Un long couloir, du papier peint rose, et tout au bout une porte avec un <b>13</b> doré.<br><br>La clé entre. Quand tu entres, tu entends un rire derrière toi – et la porte se referme.<br><br>La partition dans ta main est couverte d'une écriture d'enfant. Une chanson. Seulement le début.
+154|Le miroir embué
+155|La maison de poupée
+156|La petite chambre 13 : lit à baldaquin, armoire, commode – tout comme ici.
+157|Une minuscule salle de bal avec un piano à queue noir. Le couvercle est ouvert.
+158|Le hall en miniature. De minuscules clés pendent au tableau.
+159|La cave : une chaudière en cuivre, des cordes à linge pleines de draps, une calandre.
+160|Le toit : un château d'eau et une enseigne lumineuse avec plein de petites ampoules.
+161|Les mini-rideaux sont ouverts.
+162|Tu ouvres les minuscules rideaux – et derrière toi, du tissu bruisse. <b>Les vrais rideaux</b> s'écartent ! Le clair de lune entre dans la chambre.
+163|Un minuscule lit à baldaquin avec une couverture en dentelle. Il est vide – comme s'il y manquait quelqu'un.
+164|Tu couches la poupée de Lotte dans le petit lit à baldaquin. Elle y tient parfaitement. Un rire heureux – et derrière toi, <b>la porte de la chambre s'ouvre d'un coup</b>.
+165|Chambre 13
+166|Chapitre 2
+167|Chambre 13. Derrière toi, la porte se referme – et de l'intérieur, elle n'a pas de serrure.
+168|Une bougie brûle sur la table de nuit. Le lit à baldaquin est fait, comme si quelqu'un venait de lisser la couverture.
+169|Et sur la table, il y a une maison de poupée. Elle ressemble exactement à l'hôtel.
+170|C'est ici que Lotte habitait. Regarde autour de toi.
+171|La poupée n'a pas de mécanisme.
+172|Une clé et une partition – ça ne donne rien.
+173|Bien trop petite – et de toute façon, cette porte n'a pas de serrure à l'intérieur.
+174|La poupée ne veut pas sortir. Elle veut rentrer à la maison.
+175|La porte est fermée. La poignée ne bouge pas – comme si quelqu'un la tenait de l'autre côté. Un signe est gravé en haut du chambranle :
+176|Lotte ! Elle te sourit à travers la buée et pose un doigt sur le miroir …
+177|Les dessins de Lotte sont dans la buée du miroir.
+178|Un miroir ovale au cadre doré. Dedans, seulement ton propre visage – pâle à la lueur de la bougie.
+179|La poupée ne rentre pas dans la boîte à musique.
+180|La boîte à musique s'est arrêtée. La petite danseuse est immobile.
+181|Une boîte à musique en bois avec des roses peintes. Devant, il y a un petit trou pour une clé de remontage.
+182|Lotte est partie. Mais le miroir reste embué – et dedans, il y a des <b>dessins</b>, tracés avec le doigt.
+183|Tu remontes la boîte à musique. Une douce mélodie s'élève – la mélodie de ta partition ! Le miroir au-dessus s'embue de l'intérieur … et dedans apparaît <b>une fillette</b>.
+184|Une cheminée froide. De vieilles cendres dans la grille, rien d'autre.
+185|Une table de nuit avec une bougie allumée. Le tiroir est vide. Un signe est gravé sur le devant :
+186|Un lit à baldaquin avec une couverture en dentelle et des rideaux roses tout autour. Un signe est gravé dans le montant du lit :
+187|Sous le lit, il fait noir comme dans un four. La lumière de la bougie n'arrive pas jusque-là – et tu préfères ne pas mettre la main dans le noir.
+188|Maintenant, le clair de lune arrive sous le lit. Quelque chose y brille : une minuscule <b>clé de remontage</b> avec une poignée en cœur.
+189|Sous le lit, il n'y a plus que de la poussière.
+190|La valise n'a pas de serrure – seulement quatre molettes avec des signes.
+191|La valise d'enfant de Lotte est ouverte et vide.
+192|La valise d'enfant de Lotte
+193|Clic – le couvercle s'ouvre ! Dedans, il y a <b>la poupée de Lotte</b> et une <b>partition</b>.
+194|Une petite valise d'enfant. Au lieu de chiffres, les quatre molettes du cadenas ont des <b>signes</b>.
+195|Dehors, du brouillard et la pleine lune. Au clair de lune, tu vois : un signe est gravé dans la poignée de la fenêtre :
+196|De lourds rideaux de velours. Ils ne bougent pas d'un centimètre – comme s'ils étaient cousus. La fenêtre doit être derrière.
+197|Une commode. Les tiroirs sont vides. Un signe est gravé sur le devant :
+198|Une grande armoire. Dedans, seulement des cintres vides – et une petite robe rouge d'enfant. Un signe est gravé sur la porte :
+199|La maison de poupée n'a pas de mécanisme.
+200|Tu ouvres la façade de la maison de poupée.
+201|Une vieille table couverte de toiles d'araignée. Seule la maison de poupée est toute propre – comme si quelqu'un l'époussetait chaque jour.
+202|Il fait très sombre ici. Peut-être que la lumière du dehors aiderait.
+203|Les vrais rideaux sont coincés. Mais dans la maison de poupée, il y a une chambre qui ressemble exactement à celle-ci …
+204|Ouvre la maison de poupée et tire les mini-rideaux de la petite chambre 13.
+205|Le clair de lune arrive maintenant sous le lit.
+206|Regarde sous le lit.
+207|Une petite clé avec une poignée en cœur …
+208|Remonte avec elle la boîte à musique sur la cheminée.
+209|Attends un instant. Regarde dans le miroir.
+210|Lotte apparaît dans le miroir. Elle va bientôt disparaître.
+211|Lotte t'a dessiné quelque chose dans le miroir.
+212|Regarde les dessins dans le miroir. Puis cherche les signes gravés sur exactement ces meubles-là.
+213|Fenêtre : lune – lit : étoile – armoire : oiseau – porte : clé. Règle la valise comme ça.
+214|La poupée doit aller au lit. Mais dans lequel ?
+215|Couche la poupée dans le petit lit à baldaquin de la maison de poupée.
+216|Chapitre 2 terminé
+217|La porte de la chambre 13 est ouverte. Dans le couloir, les appliques s'allument – l'une après l'autre, jusqu'au grand escalier. Comme si quelqu'un voulait te montrer le chemin.<br><br>D'en bas, de la salle de bal, monte une seule note de piano.
+218|Il manque une touche ici.
+219|Hum. Ça ne ressemble pas à la chanson de Lotte. Recommence depuis le début.
+220|Le piano à queue
+221|Toutes les touches sont là. Touche les touches pour jouer. Après huit notes, tu entendras si c'était la chanson de Lotte.
+222|Il manque trois touches blanches – à leur place, des trous sombres. Sur les autres touches, il y a des pastilles de couleur.
+223|La dernière note s'est à peine éteinte que des <b>mains invisibles</b> se mettent à jouer – doucement, très prudemment. Lotte ! Puis le couvercle du piano s'ouvre, et dedans il y a la <b>partition 3</b>. Au fond de la scène, la porte étroite grince.
+224|La salle de bal
+225|Chapitre 3
+226|Tu suis les lampes vacillantes jusqu'en bas du grand escalier.
+227|Les portes de la salle de bal sont entrouvertes. Dedans : clair de lune, poussière, un piano à queue noir.
+228|Quand tu entres, quelqu'un frappe une seule touche. Puis le silence. Il n'y a personne.
+229|La salle de bal. C'est ici que Lotte voulait jouer sa chanson.
+230|Tu allumes la bougie. Une petite lumière chaude. Tu remets les allumettes dans ta poche.
+231|On ne peut rien allumer avec ça.
+232|Une bougie à manivelle ? Pas vraiment.
+233|Pose-les côte à côte – la méthode indique quelle couleur va avec quelle note.
+234|Le lustre est bien trop haut. Mais la corde doit bien finir quelque part …
+235|Un immense lustre, gris de poussière. Entre les cristaux, quelque chose de blanc brille – mais il est bien trop haut.
+236|Le lustre pend juste au-dessus du parquet. Quelques cristaux tintent doucement.
+237|Entre les cristaux, il y a une <b>touche de piano</b> avec une pastille bleu clair ! Et tu peux retirer un <b>bout de bougie</b> de son support.
+238|Le treuil a besoin d'une manivelle, pas de lumière.
+239|La corde est entièrement déroulée.
+240|Un treuil en fer. La corde monte jusqu'au plafond – jusqu'au lustre. La manivelle manque, seul un <b>carré</b> dépasse.
+241|La manivelle s'emboîte parfaitement sur le carré. En grinçant, la corde se déroule – et le lustre <b>descend</b>, petit à petit, jusqu'à pendre juste au-dessus du sol.
+242|Le gramophone est muet – le ressort est cassé, et c'est toi qui as la manivelle.
+243|Un gramophone. Tu tournes la manivelle, mais à l'intérieur ça craque seulement : le ressort est cassé. La <b>manivelle</b> s'enlève – tu la prends avec toi.
+244|Une petite table au plateau de marbre, couverte de toiles d'araignée.
+245|Le frac du chef d'orchestre. Les poches sont vides.
+246|Un frac comme en portent les chefs d'orchestre. Dans la poche : une <b>touche de piano</b> avec une pastille orange – et une boîte d'<b>allumettes</b>.
+247|Le piano à queue n'a rien à tourner.
+248|Pas de place pour une bougie – et de la cire sur le piano ? Mieux vaut pas.
+249|Le piano à queue se tait maintenant. Mais il résonne encore.
+250|Un piano à queue noir. Le couvercle est ouvert.
+251|La touche s'enclenche dans son trou. ({0} sur 3)
+252|Clic – la dernière touche est en place ! Le piano à queue est de nouveau complet.
+253|Le banc de piano est vide.
+254|Tu soulèves l'assise du banc de piano. Dedans, il y a un livre pour enfants : <b>la méthode de piano de Lotte</b>.
+255|De hautes fenêtres. Dehors, le brouillard glisse sur le lac, la lune brille à travers.
+256|Tu écartes le lourd rideau de velours. Derrière : <b>rien que du noir</b>.
+257|La bougie n'est même pas allumée.
+258|Une allumette ne brûle que quelques secondes. Il te faut quelque chose qui éclaire plus longtemps.
+259|La bougie vacille sur la scène. Une chaise d'enfant, un pupitre – et au fond, une porte étroite.
+260|La scène est plongée dans le noir. Tu ne vois même pas le plancher.
+261|Tu poses la bougie allumée au bord de la scène. Sa lumière va jusqu'au fond : une <b>petite chaise</b>, un pupitre, une <b>porte</b> étroite.
+262|Une chaise d'enfant. C'est ici que Lotte s'asseyait pour écouter l'orchestre.
+263|Sous la petite chaise, il y a la dernière <b>touche de piano</b> – avec une pastille bleu foncé.
+264|La porte est ouverte.
+265|Une porte étroite sans poignée et sans serrure. Un petit <b>piano à queue</b> est gravé dans le bois.
+266|Un pupitre à la taille d'un enfant. Vide.
+267|Il manque trois touches au piano à queue. Lotte les a cachées dans la salle.
+268|Fouille les poches du frac sur le portemanteau.
+269|Tout en haut, sur le lustre, quelque chose brille.
+270|Le lustre pend à une corde, la corde à un treuil. Et le treuil a besoin d'une manivelle – le gramophone en a une.
+271|La manivelle ne va pas seulement sur le gramophone.
+272|Utilise la manivelle sur le treuil, au mur de droite.
+273|Le lustre est descendu.
+274|Touche le lustre.
+275|Et derrière le rideau de scène ?
+276|Ouvre le rideau de scène.
+277|Il fait noir comme dans un four sur la scène.
+278|Combine la bougie avec les allumettes.
+279|La bougie brûle.
+280|Pose la bougie allumée sur la scène.
+281|À la lueur de la bougie, tu vois une petite chaise.
+282|Regarde la chaise d'enfant sur la scène.
+283|Tu as les trois touches.
+284|Mets les touches dans le piano à queue.
+285|Quand on apprend le piano, on a un cahier d'exercices.
+286|Regarde dans le banc de piano.
+287|La chanson de Lotte est sur tes partitions 1 et 2.
+288|La méthode de piano montre quelle note va avec quelle couleur. Joue les huit notes de la feuille 1, puis de la feuille 2.
+289|Couleurs : jaune, bleu clair, bleu foncé, bleu clair – jaune, orange, rouge, orange.
+290|Chapitre 3 terminé
+291|Les dernières notes flottent encore dans l'air quand la porte étroite s'ouvre au fond de la scène. Derrière, un escalier de service raide descend. De l'air chaud et humide monte – ça sent le savon et le charbon.<br><br>Lotte a joué avec toi. Et dans le piano, il y avait la <b>partition 3</b> : le passage de la chanson que personne n'a jamais entendu.
+292|Les cadrans de la chaudière
+293|La chaudière fonctionne. À gauche la <b>pression</b>, à droite la <b>température</b>.
+294|À gauche la pression, à droite la température. Les deux aiguilles sont à zéro – la chaudière est froide.
+295|Le carnet du chauffeur
+296|<i>Registre de la chaudière – Grand Hôtel</i><br><br>29.10.1958 – Chaudière nettoyée.<br>30.10.1958 – La calandre coince encore. À huiler.<br><b>31.10.1958 – Nouveau code pour le monte-linge : d'abord la pression, puis la température. À lire sur les cadrans quand le feu est à fond.</b><br><br>En dessous, d'une écriture d'enfant maladroite : <i>Lotte était là !</i> et un petit cœur.
+297|La grille du monte-linge s'écarte. Tu montes dedans, la chaîne cliquette – et ça part <b>vers le haut</b>.
+298|La buanderie
+299|Chapitre 4
+300|L'escalier étroit descend à la cave. Il fait chaud ici, humide, et ça sent le savon.
+301|La buanderie de l'hôtel : une chaudière en cuivre, une vieille calandre, des draps sur une corde – comme si le dernier jour de lessive datait d'hier.
+302|Derrière toi, la porte de l'escalier se referme. Quelque part entre les draps, quelqu'un rit.
+303|La buanderie. Tout à droite, au mur : un petit monte-linge.
+304|Tu roules le journal en une torsade bien serrée et tu l'allumes avec la dernière allumette. Une <b>torche de papier</b> – elle brûle !
+305|Du journal sur la pelle, ça ne sert à rien. Va d'abord chercher du charbon.
+306|Le charbon ne prend pas feu si facilement. Il te faut quelque chose qui brûle bien.
+307|D'abord le charbon dans la chaudière – ensuite on allume.
+308|Une longue <b>perche à linge</b> avec un crochet. Tu la prends avec toi.
+309|La pelle est vide. Va d'abord chercher du charbon.
+310|Le journal ne s'enflamme pas tout seul.
+311|Une allumette dans une chaudière froide pleine de rien ? D'abord du charbon, ensuite de quoi l'allumer.
+312|Tu fouilles le foyer vide avec la perche. Il n'y a rien.
+313|Le feu crépite, la chaudière bourdonne. En haut, la vapeur siffle par la soupape.
+314|Il y a du charbon dans le foyer. Il ne manque plus que de quoi l'allumer.
+315|Une immense chaudière en cuivre. Le foyer, en bas, est froid et vide.
+316|Tu ouvres la porte du foyer et tu y verses le charbon. Tu poses la pelle dans le coin.
+317|La torche de papier brûle – mais dans le foyer vide, le feu n'a rien à quoi s'accrocher. D'abord du charbon !
+318|Tu approches la torche enflammée du charbon. D'abord ça crépite, puis <b>un feu s'embrase</b> ! La chaudière se met à bourdonner, en haut la vapeur siffle.
+319|Un carnet usé pend à un clou sur la chaudière.
+320|Les aiguilles ne sont plus à zéro.
+321|Deux cadrans ronds au-dessus de la chaudière.
+322|Tu prends la <b>pelle à charbon</b>.
+323|Il n'y a que du linge sur la corde.
+324|Les draps pendent bas maintenant. Ils sentent le savon – et juste un tout petit peu la rose.
+325|Une corde à linge, tout en haut sous le plafond. Entre les draps pend une <b>veste de travail</b> sombre. Bien trop haut pour l'attraper.
+326|La corde est déjà descendue.
+327|Tu accroches la perche à la corde et tu la tires vers le bas. La veste glisse dans tes bras – dans la poche, une <b>clé rouillée</b> tinte. Et derrière un drap … une petite ombre avec un nœud dans les cheveux.
+328|La porte est encore fermée.
+329|La porte est fermée à clé.
+330|Le hangar à bateaux : de l'eau noire, une vieille barque, du brouillard – et un tas de <b>charbon</b> sur les planches.
+331|Une vieille porte en bois avec un cadenas. Derrière, tu entends l'eau clapoter doucement.
+332|Le cadenas grince – puis il s'ouvre. Derrière la porte : le <b>hangar à bateaux</b>. Du brouillard, l'eau noire du lac, une barque. Et sur les planches, un tas de <b>charbon</b>.
+333|Tu remplis la pelle de <b>charbon</b>.
+334|La grille ne bouge pas – elle est fermée à clé.
+335|La grille est ouverte. Mais quelque chose t'attend encore ici en bas – Lotte ne te laisse pas encore partir.
+336|Le monte-linge
+337|Clic – le cadenas est ouvert ! Mais avant que tu montes : la calandre cliquette – comme si quelqu'un voulait encore te montrer quelque chose.
+338|Clic – le cadenas est ouvert ! Mais derrière les draps, quelqu'un rit doucement. Quelque chose t'attend encore ici en bas.
+339|Un petit monte-linge à grille pliante – juste assez grand pour une personne. Sur la grille : un cadenas à <b>quatre molettes à chiffres</b>.
+340|La calandre est immobile. Le drap est soigneusement plié sur la planche.
+341|Une grande calandre à vapeur. Un drap est coincé entre les rouleaux. Sans vapeur, rien ne bouge ici.
+342|Avec la vapeur, les rouleaux tournent ! Le drap glisse dehors et se plie – et dedans, bien repassée : la <b>partition 4</b>.
+343|Rien que de vieux journaux. Un seul suffit.
+344|Dans le panier à linge, il y a une pile de vieux journaux. Tu en prends un.
+345|Une bouche d'évacuation dans le sol. Tout au fond, l'eau du lac gargouille.
+346|La veste sur la corde pend bien trop haut.
+347|Dans le coin de gauche, une longue perche à crochet est appuyée contre le mur.
+348|Avec le crochet, tu peux atteindre la corde.
+349|Utilise la perche à linge sur la corde à linge.
+350|Une clé rouillée …
+351|Ouvre avec elle la porte en bois du fond.
+352|Il y a du charbon dans le hangar à bateaux. Avec quoi vas-tu le chercher ?
+353|Prends la pelle appuyée contre la chaudière.
+354|La pelle est prête.
+355|Utilise la pelle à la porte ouverte du hangar.
+356|Une pelle pleine de charbon.
+357|Verse le charbon dans la chaudière.
+358|Le charbon ne brûle pas tout seul. Il te faut de quoi l'allumer.
+359|Il y a de vieux journaux dans le panier à linge.
+360|Journal et allumettes …
+361|Combine le journal avec les allumettes.
+362|Le papier brûle – vite !
+363|Mets la torche de papier dans la chaudière.
+364|La chaudière fait de la vapeur. Qu'est-ce qui marche à la vapeur ici ?
+365|Regarde la calandre.
+366|Le monte-linge a un cadenas à chiffres.
+367|Lis le carnet du chauffeur sur la chaudière. Puis regarde les cadrans.
+368|Pression 12, température 85 : le code est 1 – 2 – 8 – 5.
+369|Chapitre 4 terminé
+370|Le monte-linge monte en cliquetant, étage après étage. Autrefois, il portait le linge propre sur le toit, pour qu'il sèche au vent.<br><br>Puis il s'arrête. L'air froid de la nuit, le brouillard – et quelque part au-dessus de toi, une enseigne rouge luit faiblement.
+371|Sur le château d'eau
+372|Au-dessus du brouillard, tu vois l'enseigne très nettement. Les lettres sont allumées – mais l'une après l'autre, elles <b>clignotent</b>. Regarde bien.
+373|Ici en haut, tu es au-dessus du brouillard. Devant toi, l'enseigne lumineuse en sort – éteinte.
+374|Une feuille s'était prise dans la rambarde : la <b>partition 5</b> – la dernière !
+375|Avant que tu touches une touche, les touches s'abaissent toutes seules : <b>Lotte joue le début</b>. Puis elle s'arrête – et t'attend.
+376|Pour la première fois, la chanson de Lotte résonne <b>en entier</b> – jusqu'à la dernière note. À côté de toi, sur le banc, une fillette au nœud rouge joue avec toi. Elle rit.
+377|La terrasse sur le toit
+378|Chapitre 5
+379|Le monte-linge s'arrête tout en haut. Tu es sur le toit de l'hôtel – en plein brouillard.
+380|Un kiosque à musique plein de roses, un vieux château d'eau, une immense enseigne lumineuse. Dans le kiosque, il y a un petit piano, un piano droit.
+381|La chanson de Lotte a cinq parties. Tu en as quatre. Quelque part ici en haut, il doit y avoir la fin.
+382|Le toit. C'est ici que Lotte voulait finir de jouer sa chanson.
+383|Tu ne fabriques rien d'utile avec ça.
+384|Un kiosque à musique en fer blanc, couvert de roses. La lampe à l'intérieur est allumée – qui l'a allumée ?
+385|Un kiosque à musique en fer blanc. Un <b>dessin d'enfant</b> est coincé contre l'une des colonnes. Le dernier de Lotte.
+386|Le cadenas est en laiton – avec la pince, tu ne ferais qu'abîmer le piano.
+387|La force ne sert à rien ici.
+388|Le piano droit
+389|À toi : continue là où Lotte s'est arrêtée. Après douze notes, tu entendras si c'est juste.
+390|Le piano droit se tait. La chanson a été jouée jusqu'au bout.
+391|Le piano droit est ouvert.
+392|Le cadenas s'ouvre. Tu soulèves le couvercle du clavier – sur les touches, il y a les mêmes pastilles de couleur qu'en bas, dans la salle de bal.
+393|Un petit piano droit. Le couvercle du clavier est fermé – par un cadenas à <b>cinq molettes à lettres</b> : H, O, T, E, L.
+394|L'enseigne brille en rouge. Certaines lettres clignotent – mais d'ici en bas, à travers le brouillard, tu ne vois pas lesquelles.
+395|Une immense enseigne lumineuse : <b>HOTEL</b>. Des centaines d'ampoules – toutes éteintes.
+396|Il n'y a pas de fil de fer ici.
+397|Un grand château d'eau en bois. L'échelle en fer est <b>relevée</b> – le barreau le plus bas pend loin au-dessus de ta tête.
+398|Tu montes à l'échelle, barreau après barreau – jusqu'au-dessus du brouillard.
+399|L'échelle est déjà descendue.
+400|Tu accroches la perche à linge au barreau le plus bas et tu tires. Dans un grand fracas, l'<b>échelle</b> glisse vers le bas.
+401|Le fil de fer est trop serré. Il te faut quelque chose pour le couper.
+402|Le levier est en haut. Le boîtier bourdonne doucement.
+403|Un boîtier électrique. Sa porte est attachée avec un gros <b>fil de fer</b> – très serré, enroulé de nombreuses fois.
+404|Tu pousses le lourd levier vers le haut. Un craquement, un bourdonnement – et derrière toi <b>l'enseigne lumineuse</b> s'allume, rouge dans le brouillard.
+405|Le fil de fer est déjà coupé.
+406|Clac – clac – clac. Le fil de fer tombe, la porte du boîtier s'ouvre. Maintenant, le <b>levier</b>.
+407|Des clés à molette, une boîte, un chiffon. Plus rien dont tu aies besoin.
+408|Une caisse à outils rouillée. Entre les clés à molette, il y a une <b>pince coupante</b> aux poignées rouges.
+409|La pleine lune. Elle brille à travers le brouillard comme à travers du verre dépoli.
+410|Le boîtier électrique est attaché avec du fil de fer.
+411|Dans la caisse à outils à droite, tu trouveras de quoi le couper.
+412|Une pince coupante …
+413|Coupe avec elle le fil de fer du boîtier électrique.
+414|Le boîtier électrique est ouvert.
+415|Touche encore une fois le boîtier électrique et pousse le levier.
+416|D'ici en bas, tu ne vois l'enseigne qu'à travers le brouillard.
+417|L'échelle du château d'eau est relevée. La perche à linge a un crochet.
+418|L'échelle est descendue.
+419|Monte sur le château d'eau. Quelque chose est accroché à la rambarde.
+420|Quelque chose est coincé contre une colonne du kiosque.
+421|Touche le kiosque.
+422|Le piano droit a un cadenas à lettres.
+423|Le dessin de Lotte : dans la première case va la lettre qui clignote une fois, dans la deuxième celle qui clignote deux fois … Compte-les du haut du château d'eau.
+424|T clignote 1×, H 2×, L 3×, E 4×, O 5×. Le code est T – H – L – E – O.
+425|Lotte a joué le début. À toi maintenant.
+426|Joue les notes des feuilles 3, 4 et 5 – la méthode te donne les couleurs.
+427|Jaune, bleu clair, bleu foncé, rose – violet, bleu foncé, bleu clair, jaune – orange, jaune, orange, rouge.
+428|La fin
+429|Avec la dernière note, le brouillard se déchire. Au-dessus du lac, le soleil se lève, rose et doré, et l'eau est parfaitement calme.<br><br>Lotte est dans le kiosque et te fait signe. Elle sourit – et à chaque rayon de soleil, elle devient un peu plus transparente, jusqu'à ce qu'il ne reste que la lumière.<br><br>Dans le piano droit, il y a une vieille photo : deux fillettes devant l'hôtel, main dans la main. Au dos, d'une écriture d'enfant : <i>Lotte et Grete, été 1958.</i><br><br>Grete. C'était le prénom de ta grand-mère.<br><br><img src="
+430|" alt="" style="display:block;width:62%;max-width:240px;margin:10px auto;transform:rotate(-3deg);box-shadow:0 6px 16px #000a">
+431|Fin. Merci d'avoir joué !
+432|L'Hôtel du lac des Brumes
+433|Un hôtel abandonné dans le brouillard. Une clé de chambre à ton nom. Et une petite fille qui t'attend depuis 1958.
+434|Touche les objets de la pièce pour les examiner.
+435|Fusible
+436|Méthode de piano
+437|Manivelle
+438|Bougie
+439|Pelle à charbon
+440|Journal
+441|Torche de papier
+442|Pince coupante
+443|Frissons
+444|Douze crochets. Une clé de chambre pend encore à la plupart d'entre eux – <b>quatre crochets sont vides</b>. Il n'y a pas du tout de crochet pour la chambre 13.
+445|Lotte a dessiné avec le doigt dans la buée : quatre petits dessins, reliés par des flèches.
+446|Tout l'hôtel en miniature – chaque pièce reproduite avec amour. En haut à droite : une chambre avec un lit à baldaquin. <b>La chambre 13.</b>
+447|Ch.

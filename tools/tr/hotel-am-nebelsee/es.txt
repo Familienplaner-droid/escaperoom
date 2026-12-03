@@ -1,0 +1,448 @@
+0|Medio dibujo
+1|Medio dibujo
+2|max-width:230px;margin:0 auto 10px
+3|Un dibujo infantil hecho con ceras, roto justo por la mitad. Un tablero de llaves – cuatro ganchos están tachados en rojo. Una flecha va hacia la derecha … y termina en la rotura.
+4|La otra mitad
+5|La otra mitad
+6|Una flecha que empieza en la rotura y señala un cajón. Debajo, dos relojes. Arriba, una niña con un lazo rojo en el pelo te sonríe.
+7|El dibujo de Lotte
+8|margin:0 auto 10px
+9|Ahora tiene sentido: los ganchos tachados del tablero de llaves llevan al cajón. Y debajo de la flecha hay cuatro relojes en fila – cada uno marca una hora más tarde que el anterior.
+10|Un viejo fusible de rosca de porcelana. El punto rojo lo indica: funciona.
+11|Llave del reloj
+12|Una pequeña llave de latón con mango de alas. Una llave así es de un reloj grande.
+13|Llave del ascensor
+14|Una pesada llave de latón con punta cuadrada y una borla roja. Para el panel de mando de un ascensor.
+15|Partitura 1
+16|Una hoja de música escrita a lápiz por la mano de un niño. Cuatro notas – y en la esquina, un gran <b>1</b> rojo.
+17|Llave de la caja de música
+18|Una diminuta llave de cuerda de plata, con mango en forma de corazón.
+19|La muñeca de Lotte
+20|Una vieja muñeca de porcelana con vestido azul claro y un lazo rojo en el pelo – igual que Lotte en el espejo. La han querido mucho: tiene las rodillas muy gastadas.
+21|Partitura 2
+22|Otra vez las notas a lápiz de Lotte. En la esquina, un <b>2</b> rojo. Sigue donde termina la hoja 1.
+23|El método de piano de Lotte
+24|Un libro de ejercicios para niños. En la primera página hay ocho notas, de abajo arriba – y Lotte ha coloreado cada una con lápices de colores. <b>Justo con los colores de las pegatinas de las teclas.</b>
+25|La manivela del gramófono. En la punta, un extremo cuadrado.
+26|Cerillas
+27|Una vieja caja de cerillas. Todavía quedan algunas.
+28|Un cabo de vela de la lámpara de araña. La mecha aún está bien.
+29|Vela encendida
+30|La vela arde. Una lucecita cálida.
+31|Tecla (naranja)
+32|Una tecla de piano suelta. Sobre el marfil hay un punto <b>naranja</b>.
+33|Tecla (azul claro)
+34|Una tecla de piano suelta. Sobre el marfil hay un punto <b>azul claro</b>.
+35|Tecla (azul oscuro)
+36|Una tecla de piano suelta. Sobre el marfil hay un punto <b>azul oscuro</b>.
+37|Partitura 3
+38|Estaba dentro del piano de cola. Un <b>3</b> rojo en la esquina. Aquí sigue la canción – esta parte no la ha tocado nunca nadie.
+39|Vara de tender
+40|Una larga vara de madera con un gancho de hierro. Antes se usaba para bajar los tendederos altos.
+41|Llave del cobertizo
+42|Una llave de hierro grande y oxidada, con un trozo de cuerda atado.
+43|Una vieja pala de carbón. Vacía.
+44|Pala con carbón
+45|La pala está llena de carbón negro.
+46|Un viejo periódico amarillento de octubre de 1958. En la foto: el hotel, con banderas y luces.
+47|Una tira de periódico enrollada que arde. ¡Rápido, no dura mucho!
+48|Partitura 4
+49|Bien planchada por la calandria – y sin una sola mancha. Un <b>4</b> rojo en la esquina.
+50|Unos viejos alicates de corte con mangos rojos. Sirven para cortar alambre.
+51|El último dibujo de Lotte
+52|Arriba, el letrero luminoso; debajo, cinco casillas – como las ruedas del candado del piano vertical. Debajo de cada casilla, Lotte ha dibujado destellos: debajo de la primera <b>uno</b>, debajo de la segunda <b>dos</b> … hasta <b>cinco</b>.
+53|Partitura 5
+54|La última hoja, con un <b>5</b> rojo. Al final del pentagrama: una doble barra. Aquí termina la canción de Lotte.
+55|El tablero de llaves
+56|El libro de huéspedes
+57|<b>31 de octubre de 1958 – Llegadas</b><table style="border-collapse:collapse;margin:8px 0 10px;font-size:.95em">
+58|Sr. y Sra. Albers
+59|Dr. Kessler
+60|Srta. Ostrowski
+61|Familia Winter
+62|Sr. Brückner
+63|Sr. Lindqvist
+64|Familia Brandt, con sus hijas Lotte y Grete
+65|<i>Debajo, escrito con prisa:</i> «¡Niebla e inundación! Se ruega a todos los huéspedes que se marchen antes de medianoche. El hotel cierra.»<br><br>
+66|Brandt … Ese es <b>tu</b> apellido.
+67|El vestíbulo
+68|Capítulo 1
+69|Niebla. Tan espesa que los faros solo iluminan una pared gris. Luego una sacudida – y el motor se calla.
+70|A orillas del lago se alza un hotel enorme. Abandonado desde hace décadas. Y sin embargo: en el vestíbulo hay luz.
+71|La puerta está abierta. Unas velas parpadean en el mostrador de recepción, como si alguien te estuviera esperando. Junto al timbre hay una llave. En la etiqueta: «Habitación 13 – Brandt».
+72|Tu nombre.
+73|Detrás de ti, la puerta se cierra. Muy bajito, en algún lugar de la casa, se ríe un niño.
+74|¿Dónde estás? Toca las cosas del vestíbulo para examinarlas.
+75|Los bordes rotos encajan perfectamente. Ahora tienes <b>el dibujo completo de Lotte</b>. Tócalo dos veces para mirarlo.
+76|¿Un fusible al que se le da cuerda? No.
+77|Dos llaves, dos cerraduras completamente distintas.
+78|Lotte no dibujó ningún fusible.
+79|La lámpara de araña está encendida. Cientos de cristales lanzan puntitos de luz sobre las paredes.
+80|Una enorme lámpara de araña, gris de polvo y telarañas. Está apagada.
+81|La llave del ascensor es demasiado grande para la diminuta cerradura del reloj.
+82|El reloj funciona con péndulo, no con electricidad.
+83|La puerta de cristal del reloj de pie está abierta. El péndulo vuelve a oscilar – tic … tac …
+84|Un alto reloj de pie. Está parado. Detrás de la puerta de cristal, en el péndulo, <b>brilla algo metálico</b>. La puerta está cerrada con llave – una cerradura diminuta.
+85|La puerta ya está abierta.
+86|La llavecita encaja. La puerta de cristal se abre – en el péndulo cuelga una <b>llave del ascensor</b> con una borla roja. En cuanto la descuelgas, el péndulo empieza a oscilar. El reloj da campanadas … y más campanadas … <b>trece veces</b>.
+87|La llave del ascensor no va en el tablero.
+88|Esa no va en ninguno de estos ganchos.
+89|El tablero de llaves detrás del mostrador.
+90|Ahí está. Una niña con un lazo en el pelo, transparente como la niebla. Sonríe – y desaparece.
+91|Solo tu propio reflejo. Pero por un instante había alguien más. Estás seguro.
+92|Un espejo alto con marco dorado. El cristal está empañado y manchado.
+93|El mostrador de recepción, de madera oscura, rayado. Hace décadas que nadie recibe aquí a ningún huésped.
+94|El cajón no tiene cerradura – solo cuatro ruedas con números.
+95|El cajón del portero está vacío.
+96|El cajón del portero
+97|¡Clic! El cajón se abre. Dentro: un <b>fusible</b> y una pequeña <b>llave del reloj</b>.
+98|El cajón del portero de noche. En vez de cerradura: <b>cuatro ruedas</b> con los números del 1 al 12 – como las habitaciones del tablero de llaves.
+99|Entre las últimas páginas hay <b>media hoja de papel</b>. Uno de sus bordes está roto.
+100|El libro de huéspedes. La última página es del 31 de octubre de 1958.
+101|¡Din! … Desde algún sitio responde una risita.
+102|¡Din! El sonido resuena en el vestíbulo vacío. No viene nadie.
+103|Alargas la mano hacia la llave – y todas las velas parpadean a la vez. Una risita, muy cerca. Y la llave ha <b>desaparecido</b>. Donde estaba, ahora hay un <b>papel roto</b>.
+104|Coges el papel: <b>medio dibujo infantil</b>.
+105|Dos velas, recién encendidas. ¿Quién ha sido?
+106|Un candelabro. La cera aún está blanda.
+107|Aquí no hay nada a lo que dar cuerda.
+108|La caja de fusibles no tiene cerradura.
+109|La caja de fusibles zumba bajito. La palanca está en ENCENDIDO.
+110|Una caja de fusibles con una gran palanca. Dentro, tres huecos para fusibles – <b>uno está vacío</b>. Puedes bajar la palanca, pero sin el tercer fusible todo sigue a oscuras.
+111|Bajas la pesada palanca. Un chasquido, luego un zumbido – ¡y la <b>lámpara de araña se enciende</b>! Encima del ascensor, el indicador de planta da un respingo.
+112|Enroscas el fusible en el hueco vacío. Queda firme. Ahora, la <b>palanca</b>.
+113|La aguja señala la <b>B</b> – planta baja.
+114|El indicador de planta. La aguja está arriba del todo. La cabina está en algún piso de arriba.
+115|Demasiado pequeña para el panel de mando.
+116|El fusible va en la caja de fusibles.
+117|La cabina ha llegado. Revestida de madera, con una lamparita encendida. En el <b>panel de mando</b> no hay ninguna llave – «Solo personal del ascensor».
+118|Un viejo ascensor con reja plegable. Detrás, solo el hueco oscuro. Sin electricidad, aquí no se mueve nada.
+119|La reja está cerrada, el hueco vacío. La cabina está arriba. Junto a la reja hay un <b>botón de llamada</b>.
+120|El panel de mando está en la cabina – y la cabina sigue arriba.
+121|El panel de mando está en la cabina. Y sin electricidad no va a ninguna parte.
+122|Metes la llave en el panel y la giras. La reja se cierra, la cabina arranca con una sacudida – hacia arriba. En el suelo hay algo: la <b>llave de la habitación 13</b>. Y una <b>partitura</b>.
+123|La cabina ya está aquí.
+124|Pulsas el botón de llamada. Nada. No hay corriente.
+125|La cabina está en camino …
+126|Retumbos, chirridos – y la cabina se detiene. La reja plegable se abre.
+127|Pulsas el botón de llamada. Muy arriba, en el hueco, algo empieza a retumbar …
+128|Un carrito de equipaje con maletas viejas. En una hay una etiqueta descolorida: «Venecia 1957». Las maletas están vacías – los huéspedes se fueron sin ellas.
+129|Un sillón de terciopelo rosa descolorido. En el asiento hay un pequeño hueco – como si un niño acabara de sentarse en él.
+130|Un paragüero con paraguas negros de caballero. Y al fondo del todo, un paraguas infantil rojo.
+131|Sobre el mostrador hay algo con tu nombre.
+132|Toca la llave que está junto al timbre.
+133|Donde estaba la llave, ahora hay otra cosa.
+134|Coge el papel del mostrador.
+135|Esto es solo medio dibujo. ¿Dónde podría estar la otra mitad?
+136|Mira en el libro de huéspedes del mostrador.
+137|Dos mitades …
+138|Combina las dos mitades en el inventario.
+139|Lotte ha dibujado cómo se abre el cajón.
+140|¿Qué ganchos del tablero de llaves están vacíos? ¿Y en qué orden llegaron esos huéspedes? Eso pone en el libro de huéspedes.
+141|Los ganchos vacíos son el 2, el 8, el 9 y el 11. Ordenados por hora de llegada: 9 – 2 – 11 – 8.
+142|Algo brilla en el reloj de pie.
+143|Abre la puerta de cristal del reloj con la llave del reloj.
+144|Sin electricidad no funciona ningún ascensor.
+145|Falta un fusible en la caja de fusibles junto al ascensor.
+146|El fusible está puesto.
+147|Toca la caja de fusibles y baja la palanca.
+148|La cabina está arriba.
+149|Pulsa el botón de llamada a la derecha del ascensor.
+150|La cabina ha llegado. El panel pide una llave.
+151|Usa la llave del ascensor en el ascensor.
+152|Capítulo 1 superado
+153|El ascensor se detiene en el primer piso. Un pasillo largo, papel pintado rosa, y al fondo del todo una puerta con un <b>13</b> dorado.<br><br>La llave encaja. Al entrar, oyes una risita detrás de ti – y la puerta se cierra.<br><br>La partitura que tienes en la mano está escrita con letra de niño. Una canción. Solo el principio.
+154|El espejo empañado
+155|La casa de muñecas
+156|La pequeña habitación 13: cama con dosel, armario, cómoda – todo igual que aquí.
+157|Un diminuto salón de baile con un piano de cola negro. La tapa está abierta.
+158|El vestíbulo en miniatura. Del tablero cuelgan llaves diminutas.
+159|El sótano: una caldera de cobre, tendederos llenos de sábanas, una calandria.
+160|El tejado: un depósito de agua y un letrero luminoso con muchas bombillitas.
+161|Las minicortinas están abiertas.
+162|Descorres las cortinas diminutas – y detrás de ti se oye un roce de tela. ¡<b>Las cortinas de verdad</b> se abren! La luz de la luna entra en la habitación.
+163|Una diminuta cama con dosel y colcha de encaje. Está vacía – como si faltara alguien en ella.
+164|Acuestas la muñeca de Lotte en la pequeña cama con dosel. Cabe perfectamente. Una risa feliz – y detrás de ti <b>la puerta de la habitación se abre de golpe</b>.
+165|Habitación 13
+166|Capítulo 2
+167|Habitación 13. Detrás de ti, la puerta se cierra – y por dentro no tiene cerradura.
+168|Una vela arde en la mesilla de noche. La cama con dosel está hecha, como si alguien acabara de alisar la colcha.
+169|Y sobre la mesa hay una casa de muñecas. Es idéntica al hotel.
+170|Aquí vivía Lotte. Echa un vistazo.
+171|La muñeca no tiene mecanismo de cuerda.
+172|Una llave y una partitura – eso no da nada.
+173|Demasiado pequeña – y además esta puerta no tiene cerradura por dentro.
+174|La muñeca no quiere salir. Quiere volver a casa.
+175|La puerta está cerrada. El picaporte no se mueve – como si alguien lo sujetara desde fuera. Arriba, en el marco de la puerta, hay un símbolo tallado:
+176|¡Lotte! Te sonríe desde el vaho y apoya un dedo en el espejo …
+177|En el espejo empañado están los dibujos que Lotte hizo con el dedo.
+178|Un espejo ovalado con marco dorado. En él, solo tu propia cara – pálida a la luz de la vela.
+179|La muñeca no cabe en la caja de música.
+180|La caja de música se ha parado. La bailarina está quieta.
+181|Una caja de música de madera con rosas pintadas. Delante tiene un agujerito para una llave de cuerda.
+182|Lotte se ha ido. Pero el espejo sigue empañado – y en él hay <b>dibujos</b>, hechos con el dedo.
+183|Das cuerda a la caja de música. Suena una melodía delicada – ¡la melodía de tu partitura! El espejo de encima se empaña por dentro … y en él aparece <b>una niña</b>.
+184|Una chimenea fría. Ceniza vieja en la rejilla, nada más.
+185|Una mesilla de noche con una vela encendida. El cajón está vacío. En la parte delantera hay un símbolo tallado:
+186|Una cama con dosel, colcha de encaje y cortinas rosas alrededor. En el poste de la cama hay un símbolo tallado:
+187|Debajo de la cama está oscuro como boca de lobo. La luz de la vela no llega hasta ahí – y prefieres no meter la mano en la oscuridad.
+188|Ahora la luz de la luna llega debajo de la cama. Ahí brilla algo: una diminuta <b>llave de cuerda</b> con mango de corazón.
+189|Debajo de la cama ya solo hay polvo.
+190|La maleta no tiene cerradura – solo cuatro ruedas con símbolos.
+191|La maletita de Lotte está abierta y vacía.
+192|La maletita de Lotte
+193|¡Clic – la tapa se abre! Dentro están <b>la muñeca de Lotte</b> y una <b>partitura</b>.
+194|Una pequeña maleta infantil. En vez de números, las cuatro ruedas del candado tienen <b>símbolos</b>.
+195|Fuera, niebla y luna llena. A la luz de la luna ves que en la manilla de la ventana hay un símbolo tallado:
+196|Pesadas cortinas de terciopelo. No se mueven ni un centímetro – como si estuvieran cosidas. Detrás debe de estar la ventana.
+197|Una cómoda. Los cajones están vacíos. En la parte delantera hay un símbolo tallado:
+198|Un armario alto. Dentro solo hay perchas vacías – y un vestidito rojo de niña. En la puerta hay un símbolo tallado:
+199|La casa de muñecas no tiene mecanismo de cuerda.
+200|Abres la fachada de la casa de muñecas.
+201|Una mesa vieja cubierta de telarañas. Solo la casa de muñecas está limpísima – como si alguien le quitara el polvo cada día.
+202|Aquí está muy oscuro. Quizá ayudaría la luz de fuera.
+203|Las cortinas de verdad están atascadas. Pero en la casa de muñecas hay una habitación idéntica a esta …
+204|Abre la casa de muñecas y descorre las minicortinas de la pequeña habitación 13.
+205|Ahora la luz de la luna llega debajo de la cama.
+206|Mira debajo de la cama.
+207|Una llavecita con mango de corazón …
+208|Da cuerda con ella a la caja de música de la repisa de la chimenea.
+209|Espera un momento. Mira el espejo.
+210|Lotte aparece en el espejo. Enseguida volverá a desaparecer.
+211|Lotte te ha dibujado algo en el espejo.
+212|Mira los dibujos del espejo. Luego busca los símbolos tallados justo en esos muebles.
+213|Ventana: luna – cama: estrella – armario: pájaro – puerta: llave. Pon así la maleta.
+214|La muñeca tiene que ir a la cama. Pero ¿a cuál?
+215|Acuesta la muñeca en la pequeña cama con dosel de la casa de muñecas.
+216|Capítulo 2 superado
+217|La puerta de la habitación 13 está abierta. En el pasillo se encienden los apliques – uno tras otro, hasta la gran escalera. Como si alguien quisiera enseñarte el camino.<br><br>Desde abajo, desde el salón de baile, sube una sola nota de piano.
+218|Aquí falta una tecla.
+219|Mmm. Eso no suena como la canción de Lotte. Vuelve a intentarlo desde el principio.
+220|El piano de cola
+221|Ya están todas las teclas. Toca las teclas para tocar. Después de ocho notas sabrás si era la canción de Lotte.
+222|Faltan tres teclas blancas – en su lugar hay huecos oscuros. En las demás teclas hay puntos de colores.
+223|Apenas se ha apagado la última nota cuando unas <b>manos invisibles</b> se ponen a tocar contigo – suave, con mucho cuidado. ¡Lotte! Luego se abre la tapa del piano y dentro está la <b>partitura 3</b>. Al fondo del escenario cruje la puerta estrecha.
+224|El salón de baile
+225|Capítulo 3
+226|Sigues las lámparas parpadeantes escalera abajo.
+227|Las puertas del salón de baile están entornadas. Dentro: luz de luna, polvo, un piano de cola negro.
+228|Al entrar, alguien toca una sola tecla. Luego, silencio. No se ve a nadie.
+229|El salón de baile. Aquí quería Lotte tocar su canción.
+230|Enciendes la vela. Una lucecita cálida. Vuelves a guardarte las cerillas.
+231|Con eso no se puede encender nada.
+232|¿Una vela con manivela? Mejor no.
+233|Ponlos uno al lado del otro – el método dice qué color va con qué nota.
+234|La lámpara de araña cuelga demasiado alta. Pero la cuerda tiene que acabar en algún sitio …
+235|Una enorme lámpara de araña, gris de polvo. Entre los cristales brilla algo blanco – pero está demasiado alta.
+236|La lámpara de araña cuelga justo encima del parqué. Algunos cristales tintinean bajito.
+237|¡Entre los cristales hay una <b>tecla de piano</b> con un punto azul claro! Y puedes sacar un <b>cabo de vela</b> de su soporte.
+238|El torno necesita una manivela, no luz.
+239|La cuerda está totalmente desenrollada.
+240|Un torno de hierro. La cuerda sube hasta el techo – hasta la lámpara de araña. Falta la manivela; solo asoma un <b>eje cuadrado</b>.
+241|La manivela encaja justo en el eje cuadrado. Crujiendo, la cuerda se desenrolla – y la lámpara de araña <b>baja</b>, poco a poco, hasta quedar justo encima del suelo.
+242|El gramófono está mudo – el muelle está roto, y la manivela la tienes tú.
+243|Un gramófono. Giras la manivela, pero dentro solo cruje: el muelle está roto. La <b>manivela</b> se puede sacar – te la llevas.
+244|Una mesita auxiliar con tablero de mármol, llena de telarañas.
+245|El frac del director de orquesta. Los bolsillos están vacíos.
+246|Un frac de los que llevan los directores de orquesta. En el bolsillo: una <b>tecla de piano</b> con un punto naranja – y una caja de <b>cerillas</b>.
+247|El piano de cola no tiene nada a lo que dar vueltas.
+248|No hay sitio para una vela – ¿y cera sobre el piano? Mejor no.
+249|El piano de cola calla ahora. Pero aún resuena.
+250|Un piano de cola negro. La tapa está abierta.
+251|La tecla encaja en su hueco. ({0} de 3)
+252|¡Clic – la última tecla está puesta! El piano de cola vuelve a estar completo.
+253|La banqueta del piano está vacía.
+254|Levantas el asiento de la banqueta del piano. Dentro hay un libro infantil: <b>el método de piano de Lotte</b>.
+255|Ventanales altos. Fuera, la niebla se desliza sobre el lago y la luna brilla a través.
+256|Apartas el pesado telón de terciopelo. Detrás: <b>solo oscuridad</b>.
+257|Pero si la vela no está encendida.
+258|Una cerilla sola arde solo unos segundos. Necesitas algo que ilumine más tiempo.
+259|La vela parpadea sobre el escenario. Una sillita, un atril – y al fondo una puerta estrecha.
+260|El escenario está oscuro como boca de lobo. Ni siquiera ves el suelo.
+261|Pones la vela encendida en la parte delantera del escenario. Su luz llega hasta el fondo: una <b>sillita</b>, un atril, una <b>puerta</b> estrecha.
+262|Una sillita de niño. Aquí se sentaba Lotte a escuchar cuando tocaba la orquesta.
+263|Debajo de la sillita está la última <b>tecla de piano</b> – con un punto azul oscuro.
+264|La puerta está abierta.
+265|Una puerta estrecha sin picaporte y sin cerradura. En la madera hay un pequeño <b>piano de cola</b> grabado.
+266|Un atril de tamaño infantil. Vacío.
+267|Al piano de cola le faltan tres teclas. Lotte las ha escondido en el salón.
+268|Mira en los bolsillos del frac del perchero.
+269|Arriba del todo, en la lámpara de araña, brilla algo.
+270|La lámpara de araña cuelga de una cuerda, la cuerda de un torno. Y el torno necesita una manivela – el gramófono tiene una.
+271|La manivela no solo sirve para el gramófono.
+272|Usa la manivela en el torno de la pared derecha.
+273|La lámpara de araña está abajo.
+274|Toca la lámpara de araña.
+275|¿Y detrás del telón?
+276|Descorre el telón del escenario.
+277|En el escenario está oscuro como boca de lobo.
+278|Combina la vela con las cerillas.
+279|La vela está encendida.
+280|Pon la vela encendida en el escenario.
+281|A la luz de la vela ves una sillita.
+282|Mira la sillita del escenario.
+283|Tienes las tres teclas.
+284|Pon las teclas en el piano de cola.
+285|Quien aprende piano tiene un libro de ejercicios.
+286|Mira dentro de la banqueta del piano.
+287|La canción de Lotte está en tus partituras 1 y 2.
+288|El método de piano muestra qué nota va con qué color. Toca las ocho notas de la hoja 1 y luego de la hoja 2.
+289|Colores: amarillo, azul claro, azul oscuro, azul claro – amarillo, naranja, rojo, naranja.
+290|Capítulo 3 superado
+291|Las últimas notas aún flotan en el aire cuando se abre la puerta estrecha del fondo del escenario. Detrás, una empinada escalera de servicio baja. Sube un aire cálido y húmedo – huele a jabón y a carbón.<br><br>Lotte ha tocado contigo. Y dentro del piano estaba la <b>partitura 3</b>: la parte de la canción que nadie ha oído nunca.
+292|Los indicadores de la caldera
+293|La caldera funciona. A la izquierda la <b>presión</b>, a la derecha la <b>temperatura</b>.
+294|A la izquierda la presión, a la derecha la temperatura. Las dos agujas están a cero – la caldera está fría.
+295|El cuaderno del fogonero
+296|<i>Registro de la caldera – Grand Hotel</i><br><br>29.10.1958 – Caldera limpiada.<br>30.10.1958 – La calandria vuelve a atascarse. Hay que engrasarla.<br><b>31.10.1958 – Nuevo código para el montacargas de la ropa: primero la presión, luego la temperatura. Leerlas en los indicadores con el fuego a tope.</b><br><br>Debajo, con letra infantil torcida: <i>¡Lotte estuvo aquí!</i> y un corazoncito.
+297|La reja del montacargas se desliza a un lado. Te subes, la cadena traquetea – y vas <b>hacia arriba</b>.
+298|La lavandería
+299|Capítulo 4
+300|La estrecha escalera baja al sótano. Aquí hace calor, hay humedad y huele a jabón.
+301|La lavandería del hotel: una caldera de cobre, una vieja calandria, sábanas en una cuerda – como si el último día de colada hubiera sido ayer.
+302|Detrás de ti, la puerta de la escalera se cierra. En algún lugar entre las sábanas, alguien se ríe.
+303|La lavandería. En la pared del todo a la derecha: un pequeño montacargas para la ropa.
+304|Enrollas el periódico en una tira apretada y la enciendes con la última cerilla. Una <b>antorcha de papel</b> – ¡arde!
+305|Periódico en la pala no sirve de nada. Primero trae carbón.
+306|El carbón no prende tan fácilmente. Necesitas algo que arda bien.
+307|Primero el carbón en la caldera – luego se enciende.
+308|Una larga <b>vara de tender</b> con gancho. Te la llevas.
+309|La pala está vacía. Primero trae carbón.
+310|El periódico no se enciende solo.
+311|¿Una cerilla en una caldera fría llena de nada? Primero carbón, y luego algo para encenderlo.
+312|Hurgas con la vara en el hogar vacío. No hay nada.
+313|El fuego crepita, la caldera zumba. Arriba, el vapor silba por la válvula.
+314|Hay carbón en el hogar. Solo falta algo para encenderlo.
+315|Una enorme caldera de cobre. El hogar, abajo, está frío y vacío.
+316|Abres la puerta del hogar y echas el carbón. Dejas la pala en el rincón.
+317|La antorcha de papel arde – pero en el hogar vacío el fuego no tiene nada a lo que agarrarse. ¡Primero carbón!
+318|Acercas la antorcha encendida al carbón. Primero crepita, luego <b>se aviva un fuego</b>. La caldera empieza a zumbar y arriba silba el vapor.
+319|Un cuaderno manoseado cuelga de un clavo en la caldera.
+320|Las agujas ya no están a cero.
+321|Dos indicadores redondos encima de la caldera.
+322|Coges la <b>pala de carbón</b>.
+323|En la cuerda solo hay ropa.
+324|Las sábanas cuelgan bajas ahora. Huelen a jabón – y un poquito a rosas.
+325|Un tendedero, muy arriba, bajo el techo. Entre las sábanas cuelga una oscura <b>chaqueta de trabajo</b>. Demasiado alta para alcanzarla.
+326|El tendedero ya está abajo.
+327|Enganchas la vara en el tendedero y tiras hacia abajo. La chaqueta te cae en los brazos – en el bolsillo tintinea una <b>llave oxidada</b>. Y detrás de una sábana … una pequeña sombra con un lazo en el pelo.
+328|La puerta sigue cerrada.
+329|La puerta está cerrada con llave.
+330|El cobertizo de las barcas: agua negra, una vieja barca de remos, niebla – y un montón de <b>carbón</b> sobre los tablones.
+331|Una vieja puerta de madera con candado. Detrás se oye el agua chapotear bajito.
+332|El candado chirría – y se abre de golpe. Detrás de la puerta: el <b>cobertizo de las barcas</b>. Niebla, agua negra del lago, una barca de remos. Y sobre los tablones, un montón de <b>carbón</b>.
+333|Llenas la pala de <b>carbón</b>.
+334|La reja no se mueve – está cerrada con llave.
+335|La reja está abierta. Pero aquí abajo todavía te espera algo – Lotte aún no te deja irte.
+336|El montacargas de la ropa
+337|¡Clic – el candado está abierto! Pero antes de que subas: la calandria traquetea – como si alguien quisiera enseñarte algo más.
+338|¡Clic – el candado está abierto! Pero detrás de las sábanas alguien se ríe bajito. Aquí abajo todavía te espera algo.
+339|Un pequeño montacargas para la ropa con reja plegable – justo lo bastante grande para una persona. En la reja: un candado con <b>cuatro ruedas de números</b>.
+340|La calandria está quieta. La sábana está bien doblada sobre la tabla.
+341|Una gran calandria de vapor. Entre los rodillos hay una sábana atascada. Sin vapor, aquí no se mueve nada.
+342|¡Con vapor los rodillos giran! La sábana sale y se dobla – y dentro, bien planchada: la <b>partitura 4</b>.
+343|Solo quedan periódicos viejos. Con uno basta.
+344|En el cesto de la ropa hay un montón de periódicos viejos. Te llevas uno.
+345|Un desagüe en el suelo. Muy abajo gorgotea el agua del lago.
+346|La chaqueta del tendedero cuelga demasiado alta.
+347|En el rincón de la izquierda hay una vara larga con gancho apoyada en la pared.
+348|Con el gancho llegas al tendedero.
+349|Usa la vara de tender en el tendedero.
+350|Una llave oxidada …
+351|Abre con ella la puerta de madera del fondo.
+352|En el cobertizo de las barcas hay carbón. ¿Con qué lo vas a coger?
+353|Coge la pala apoyada en la caldera.
+354|La pala está lista.
+355|Usa la pala en la puerta abierta del cobertizo.
+356|Una pala llena de carbón.
+357|Echa el carbón en la caldera.
+358|El carbón no arde solo. Necesitas algo para encenderlo.
+359|En el cesto de la ropa hay periódicos viejos.
+360|Periódico y cerillas …
+361|Combina el periódico con las cerillas.
+362|El papel arde – ¡rápido!
+363|Mete la antorcha de papel en la caldera.
+364|La caldera produce vapor. ¿Qué funciona aquí con vapor?
+365|Mira la calandria.
+366|El montacargas de la ropa tiene un candado de números.
+367|Lee el cuaderno del fogonero en la caldera. Luego mira los indicadores.
+368|Presión 12, temperatura 85: el código es 1 – 2 – 8 – 5.
+369|Capítulo 4 superado
+370|El montacargas sube traqueteando, piso tras piso. Antes subía la ropa limpia al tejado, para que se secara al viento.<br><br>Luego se detiene. Aire frío de la noche, niebla – y en algún lugar encima de ti brilla débilmente un letrero rojo.
+371|En el depósito de agua
+372|Por encima de la niebla ves el letrero con toda claridad. Las letras están encendidas – pero una tras otra <b>parpadean</b>. Mira con atención.
+373|Aquí arriba estás por encima de la niebla. Delante de ti, el letrero luminoso asoma de ella – apagado.
+374|Una hoja se había enganchado en la barandilla: la <b>partitura 5</b> – ¡la última!
+375|Antes de que toques una tecla, las teclas bajan solas: <b>Lotte toca el principio</b>. Luego se detiene – y te espera.
+376|Por primera vez la canción de Lotte suena <b>entera</b> – hasta la última nota. A tu lado, en la banqueta, una niña con un lazo rojo toca contigo. Se ríe.
+377|La azotea
+378|Capítulo 5
+379|El montacargas se detiene arriba del todo. Estás en el tejado del hotel – en medio de la niebla.
+380|Un quiosco de música lleno de rosas, un viejo depósito de agua, un enorme letrero luminoso. En el quiosco hay un pianito, un piano vertical.
+381|La canción de Lotte tiene cinco partes. Tú tienes cuatro. En algún lugar aquí arriba tiene que estar el final.
+382|El tejado. Aquí quería Lotte terminar de tocar su canción.
+383|Con eso no construyes nada útil.
+384|Un quiosco de música de hierro blanco, cubierto de rosas. La lámpara de dentro está encendida – ¿quién la ha encendido?
+385|Un quiosco de música de hierro blanco. En una de las columnas hay un <b>dibujo infantil</b> sujeto. El último de Lotte.
+386|El candado es de latón – con los alicates solo romperías el piano.
+387|Aquí no se consigue nada a la fuerza.
+388|El piano vertical
+389|Ahora tú: sigue donde Lotte se ha detenido. Después de doce notas sabrás si es correcto.
+390|El piano vertical está en silencio. La canción se ha tocado hasta el final.
+391|El piano vertical está abierto.
+392|El candado se abre. Levantas la tapa del teclado – las teclas tienen los mismos puntos de colores que abajo, en el salón de baile.
+393|Un pequeño piano vertical. La tapa del teclado está cerrada – con un candado de <b>cinco ruedas de letras</b>: H, O, T, E, L.
+394|El letrero brilla en rojo. Algunas letras parpadean – pero desde aquí abajo, entre la niebla, no distingues cuáles.
+395|Un enorme letrero luminoso: <b>HOTEL</b>. Cientos de bombillas – todas apagadas.
+396|Aquí no hay ningún alambre.
+397|Un alto depósito de agua de madera. La escalera de hierro está <b>plegada hacia arriba</b> – el peldaño más bajo cuelga muy por encima de tu cabeza.
+398|Subes por la escalera, peldaño a peldaño – hasta quedar por encima de la niebla.
+399|La escalera ya está abajo.
+400|Enganchas la vara de tender en el peldaño más bajo y tiras. Con un fuerte traqueteo, la <b>escalera</b> baja.
+401|El alambre está demasiado apretado. Necesitas algo para cortarlo.
+402|La palanca está arriba. La caja zumba bajito.
+403|Una caja de interruptores. Su puerta está atada con un grueso <b>alambre</b> – muy apretado, con muchas vueltas.
+404|Empujas la pesada palanca hacia arriba. Un chasquido y un zumbido – y detrás de ti <b>el letrero luminoso</b> se enciende, rojo en la niebla.
+405|El alambre ya está cortado.
+406|Clic – clic – clic. El alambre cae y la puerta de la caja se abre. Ahora, la <b>palanca</b>.
+407|Llaves inglesas, una lata, un trapo. Nada más que necesites.
+408|Una caja de herramientas oxidada. Entre las llaves inglesas hay unos <b>alicates de corte</b> con mangos rojos.
+409|La luna llena. Brilla a través de la niebla como a través de un cristal esmerilado.
+410|La caja de interruptores está atada con alambre.
+411|En la caja de herramientas de la derecha encontrarás algo para cortarlo.
+412|Unos alicates …
+413|Corta con ellos el alambre de la caja de interruptores.
+414|La caja de interruptores está abierta.
+415|Vuelve a tocar la caja de interruptores y sube la palanca.
+416|Desde aquí abajo solo ves el letrero a través de la niebla.
+417|La escalera del depósito de agua está plegada hacia arriba. La vara de tender tiene un gancho.
+418|La escalera está abajo.
+419|Sube al depósito de agua. Hay algo colgado en la barandilla.
+420|En una columna del quiosco hay algo sujeto.
+421|Toca el quiosco.
+422|El piano vertical tiene un candado de letras.
+423|El dibujo de Lotte: en la primera casilla va la letra que parpadea una vez, en la segunda la que parpadea dos veces … Cuéntalo desde lo alto del depósito de agua.
+424|La T parpadea 1×, la H 2×, la L 3×, la E 4×, la O 5×. El código es T – H – L – E – O.
+425|Lotte ha tocado el principio. Ahora te toca a ti.
+426|Toca las notas de las hojas 3, 4 y 5 – el método te dice los colores.
+427|Amarillo, azul claro, azul oscuro, rosa – lila, azul oscuro, azul claro, amarillo – naranja, amarillo, naranja, rojo.
+428|El final
+429|Con la última nota, la niebla se rasga. Sobre el lago sale el sol, rosa y dorado, y el agua está completamente quieta.<br><br>Lotte está en el quiosco y te dice adiós con la mano. Sonríe – y con cada rayo de sol se vuelve un poco más transparente, hasta que solo queda la luz.<br><br>Dentro del piano vertical hay una foto antigua: dos niñas delante del hotel, de la mano. Detrás, con letra de niña: <i>Lotte y Grete, verano de 1958.</i><br><br>Grete. Así se llamaba tu abuela.<br><br><img src="
+430|" alt="" style="display:block;width:62%;max-width:240px;margin:10px auto;transform:rotate(-3deg);box-shadow:0 6px 16px #000a">
+431|Fin. ¡Gracias por jugar!
+432|El hotel del lago de la Niebla
+433|Un hotel abandonado en la niebla. Una llave de habitación con tu nombre. Y una niña pequeña que te espera desde 1958.
+434|Toca las cosas de la habitación para examinarlas.
+435|Fusible
+436|Método de piano
+437|Manivela
+438|Vela
+439|Pala de carbón
+440|Periódico
+441|Antorcha de papel
+442|Alicates
+443|Escalofríos
+444|Doce ganchos. De casi todos cuelga todavía una llave de habitación – <b>cuatro ganchos están vacíos</b>. No hay ningún gancho para la habitación 13.
+445|Lotte ha dibujado con el dedo en el vaho: cuatro dibujitos unidos con flechas.
+446|Todo el hotel en miniatura – cada habitación reproducida con cariño. Arriba a la derecha: una habitación con cama con dosel. <b>La habitación 13.</b>
+447|Hab.

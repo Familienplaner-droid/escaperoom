@@ -369,7 +369,7 @@ const R3={
   {id:'fluegel',r:[0,690,350,345],no:{kurbel:'Der Flügel hat nichts zum Kurbeln.',kerze:'Kein Platz für eine Kerze – und Wachs auf dem Flügel? Lieber nicht.',kerzeAn:'Kein Platz für eine Kerze – und Wachs auf dem Flügel? Lieber nicht.'},
    act(){ openPiano(); return S.f.played?'Der Flügel schweigt jetzt. Aber er klingt noch nach.':'Ein schwarzer Flügel. Der Deckel ist offen.'; },
    use:Object.fromEntries(Object.values(MISSING).map(i=>[i,()=>{ S.f['in_'+i]=1; take(i); sfx('click'); const n=Object.values(MISSING).filter(x=>S.f['in_'+x]).length;
-    return n<3?`Die Taste rastet in ihre Lücke ein. (${n} von 3)`:'Klick – die letzte Taste sitzt! Der Flügel ist wieder vollständig.'; }]))},
+    return n<3?tf('Die Taste rastet in ihre Lücke ein. ({0} von 3)',n):'Klick – die letzte Taste sitzt! Der Flügel ist wieder vollständig.'; }]))},
   {id:'bank',r:[160,1045,232,215],act(){ const f=S.f; if(f.fibel) return 'Die Klavierbank ist leer.'; f.fibel=1; give('fibel'); return 'Du hebst den Sitz der Klavierbank an. Darin liegt ein Kinderbuch: <b>Lottes Klavierfibel</b>.'; }},
   {id:'fenster',r:[0,415,555,300],act:()=>'Hohe Fenster. Draußen treibt der Nebel über den See, der Mond schimmert hindurch.'},
   {id:'vorhang',r:[590,360,320,425],vis:()=>!S.f.open,act(){ S.f.open=1; sfx('slide'); return 'Du ziehst den schweren Samtvorhang zur Seite. Dahinter: <b>nichts als Schwärze</b>.'; }},

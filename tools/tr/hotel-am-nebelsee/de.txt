@@ -1,0 +1,448 @@
+0|Halbe Zeichnung
+1|Eine halbe Zeichnung
+2|max-width:230px;margin:0 auto 10px
+3|Eine Kinderzeichnung in Wachsmalkreide, mitten durchgerissen. Ein Schlüsselbrett – vier Haken sind rot durchgestrichen. Ein Pfeil führt nach rechts … und endet am Riss.
+4|Andere Hälfte
+5|Die andere Hälfte
+6|Ein Pfeil, der am Riss beginnt und auf eine Schublade zeigt. Darunter zwei Uhren. Oben lächelt dich ein Mädchen mit roter Haarschleife an.
+7|Lottes Zeichnung
+8|margin:0 auto 10px
+9|Jetzt ergibt es ein Bild: Die durchgestrichenen Haken am Schlüsselbrett führen zur Schublade. Und unter dem Pfeil stehen vier Uhren in einer Reihe – jede zeigt eine spätere Zeit als die davor.
+10|Eine alte Schraubsicherung aus Porzellan. Der rote Punkt zeigt: Sie ist heil.
+11|Uhrschlüssel
+12|Ein kleiner Messingschlüssel mit Flügelgriff. So einer gehört zu einer großen Uhr.
+13|Liftschlüssel
+14|Ein schwerer Messingschlüssel mit Vierkant und roter Quaste. Für das Bedienpult eines Aufzugs.
+15|Notenblatt 1
+16|Ein Notenblatt, mit Bleistift von Kinderhand beschrieben. Vier Noten – und oben in der Ecke eine große, rote <b>1</b>.
+17|Spieluhrschlüssel
+18|Ein winziger Aufziehschlüssel aus Silber, mit einem Griff in Herzform.
+19|Lottes Puppe
+20|Eine alte Porzellanpuppe im hellblauen Kleid, mit roter Haarschleife – genau wie Lotte im Spiegel. Sie ist oft geliebt worden: Die Knie sind ganz abgewetzt.
+21|Notenblatt 2
+22|Wieder Lottes Bleistiftnoten. Oben in der Ecke eine rote <b>2</b>. Es geht weiter, wo Blatt 1 aufhört.
+23|Lottes Klavierfibel
+24|Ein Übungsbuch für Kinder. Auf der ersten Seite stehen acht Noten, von unten nach oben – und jede hat Lotte mit Buntstift ausgemalt. <b>Genau in den Farben der Aufkleber auf den Tasten.</b>
+25|Die Kurbel des Grammophons. Am Ende ein Vierkant.
+26|Streichhölzer
+27|Eine alte Schachtel Streichhölzer. Ein paar sind noch drin.
+28|Ein Kerzenstummel vom Kronleuchter. Der Docht ist noch gut.
+29|Brennende Kerze
+30|Die Kerze brennt. Ein kleines, warmes Licht.
+31|Taste (orange)
+32|Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>oranger</b> Punkt.
+33|Taste (hellblau)
+34|Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>hellblauer</b> Punkt.
+35|Taste (dunkelblau)
+36|Eine lose Klaviertaste. Auf dem Elfenbein klebt ein <b>dunkelblauer</b> Punkt.
+37|Notenblatt 3
+38|Lag im Flügel. Eine rote <b>3</b> in der Ecke. Hier geht das Lied weiter – das hat noch niemand gespielt.
+39|Wäschestange
+40|Eine lange Holzstange mit eisernem Haken. Damit hat man früher hohe Wäscheleinen heruntergezogen.
+41|Schuppenschlüssel
+42|Ein großer, rostiger Eisenschlüssel mit einem Stück Seil daran.
+43|Eine alte Kohlenschaufel. Leer.
+44|Schaufel mit Kohle
+45|Die Schaufel ist voll mit schwarzer Kohle.
+46|Eine alte, vergilbte Zeitung vom Oktober 1958. Auf dem Foto: das Hotel, mit Fahnen und Lichtern.
+47|Ein zusammengedrehter Zeitungsstreifen, der brennt. Schnell – er hält nicht lange!
+48|Notenblatt 4
+49|Glatt gebügelt von der Mangel – und kein bisschen verwischt. Eine rote <b>4</b> in der Ecke.
+50|Ein alter Seitenschneider mit roten Griffen. Damit lässt sich Draht durchknipsen.
+51|Lottes letzte Zeichnung
+52|Oben das Leuchtschild, darunter fünf Kästchen – wie die Rädchen am Schloss des Pianinos. Unter jedem Kästchen hat Lotte kleine Lichtblitze gemalt: unter dem ersten <b>einen</b>, unter dem zweiten <b>zwei</b> … bis <b>fünf</b>.
+53|Notenblatt 5
+54|Das letzte Blatt, mit einer roten <b>5</b>. Am Ende der Notenlinie: ein doppelter Strich. Hier endet Lottes Lied.
+55|Das Schlüsselbrett
+56|Das Gästebuch
+57|<b>31. Oktober 1958 – Ankunft</b><table style="border-collapse:collapse;margin:8px 0 10px;font-size:.95em">
+58|Herr und Frau Albers
+59|Dr. Kessler
+60|Fräulein Ostrowski
+61|Familie Winter
+62|Herr Brückner
+63|Herr Lindqvist
+64|Familie Brandt, mit den Töchtern Lotte und Grete
+65|<i>Darunter, in Eile geschrieben:</i> „Nebel und Hochwasser! Alle Gäste bitte bis Mitternacht abreisen. Das Hotel schließt.“<br><br>
+66|Brandt … Das ist <b>dein</b> Nachname.
+67|Die Lobby
+68|Kapitel 1
+69|Nebel. So dicht, dass die Scheinwerfer nur noch eine graue Wand beleuchten. Dann ein Ruckeln – und der Motor ist still.
+70|Am Ufer des Sees steht ein riesiges Hotel. Verlassen, seit Jahrzehnten. Und doch: In der Lobby brennt Licht.
+71|Die Tür ist offen. Kerzen flackern auf dem Empfangstresen, als hätte jemand auf dich gewartet. Neben der Klingel liegt ein Schlüssel. Auf dem Anhänger: „Zimmer 13 – Brandt“.
+72|Dein Name.
+73|Hinter dir fällt die Tür ins Schloss. Ganz leise, irgendwo im Haus, kichert ein Kind.
+74|Wo bist du hier? Tippe auf Dinge in der Lobby, um sie zu untersuchen.
+75|Die Risskanten passen genau aneinander. Jetzt hast du <b>Lottes ganze Zeichnung</b>. Tippe sie zweimal an, um sie anzusehen.
+76|Eine Sicherung zum Aufziehen? Nein.
+77|Zwei Schlüssel, zwei ganz verschiedene Schlösser.
+78|Lotte hat keine Sicherung gemalt.
+79|Der Kronleuchter brennt. Hunderte Kristalle werfen kleine Lichtpunkte an die Wände.
+80|Ein riesiger Kronleuchter, grau vor Staub und Spinnweben. Er ist dunkel.
+81|Der Liftschlüssel ist viel zu groß für das winzige Schloss der Uhr.
+82|Die Uhr läuft mit einem Pendel, nicht mit Strom.
+83|Die Glastür der Standuhr steht offen. Das Pendel schwingt wieder – tick … tack …
+84|Eine hohe Standuhr. Sie steht still. Hinter der Glastür, am Pendel, <b>glänzt etwas Metallisches</b>. Die Tür ist verschlossen – ein winziges Schlüsselloch.
+85|Die Tür ist schon offen.
+86|Der kleine Schlüssel passt. Die Glastür schwingt auf – am Pendel hängt ein <b>Liftschlüssel</b> mit roter Quaste. Kaum hast du ihn abgenommen, beginnt das Pendel zu schwingen. Die Uhr schlägt … und schlägt … <b>dreizehnmal</b>.
+87|Der Liftschlüssel gehört nicht ans Brett.
+88|Der gehört an keinen dieser Haken.
+89|Das Schlüsselbrett hinter dem Tresen.
+90|Da ist sie. Ein Mädchen mit Haarschleife, durchscheinend wie Nebel. Sie lächelt – und ist fort.
+91|Nur dein eigenes Spiegelbild. Aber für einen Augenblick war da noch jemand. Ganz sicher.
+92|Ein hoher, goldgerahmter Spiegel. Das Glas ist blind und fleckig.
+93|Der Empfangstresen, dunkles Holz, zerkratzt. Hier hat jahrzehntelang niemand mehr Gäste begrüßt.
+94|Die Schublade hat kein Schlüsselloch – nur vier Zahlenrädchen.
+95|Die Portierschublade ist leer.
+96|Die Portierschublade
+97|Klick! Die Schublade gleitet auf. Darin: eine <b>Sicherung</b> und ein kleiner <b>Uhrschlüssel</b>.
+98|Die Schublade des Nachtportiers. Statt eines Schlüssellochs: <b>vier Rädchen</b> mit den Zahlen 1 bis 12 – wie die Zimmer am Schlüsselbrett.
+99|Zwischen den letzten Seiten steckt ein <b>halbes Blatt Papier</b>. Die eine Kante ist zerrissen.
+100|Das Gästebuch. Die letzte Seite ist vom 31. Oktober 1958.
+101|Ding! … Von irgendwo antwortet ein leises Kichern.
+102|Ding! Der Klang hallt durch die leere Lobby. Niemand kommt.
+103|Du greifst nach dem Schlüssel – da flackern alle Kerzen auf einmal. Ein Kichern, ganz nah. Und der Schlüssel ist <b>weg</b>. Wo er lag, liegt jetzt ein <b>zerrissenes Papier</b>.
+104|Du nimmst das Papier: eine <b>halbe Kinderzeichnung</b>.
+105|Zwei Kerzen, frisch angezündet. Wer hat das getan?
+106|Ein Kerzenleuchter. Das Wachs ist noch weich.
+107|Hier gibt es nichts aufzuziehen.
+108|Der Sicherungskasten hat kein Schlüsselloch.
+109|Im Sicherungskasten summt es leise. Der Hebel steht auf AN.
+110|Ein Sicherungskasten mit großem Hebel. Drinnen drei Fassungen für Sicherungen – <b>eine ist leer</b>. Der Hebel lässt sich umlegen, aber ohne die dritte Sicherung bleibt alles dunkel.
+111|Du legst den schweren Hebel um. Es knackt, dann summt es – und der <b>Kronleuchter flammt auf</b>! Über dem Aufzug zuckt die Etagenanzeige.
+112|Du schraubst die Sicherung in die leere Fassung. Sie sitzt. Jetzt noch der <b>Hebel</b>.
+113|Der Zeiger steht auf <b>E</b> – Erdgeschoss.
+114|Die Etagenanzeige. Der Zeiger steht ganz oben. Die Kabine ist irgendwo da oben im Haus.
+115|Viel zu klein für das Bedienpult.
+116|Die Sicherung gehört in den Sicherungskasten.
+117|Die Kabine ist da. Holzvertäfelt, ein kleines Lämpchen brennt. Am <b>Bedienpult</b> steckt kein Schlüssel – „Nur für Liftpersonal“.
+118|Ein alter Aufzug mit Scherengitter. Dahinter nur der dunkle Schacht. Ohne Strom rührt sich hier nichts.
+119|Das Gitter ist zu, der Schacht leer. Die Kabine steht oben. Neben dem Gitter ist ein <b>Rufknopf</b>.
+120|Das Bedienpult ist in der Kabine – und die steht noch oben.
+121|Das Bedienpult ist in der Kabine. Und ohne Strom kommt die nirgendwohin.
+122|Du steckst den Schlüssel ins Pult und drehst. Das Gitter schließt sich, die Kabine ruckt an – nach oben. Auf dem Boden liegt etwas: der <b>Schlüssel für Zimmer 13</b>. Und ein <b>Notenblatt</b>.
+123|Die Kabine ist schon da.
+124|Du drückst den Rufknopf. Nichts. Kein Strom.
+125|Die Kabine ist unterwegs …
+126|Rumpeln, Quietschen – dann hält die Kabine. Das Scherengitter faltet sich auf.
+127|Du drückst den Rufknopf. Hoch oben im Schacht beginnt es zu rumpeln …
+128|Ein Gepäckwagen mit alten Koffern. Auf einem klebt ein verblichenes Schild: „Venedig 1957“. Die Koffer sind leer – die Gäste sind ohne sie gegangen.
+129|Ein Samtsessel in verblasstem Rosé. In der Sitzfläche ist eine kleine Kuhle – als hätte gerade eben noch ein Kind darin gesessen.
+130|Ein Schirmständer mit schwarzen Herrenschirmen. Und ganz hinten ein kleiner, roter Kinderschirm.
+131|Auf dem Tresen liegt etwas mit deinem Namen.
+132|Tippe auf den Schlüssel neben der Klingel.
+133|Wo der Schlüssel lag, liegt jetzt etwas anderes.
+134|Nimm das Papier vom Tresen.
+135|Das ist nur eine halbe Zeichnung. Wo könnte die andere Hälfte stecken?
+136|Schau ins Gästebuch auf dem Tresen.
+137|Zwei Hälften …
+138|Kombiniere die beiden Hälften im Inventar.
+139|Lotte hat aufgemalt, wie man die Schublade öffnet.
+140|Welche Haken am Schlüsselbrett sind leer? Und in welcher Reihenfolge kamen diese Gäste an? Das steht im Gästebuch.
+141|Leer sind die Haken 2, 8, 9 und 11. Nach Ankunftszeit sortiert: 9 – 2 – 11 – 8.
+142|In der Standuhr glänzt etwas.
+143|Öffne die Glastür der Standuhr mit dem Uhrschlüssel.
+144|Ohne Strom fährt kein Aufzug.
+145|Im Sicherungskasten neben dem Aufzug fehlt eine Sicherung.
+146|Die Sicherung sitzt.
+147|Tippe auf den Sicherungskasten und leg den Hebel um.
+148|Die Kabine steht oben im Haus.
+149|Drück den Rufknopf rechts neben dem Aufzug.
+150|Die Kabine ist da. Das Pult will einen Schlüssel.
+151|Benutze den Liftschlüssel am Aufzug.
+152|Kapitel 1 geschafft
+153|Der Aufzug hält im ersten Stock. Ein langer Flur, rosa Tapeten, und ganz am Ende eine Tür mit einer goldenen <b>13</b>.<br><br>Der Schlüssel passt. Als du eintrittst, hörst du hinter dir ein Kichern – und die Tür fällt ins Schloss.<br><br>Das Notenblatt in deiner Hand ist mit Kinderschrift beschrieben. Ein Lied. Nur der Anfang.
+154|Der beschlagene Spiegel
+155|Das Puppenhaus
+156|Das kleine Zimmer 13: Himmelbett, Kleiderschrank, Kommode – alles wie hier.
+157|Ein winziger Ballsaal mit einem schwarzen Flügel. Der Deckel ist offen.
+158|Die Lobby im Kleinen. Am Schlüsselbrett hängen winzige Schlüssel.
+159|Der Keller: ein kupferner Kessel, Wäscheleinen voller Laken, eine Mangel.
+160|Das Dach: ein Wasserturm und ein Leuchtschild mit vielen kleinen Glühbirnen.
+161|Die Mini-Vorhänge sind offen.
+162|Du ziehst die winzigen Vorhänge auf – und hinter dir rauscht Stoff. <b>Die echten Vorhänge</b> gleiten auseinander! Mondlicht fällt ins Zimmer.
+163|Ein winziges Himmelbett mit Spitzendecke. Es ist leer – als fehlte jemand darin.
+164|Du legst Lottes Puppe in das kleine Himmelbett. Sie passt genau. Ein glückliches Lachen – und hinter dir <b>springt die Zimmertür auf</b>.
+165|Zimmer 13
+166|Kapitel 2
+167|Zimmer 13. Hinter dir fällt die Tür ins Schloss – und von innen hat sie kein Schlüsselloch.
+168|Eine Kerze brennt auf dem Nachttisch. Das Himmelbett ist gemacht, als hätte jemand gerade erst die Decke glattgestrichen.
+169|Und auf dem Tisch steht ein Puppenhaus. Es sieht genauso aus wie das Hotel.
+170|Hier hat Lotte gewohnt. Schau dich um.
+171|Die Puppe hat kein Uhrwerk.
+172|Ein Schlüssel und ein Notenblatt – das ergibt nichts.
+173|Viel zu klein – und diese Tür hat innen gar kein Schlüsselloch.
+174|Die Puppe will nicht hinaus. Sie will nach Hause.
+175|Die Tür ist zu. Die Klinke rührt sich nicht – als hielte jemand sie von außen fest. Oben in den Türrahmen ist ein Zeichen geschnitzt:
+176|Lotte! Sie lächelt dich aus dem Nebel an, legt einen Finger an den Spiegel …
+177|Im beschlagenen Spiegel sind Lottes Fingerbilder.
+178|Ein ovaler Spiegel in goldenem Rahmen. Darin nur dein eigenes Gesicht – blass im Kerzenlicht.
+179|Die Puppe passt nicht in die Spieluhr.
+180|Die Spieluhr ist abgelaufen. Die kleine Tänzerin steht still.
+181|Eine hölzerne Spieluhr mit gemalten Rosen. Vorne ist ein kleines Loch für einen Aufziehschlüssel.
+182|Lotte ist fort. Aber der Spiegel bleibt beschlagen – und darin sind <b>Bilder</b>, mit dem Finger gemalt.
+183|Du ziehst die Spieluhr auf. Eine zarte Melodie erklingt – die Melodie von deinem Notenblatt! Der Spiegel darüber beschlägt von innen … und darin erscheint <b>ein Mädchen</b>.
+184|Ein kalter Kamin. Im Rost liegt alte Asche, sonst nichts.
+185|Ein Nachttisch mit brennender Kerze. Die Schublade ist leer. Vorne ist ein Zeichen eingeschnitzt:
+186|Ein Himmelbett mit Spitzendecke, rosa Vorhänge ringsum. In den Bettpfosten ist ein Zeichen geschnitzt:
+187|Unter dem Bett ist es stockdunkel. Das Kerzenlicht reicht nicht bis dahin – und ins Schwarze greifen willst du lieber nicht.
+188|Jetzt fällt das Mondlicht bis unter das Bett. Da glänzt etwas: ein winziger <b>Aufziehschlüssel</b> mit Herzgriff.
+189|Unter dem Bett liegt nur noch Staub.
+190|Der Koffer hat kein Schlüsselloch – nur vier Drehrädchen mit Zeichen.
+191|Lottes Kinderkoffer ist offen und leer.
+192|Lottes Kinderkoffer
+193|Klick – der Deckel springt auf! Darin liegen <b>Lottes Puppe</b> und ein <b>Notenblatt</b>.
+194|Ein kleiner Kinderkoffer. Statt Zahlen haben die vier Rädchen am Schloss <b>Zeichen</b>.
+195|Draußen Nebel und ein voller Mond. Im Mondlicht siehst du: In den Fenstergriff ist ein Zeichen geschnitzt:
+196|Schwere Samtvorhänge. Sie bewegen sich keinen Zentimeter – als wären sie festgenäht. Dahinter muss das Fenster sein.
+197|Eine Kommode. Die Schubladen sind leer. Vorne ist ein Zeichen eingeschnitzt:
+198|Ein hoher Kleiderschrank. Drinnen hängen nur leere Bügel – und ein kleines rotes Kinderkleid. Auf der Tür ist ein Zeichen geschnitzt:
+199|Das Puppenhaus hat kein Uhrwerk.
+200|Du klappst die Vorderseite des Puppenhauses auf.
+201|Ein alter Tisch voller Spinnweben. Nur das Puppenhaus darauf ist ganz sauber – als würde es jemand jeden Tag abstauben.
+202|Es ist sehr dunkel hier. Vielleicht hilft Licht von draußen.
+203|Die echten Vorhänge klemmen. Aber im Puppenhaus gibt es ein Zimmer, das genauso aussieht wie dieses …
+204|Öffne das Puppenhaus und zieh im kleinen Zimmer 13 die Mini-Vorhänge auf.
+205|Das Mondlicht reicht jetzt bis unter das Bett.
+206|Schau unter das Bett.
+207|Ein kleiner Schlüssel mit Herzgriff …
+208|Zieh die Spieluhr auf dem Kaminsims damit auf.
+209|Warte einen Moment. Schau in den Spiegel.
+210|Lotte zeigt sich im Spiegel. Gleich verschwindet sie wieder.
+211|Lotte hat dir etwas in den Spiegel gemalt.
+212|Schau dir die Bilder im Spiegel an. Dann such an genau diesen Möbeln die geschnitzten Zeichen.
+213|Fenster: Mond – Bett: Stern – Schrank: Vogel – Tür: Schlüssel. Stell den Koffer so ein.
+214|Die Puppe gehört ins Bett. Aber in welches?
+215|Leg die Puppe ins kleine Himmelbett im Puppenhaus.
+216|Kapitel 2 geschafft
+217|Die Tür von Zimmer 13 steht offen. Draußen im Flur flackern die Wandlampen auf – eine nach der anderen, bis hinunter zur großen Treppe. Als wollte dir jemand den Weg zeigen.<br><br>Von unten, aus dem Ballsaal, klingt ein einzelner Klavierton herauf.
+218|Hier fehlt eine Taste.
+219|Hm. Das klingt nicht wie Lottes Lied. Versuch es noch einmal von vorn.
+220|Der Flügel
+221|Alle Tasten sind da. Tippe die Tasten an, um zu spielen. Nach acht Tönen hörst du, ob es Lottes Lied war.
+222|Drei weiße Tasten fehlen – dort klaffen dunkle Lücken. Auf den anderen Tasten kleben bunte Punkte.
+223|Kaum ist der letzte Ton verklungen, spielen <b>unsichtbare Hände</b> mit – leise, ganz vorsichtig. Lotte! Dann klappt der Deckel des Flügels auf, und darin liegt <b>Notenblatt 3</b>. Hinten auf der Bühne knarrt die schmale Tür.
+224|Der Ballsaal
+225|Kapitel 3
+226|Du folgst den flackernden Lampen die große Treppe hinunter.
+227|Die Flügeltüren des Ballsaals stehen einen Spalt offen. Drinnen: Mondlicht, Staub, ein schwarzer Flügel.
+228|Als du eintrittst, schlägt jemand eine einzelne Taste an. Dann ist es still. Niemand ist zu sehen.
+229|Der Ballsaal. Hier wollte Lotte ihr Lied spielen.
+230|Du zündest die Kerze an. Ein kleines, warmes Licht. Die Streichhölzer steckst du wieder ein.
+231|Damit lässt sich nichts anzünden.
+232|Eine Kerze zum Kurbeln? Eher nicht.
+233|Leg sie nebeneinander – die Fibel verrät, welche Farbe zu welcher Note gehört.
+234|Der Kronleuchter hängt viel zu hoch. Aber irgendwo muss das Seil ja enden …
+235|Ein riesiger Kronleuchter, grau vor Staub. Zwischen den Kristallen blitzt etwas Weißes – aber er hängt viel zu hoch.
+236|Der Kronleuchter hängt knapp über dem Parkett. Ein paar Kristalle klirren leise.
+237|Zwischen den Kristallen steckt eine <b>Klaviertaste</b> mit hellblauem Punkt! Und einen <b>Kerzenstummel</b> kannst du aus seiner Fassung ziehen.
+238|Die Winde braucht eine Kurbel, kein Licht.
+239|Das Seil ist ganz abgerollt.
+240|Eine eiserne Seilwinde. Das Seil läuft hinauf zur Decke – bis zum Kronleuchter. Die Kurbel fehlt, nur ein <b>Vierkant</b> ragt heraus.
+241|Die Kurbel passt genau auf den Vierkant. Knarrend rollt das Seil ab – und der Kronleuchter <b>senkt sich</b>, Stück für Stück, bis er knapp über dem Boden hängt.
+242|Das Grammophon ist stumm – die Feder ist gebrochen, und die Kurbel hast du.
+243|Ein Grammophon. Du drehst an der Kurbel, aber drinnen knackt es nur: Die Feder ist gebrochen. Die <b>Kurbel</b> lässt sich abziehen – du nimmst sie mit.
+244|Ein Beistelltisch mit Marmorplatte, voller Spinnweben.
+245|Der Frack des Kapellmeisters. Die Taschen sind leer.
+246|Ein Frack, wie ihn Kapellmeister tragen. In der Tasche: eine <b>Klaviertaste</b> mit orangem Punkt – und eine Schachtel <b>Streichhölzer</b>.
+247|Der Flügel hat nichts zum Kurbeln.
+248|Kein Platz für eine Kerze – und Wachs auf dem Flügel? Lieber nicht.
+249|Der Flügel schweigt jetzt. Aber er klingt noch nach.
+250|Ein schwarzer Flügel. Der Deckel ist offen.
+251|Die Taste rastet in ihre Lücke ein. ({0} von 3)
+252|Klick – die letzte Taste sitzt! Der Flügel ist wieder vollständig.
+253|Die Klavierbank ist leer.
+254|Du hebst den Sitz der Klavierbank an. Darin liegt ein Kinderbuch: <b>Lottes Klavierfibel</b>.
+255|Hohe Fenster. Draußen treibt der Nebel über den See, der Mond schimmert hindurch.
+256|Du ziehst den schweren Samtvorhang zur Seite. Dahinter: <b>nichts als Schwärze</b>.
+257|Die Kerze brennt ja nicht.
+258|Ein Streichholz allein brennt nur ein paar Sekunden. Du brauchst etwas, das länger leuchtet.
+259|Die Kerze flackert auf der Bühne. Ein Kinderstuhl, ein Notenständer – und hinten eine schmale Tür.
+260|Die Bühne ist stockdunkel. Du siehst nicht einmal den Boden.
+261|Du stellst die brennende Kerze vorne auf die Bühne. Ihr Licht reicht bis nach hinten: ein <b>kleiner Stuhl</b>, ein Notenständer, eine schmale <b>Tür</b>.
+262|Ein Kinderstuhl. Hier hat Lotte gesessen und zugehört, wenn die Kapelle spielte.
+263|Unter dem kleinen Stuhl liegt die letzte <b>Klaviertaste</b> – mit dunkelblauem Punkt.
+264|Die Tür steht offen.
+265|Eine schmale Tür ohne Klinke und ohne Schlüsselloch. Ins Holz ist ein kleiner <b>Flügel</b> geritzt.
+266|Ein Notenständer in Kindergröße. Leer.
+267|Drei Tasten fehlen am Flügel. Lotte hat sie im Saal versteckt.
+268|Schau in die Taschen des Fracks an der Garderobe.
+269|Hoch oben am Kronleuchter blitzt etwas.
+270|Der Kronleuchter hängt an einem Seil, das Seil an einer Winde. Und die Winde braucht eine Kurbel – das Grammophon hat eine.
+271|Die Kurbel passt nicht nur ans Grammophon.
+272|Benutze die Kurbel an der Seilwinde rechts an der Wand.
+273|Der Kronleuchter ist unten.
+274|Tippe auf den Kronleuchter.
+275|Und hinter dem Bühnenvorhang?
+276|Zieh den Bühnenvorhang auf.
+277|Auf der Bühne ist es stockdunkel.
+278|Kombiniere die Kerze mit den Streichhölzern.
+279|Die Kerze brennt.
+280|Stell die brennende Kerze auf die Bühne.
+281|Im Kerzenlicht siehst du einen kleinen Stuhl.
+282|Schau dir den Kinderstuhl auf der Bühne an.
+283|Du hast alle drei Tasten.
+284|Setz die Tasten in den Flügel ein.
+285|Wer Klavier lernt, hat ein Übungsbuch.
+286|Schau in die Klavierbank.
+287|Lottes Lied steht auf deinen Notenblättern 1 und 2.
+288|Die Klavierfibel zeigt, welche Note zu welcher Farbe gehört. Spiel die acht Noten von Blatt 1 und dann Blatt 2.
+289|Farben: Gelb, Hellblau, Dunkelblau, Hellblau – Gelb, Orange, Rot, Orange.
+290|Kapitel 3 geschafft
+291|Die letzten Töne hängen noch in der Luft, da öffnet sich hinten auf der Bühne die schmale Tür. Dahinter führt eine steile Personaltreppe nach unten. Warme, feuchte Luft steigt herauf – es riecht nach Seife und Kohle.<br><br>Lotte hat mitgespielt. Und im Flügel lag <b>Notenblatt 3</b>: der Teil des Liedes, den nie jemand gehört hat.
+292|Die Anzeigen am Kessel
+293|Der Kessel arbeitet. Links der <b>Druck</b>, rechts die <b>Temperatur</b>.
+294|Links der Druck, rechts die Temperatur. Beide Zeiger stehen auf null – der Kessel ist kalt.
+295|Das Heizerbuch
+296|<i>Kesselbuch – Grand Hotel</i><br><br>29.10.1958 – Kessel gereinigt.<br>30.10.1958 – Mangel klemmt wieder. Muss geölt werden.<br><b>31.10.1958 – Neuer Code für den Wäscheaufzug: erst der Druck, dann die Temperatur. Bei vollem Feuer an den Anzeigen ablesen.</b><br><br>Darunter, in krakeliger Kinderschrift: <i>Lotte war hier!</i> und ein kleines Herz.
+297|Das Gitter des Wäscheaufzugs gleitet zur Seite. Du kletterst hinein, die Kette rasselt – und es geht <b>nach oben</b>.
+298|Die Wäscherei
+299|Kapitel 4
+300|Die schmale Treppe führt hinab in den Keller. Warm ist es hier, feucht, und es riecht nach Seife.
+301|Die Wäscherei des Hotels: ein kupferner Kessel, eine alte Mangel, Laken an einer Leine – als wäre der letzte Waschtag gestern gewesen.
+302|Hinter dir fällt die Tür zur Treppe zu. Irgendwo zwischen den Laken kichert jemand.
+303|Die Wäscherei. Ganz rechts an der Wand: ein kleiner Wäscheaufzug.
+304|Du drehst die Zeitung zu einem festen Strang und zündest ihn mit dem letzten Streichholz an. Ein <b>Fidibus</b> – er brennt!
+305|Zeitung auf der Schaufel bringt nichts. Erst Kohle holen.
+306|Kohle fängt nicht so einfach Feuer. Du brauchst etwas, das gut brennt.
+307|Erst die Kohle in den Kessel – dann anzünden.
+308|Eine lange <b>Wäschestange</b> mit Haken. Du nimmst sie mit.
+309|Die Schaufel ist leer. Erst Kohle holen.
+310|Die Zeitung allein brennt nicht von selbst.
+311|Ein Streichholz in einen kalten Kessel voller Nichts? Erst Kohle, dann etwas zum Anzünden.
+312|Mit der Stange stocherst du in der leeren Feuerung. Da ist nichts.
+313|Das Feuer prasselt, der Kessel summt. Oben zischt Dampf aus dem Ventil.
+314|Kohle liegt in der Feuerung. Jetzt fehlt nur noch etwas zum Anzünden.
+315|Ein riesiger kupferner Kessel. Die Feuerung unten ist kalt und leer.
+316|Du öffnest die Feuerklappe und schüttest die Kohle hinein. Die Schaufel stellst du in die Ecke.
+317|Der Fidibus brennt – aber in der leeren Feuerung hat das Feuer nichts, woran es sich festhalten kann. Erst Kohle!
+318|Du hältst den brennenden Fidibus an die Kohle. Erst knistert es, dann <b>prasselt ein Feuer</b>! Der Kessel beginnt zu summen, oben zischt Dampf.
+319|Ein abgegriffenes Heft hängt an einem Nagel am Kessel.
+320|Die Zeiger stehen nicht mehr auf null.
+321|Zwei runde Anzeigen über dem Kessel.
+322|Du nimmst die <b>Kohlenschaufel</b>.
+323|An der Leine hängt nur Wäsche.
+324|Die Laken hängen jetzt tief. Sie riechen nach Seife – und ein ganz kleines bisschen nach Rosen.
+325|Eine Wäscheleine, hoch unter der Decke. Zwischen den Laken hängt eine dunkle <b>Arbeitsjacke</b>. Viel zu hoch zum Greifen.
+326|Die Leine hängt schon unten.
+327|Du hakst die Stange in die Leine und ziehst sie herunter. Die Jacke rutscht dir in die Arme – in der Tasche klimpert ein <b>rostiger Schlüssel</b>. Und hinter einem Laken … ein kleiner Schatten mit Haarschleife.
+328|Die Tür ist noch zu.
+329|Die Tür ist abgeschlossen.
+330|Der Bootsschuppen: schwarzes Wasser, ein altes Ruderboot, Nebel – und ein Haufen <b>Kohle</b> auf den Planken.
+331|Eine alte Holztür mit Vorhängeschloss. Dahinter hörst du leise Wasser plätschern.
+332|Das Schloss knirscht – dann springt es auf. Hinter der Tür: der <b>Bootsschuppen</b>. Nebel, schwarzes Seewasser, ein Ruderboot. Und auf den Planken ein Haufen <b>Kohle</b>.
+333|Du schaufelst die Schaufel voll mit <b>Kohle</b>.
+334|Das Gitter rührt sich nicht – es ist abgeschlossen.
+335|Das Gitter ist offen. Aber hier unten wartet noch etwas auf dich – Lotte lässt dich noch nicht gehen.
+336|Der Wäscheaufzug
+337|Klick – das Schloss ist offen! Aber bevor du einsteigst: Die Mangel rattert – als wollte dir jemand noch etwas zeigen.
+338|Klick – das Schloss ist offen! Aber hinter den Laken kichert es leise. Hier unten wartet noch etwas auf dich.
+339|Ein kleiner Wäscheaufzug mit Scherengitter – gerade groß genug für einen Menschen. Am Gitter: ein Schloss mit <b>vier Zahlenrädern</b>.
+340|Die Mangel steht still. Das Laken liegt ordentlich gefaltet auf dem Brett.
+341|Eine große Dampfmangel. Zwischen den Walzen klemmt ein Laken. Ohne Dampf bewegt sich hier nichts.
+342|Mit Dampf drehen sich die Walzen! Das Laken gleitet heraus und faltet sich – und darin steckt, glatt gebügelt: <b>Notenblatt 4</b>.
+343|Nur noch alte Zeitungen. Eine reicht.
+344|Im Wäschekorb liegt ein Stapel alter Zeitungen. Du nimmst eine mit.
+345|Ein Abfluss im Boden. Von tief unten gluckert Seewasser.
+346|Die Jacke an der Leine hängt viel zu hoch.
+347|In der Ecke links lehnt eine lange Stange mit Haken.
+348|Mit dem Haken kommst du an die Leine.
+349|Benutze die Wäschestange an der Wäscheleine.
+350|Ein rostiger Schlüssel …
+351|Schließ damit die Holztür hinten auf.
+352|Im Bootsschuppen liegt Kohle. Womit holst du sie?
+353|Nimm die Schaufel, die am Kessel lehnt.
+354|Die Schaufel ist bereit.
+355|Benutze die Schaufel an der offenen Schuppentür.
+356|Eine Schaufel voll Kohle.
+357|Schütte die Kohle in den Kessel.
+358|Kohle brennt nicht von allein. Du brauchst etwas zum Anzünden.
+359|Im Wäschekorb liegen alte Zeitungen.
+360|Zeitung und Streichhölzer …
+361|Kombiniere die Zeitung mit den Streichhölzern.
+362|Das Papier brennt – schnell!
+363|Halte den Fidibus in den Kessel.
+364|Der Kessel macht Dampf. Was hier läuft mit Dampf?
+365|Schau dir die Mangel an.
+366|Der Wäscheaufzug hat ein Zahlenschloss.
+367|Lies das Heizerbuch am Kessel. Dann schau auf die Anzeigen.
+368|Druck 12, Temperatur 85: Der Code ist 1 – 2 – 8 – 5.
+369|Kapitel 4 geschafft
+370|Der Wäscheaufzug rattert nach oben, Stockwerk um Stockwerk. Früher fuhr er die frische Wäsche aufs Dach, zum Trocknen im Wind.<br><br>Dann hält er. Kalte Nachtluft, Nebel – und irgendwo über dir glimmt schwach ein rotes Schild.
+371|Auf dem Wasserturm
+372|Über dem Nebel siehst du das Schild ganz klar. Die Buchstaben leuchten – aber einer nach dem anderen <b>blinkt</b>. Schau genau hin.
+373|Hier oben bist du über dem Nebel. Vor dir ragt das Leuchtschild heraus – dunkel.
+374|Am Geländer hatte sich ein Blatt verfangen: <b>Notenblatt 5</b> – das letzte!
+375|Bevor du eine Taste berührst, senken sich die Tasten wie von selbst: <b>Lotte spielt den Anfang</b>. Dann hört sie auf – und wartet auf dich.
+376|Zum ersten Mal klingt Lottes Lied <b>ganz</b> – bis zum letzten Ton. Neben dir sitzt ein Mädchen mit roter Schleife auf der Klavierbank und spielt mit. Sie lacht.
+377|Die Dachterrasse
+378|Kapitel 5
+379|Der Wäscheaufzug hält ganz oben. Du stehst auf dem Dach des Hotels – mitten im Nebel.
+380|Ein Musikpavillon voller Rosen, ein alter Wasserturm, ein riesiges Leuchtschild. Im Pavillon steht ein kleines Klavier, ein Pianino.
+381|Lottes Lied hat fünf Teile. Vier davon hast du. Hier oben, irgendwo, muss das Ende sein.
+382|Das Dach. Hier wollte Lotte ihr Lied zu Ende spielen.
+383|Damit baust du nichts Sinnvolles.
+384|Ein Musikpavillon aus weißem Eisen, umrankt von Rosen. Die Lampe darin brennt – wer hat sie angezündet?
+385|Ein Musikpavillon aus weißem Eisen. An einer der Säulen steckt eine <b>Kinderzeichnung</b>. Lottes letzte.
+386|Das Schloss ist aus Messing – mit der Zange machst du nur das Pianino kaputt.
+387|Mit Gewalt geht hier nichts.
+388|Das Pianino
+389|Jetzt du: Spiel weiter, wo Lotte aufgehört hat. Nach zwölf Tönen hörst du, ob es stimmt.
+390|Das Pianino ist still. Das Lied ist zu Ende gespielt.
+391|Das Pianino ist offen.
+392|Das Schloss klickt auf. Du klappst den Tastendeckel hoch – auf den Tasten kleben dieselben bunten Punkte wie unten im Ballsaal.
+393|Ein kleines Pianino. Der Tastendeckel ist zu – mit einem Schloss aus <b>fünf Buchstabenrädchen</b>: H, O, T, E, L.
+394|Das Schild leuchtet rot. Einzelne Buchstaben flackern – aber von hier unten, durch den Nebel, kannst du nicht erkennen, welche.
+395|Ein riesiges Leuchtschild: <b>HOTEL</b>. Hunderte Glühbirnen – alle dunkel.
+396|Hier gibt es keinen Draht.
+397|Ein hoher Wasserturm aus Holz. Die eiserne Leiter ist <b>hochgeklappt</b> – die unterste Sprosse hängt weit über deinem Kopf.
+398|Du kletterst die Leiter hinauf, Sprosse für Sprosse – bis über den Nebel.
+399|Die Leiter ist schon unten.
+400|Du hakst die Wäschestange in die unterste Sprosse und ziehst. Mit lautem Rasseln gleitet die <b>Leiter</b> herunter.
+401|Der Draht ist zu fest gewickelt. Du brauchst etwas zum Durchknipsen.
+402|Der Hebel steht oben. Im Kasten summt es leise.
+403|Ein Schaltkasten. Die Tür ist mit dickem <b>Draht</b> zugebunden – ganz fest, viele Male herumgewickelt.
+404|Du drückst den schweren Hebel nach oben. Es knackt und summt – und hinter dir flammt <b>das Leuchtschild</b> auf, rot im Nebel.
+405|Der Draht ist schon durch.
+406|Knips – knips – knips. Der Draht fällt ab, die Tür des Schaltkastens schwingt auf. Jetzt noch der <b>Hebel</b>.
+407|Schraubenschlüssel, eine Dose, ein Lappen. Nichts mehr, was du brauchst.
+408|Eine rostige Werkzeugkiste. Zwischen Schraubenschlüsseln liegt eine <b>Zange</b> mit roten Griffen.
+409|Der Vollmond. Er scheint durch den Nebel wie durch Milchglas.
+410|Der Schaltkasten ist mit Draht zugebunden.
+411|In der Werkzeugkiste rechts findest du etwas zum Durchknipsen.
+412|Eine Zange …
+413|Knips damit den Draht am Schaltkasten durch.
+414|Der Schaltkasten ist offen.
+415|Tippe noch einmal auf den Schaltkasten und leg den Hebel um.
+416|Von hier unten siehst du das Schild nur durch den Nebel.
+417|Die Leiter am Wasserturm ist hochgeklappt. Die Wäschestange hat einen Haken.
+418|Die Leiter ist unten.
+419|Klettere auf den Wasserturm. Am Geländer hängt etwas.
+420|Im Pavillon steckt etwas an einer Säule.
+421|Tippe auf den Pavillon.
+422|Das Pianino hat ein Buchstabenschloss.
+423|Lottes Zeichnung: Ins erste Kästchen gehört der Buchstabe, der einmal blinkt, ins zweite der, der zweimal blinkt … Zähl es oben auf dem Wasserturm nach.
+424|T blinkt 1×, H 2×, L 3×, E 4×, O 5×. Der Code ist T – H – L – E – O.
+425|Lotte hat den Anfang gespielt. Jetzt du.
+426|Spiel die Noten von Blatt 3, 4 und 5 – die Fibel verrät die Farben.
+427|Gelb, Hellblau, Dunkelblau, Rosa – Lila, Dunkelblau, Hellblau, Gelb – Orange, Gelb, Orange, Rot.
+428|Das Ende
+429|Mit dem letzten Ton reißt der Nebel auf. Über dem See geht die Sonne auf, rosa und golden, und das Wasser liegt ganz still.<br><br>Lotte steht im Pavillon und winkt dir zu. Sie lächelt – und wird mit jedem Sonnenstrahl ein bisschen durchsichtiger, bis nur noch das Licht da ist.<br><br>Im Pianino liegt ein altes Foto: zwei Mädchen vor dem Hotel, Hand in Hand. Auf der Rückseite steht in Kinderschrift: <i>Lotte und Grete, Sommer 1958.</i><br><br>Grete. So hieß deine Großmutter.<br><br><img src="
+430|" alt="" style="display:block;width:62%;max-width:240px;margin:10px auto;transform:rotate(-3deg);box-shadow:0 6px 16px #000a">
+431|Ende. Danke fürs Spielen!
+432|Das Hotel am Nebelsee
+433|Ein verlassenes Hotel im Nebel. Ein Zimmerschlüssel mit deinem Namen. Und ein kleines Mädchen, das seit 1958 auf dich wartet.
+434|Tippe auf Dinge im Raum, um sie zu untersuchen.
+435|Sicherung
+436|Klavierfibel
+437|Kurbel
+438|Kerze
+439|Kohlenschaufel
+440|Zeitung
+441|Fidibus
+442|Zange
+443|Grusel
+444|Zwölf Haken. An den meisten hängt noch ein Zimmerschlüssel – <b>vier Haken sind leer</b>. Ein Haken für Zimmer 13 fehlt ganz.
+445|Lotte hat mit dem Finger in den Hauch gemalt: vier kleine Bilder, mit Pfeilen verbunden.
+446|Das ganze Hotel im Kleinen – jedes Zimmer liebevoll nachgebaut. Oben rechts: ein Zimmer mit Himmelbett. <b>Zimmer 13.</b>
+447|Zi.
