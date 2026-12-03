@@ -52,7 +52,7 @@ function bauplanSVG(){
 const LAMP={type:'lamp',period:4.6,amp:10,dark:.42};
 const R1={
  title:'Der Gepäckraum', chapter:'Kapitel 1', introImg:A('intro1.jpg'),
- introVideo:{src:V('intro1.mp4'),fit:'cover',subs:[[0,4.5,'Frankfurt, im Frühjahr 1912. Mitten in der Nacht gleitet die Aurora aus ihrer Halle.'],[4.5,9,'An Bord: vierzig Passagiere, die Mannschaft – und eine, die gar nicht hier sein dürfte.']]},
+ introVideo:{src:V('intro1.mp4'),fit:'cover',subs:[[0,3,'Frankfurt, im Frühjahr 1912. Mitten in der Nacht startet die Aurora.'],[3,6.2,'An Bord: vierzig Passagiere, die Mannschaft – und eine, die gar nicht hier sein dürfte.']]},
  intro:['Ein Ruck reißt dich aus dem Schlaf. Dann noch einer.','Es ist eng und dunkel – richtig, du liegst in der großen Hutschachtel. Seit dem Start bist du die blinde Passagierin der Aurora.','Draußen grollt Donner. Und etwas stimmt nicht: Das Brummen der Motoren ist verstummt.','Du hebst den Deckel an.'],
  onStart(){ give('notizbuch'); },
  firstMsg:'Du bist im Gepäckraum. <b>Wische</b> nach links oder rechts (oder tippe die Pfeile am Rand), um dich umzusehen. In deiner Tasche steckt dein <b>Notizbuch</b>.',
@@ -122,11 +122,11 @@ const R1={
    fx:[{type:'clouds',clip:{c:[543,604,372]},speed:60,color:'120,135,165',alpha:.3},{type:'rain',clip:{c:[543,604,372]},n:60,angle:22},{type:'lightning',clip:{c:[543,604,372]},every:[4,8],room:.12},{type:'drops',clip:{c:[543,604,372]},n:22}],
    hot:[{id:'draussen',r:[170,232,745,745],act(){ S.f.aussen=1; return 'Draußen: Wolken, Regen, Nacht. Beim nächsten Blitz siehst du die Motorgondel auf dieser Seite – <b>ihr Propeller steht still</b>. Die Aurora treibt.'; }}]},
   luke:{imgFor:f=>A(f.luke?'luke_offen.jpg':'luke_zu.jpg'),
-   ov:f=>[f.luke&&f.lit?`<defs><radialGradient id="lkL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="543" cy="830" rx="280" ry="220" fill="url(#lkL)"/>`:'',''],
-   fx:f=>f.luke?[{type:'dust',clip:[240,520,600,560],n:26,color:'210,220,240,.5'}]:null,
+   ov:f=>[f.luke&&f.lit?`<defs><radialGradient id="lkL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="600" cy="560" rx="300" ry="250" fill="url(#lkL)"/>`:'',''],
+   fx:f=>f.luke?[{type:'dust',clip:[285,290,630,540],n:26,color:'210,220,240,.5'}]:null,
    hot:[
-    {id:'hebel',r:[700,620,260,260],vis:()=>!S.f.luke,act(){ S.f.luke=1; sfx('door'); setTimeout(()=>sfx('wind'),300); return 'Du ziehst den Hebel. Die Klappe schwingt nach unten auf – eiskalter Wind heult herauf! Darunter ist alles <b>schwarz</b>.'; }},
-    {id:'schacht',r:[240,500,600,600],vis:()=>S.f.luke,
+    {id:'hebel',r:[530,420,480,360],vis:()=>!S.f.luke,act(){ S.f.luke=1; sfx('door'); setTimeout(()=>sfx('wind'),300); return 'Du ziehst den Hebel. Die Klappe schwingt nach unten auf – eiskalter Wind heult herauf! Darunter ist alles <b>schwarz</b>.'; }},
+    {id:'schacht',r:[280,285,640,550],vis:()=>S.f.luke,
      no:{leine:'Woran willst du die Leine festmachen? Der Lukenrand ist glatt, kein Ring, kein Haken.',haken:'Ein Haken allein hält dich nicht. Daran fehlt noch etwas zum Festhalten.',englaender:'Du klopfst mit dem Engländer an den Rand. Es hallt hohl in die Tiefe.'},
      act:()=>S.f.lit?'Etwa drei Meter unter dir verläuft ein schmaler Steg: der <b>Kiel-Laufgang</b>. Keine Leiter weit und breit.':'Schwarze Tiefe. Wind pfeift herauf. Wie tief es hinuntergeht? Du siehst nichts.',
      use:{stablampe(){ S.f.lit=1; flash(); return 'Du leuchtest hinab. Etwa drei Meter unter dir verläuft ein schmaler Steg zwischen Streben und Stoffbahnen: der <b>Kiel-Laufgang</b>. Zum Springen zu tief.'; },

@@ -1,4 +1,5 @@
 # Die Aurora: Platzhalterbilder für den Prototyp (werden durch die echten ChatGPT-Bilder ersetzt).
+# ACHTUNG: überschreibt echte Bilder! Für Kapitel 1 nicht mehr ausführen – nur als Vorlage für neue Kapitel.
 # Jede Fläche steht dort, wo das Objekt im echten Bild sein soll (Koordinaten wie in book.js).
 # Aufruf: python3 tools/aurora_platzhalter.py
 import os, subprocess

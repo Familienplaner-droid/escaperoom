@@ -223,8 +223,12 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   nord, ost, lampe_fx.png (freigestellt, 230 × 296, hängt am gemalten Kettenende 543/185), bauplan_nah, stapel_nah,
   koffer_zu/offen/leer (Gravur „J.F.“ kommt als SVG aufs leere Schild), bullauge_nah (Glas: Mitte 543/604, Radius 372;
   in ost.jpg: Mitte 826/441, Radius 128).
-- **Nachbessern:** west, west_frei, west_offen und nord haben die Kleiderstange mit S-Haken aus sued.jpg übernommen →
-  Nutzer bearbeitet sie (Stange, Bügel, Haken entfernen). Danach nur neu einsetzen, Koordinaten bleiben.
-- Noch Platzhalter: luke_zu, luke_offen, intro1 (+ Video), ende1, cover, 6 Icons.
+- West (3 Bilder) und Nord vom Nutzer ohne Kleiderstange neu geliefert und eingesetzt.
+- Ebenfalls eingebaut: luke_zu/offen (Hebel [530,420,480,360], Schacht [280,285,640,550]), intro1.jpg (941 × 1672),
+  ende1.jpg, cover.jpg, alle 6 Icons (freigestellt, 256 px) + Nahansichten `img/big/*.webp`.
+  Video `video/intro1.mp4`: Werkzeug lieferte 1280 × 720 mit schwarzen Rändern → auf 400 × 720 zugeschnitten, 6 s, mit Ton.
+  **Kapitel 1 hat damit keine Platzhalter mehr.** `tools/aurora_platzhalter.py` würde die echten Bilder überschreiben –
+  nicht mehr ausführen (nur als Vorlage für spätere Kapitel).
+- Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
