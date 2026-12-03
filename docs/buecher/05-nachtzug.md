@@ -227,4 +227,7 @@ verhaftet. Anton sagt aus. Mila hat ihre Titelgeschichte.
 - **Kapitel 5 (Lokomotive)** eingebaut – **Buch vollständig spielbar**, wartet auf Test des Nutzers. Beweise beim Lokführer (Felder durchtippen):
   Löschblatt · Police · Halsband. Feuer: Handschuhe → Feuertür, Span → brennender Span → Laterne. Signal: Blau – Weiß – Rot (Polizei an den Gepäckwagen).
   Cover jetzt `cover.jpg`, Schlussbild `finale.jpg`.
-- Offen: Übersetzungen (`www/books/nachtzug/i18n/*.json` sind noch leer, Werkzeug `tools/buch_i18n.py`), danach ggf. Feinschliff nach Nutzer-Test.
+- **Übersetzungen EN, FR, ES, PT-BR fertig** (03.12.2026): `tools/tr/nachtzug/<sprache>.txt`, je 593 Texte, 0 fehlend, 0 Tag-Abweichungen;
+  alle 5 Kapitel in allen Sprachen automatisch durchgespielt (`playtest_nachtzug.py <url> <sprache>`). Kurze Einzelwörter, die der
+  Extraktor nicht findet, stehen in `www/books/nachtzug/i18n_extra.json`. Neue Texte in Dialogen immer als `${tr('…')}` schreiben.
+- Offen: Test des Nutzers (Kap. 3–5), danach ggf. Feinschliff.

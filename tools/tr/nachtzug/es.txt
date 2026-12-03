@@ -1,0 +1,593 @@
+0|Wien Südbahnhof
+1|Wiener Neustadt
+2|Mürzzuschlag
+3|Bruck an der Mur
+4|Spielfeld-Straß
+5|Zidani Most
+6|Villa Opicina
+7|Trieste Centrale
+8|Coche cama · Coche restaurante
+9|Miércoles, 21 de octubre de 1936
+10|Tren nocturno D 211, Viena – Trieste.
+11|Cena en el coche restaurante. La condesa rechazó mi entrevista: «nada de periódicos». A las 22:45, gritos en el coche salón: la <b>Lágrima de Ragusa</b> ha desaparecido.
+12|Y junto al estuche vacío estaba <b>mi pluma estilográfica verde</b>. ¡En la cena todavía estaba junto a mi plato! Ahora la ladrona soy yo. El revisor me ha encerrado. En Trieste espera la policía.
+13|<b>Condesa Ilona Varga</b>: la propietaria. Elegante, fría, pintalabios rojo cereza.
+14|<b>Anton Weiss</b>: su secretario. Tímido. Me hizo un gesto con la cabeza durante la cena, como si quisiera decirme algo.
+15|<b>Comandante retirado Konrad Hollenstein</b>: ruidoso, puro. Se rumorea que tiene deudas de juego.
+16|<b>Lucia Ferri</b>: cantante de ópera de Trieste, sigue viaje a Venecia.
+17|<b>Dr. Felix Lenz</b>: Seguros del Danubio. Debía vigilar el diamante. Menuda vigilancia.
+18|¿Un amigo?
+19|Alguien quiere ayudarme: «Un amigo». Escribe sobre el <b>túnel largo</b>.
+20|El compartimento de al lado es de <b>Anton Weiss</b>. ¿Será él el amigo?
+21|En la cena
+22|Me senté en la <b>mesa 1, asiento 2</b>. Después del plato principal volví al compartimento con dolor de cabeza, <b>antes del postre</b>. ¡Mi pluma se quedó en la mesa!
+23|<b>La condesa</b> solo bebe champán. Y ese pintalabios rojo cereza…
+24|<b>Lucia Ferri</b> cuida su voz antes de su actuación en Trieste: nada de alcohol, nada frío.
+25|<b>El comandante Hollenstein</b>: slivovitz y puros, uno tras otro.
+26|<b>El Dr. Lenz</b>: nada de alcohol en servicio. Y no prueba el azúcar, «por la línea».
+27|<b>Anton Weiss</b>: nunca bebe alcohol, pero picotea dulces como un colegial.
+28|¡La condesa!
+29|<b>¡En el postre, la condesa estaba sentada justo al lado de mi asiento, al lado de mi pluma!</b> Cambió el sitio con Lucia Ferri.
+30|En el secante, con <b>tinta verde</b>, mi tinta: «Comida para Bijou al furgón de equipajes. Candado postal: salida Graz».
+31|<b>Bijou</b>, el perro de la condesa, lleva un collar rojo con una pequeña <b>llave</b> y una piedra de cristal reluciente.
+32|Lista de equipajes: maleta <b>n.º 23</b> (condesa Varga, a Trieste) <b>21 kg</b> · maleta <b>n.º 31</b> (L. Ferri, a Venecia) <b>9 kg</b>.
+33|Pesado: n.º 23 – {0} · n.º 31 – {1}
+34|<b>¡Han cambiado las etiquetas!</b> La maleta «Ferri» es en realidad de la condesa. Debe ir a Venecia, con un nombre falso.
+35|En la maleta: un telegrama de «B.» desde Trieste. Solo números: <b>4711 · 2316 · 14</b>. ¿Un código?
+36|En el furgón de equipajes
+37|La hoja de la máquina de escribir está firmada «Un amigo». <b>¡El amigo es Anton Weiss!</b>
+38|En el compartimento secreto: una <b>póliza de seguro</b> de 2 000 000 de chelines por la Lágrima, pagadera en caso de robo. ¡Contratada tres semanas antes del viaje!
+39|El telegrama, descifrado: <b>4711</b> = «La mercancía viaja con el perro». <b>2316</b> = «Recogida en el furgón de equipajes». <b>14</b> = línea 14 del horario.
+40|Línea 14 del horario: <b>Villa Opicina</b>, llegada 7:22. ¡La última parada antes de Trieste!
+41|<b>¡La «piedra de cristal» del collar de Bijou es la Lágrima de Ragusa!</b> Con la lupa: la inclusión en forma de estrella, tal como la describe la póliza.
+42|En el coche salón
+43|Zanetti no me cree. Un juez haría tres preguntas:
+44|<b>Oportunidad:</b> ¿Quién pudo coger mi pluma… y escribió con ella?
+45|<b>Móvil:</b> ¿Por qué alguien robaría su propio diamante?
+46|<b>Botín:</b> ¿Dónde está ahora la Lágrima?
+47|<b>¡Zanetti me cree!</b> En Opicina le hará una señal con el farol al jefe de estación. Pero ¿cuál?
+48|En la locomotora
+49|Página {0} de {1}
+50|El cuaderno de Mila
+51|Moneda
+52|Un chelín con un edelweiss. Fina y firme: el borde encaja justo en la ranura de un tornillo.
+53|Una nota de la rejilla de ventilación
+54|Señorita Novak:<br><br>sé que no fue usted. Le robaron la pluma. Venga al <b>coche restaurante</b>: allí encontrará más.<br><br>El compartimento junto al suyo está vacío.<br><br>El revisor solo deja su sitio una vez: en el <b>túnel largo</b>. Entonces tiene que cerrar todas las ventanas del pasillo, por el humo.<br><br>– Un amigo
+55|Tu polvera. En la tapa hay un pequeño espejo redondo.
+56|Calzador
+57|Un calzador largo y plano de latón. Lo bastante fino para pasar por debajo de una puerta.
+58|Una nota bajo tu servilleta
+59|Señorita Novak:<br><br>las tarjetas de mesa mienten.<br><br>Pregúntese quién se sentó junto a su asiento en el <b>postre</b>, junto a su pluma.<br><br>– Un amigo
+60|Cuentas del pincho
+61|Cerillas
+62|Una caja de cerillas. Quedan tres.
+63|Un trozo de salchicha de Cracovia del almuerzo del jefe de equipajes. Huele fuerte.
+64|El collar rojo de Bijou. Colgados: una pequeña llave de maleta y una piedra reluciente en forma de gota; cristal, seguramente.
+65|La lupa de sellos de latón de Anton. Aumenta mucho.
+66|Los gruesos guantes de cuero del fogonero, negros de polvo de carbón. Para coger hierro caliente.
+67|Una astilla fina de madera para encender fuego.
+68|Astilla encendida
+69|La astilla está ardiendo. ¡Rápido, antes de que se apague!
+70|Secante
+71|¿Cuándo quieres salir? Pon la hora del despertador. Lo meterás bajo la almohada: solo tú oirás el zumbido.
+72|Tu despertador de viaje. Las agujas luminosas marcan las <b>23:31</b>.
+73|Poner el despertador
+74|Atrás
+75|Todavía dudas. Mejor vuelve a calcularlo.
+76|Pones el despertador a las <b>{0}</b>, lo metes bajo la almohada y esperas a oscuras… El tren se detiene en Semmering. Luego arranca de nuevo con una sacudida y se hunde en el túnel.
+77|Vuelves a calcularlo… No. A esa hora el revisor seguro que está sentado en su asiento plegable del pasillo. Demasiado arriesgado.
+78|En el espejo
+79|El compartimento
+80|Capítulo 1
+81|Octubre de 1936. El tren nocturno D 211 de Viena a Trieste sube de noche, despacio, por el Semmering.
+82|Hace una hora, la «Lágrima de Ragusa» desapareció del coche salón: el famoso diamante de la condesa Varga.
+83|Junto al estuche vacío encontraron una pluma estilográfica verde. La tuya.
+84|El revisor te ha encerrado en tu compartimento. En Trieste, al amanecer, te espera la policía.
+85|Eres Mila Novak, reportera. Y no has robado nada.
+86|Encerrada. Contigo: tu <b>cuaderno</b>. Tócalo dos veces abajo para leerlo.
+87|La nota dice <i>qué</i> pasa; el horario, <i>cuándo</i> está el tren en cada sitio. Solo falta saber <i>dónde</i> está el túnel largo.
+88|¿Pulir el espejo con la moneda? Ya está bastante limpio.
+89|Espejo y calzador. Suena a truco, pero los dos van en la puerta, no juntos.
+90|Guardas la nota en el cuaderno. La letra es pulcra e inclinada. Un hombre, seguramente.
+91|Detrás de la rejilla solo hay un conducto de aire hacia el pasillo. Demasiado pequeño para ti.
+92|Una rejilla de ventilación de latón, sujeta con cuatro <b>tornillos de ranura</b>. Entre las lamas está atascada una <b>punta de papel</b>: alguien la metió desde el pasillo. No consigues cogerla con los dedos.
+93|Hurgas entre las lamas con el calzador. La nota solo se mete más adentro.
+94|En el espejo lo ves: detrás de la rejilla hay de verdad una nota doblada.
+95|El cuaderno es demasiado grueso para las lamas.
+96|La rejilla ya está quitada.
+97|La moneda encaja justo en las ranuras. Tornillo a tornillo… la rejilla se suelta. La nota cae hacia ti: va dirigida a <b>ti</b>.
+98|Sacudes el picaporte. Cerrado con llave. Fuera cruje un asiento plegable. «¡Silencio ahí dentro, señorita! En Trieste podrá contárselo todo a la policía».
+99|Llamas. El revisor tose. «Estoy aquí toda la noche. Duérmase».
+100|La puerta del pasillo cierra bien por abajo. Y delante está sentado el revisor. Por aquí no sales.
+101|Metes la moneda por la rendija de la puerta. «¡Guárdese su dinero, señorita!», gruñe el revisor.
+102|No hay rendija bajo la puerta del pasillo. Y delante está sentado el revisor.
+103|No hay rendija bajo la puerta del pasillo por la que pueda mirar el espejo.
+104|¿Devolver la nota al pasillo? Entonces la encontraría el revisor.
+105|El revisor no lee horarios en voz alta, y menos a ladronas.
+106|La lámpara del techo. El interruptor está en la pared izquierda, junto al abrigo.
+107|Registras tu abrigo. En el bolsillo: tu <b>polvera</b>. Y, por supuesto, ninguna pluma.
+108|Tu abrigo de lana. Solo un pañuelo y el billete a Trieste.
+109|Clic. Solo queda la luz nocturna azul. Y de pronto: bajo la <b>puerta de comunicación</b> brilla una <b>franja de luz</b>. ¡Al otro lado hay luz… y abajo hay una rendija!
+110|Clic. Luz nocturna azul. Bajo la puerta de comunicación brilla la franja de luz.
+111|Clic. La luz del techo vuelve a encenderse.
+112|Bajo el panorama enmarcado hay un pequeño mapa de la línea que cruza el Semmering.
+113|A oscuras ves más fuera: luz de luna sobre la nieve, un viaducto de piedra y, muy arriba, las luces de una estación.
+114|El tren sube la montaña en curvas cerradas. Abajo, un viaducto de piedra a la luz de la luna. La ventana solo se abre una rendija.
+115|¿Tirar una moneda por la ventana y pedir un deseo? Mejor no.
+116|¿Tirar la nota por la ventana? Perderías a tu único amigo.
+117|Una mesita plegable de caoba. Una jarra, tu despertador de viaje
+118| y una moneda.
+119|Una <b>moneda</b>: la propina que querías darle al revisor. La dejó ahí. «De una ladrona no acepto nada».
+120|Una jarra de agua. Tintinea suavemente al compás de los raíles.
+121|Tu despertador de viaje. Ya solo falta la hora correcta.
+122|Tu despertador de viaje. Son las <b>23:31</b>.
+123|Horario y despertador: van juntos. Pero primero tienes que salir del compartimento.
+124|Una estrecha puerta de comunicación al compartimento vecino. Tu cerrojo está abierto y, aun así, no se mueve. Debe de estar cerrada <b>desde el otro lado</b>.
+125|La puerta de comunicación está cerrada desde el otro lado. Abajo hay una estrecha <b>rendija</b>
+126|, por la que entra luz.
+127| Detrás está el cerrojo de pie.
+128|La moneda se cuela bajo la puerta… y casi se va rodando al otro lado. Por suerte la atrapas a tiempo.
+129|El cuaderno no cabe por la rendija.
+130|Pasas la nota por debajo de la puerta y la vuelves a sacar. Al hacerlo notas que la rendija es lo bastante ancha para algo plano.
+131|Pones el espejo contra la puerta. Ves… una puerta. Por abajo parece cerrar bien.
+132|En el espejo: un <b>cerrojo de pie</b> al otro lado. Si se pudiera descorrer…
+133|¿Por dónde va a pasar el calzador? La puerta parece cerrar bien por abajo.
+134|Metes el calzador por la rendija y tanteas a ciegas. ¿Dónde está el cerrojo? Tendrías que poder <b>ver</b> el otro lado.
+135|Deslizas el calzador plano bajo la puerta, buscas el pomo del cerrojo… un tirón, un clic. ¡La puerta de comunicación se abre!
+136|El compartimento vecino está vacío y ordenado. En la maleta, un monograma: <b>A. W.</b>, ¡Anton Weiss, el secretario de la condesa! Sobre la mesita hay un <b>horario</b>. Te lo guardas.
+137|El compartimento de Anton. La puerta del pasillo de este lado no está cerrada con llave. Pero al final del pasillo vigila el revisor.
+138|Un pequeño lavabo de mármol. Jabón con el escudo de la compañía de coches cama.
+139|¿Retocarte el maquillaje? Luego. Primero tienes que salir de aquí.
+140|En el espejo: tu cara cansada. Desde luego, no pareces una ladrona.
+141|En la rejilla portaequipajes: tu maleta y tu sombrerera. Ropa, papel de cartas, una guía de viaje, un sombrero con pluma. Nada que te saque de aquí.
+142|Debajo de la almohada apenas se oye un despertador.
+143|La cama está recién hecha. Dormir es impensable.
+144|Tus zapatos. Para huir por el pasillo, las medias serían más silenciosas.
+145|Coges el <b>calzador</b>. Largo, plano, de latón.
+146|Algo está atascado en la rejilla de ventilación, encima de la puerta del pasillo.
+147|La rejilla está sujeta con tornillos de ranura. ¿Qué cabe en una ranura así?
+148|Coge la moneda de la mesita plegable y úsala en la rejilla de ventilación.
+149|La rejilla de ventilación está sujeta con tornillos de ranura.
+150|Usa la moneda en la rejilla de ventilación.
+151|La nota dice: el compartimento de al lado está vacío. ¿Cómo llegas allí?
+152|La puerta de comunicación está cerrada desde el otro lado. Con luz no ves nada especial en ella.
+153|Apaga la luz (interruptor en la pared izquierda) y mira la puerta de comunicación.
+154|Bajo la puerta de comunicación hay una rendija. ¿Cómo puedes ver el otro lado?
+155|Llevas algo con espejo, en el abrigo.
+156|Coge la polvera del abrigo y úsala en la puerta de comunicación.
+157|¿Cómo puedes ver por la rendija el otro lado?
+158|Usa la polvera (con espejo) en la puerta de comunicación.
+159|Al otro lado hay un cerrojo de pie. Necesitas algo largo y plano.
+160|Mira junto a tus zapatos.
+161|Coge el calzador y úsalo en la puerta de comunicación.
+162|La puerta de comunicación está abierta. Mira en el compartimento vecino.
+163|Toca la puerta de comunicación abierta.
+164|El revisor solo se va en el túnel largo. ¿Cuándo pasa el tren por allí?
+165|El mapa de la línea muestra dónde empieza el túnel largo: justo después de una estación. El horario dice cuándo sale el tren de allí.
+166|El túnel largo empieza justo después de Semmering (salida 23:47). Pon el despertador a las 23:47.
+167|Capítulo 1 superado
+168|Bajo la almohada zumba el despertador. En ese mismo instante, el tren entra atronando en el túnel. El humo pica en la nariz, en el pasillo se cierran ventanas de golpe: el revisor está en el otro extremo del coche.<br><br>Sales a hurtadillas por el compartimento de Anton. El asiento plegable está vacío, con su gorra encima. Al final del pasillo: la puerta del <b>coche restaurante</b>. Allí empezó todo.
+169|Condesa
+170|Lucia Ferri
+171|Mila Novak
+172|Comandante Hollenstein
+173|Dr. Felix Lenz
+174|Condesa Varga
+175|Anton Weiss
+176|1 porción de tarta Sacher
+177|½ botella de champán
+178|1 café turco – no servido, la clienta se fue
+179|2 × slivovitz
+180|1 puro Virginia
+181|1 agua mineral
+182|1 manzanilla con miel
+183|1 limonada de frambuesa
+184|1 strudel de manzana
+185|Coche restaurante D 211
+186|Postres y bebidas, después del plato principal
+187|Mesa {0} · Asiento {1}
+188|Camarero: a la 1, por favor,
+189|lleve comida para Bijou
+190|al furgón de equipajes.
+191|El candado postal:
+192|¡salida Graz!
+193|rotate(-3 360 270)
+194|En el espejo de la polvera, la escritura verde se vuelve legible.
+195|Papel secante rosa lleno de manchas. Encima, escritura verde, pero al revés. ¡Escritura en espejo!
+196|Distribución en el postre
+197|Toca un asiento para sentar a una persona. El asiento 2 es el tuyo.
+198|Comprobar la distribución
+199|Ese era tu sitio, hasta que te fuiste antes del postre.
+200|Aún faltan personas. Todos los asientos estaban ocupados.
+201|Cada persona solo puede ocupar un asiento.
+202|Mejor vuelve a leerlo todo con calma.
+203|¡Claro! En el postre, la <b>condesa</b> cambió el sitio con Lucia Ferri; las tarjetas de mesa aún muestran el orden antiguo. La condesa estaba sentada justo al lado de tu sitio vacío. <b>Al lado de tu pluma.</b>
+204|Algo no encaja. Vuelve a comparar las cuentas, tu cuaderno y los restos de las mesas.
+205|Mesa {0}, asiento {1}.
+206|En la tarjeta de mesa pone: <b>{0}</b>.
+207|¡Bajo tu servilleta hay una <b>nota</b>!
+208|El coche restaurante
+209|Capítulo 2
+210|23:52. El tren ha salido del túnel y baja hacia el valle del Mürz.
+211|El coche restaurante está vacío. Detrás de una cortina ronca el camarero.
+212|Aquí estaba tu pluma cuando te fuiste antes del postre. ¿Quién se la llevó?
+213|El coche restaurante después de la cena. Estabas sentada en la <b>mesa 1, asiento 2</b>: al fondo a la izquierda, junto al pasillo.
+214|En el espejo se lee, en tinta verde: «Camarero: a la 1, por favor, lleve comida para Bijou al furgón de equipajes. El candado postal: ¡<b>salida Graz</b>! – I. V.». <b>I. V.: Ilona Varga.</b> Y la tinta es verde. Tu tinta.
+215|Las horas del horario no te ayudan con la distribución de la mesa.
+216|Así es: ¿quién bebe qué, y qué se pidió en cada asiento? Toca un asiento para dibujar la distribución.
+217|Las cuentas están escritas con normalidad. No hace falta espejo.
+218|La nota está escrita con normalidad.
+219|Primero tienes que poder leer lo que pone en el secante.
+220|Podrías copiar el secante… si pudieras leer la letra.
+221|Fuera, el Mürz brilla a la luz de la luna. El tren baja, los raíles cantan.
+222|Detrás de la pesada cortina, el camarero ronca en un taburete. Si lo despiertas, irá enseguida a buscar al revisor.
+223|¿Despertar al camarero y preguntarle? Te volverían a encerrar antes de que digas «postre».
+224|Jarras, vasos, una botella de slivovitz casi vacía. El comandante no ha perdido el tiempo.
+225|En el pincho están clavadas las <b>cuentas</b> del postre, ordenadas por asientos. Las sacas.
+226|El pincho de las cuentas está vacío.
+227|Papel de cartas de la compañía de coches cama. Nada más.
+228|Una carpeta de escritorio para los viajeros: papel de cartas y un <b>secante</b> lleno de manchas. Podría ser de cualquiera.
+229|La condesa estaba sentada junto a tu pluma. ¿Escribió con ella? Sacas el <b>secante</b> de la carpeta: marcas frescas en <b>verde</b>, ¡el color de tu tinta!
+230|Primero saca el secante de la carpeta.
+231|El candado postal
+232|¡Clac! El candado se abre. La puerta del furgón de equipajes se abre…
+233|La puerta del furgón de equipajes. Un pesado <b>candado postal</b> con cuatro ruedas numeradas.
+234|La escritura en espejo no te revela el código mientras no puedas leerla.
+235|En el espejo ves la parte trasera del candado. Ningún número.
+236|Una copa de champán con una <b>marca de pintalabios rojo cereza</b>, migas de tarta Sacher.
+237|Tu sitio. Tu servilleta, tu media copa de vino tinto. La pluma ha desaparecido.
+238|Un cenicero con una <b>colilla de puro</b>, un vasito de aguardiente vacío.
+239|Un vaso de <b>agua</b>, un plato limpio. Ni una miga.
+240|Una taza de té; todavía tibia, huele a <b>manzanilla</b>.
+241|Un vaso de <b>limonada de frambuesa</b> con pajita. Al lado, migas de strudel.
+242|Empieza por tu propio sitio.
+243|Tu sitio: mesa 1, asiento 2, al fondo a la izquierda, junto al pasillo. Tócalo.
+244|¿Quién se sentó dónde en el postre? El camarero lo apunta todo.
+245|Hay algo clavado en un pincho sobre la barra.
+246|Coge las cuentas del pincho de la barra.
+247|Las tarjetas de mesa muestran la distribución antigua. ¿Quién se sentó realmente dónde en el postre?
+248|Las cuentas dicen qué se pidió en cada asiento. Tu cuaderno dice quién bebe qué. Toca un asiento para dibujar la distribución.
+249|Asiento 1 condesa, 3 comandante, 4 Lenz, 5 Lucia, 6 Anton.
+250|La condesa estaba sentada junto a tu pluma. ¿Escribió algo con ella?
+251|Sobre la barra hay una carpeta de escritorio.
+252|Saca el secante de la carpeta de la barra.
+253|La escritura verde del secante está al revés.
+254|Llevas algo con espejo.
+255|Combina el secante con la polvera.
+256|El candado postal: «salida Graz». ¿Dónde pone cuándo sale el tren de Graz?
+257|Mira el horario: Graz, columna «sal.».
+258|Graz sal. 1:50: pon el candado postal de la puerta en 0150.
+259|Capítulo 2 superado
+260|Clac. Detrás de la puerta: oscuridad, olor a cuero, carbón y sacas de correo, y un ladrido bajito e indignado.<br><br>Bijou, el perro de la condesa. ¿Qué le habrá mandado con él al furgón de equipajes? Te cuelas dentro y cierras la puerta detrás de ti.
+261|Hollenstein, K., comandante retirado
+262|Lenz, F., Dr.
+263|Correo (6 sacas)
+264|Varga, I., condesa
+265|Ferri, L.
+266|Perro «Bijou» en su cesta
+267|style="text-align:left;border-bottom:1.5px solid #3b3a52;padding:3px 4px;font:600 11px Georgia,serif;text-transform:uppercase;color:#3b3a52"
+268|Lista de equipajes D 211
+269|Wien Südbahnhof, 21 de octubre de 1936
+270|Pesado y etiquetado: jefe de equipajes J. Pototschnig
+271|Un telegrama desde Trieste para la condesa. En lugar de palabras, solo números: un código.
+272| <b>Ahora está claro:</b> según la lista de equipajes, el n.º 23 (condesa) pesa 21 kg y el n.º 31 (Ferri), 9 kg. En la báscula es justo al revés. <b>¡Han cambiado las etiquetas!</b> La maleta con «Ferri» es de la condesa.
+273|La báscula
+274|La maleta n.º {0} está en la báscula. Desliza la pesa hasta que la aguja de la derecha quede totalmente horizontal.
+275|Pesar en su lugar la maleta n.º {0}
+276|La aguja está totalmente horizontal. La maleta n.º {0} pesa <b>{1} kg</b>.
+277|La aguja apunta hacia arriba: la pesa marca demasiado poco.
+278|La aguja apunta hacia abajo: la pesa está demasiado lejos.
+279|¿Qué maleta pones en la báscula?
+280|Maleta n.º {0}
+281|El furgón de equipajes
+282|Capítulo 3
+283|0:50. La puerta se cierra detrás de ti. Oscuridad total.
+284|Huele a cuero, carbón y sacas de correo. En algún lugar en la oscuridad gruñe un perrito.
+285|Bijou. ¿Qué habrá mandado la condesa con él al furgón de equipajes?
+286|Oscuridad total. Solo entra un poco de luz de luna por una ventana con barrotes.
+287|Bijou ya no tiene el collar, y la salchicha ahora es suya.
+288|El número 14… la línea 14 del horario sería Villa Opicina. Pero ¿qué significan 4711 y 2316? Para eso aún te falta una clave.
+289|Dos documentos que llevan a la condesa. Pero el código sigue siendo un enigma.
+290|Anotas: collar con una llave y una piedra de cristal reluciente.
+291|Copias los números: 4711 · 2316 · 14. Aún no sabes qué significan.
+292|Una ventana con barrotes. Fuera, la luna, el bosque y las luces de un pueblo que pasa volando.
+293|El farol arde tranquilo y baña el furgón de luz cálida.
+294|Un farol de petróleo en un gancho. Frío. Necesitas fuego.
+295|El farol ya está encendido.
+296|Ras: la cerilla prende. La mecha se enciende y una luz cálida llena el furgón: sacas de correo, cajas, sombrereras… y en una cesta, un pequeño <b>pequinés</b> muy indignado.
+297|¿El secante como mecha? ¡Es una prueba!
+298|Encima de ti, en la pared: algo con ruedas.
+299|Una bicicleta, facturada a Ljubljana. Poco útil para huir de un tren en marcha.
+300|Sacos blandos y pesados. Correo, seguramente.
+301|Sacas de correo precintadas y cajas. El secreto de la correspondencia es sagrado, y aquí no hay nada para ti.
+302|Al final del furgón: una puerta. Lleva hacia delante.
+303|La puerta frontal hacia delante, al coche salón de la condesa. Primero quieres saber qué ha escondido aquí la condesa.
+304|El pupitre del jefe de equipajes. A la luz de la luna: una fiambrera de hojalata, una tablilla con pinza
+305| y una cajita.
+306|El pupitre del jefe de equipajes. Seguramente está jugando a las cartas en el coche restaurante.
+307|Una tablilla con una lista. Demasiado oscuro para leer.
+308|Lista de equipajes
+309|La lista de equipajes: número, viajero, destino, peso.
+310|La fiambrera está vacía. El jefe de equipajes se va a extrañar.
+311|Una fiambrera de hojalata. Tanteas el cierre: dentro huele a salchicha. Pero no quieres andar toqueteando a oscuras.
+312|El almuerzo del jefe de equipajes: pan y un trozo de <b>salchicha</b>. Coges la salchicha. Perdón, señor jefe de equipajes.
+313|¡Una cajita de <b>cerillas</b>!
+314|Formas redondas apiladas. ¿Sombrereras?
+315|Las sombrereras de la condesa, con su escudo. Dentro solo hay sombreros, plumas y papel de seda.
+316|Bijou mordisquea feliz la salchicha. Sin collar parece casi despeinado.
+317|En la oscuridad brillan dos ojos, y debajo algo reluciente. Un gruñido bajo.
+318|Bijou gruñe. En su collar: una llave y una piedra reluciente.
+319|A oscuras no quieres acercarle la mano.
+320|Bijou olfatea… y atrapa la salchicha. Mientras mastica feliz, abres con cuidado la hebilla y le quitas el <b>collar</b>. De él cuelgan una pequeña llave de maleta y una piedra de cristal reluciente.
+321|¿Amenazar a un perro con fuego? Jamás.
+322|Bijou olfatea el secante y estornuda.
+323|Un gran armazón de hierro. ¿Una báscula? Demasiado oscuro para leer nada.
+324|La báscula decimal. Ya sabes lo que tenías que saber.
+325|Una báscula decimal para equipajes, con pesa corredera.
+326|Dos formas oscuras del mismo tamaño. ¿Maletas?
+327|Etiqueta: <b>N.º 23 – Condesa I. Varga – Trieste</b>. Una maleta de cuero marrón con esquinas de latón, cerrada con llave.
+328|Demasiado oscuro para encontrar la cerradura.
+329|Metes la llavecita del collar en la cerradura. ¡<b>No</b> encaja! Qué raro: ¿la llave de la condesa no abre la maleta con su nombre?
+330|La maleta no tiene hambre.
+331|Etiqueta: <b>N.º 31 – L. Ferri – Venezia</b>. Exactamente la misma maleta que la de al lado, como una gemela.
+332|La etiqueta dice «L. Ferri». ¿Abrir la maleta de la señorita Ferri? Sin pruebas no revuelves el equipaje ajeno: eres reportera, no ladrona.
+333|La maleta de la condesa
+334|¡Clic! La llave encaja. Seda, guantes, una bolsita de terciopelo vacía… y un <b>telegrama</b> desde Trieste. Entonces el tren traquetea: chirrían los frenos. ¡La frontera!
+335|La maleta abierta de la condesa. Seda, guantes, una bolsita de terciopelo vacía.
+336|Está totalmente oscuro. ¿Qué distingues a la luz de la luna?
+337|Sobre el pupitre hay algo pequeño.
+338|Coge las cerillas del pupitre (a la izquierda).
+339|Necesitas luz.
+340|Encima del pupitre cuelga un farol.
+341|Usa las cerillas en el farol.
+342|Bijou lleva algo en el collar. Pero muerde.
+343|A los perros se los puede sobornar. El jefe de equipajes dejó su almuerzo en el pupitre.
+344|Coge la salchicha de la fiambrera y dásela a Bijou.
+345|Del collar cuelga una llave de maleta. ¿Qué maleta es de la condesa?
+346|Prueba la llave en la maleta con el nombre de la condesa.
+347|La llave no abre la maleta «Varga». ¿Habrán cambiado las etiquetas?
+348|La lista de equipajes del pupitre indica el peso de cada maleta. ¿Cuánto pesan de verdad las dos maletas?
+349|Lee la lista de equipajes del pupitre y pesa las dos maletas en la báscula: la n.º 23 pesa 9 kg, la n.º 31 pesa 21 kg, justo al revés.
+350|Ya tienes la prueba: la maleta «Ferri» es de la condesa.
+351|Usa el collar (con la llave) en la maleta de la derecha, la n.º 31.
+352|Capítulo 3 superado
+353|El tren se detiene en Spielfeld, en la frontera. Fuera, voces, faroles, pasos de botas: ¡la aduana viene al furgón de equipajes!<br><br>Te guardas el telegrama, te quedas con el collar y te escabulles hacia delante por la puerta frontal. Ante ti: el coche salón de la condesa. El precinto del revisor cuelga suelto del picaporte. La puerta solo está entornada.
+354|Todo va según el plan.
+355|Recogida en el furgón de equipajes.
+356|La policía está avisada.
+357|La mercancía viaja con el perro.
+358|La mercancía viaja en la maleta.
+359|Encuentro en el hotel.
+360|Pago a la entrega.
+361|Póliza n.º 7/1936 – joyas y alhajas
+362|Condesa Ilona Varga
+363|Diamante «Lágrima de Ragusa»
+364|Talla pera, 31 quilates, incoloro. Seña distintiva: una diminuta inclusión en forma de <b>estrella</b>.
+365|2 000 000 de chelines
+366|en caso de robo, en un plazo de 30 días
+367|Acompañante en los viajes
+368|Viena, 30 de septiembre de 1936
+369|Privado: solo para I. V. y B.
+370|Un número sin código significa: la línea del horario del tren; ese es el lugar.
+371|Para el invitado que encuentre el camino hasta aquí:
+372|El compartimento del secreter se abre si se presiona el escudo de la familia, en el sentido de las agujas del reloj, empezando arriba a la izquierda.
+373|Dentro está todo lo que necesita.
+374|– Un amigo
+375|El secreter
+376|Seis medallones de marquetería. Ceden cuando se presionan.
+377|0 0 0 3px #ffd98a, 0 0 16px #ffcf6a
+378|Los medallones aún están atascados. Espera un momento.
+379|Clic, clic, clic, clic. ¡Bajo los medallones se abre un estrecho <b>cajón secreto</b>! Dentro: una <b>póliza de seguro</b> y un pequeño <b>libro de códigos</b> verde.
+380|Clac. Nada. Los medallones vuelven a su sitio.
+381| <b>Ahora entiendes todo el plan.</b> Entonces la puerta cruje detrás de ti…
+382|El coche salón
+383|Capítulo 4
+384|3:30. La frontera ha quedado atrás. El tren avanza hacia el sur en la noche.
+385|El coche salón de la condesa. Aquí desapareció la Lágrima. Aquí estaba tu pluma.
+386|La condesa duerme el resto de la noche en el coche cama. El salón está precintado… y vacío.
+387|El salón de la condesa. Con la primera luz del alba brillan el terciopelo y el latón.
+388|Ya descifrado: 4711, la mercancía viaja con el perro. 2316, recogida en el furgón de equipajes. Y 14 es una línea del horario.
+389|Pones el telegrama junto al libro de códigos. <b>4711</b>: «La mercancía viaja con el perro». <b>2316</b>: «Recogida en el furgón de equipajes». Y el <b>14</b> no tiene código: entonces es una línea del horario.
+390|El 14 podría ser una línea del horario: Villa Opicina. Pero ¿qué significan 4711 y 2316? Para eso necesitas la clave del código.
+391|Línea 14: Villa Opicina, llegada 7:22.
+392|Línea 14 del horario: <b>Villa Opicina</b>, llegada 7:22, la última parada antes de Trieste. Allí alguien debe recoger en el furgón de equipajes «la mercancía» que viaja con el perro.
+393|Con la lupa: una piedra tallada en forma de gota. Bonita. Cristal, seguramente; no sabes nada de piedras preciosas.
+394|Con la lupa
+395|Con la lupa: en lo más hondo de la piedra, una diminuta inclusión en forma de <b>estrella</b>, ¡como en la póliza! Eso no es cristal. <b>Es la Lágrima de Ragusa.</b> ¡La llevas encima desde el furgón de equipajes!
+396| Pero ¿por qué cuelga del collar de Bijou? El telegrama debe revelarlo.
+397|El libro de códigos dice: un número sin código es una línea del horario. Pero ¿qué número? Está en el telegrama.
+398|La póliza describe la Lágrima con exactitud. Para comparar la piedra, tendrías que poder verla más de cerca.
+399|Con la lupa, los números no dicen más: 4711 · 2316 · 14.
+400|Con la lupa: la letra pequeña. Pago en caso de robo en un plazo de 30 días.
+401|Tinta verde, muy fresca. Tu tinta.
+402|Una prueba para la oportunidad, otra para el móvil. Aún falta el botín.
+403|Cuadro
+404|Un cuadro al óleo de Bijou. En el cuadro, su collar no lleva ninguna piedra.
+405|Fuera amanece. La niebla cubre colinas boscosas. Pronto estaréis en Ljubljana.
+406|Un gramófono. En el plato, un disco: Lucia Ferri canta a Puccini. La condesa tiene buen gusto, y la señorita Ferri, una admiradora.
+407|Un sofá de terciopelo rojo. Entre los cojines no hay nada más que una horquilla.
+408|La puerta hacia delante: al ténder y a la locomotora.
+409|La puerta hacia delante: al ténder y a la locomotora. Primero necesitas pruebas; si no, nadie te creerá.
+410|El cajón secreto está abierto. Vacío.
+411|Un secreter con medallones de marquetería. Cerrado, pero el ojo de la cerradura es solo decorativo.
+412|La llavecita de la maleta es demasiado pequeña para el secreter.
+413|Con la lupa: marquetería finísima. Ciervo, corona, rosa, estrella, lis, ancla.
+414|El joyero de la condesa. Vacío. En el terciopelo azul, una marca en forma de <b>gota</b>, del tamaño de una uña del pulgar. Aquí estaba la Lágrima.
+415|Sostienes la piedra sobre la marca del terciopelo. Encaja. Exactamente.
+416|Una bandeja de plata con telegramas para la condesa. Felicitaciones, una invitación a Venecia… y uno de Seguros del Danubio: «POLIZA CONFIRMADA. DR LENZ ACOMPAÑA».
+417|Papel de cartas con el escudo de la familia Varga.
+418|Una hoja en la máquina de escribir
+419|¡Escrito a máquina, en la máquina de escribir de <b>Anton</b>! Y firmado como las notas: «Un amigo». El amigo es <b>Anton Weiss</b>, el secretario de la condesa.
+420|La hoja de Anton: presionar el escudo en el sentido de las agujas del reloj, empezando arriba a la izquierda.
+421|La colección de sellos de Anton. Ordenada, en filas perfectas.
+422| Encima hay una <b>lupa</b>.
+423|Coges la <b>lupa</b>. Seguro que Anton te la presta.
+424|Anton trabajó aquí. ¿Qué hay en su mesita?
+425|En la máquina de escribir hay una hoja.
+426|Lee la hoja de la máquina de escribir (a la derecha).
+427|La hoja de Anton habla del escudo de la familia. ¿Dónde aparece?
+428|Mira en la carpeta verde de la mesa redonda.
+429|El papel de cartas muestra el escudo. Después, presiona los medallones del secreter en el orden del escudo.
+430|¿Qué cuatro símbolos tiene el escudo, y dónde están?
+431|En el sentido de las agujas del reloj, empezando arriba a la izquierda: arriba a la izquierda, arriba a la derecha, abajo a la derecha, abajo a la izquierda.
+432|Presiona en el secreter: ciervo, corona, rosa, estrella.
+433|El telegrama está cifrado. Ahora tienes la clave.
+434|Combina el telegrama con el libro de códigos.
+435|El 14 del telegrama no tiene código. ¿Qué dice de eso el libro de códigos?
+436|Combina el telegrama con el horario.
+437|«La mercancía viaja con el perro». ¿Qué te llevaste de Bijou?
+438|Mira más de cerca la piedra del collar. Sobre la caja de sellos de Anton hay una lupa.
+439|Combina la lupa con el collar y compara con la póliza.
+440|Ya casi está.
+441|Capítulo 4 superado
+442|En la puerta está <b>Anton Weiss</b>, pálido, despeinado. «La ha encontrado», susurra. «Vi cómo la condesa cogía su pluma. Y cómo le colgaba la piedra a Bijou. Tenía miedo: me habría despedido y nadie me habría creído».<br><br>«Ahora nos creerán a los dos», dices. «Pero solo si en Opicina espera la policía y no el comprador».<br><br>Anton señala la puerta frontal. «Entonces tenemos que ir a la locomotora. Solo el maquinista puede avisar a la estación».
+443|verde
+444|blanco
+445|¡Alto inmediato! Peligro en la vía.
+446|Médico al tren.
+447|Policía a la locomotora.
+448|Policía al furgón de equipajes.
+449|Policía al coche restaurante.
+450|Retraso, por lo demás todo en orden.
+451|Desenganchar un coche.
+452|Señales de farol para el jefe de estación: tres colores, uno tras otro
+453|El maquinista Zanetti
+454|«Oportunidad, móvil, botín: como ante un tribunal. Enséñemelo, señorita». Toca un recuadro para colocar una prueba.
+455|Presentar las pruebas
+456|– vacío –
+457|Zanetti espera. «Tres cosas, señorita. Ni una menos».
+458|Zanetti hace un gesto de rechazo. «Piénselo primero».
+459|Zanetti mira el secante, lee la póliza, sostiene la piedra a la luz de la mañana. Durante un buen rato no dice nada. Luego: «Tinta verde. Dos millones. Y el diamante en el perro… <b>La creo.</b> En Opicina le haré una señal con el farol al jefe de estación. Encienda el farol de señales; yo tengo que sujetar el regulador. El libro de señales está en la taquilla».
+460|Zanetti niega con la cabeza. «Eso no prueba nada. Un juez se reiría de usted».
+461|Ajusta los tres colores que Zanetti debe mostrar uno tras otro en Opicina.
+462|Dar la señal
+463|Una señal tiene tres colores.
+464|Zanetti levanta la mano. «Calma. Piénselo otra vez».
+465|Zanetti tira del silbato. El tren entra en Villa Opicina. Levanta el farol: <b>azul, blanco, rojo.</b> En el andén, el jefe de estación abre los ojos de par en par… y corre al teléfono…
+466|Zanetti duda. «¿Está segura? Una señal equivocada… y el comprador queda avisado».
+467|La locomotora
+468|Capítulo 5
+469|6:55. Postumia. El sol sale sobre el Karst.
+470|Anton y tú trepáis hacia delante por el carbón del ténder. El viento tira de tu abrigo.
+471|En la cabina, el maquinista Bruno Zanetti se da la vuelta de golpe. «¡La ladrona! ¿Qué hace usted en mi locomotora?».
+472|Media hora hasta Villa Opicina. Allí espera el comprador.
+473|La cabina. El maquinista Zanetti está apoyado en la ventana derecha, con la mano en el regulador, y no te quita ojo.
+474|Fin. ¡Gracias por jugar!
+475|¿Quemar el libro de señales? ¿Estás loca?
+476|Los guantes te sirven para la puerta ardiente del hogar, no para la astilla.
+477|Dos códigos: uno para telegramas, otro para faroles. Lo que decía el telegrama te indica qué señal corresponde.
+478|«Recogida en el furgón de equipajes». Allí debe ir la policía. Busca la señal correspondiente en el libro de señales.
+479|¿Tocar el diamante con guantes? Buena idea por las huellas, pero ahora no es importante.
+480|«El farol está encendido. ¿Qué señal debo dar, señorita?».
+481|«Encienda el farol. El libro de señales está en la taquilla. Yo sujeto el regulador».
+482|«Oportunidad, móvil, botín», gruñe Zanetti. «Enséñemelo».
+483|El sol sale sobre el Karst. Piedras blancas, enebros, el viento silba por la cabina.
+484|Por las ventanillas redondas: las vías serpentean por el desierto de piedra. En algún lugar detrás está Opicina.
+485|Manómetros, indicadores de nivel de agua, el regulador. Zanetti lo vigila todo.
+486|Las agujas tiemblan. A toda máquina.
+487|El cordón del silbato de vapor. Mejor no: despertarías a todo el tren. Y a la condesa.
+488|La palanca del freno. Zanetti gruñe: «Las manos quietas».
+489|Los <b>guantes</b> del fogonero. Está atrás, en el ténder, echando carbón con la pala.
+490|Una caja con astillas para encender.
+491|Coges una <b>astilla</b> de la caja.
+492|La puerta del hogar está abierta. El fuego ruge.
+493|La puerta del hogar. Por las rendijas brillan brasas rojas. El tirador quema.
+494|La puerta ya está abierta.
+495|Con los gruesos guantes agarras el tirador y abres de golpe la puerta del hogar. El calor te golpea la cara.
+496|La puerta del hogar está cerrada, y el tirador quema demasiado para tocarlo con las manos desnudas.
+497|Metes la astilla en las brasas. Prende al instante.
+498|¿El libro de señales al fuego? ¡Jamás!
+499|¿Quemar la prueba? Eso es justo lo que le gustaría a la condesa.
+500|La pala de carbón del fogonero.
+501|La taquilla está abierta. Gorras, una aceitera, trapos.
+502|En la taquilla: gorras, una aceitera… y el <b>libro de señales</b>.
+503|El farol de señales con cristales de colores: rojo, verde, blanco, azul. Está apagado.
+504|El farol está encendido. Pero Zanetti todavía no te cree: no dará ninguna señal.
+505|El farol de señales está encendido. ¿Qué colores?
+506|Acercas la astilla encendida a la mecha. El farol de señales se ilumina: rojo, verde, blanco, azul.
+507|La astilla no está encendida. Necesitas fuego.
+508|El farol está frío. Los guantes los necesitas para otra cosa.
+509|Zanetti quiere pruebas: oportunidad, móvil, botín.
+510|Tu cuaderno plantea las tres preguntas. ¿Quién tenía tu pluma? ¿Por qué el robo? ¿Dónde está la Lágrima?
+511|Toca a Zanetti (ventana derecha): oportunidad = secante, móvil = póliza, botín = collar.
+512|El farol de señales tiene que estar encendido. ¿De dónde sacas fuego?
+513|La puerta del hogar quema. En el gancho de la izquierda cuelga algo.
+514|Coge los guantes y úsalos en la puerta del hogar.
+515|El fuego arde. ¿Cómo lo llevas hasta el farol?
+516|En la caja de la izquierda hay astillas.
+517|Mete una astilla en el fuego y usa la astilla encendida en el farol.
+518|Zanetti dice: el libro de señales está en la taquilla.
+519|Abre la taquilla de la derecha.
+520|¿Qué señales hay? Lee el libro de señales.
+521|¿Dónde debe recoger el comprador «la mercancía»? Está en el telegrama descifrado.
+522|Policía al furgón de equipajes: azul, blanco, rojo. Toca el farol.
+523|Fin – Tren nocturno a Trieste
+524|En Villa Opicina no espera a Bijou ningún comprador, sino dos carabineros. El señor Bassi, joyero de Trieste, es detenido junto a la cesta del perro, con un resguardo de equipaje a nombre de «L. Ferri» en el bolsillo.<br><br>A las 7:48, bajo la luz dorada de la mañana, el tren entra en Trieste Centrale. En el andén espera la policía, como prometieron. Pero no te lleva a ti. La condesa Ilona Varga baja del tren esposada, Anton Weiss declara como testigo y Bijou recibe un collar nuevo.<br><br>¿Y tú? Recuperas tu pluma estilográfica verde. Escribes el artículo de portada esa misma mañana, en un café del puerto:<br><b>«La Lágrima de Ragusa: una noche en el D 211».</b>
+525|Tren nocturno a Trieste
+526|Otoño de 1936. Un diamante robado, una sospecha falsa… y solo una noche hasta Trieste.
+527|Toca las cosas para examinarlas.
+528|Cuaderno
+529|Horario
+530|Nota
+531|Polvera
+532|Cuentas
+533|Salchicha
+534|Collar
+535|Telegrama
+536|Lupa
+537|Póliza de seguro
+538|Libro de códigos
+539|Guantes
+540|Astilla
+541|Libro de señales
+542|Policíaca
+543|Ancla
+544|Ciervo
+545|Corona
+546|Lis
+547|Rosa
+548|Estrella
+549|Pago
+550|Descripción
+551|Objeto
+552|Tomadora del seguro
+553|Suma asegurada
+554|SEGUROS DEL DANUBIO · VIENA
+555|Estación
+556|N.º
+557|lleg.
+558|sal.
+559|frontera
+560|a
+561|Viajero
+562|Bicicleta
+563|Botín
+564|Oportunidad
+565|Móvil
+566|Bijou
+567|Papel de cartas
+568|Despertador de viaje
+569|Farol de señales
+570|Mapa de la línea
+571|Ferrocarril del Semmering
+572|Túnel
+573|Código telegráfico
+574|Libro de códigos telegráficos
+575|Compañeros de viaje
+576|Aguja
+577|Mila
+578|Lucia
+579|Comandante
+580|Lenz
+581|Anton
+582|rojo
+583|azul
+584|TRIESTE 20 OCT 1936 18H40 =
+585|A CONDESA I VARGA = D 211 VIENA-TRIESTE =
+586|B =
+587|Pones la polvera abierta plana contra la rendija e inclinas el espejo. Al otro lado, abajo del todo en la puerta: un <b>cerrojo de pie</b> de latón, bien metido en su cerradero.
+588|Bijou enseña sus dientecitos. De su collar rojo cuelgan una pequeña <b>llave</b> y una <b>piedra</b> reluciente. Si extiendes la mano, muerde.
+589|La llave gira. Los vestidos de seda de la condesa, guantes de noche, una bolsita de terciopelo vacía… y encima, un <b>telegrama</b>.
+590|En lo más hondo de la piedra: una diminuta <b>estrella</b>. Tal como describe la póliza.
+591|Bijou en su cojín de terciopelo, orgulloso como un emperador. En su collar rojo: solo la hebilla. <b>Ninguna piedra.</b>
+592|El papel de cartas de la condesa, con el escudo de la familia en relieve: un blasón con cuatro cuarteles.

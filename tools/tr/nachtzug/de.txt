@@ -1,0 +1,593 @@
+0|Wien Südbahnhof
+1|Wiener Neustadt
+2|Mürzzuschlag
+3|Bruck an der Mur
+4|Spielfeld-Straß
+5|Zidani Most
+6|Villa Opicina
+7|Trieste Centrale
+8|Schlafwagen · Speisewagen
+9|Mittwoch, 21. Oktober 1936
+10|Nachtzug D 211, Wien – Triest.
+11|Abendessen im Speisewagen. Die Gräfin hat mein Interview abgelehnt – „keine Zeitungen“. Um 22:45 Geschrei aus dem Salonwagen: Die <b>Träne von Ragusa</b> ist weg.
+12|Und neben der leeren Schatulle lag <b>mein grüner Füller</b>. Beim Abendessen lag er noch neben meinem Teller! Jetzt bin ich die Diebin. Der Schaffner hat mich eingeschlossen. In Triest wartet die Polizei.
+13|<b>Gräfin Ilona Varga</b> – die Besitzerin. Elegant, kühl, kirschroter Lippenstift.
+14|<b>Anton Weiss</b> – ihr Sekretär. Schüchtern. Hat mir beim Essen zugenickt, als wollte er etwas sagen.
+15|<b>Major a. D. Konrad Hollenstein</b> – laut, Zigarre. Man munkelt von Spielschulden.
+16|<b>Lucia Ferri</b> – Opernsängerin aus Triest, fährt weiter nach Venedig.
+17|<b>Dr. Felix Lenz</b> – Donau-Versicherung. Soll den Diamanten bewachen. Schöne Bewachung.
+18|Ein Freund?
+19|Jemand will mir helfen: „Ein Freund“. Er schreibt vom <b>langen Tunnel</b>.
+20|Das Nachbarabteil gehört <b>Anton Weiss</b>. Ob er der Freund ist?
+21|Beim Abendessen
+22|Ich saß an <b>Tisch 1, Platz 2</b>. Nach dem Hauptgang bin ich mit Kopfweh ins Abteil gegangen – noch <b>vor dem Dessert</b>. Mein Füller blieb auf dem Tisch liegen!
+23|<b>Die Gräfin</b> trinkt nur Champagner. Und dieser kirschrote Lippenstift …
+24|<b>Lucia Ferri</b> schont vor dem Auftritt in Triest ihre Stimme: kein Alkohol, nichts Kaltes.
+25|<b>Major Hollenstein</b>: Slibowitz und Zigarren, eine nach der anderen.
+26|<b>Dr. Lenz</b>: kein Alkohol im Dienst. Und Zucker rührt er nicht an – „wegen der Linie“.
+27|<b>Anton Weiss</b>: trinkt nie Alkohol, nascht aber wie ein Schuljunge.
+28|Die Gräfin!
+29|<b>Beim Dessert saß die Gräfin direkt neben meinem Platz – neben meinem Füller!</b> Sie hat mit Lucia Ferri den Platz getauscht.
+30|Auf dem Löschblatt, in <b>grüner Tinte</b> – meiner Tinte: „Futter für Bijou in den Gepäckwagen. Postschloss: Abfahrt Graz.“
+31|<b>Bijou</b>, der Hund der Gräfin, trägt ein rotes Halsband mit einem kleinen <b>Schlüssel</b> und einem funkelnden Glasstein.
+32|Gepäckliste: Koffer <b>Nr. 23</b> (Gräfin Varga, nach Triest) <b>21 kg</b> · Koffer <b>Nr. 31</b> (L. Ferri, nach Venedig) <b>9 kg</b>.
+33|Gewogen: Nr. 23 – {0} · Nr. 31 – {1}
+34|<b>Die Anhänger sind vertauscht!</b> Der Koffer „Ferri“ gehört in Wahrheit der Gräfin. Er soll nach Venedig – unter falschem Namen.
+35|Im Koffer: ein Telegramm von „B.“ aus Triest. Nur Zahlen: <b>4711 · 2316 · 14</b>. Ein Code?
+36|Im Gepäckwagen
+37|Der Zettel in der Schreibmaschine ist mit „Ein Freund“ unterschrieben. <b>Der Freund ist Anton Weiss!</b>
+38|Im Geheimfach: eine <b>Versicherungspolice</b> über 2 000 000 Schilling für die Träne – zahlbar bei Diebstahl. Abgeschlossen drei Wochen vor der Reise!
+39|Das Telegramm, entschlüsselt: <b>4711</b> = „Die Ware reist mit dem Hund“. <b>2316</b> = „Abholung im Gepäckwagen“. <b>14</b> = Zeile 14 im Fahrplan.
+40|Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22. Der letzte Halt vor Triest!
+41|<b>Der „Glasstein“ an Bijous Halsband ist die Träne von Ragusa!</b> Unter der Lupe: der Einschluss in Form eines Sterns, genau wie in der Police beschrieben.
+42|Im Salonwagen
+43|Zanetti glaubt mir nicht. Ein Richter würde drei Fragen stellen:
+44|<b>Gelegenheit:</b> Wer konnte meinen Füller nehmen – und hat damit geschrieben?
+45|<b>Motiv:</b> Warum sollte jemand seinen eigenen Diamanten stehlen?
+46|<b>Beute:</b> Wo ist die Träne jetzt?
+47|<b>Zanetti glaubt mir!</b> In Opicina gibt er dem Vorsteher ein Laternensignal. Aber welches?
+48|Auf der Lok
+49|Seite {0} von {1}
+50|Milas Notizbuch
+51|Münze
+52|Ein Schilling mit Edelweiß. Dünn und fest – der Rand passt genau in einen Schraubenschlitz.
+53|Ein Zettel aus dem Lüftungsgitter
+54|Fräulein Novak,<br><br>ich weiß, dass Sie es nicht waren. Ihr Füller wurde Ihnen gestohlen. Kommen Sie in den <b>Speisewagen</b> – dort finden Sie mehr.<br><br>Das Abteil neben Ihnen ist leer.<br><br>Der Schaffner verlässt seinen Platz nur ein einziges Mal: im <b>langen Tunnel</b>. Dann muss er alle Gangfenster schließen, wegen des Rauchs.<br><br>– Ein Freund
+55|Deine Puderdose. Im Deckel steckt ein kleiner, runder Spiegel.
+56|Schuhlöffel
+57|Ein langer, flacher Schuhlöffel aus Messing. Dünn genug, um unter einer Tür durchzupassen.
+58|Ein Zettel unter deiner Serviette
+59|Fräulein Novak,<br><br>die Tischkarten lügen.<br><br>Fragen Sie sich, wer beim <b>Dessert</b> neben Ihrem Platz saß – neben Ihrem Füller.<br><br>– Ein Freund
+60|Rechnungen vom Spieß
+61|Streichhölzer
+62|Eine Schachtel Streichhölzer. Noch drei Stück darin.
+63|Ein Stück Krakauer aus der Jause des Gepäckschaffners. Duftet kräftig.
+64|Bijous rotes Halsband. Daran: ein kleiner Kofferschlüssel und ein tropfenförmiger, funkelnder Stein – Glas, vermutlich.
+65|Antons Briefmarkenlupe aus Messing. Sie vergrößert stark.
+66|Dicke Lederhandschuhe des Heizers, schwarz vom Kohlenstaub. Damit fasst man heißes Eisen an.
+67|Ein dünner Holzspan zum Anzünden.
+68|Brennender Span
+69|Der Span brennt. Schnell, bevor er ausgeht!
+70|Löschblatt
+71|Wann willst du los? Stell die Weckzeit ein. Den Wecker steckst du unters Kissen – das Summen hört nur du.
+72|Dein Reisewecker. Die Leuchtzeiger zeigen <b>23:31</b>.
+73|Wecker stellen
+74|Zurück
+75|Du zögerst noch. Rechne lieber noch einmal nach.
+76|Du stellst den Wecker auf <b>{0}</b>, schiebst ihn unters Kissen und wartest im Dunkeln … Der Zug hält in Semmering. Dann ruckt er wieder an – und taucht in den Tunnel.
+77|Du rechnest noch einmal nach … Nein. Um diese Zeit sitzt der Schaffner bestimmt auf seinem Klappsitz im Gang. Das wäre viel zu riskant.
+78|Im Spiegel
+79|Das Abteil
+80|Kapitel 1
+81|Oktober 1936. Der Nachtzug D 211 von Wien nach Triest kriecht durch die Nacht den Semmering hinauf.
+82|Vor einer Stunde ist im Salonwagen die „Träne von Ragusa“ verschwunden – der berühmte Diamant der Gräfin Varga.
+83|Neben der leeren Schatulle fand man einen grünen Füller. Deinen.
+84|Der Schaffner hat dich in dein Abteil gesperrt. In Triest wartet bei Sonnenaufgang die Polizei.
+85|Du bist Mila Novak, Reporterin. Und du hast nichts gestohlen.
+86|Eingesperrt. Bei dir: dein <b>Notizbuch</b>. Tippe es unten zweimal an, um es zu lesen.
+87|Der Zettel sagt, <i>was</i> passiert, der Fahrplan, <i>wann</i> der Zug wo ist. Fehlt nur noch, <i>wo</i> der lange Tunnel liegt.
+88|Mit der Münze den Spiegel polieren? Er ist sauber genug.
+89|Spiegel und Schuhlöffel. Klingt nach einem Trick – aber beides gehört an die Tür, nicht zusammen.
+90|Du legst den Zettel ins Notizbuch. Die Schrift ist sauber und schräg. Ein Mann, vermutlich.
+91|Hinter dem Gitter ist nur ein Luftschacht zum Gang. Viel zu klein für dich.
+92|Ein Lüftungsgitter aus Messing, mit vier <b>Schlitzschrauben</b> festgeschraubt. Zwischen den Lamellen klemmt ein <b>Papierzipfel</b> – jemand hat ihn vom Gang aus hineingeschoben. Mit den Fingern bekommst du ihn nicht zu fassen.
+93|Du stocherst mit dem Schuhlöffel zwischen den Lamellen. Der Zettel rutscht nur tiefer hinein.
+94|Im Spiegel siehst du: Hinter dem Gitter steckt tatsächlich ein zusammengefalteter Zettel.
+95|Das Notizbuch ist zu dick für die Lamellen.
+96|Das Gitter ist schon ab.
+97|Die Münze passt genau in die Schlitze. Schraube für Schraube … das Gitter löst sich. Der Zettel fällt dir entgegen: Er ist an <b>dich</b> adressiert.
+98|Du rüttelst an der Klinke. Abgeschlossen. Draußen knarrt ein Klappsitz. „Ruhe da drin, Fräulein! In Triest können Sie der Polizei alles erzählen.“
+99|Du klopfst. Der Schaffner hustet. „Ich bin die ganze Nacht hier. Schlafen Sie.“
+100|Die Gangtür schließt unten dicht ab. Und davor sitzt der Schaffner. So kommst du nicht hinaus.
+101|Du schiebst die Münze in den Türschlitz. „Behalten Sie Ihr Geld, Fräulein!“, brummt der Schaffner.
+102|Unter der Gangtür ist kein Spalt. Und davor sitzt der Schaffner.
+103|Unter der Gangtür ist kein Spalt, durch den der Spiegel sehen könnte.
+104|Den Zettel zurück auf den Gang schieben? Dann findet ihn der Schaffner.
+105|Der Schaffner liest keine Fahrpläne vor, schon gar nicht für Diebinnen.
+106|Die Deckenlampe. Der Schalter ist links an der Wand, neben dem Mantel.
+107|Du durchsuchst deinen Mantel. In der Tasche: deine <b>Puderdose</b>. Und natürlich kein Füller.
+108|Dein Wollmantel. Nur noch ein Taschentuch und die Fahrkarte nach Triest.
+109|Klick. Nur noch blaues Nachtlicht. Und plötzlich: Unter der <b>Verbindungstür</b> leuchtet ein <b>Lichtstreifen</b>. Drüben brennt Licht – da unten ist ein Spalt!
+110|Klick. Blaues Nachtlicht. Unter der Verbindungstür leuchtet der Lichtstreifen.
+111|Klick. Das Deckenlicht geht wieder an.
+112|Unter dem gerahmten Panorama steckt eine kleine Karte der Strecke über den Semmering.
+113|Im Dunkeln siehst du draußen mehr: Mondlicht auf Schnee, ein steinerner Viadukt, und weit oben die Lichter eines Bahnhofs.
+114|Der Zug windet sich in Kehren den Berg hinauf. Unten im Mondlicht ein steinerner Viadukt. Das Fenster lässt sich nur einen Spalt öffnen.
+115|Eine Münze aus dem Fenster werfen und sich etwas wünschen? Lieber nicht.
+116|Den Zettel aus dem Fenster werfen? Dann wärst du deinen einzigen Freund los.
+117|Ein Klapptischchen aus Mahagoni. Eine Karaffe, dein Reisewecker
+118| und eine Münze.
+119|Eine <b>Münze</b> – das Trinkgeld, das du dem Schaffner geben wolltest. Er hat es liegen lassen. „Von einer Diebin nehme ich nichts.“
+120|Eine Karaffe mit Wasser. Sie klirrt leise im Takt der Schienen.
+121|Dein Reisewecker. Jetzt fehlt nur noch die richtige Zeit.
+122|Dein Reisewecker. Es ist <b>23:31</b>.
+123|Fahrplan und Wecker – das gehört zusammen. Aber erst einmal musst du überhaupt aus dem Abteil kommen.
+124|Eine schmale Verbindungstür zum Nachbarabteil. Dein Riegel ist offen – trotzdem rührt sie sich nicht. Sie muss <b>von drüben</b> verriegelt sein.
+125|Die Verbindungstür ist von drüben verriegelt. Unten ist ein schmaler <b>Spalt</b>
+126|, durch den Licht fällt.
+127| Dahinter sitzt der Fußriegel.
+128|Die Münze rutscht unter der Tür durch … und kullert drüben davon. Zum Glück hast du sie noch rechtzeitig festgehalten.
+129|Das Notizbuch passt nicht durch den Spalt.
+130|Du schiebst den Zettel unter der Tür hindurch und ziehst ihn wieder zurück. Dabei spürst du: Der Spalt ist breit genug für etwas Flaches.
+131|Du hältst den Spiegel an die Tür. Du siehst … eine Tür. Unten scheint sie dicht zu schließen.
+132|Im Spiegel: ein <b>Fußriegel</b> auf der anderen Seite. Wenn man ihn nur zurückschieben könnte …
+133|Wo soll der Schuhlöffel durch? Die Tür scheint unten dicht zu schließen.
+134|Du schiebst den Schuhlöffel durch den Spalt und stocherst blind herum. Wo sitzt der Riegel überhaupt? Du müsstest auf die andere Seite <b>sehen</b> können.
+135|Du schiebst den Schuhlöffel flach unter der Tür hindurch, tastest nach dem Knauf des Riegels … ein Ruck, ein Klacken. Die Verbindungstür schwingt auf!
+136|Das Nachbarabteil ist leer und ordentlich. Auf dem Koffer ein Monogramm: <b>A. W.</b> – Anton Weiss, der Sekretär der Gräfin! Auf dem Tischchen liegt ein <b>Fahrplan</b>. Du steckst ihn ein.
+137|Antons Abteil. Die Gangtür drüben ist nicht abgeschlossen. Aber am Ende des Gangs sitzt der Schaffner und wacht.
+138|Ein kleines Waschbecken aus Marmor. Seife mit dem Wappen der Schlafwagengesellschaft.
+139|Puder auffrischen? Später. Erst musst du hier raus.
+140|Im Spiegel: dein müdes Gesicht. Wie eine Diebin siehst du jedenfalls nicht aus.
+141|Im Gepäcknetz: dein Koffer und deine Hutschachtel. Kleider, Schreibpapier, ein Reiseführer, ein Hut mit Feder. Nichts, was dich hier herausbringt.
+142|Unter dem Kissen hört man einen Wecker kaum.
+143|Das Bett ist frisch bezogen. An Schlaf ist nicht zu denken.
+144|Deine Schuhe. Für eine Flucht über den Gang wären Strümpfe leiser.
+145|Du nimmst den <b>Schuhlöffel</b>. Lang, flach, aus Messing.
+146|Über der Gangtür klemmt etwas im Lüftungsgitter.
+147|Das Gitter ist mit Schlitzschrauben befestigt. Was passt in so einen Schlitz?
+148|Nimm die Münze vom Klapptisch und benutze sie am Lüftungsgitter.
+149|Das Lüftungsgitter ist mit Schlitzschrauben befestigt.
+150|Benutze die Münze am Lüftungsgitter.
+151|Der Zettel sagt: Das Abteil nebenan ist leer. Wie kommst du dorthin?
+152|Die Verbindungstür ist von drüben verriegelt. Im Hellen siehst du an ihr nichts Besonderes.
+153|Schalte das Licht aus (Schalter links an der Wand) und schau dir die Verbindungstür an.
+154|Unter der Verbindungstür ist ein Spalt. Wie kannst du auf die andere Seite sehen?
+155|Du hast etwas mit einem Spiegel dabei – im Mantel.
+156|Nimm die Puderdose aus dem Mantel und benutze sie an der Verbindungstür.
+157|Wie kannst du durch den Spalt auf die andere Seite sehen?
+158|Benutze die Puderdose (mit Spiegel) an der Verbindungstür.
+159|Drüben sitzt ein Fußriegel. Du brauchst etwas Langes und Flaches.
+160|Schau bei deinen Schuhen.
+161|Nimm den Schuhlöffel und benutze ihn an der Verbindungstür.
+162|Die Verbindungstür ist offen. Schau ins Nachbarabteil.
+163|Tippe auf die offene Verbindungstür.
+164|Der Schaffner geht nur im langen Tunnel weg. Wann ist der Zug dort?
+165|Die Streckenkarte zeigt, wo der lange Tunnel beginnt – direkt hinter einem Bahnhof. Der Fahrplan sagt, wann der Zug dort abfährt.
+166|Der lange Tunnel beginnt direkt hinter Semmering (ab 23:47). Stell den Wecker auf 23:47.
+167|Kapitel 1 geschafft
+168|Unter dem Kissen summt der Wecker. Im selben Moment donnert der Zug in den Tunnel. Rauch beißt in der Nase, draußen auf dem Gang schlagen Fenster zu – der Schaffner ist am anderen Ende des Wagens.<br><br>Du huschst durch Antons Abteil hinaus. Der Klappsitz ist leer, seine Mütze liegt darauf. Am Ende des Gangs: die Tür zum <b>Speisewagen</b>. Dort hat alles angefangen.
+169|Gräfin
+170|Lucia Ferri
+171|Mila Novak
+172|Major Hollenstein
+173|Dr. Felix Lenz
+174|Gräfin Varga
+175|Anton Weiss
+176|1 Stück Sachertorte
+177|½ Flasche Champagner
+178|1 Mokka – nicht serviert, Gast gegangen
+179|2 × Slibowitz
+180|1 Virginia-Zigarre
+181|1 Mineralwasser
+182|1 Kamillentee mit Honig
+183|1 Himbeerlimonade
+184|1 Apfelstrudel
+185|Speisewagen D 211
+186|Dessert und Getränke, nach dem Hauptgang
+187|Tisch {0} · Platz {1}
+188|Herr Ober – um 1 Uhr bitte
+189|Futter für Bijou
+190|in den Gepäckwagen.
+191|Das Postschloss:
+192|Abfahrt Graz!
+193|rotate(-3 360 270)
+194|Im Spiegel der Puderdose wird die grüne Schrift lesbar.
+195|Rosa Löschpapier voller Kleckse. Darauf grüne Schrift – aber verkehrt herum. Spiegelschrift!
+196|Sitzplan beim Dessert
+197|Tippe auf einen Platz, um eine Person hinzusetzen. Platz 2 ist deiner.
+198|Sitzplan prüfen
+199|Das war dein Platz – bis du vor dem Dessert gegangen bist.
+200|Es fehlen noch Personen. Jeder Platz war besetzt.
+201|Jede Person kann nur auf einem Platz sitzen.
+202|Lies lieber noch einmal in Ruhe nach.
+203|Natürlich! Beim Dessert hat die <b>Gräfin</b> mit Lucia Ferri den Platz getauscht – die Tischkarten zeigen noch die alte Ordnung. Die Gräfin saß direkt neben deinem leeren Platz. <b>Neben deinem Füller.</b>
+204|Irgendetwas passt nicht zusammen. Vergleiche die Rechnungen, dein Notizbuch und die Reste auf den Tischen noch einmal.
+205|Tisch {0}, Platz {1}.
+206|Auf der Tischkarte steht: <b>{0}</b>.
+207|Unter deiner Serviette steckt ein <b>Zettel</b>!
+208|Der Speisewagen
+209|Kapitel 2
+210|23:52. Der Zug hat den Tunnel verlassen und rollt hinunter ins Mürztal.
+211|Der Speisewagen ist leer. Hinter einem Vorhang schnarcht der Kellner.
+212|Hier lag dein Füller, als du vor dem Dessert gegangen bist. Wer hat ihn genommen?
+213|Der Speisewagen nach dem Abendessen. Du hast an <b>Tisch 1, Platz 2</b> gesessen – hinten links, am Gang.
+214|Im Spiegel steht da, in grüner Tinte: „Herr Ober – um 1 Uhr bitte Futter für Bijou in den Gepäckwagen. Das Postschloss: <b>Abfahrt Graz</b>! – I. V.“ <b>I. V. – Ilona Varga.</b> Und die Tinte ist grün. Deine Tinte.
+215|Die Uhrzeiten auf dem Fahrplan helfen dir beim Sitzplan nicht weiter.
+216|Genau so geht es: Wer trinkt was – und was wurde an welchem Platz bestellt? Tippe auf einen Platz, um den Sitzplan aufzuzeichnen.
+217|Die Rechnungen sind ganz normal geschrieben. Kein Grund für einen Spiegel.
+218|Der Zettel ist ganz normal geschrieben.
+219|Erst musst du lesen können, was auf dem Löschblatt steht.
+220|Du könntest das Löschblatt abschreiben – wenn du die Schrift lesen könntest.
+221|Draußen glitzert die Mürz im Mondlicht. Der Zug rollt bergab, die Schienen singen.
+222|Hinter dem schweren Vorhang schnarcht der Kellner auf einem Hocker. Wenn du ihn weckst, holt er sofort den Schaffner.
+223|Den Kellner wecken und fragen? Dann bist du schneller wieder eingesperrt, als du „Dessert“ sagen kannst.
+224|Karaffen, Gläser, eine Flasche Slibowitz – fast leer. Der Major war fleißig.
+225|Auf dem Spieß stecken die <b>Rechnungen</b> vom Dessert, säuberlich nach Plätzen. Du ziehst sie ab.
+226|Der Rechnungsspieß ist leer.
+227|Briefpapier der Schlafwagengesellschaft. Sonst nichts.
+228|Eine Schreibmappe für die Gäste: Briefpapier und ein <b>Löschblatt</b> voller Kleckse. Das kann von jedem sein.
+229|Die Gräfin saß neben deinem Füller. Hat sie damit geschrieben? Du nimmst das <b>Löschblatt</b> aus der Mappe: frische Abdrücke in <b>Grün</b> – der Farbe deiner Tinte!
+230|Nimm das Löschblatt erst aus der Mappe.
+231|Das Postschloss
+232|Klack! Das Schloss springt auf. Die Tür zum Gepäckwagen schwingt auf …
+233|Die Tür zum Gepäckwagen. Ein schweres <b>Postschloss</b> mit vier Zahlenrädern.
+234|Die Spiegelschrift verrät dir den Code nicht, solange du sie nicht lesen kannst.
+235|Im Spiegel siehst du die Rückseite des Schlosses. Keine Zahlen.
+236|Ein Champagnerglas mit einem <b>kirschroten Lippenabdruck</b>, Krümel von Sachertorte.
+237|Dein Platz. Deine Serviette, dein halbes Glas Rotwein. Der Füller ist weg.
+238|Ein Aschenbecher mit einem <b>Zigarrenstummel</b>, ein leeres Schnapsglas.
+239|Ein Glas <b>Wasser</b>, ein sauberer Teller. Kein Krümel.
+240|Eine Teetasse – noch warm duftet es nach <b>Kamille</b>.
+241|Ein Glas <b>Himbeerlimonade</b> mit Strohhalm. Daneben Strudelkrümel.
+242|Fang an deinem eigenen Platz an.
+243|Dein Platz: Tisch 1, Platz 2 – links hinten, am Gang. Tippe ihn an.
+244|Wer saß beim Dessert wo? Der Kellner schreibt alles auf.
+245|Auf der Bar steckt etwas auf einem Spieß.
+246|Nimm die Rechnungen vom Spieß auf der Bar.
+247|Die Tischkarten zeigen die alte Sitzordnung. Wer saß beim Dessert wirklich wo?
+248|Die Rechnungen sagen, was an welchem Platz bestellt wurde. Dein Notizbuch sagt, wer was trinkt. Tippe auf einen Platz, um den Sitzplan zu zeichnen.
+249|Platz 1 Gräfin, 3 Major, 4 Lenz, 5 Lucia, 6 Anton.
+250|Die Gräfin saß neben deinem Füller. Hat sie damit etwas geschrieben?
+251|Auf der Bar liegt eine Schreibmappe.
+252|Nimm das Löschblatt aus der Schreibmappe auf der Bar.
+253|Die grüne Schrift auf dem Löschblatt ist spiegelverkehrt.
+254|Du hast etwas mit einem Spiegel dabei.
+255|Kombiniere das Löschblatt mit der Puderdose.
+256|Das Postschloss: „Abfahrt Graz“. Wo steht, wann der Zug in Graz abfährt?
+257|Schau in den Fahrplan: Graz, Spalte „ab“.
+258|Graz ab 1:50 – stell das Postschloss an der Tür auf 0150.
+259|Kapitel 2 geschafft
+260|Klack. Hinter der Tür: Dunkelheit, der Geruch von Leder, Kohle und Postsäcken – und ein leises, empörtes Kläffen.<br><br>Bijou, der Hund der Gräfin. Was hat sie ihm in den Gepäckwagen geschickt? Du schlüpfst hinein und ziehst die Tür hinter dir zu.
+261|Hollenstein, K., Major a. D.
+262|Lenz, F., Dr.
+263|Post (6 Säcke)
+264|Varga, I., Gräfin
+265|Ferri, L.
+266|Hund „Bijou“ im Korb
+267|style="text-align:left;border-bottom:1.5px solid #3b3a52;padding:3px 4px;font:600 11px Georgia,serif;text-transform:uppercase;color:#3b3a52"
+268|Gepäckliste D 211
+269|Wien Südbahnhof, 21. Oktober 1936
+270|Gewogen und angehängt: Gepäckmeister J. Pototschnig
+271|Ein Telegramm aus Triest an die Gräfin. Statt Worten nur Zahlen – ein Code.
+272| <b>Jetzt ist es klar:</b> Laut Gepäckliste wiegt Nr. 23 (Gräfin) 21 kg und Nr. 31 (Ferri) 9 kg. Auf der Waage ist es genau umgekehrt. <b>Die Anhänger sind vertauscht!</b> Der Koffer mit „Ferri“ gehört der Gräfin.
+273|Die Waage
+274|Koffer Nr. {0} liegt auf der Waage. Schieb das Laufgewicht, bis die Zunge rechts genau waagerecht steht.
+275|Stattdessen Koffer Nr. {0} wiegen
+276|Die Zunge steht genau waagerecht. Koffer Nr. {0} wiegt <b>{1} kg</b>.
+277|Die Zunge zeigt nach oben – das Laufgewicht ist zu leicht eingestellt.
+278|Die Zunge zeigt nach unten – das Laufgewicht steht zu weit draußen.
+279|Welchen Koffer legst du auf die Waage?
+280|Koffer Nr. {0}
+281|Der Gepäckwagen
+282|Kapitel 3
+283|0:50. Hinter dir fällt die Tür ins Schloss. Stockdunkel.
+284|Es riecht nach Leder, Kohle und Postsäcken. Irgendwo im Finstern knurrt ein kleiner Hund.
+285|Bijou. Was hat die Gräfin ihm in den Gepäckwagen geschickt?
+286|Stockdunkel. Nur durch ein vergittertes Fenster fällt etwas Mondlicht.
+287|Bijou hat das Halsband nicht mehr – und die Wurst gehört jetzt ihm.
+288|Die Zahl 14 … Zeile 14 im Fahrplan wäre Villa Opicina. Aber was bedeuten 4711 und 2316? Dafür fehlt dir noch ein Schlüssel.
+289|Zwei Schriftstücke, die beide zur Gräfin führen. Aber der Code bleibt ein Rätsel.
+290|Du notierst: Halsband mit Schlüssel und funkelndem Glasstein.
+291|Du schreibst die Zahlen ab: 4711 · 2316 · 14. Was sie bedeuten, weißt du noch nicht.
+292|Ein vergittertes Fenster. Draußen Mond, Wald und die Lichter eines Dorfes, das vorbeihuscht.
+293|Die Laterne brennt ruhig und taucht den Wagen in warmes Licht.
+294|Eine Petroleumlaterne am Haken. Kalt. Du brauchst Feuer.
+295|Die Laterne brennt schon.
+296|Ratsch – das Streichholz flammt auf. Der Docht fängt Feuer, und warmes Licht füllt den Wagen: Postsäcke, Kisten, Hutschachteln – und in einem Korb ein kleiner, sehr empörter <b>Pekinese</b>.
+297|Das Löschblatt als Fidibus? Es ist ein Beweisstück!
+298|Über dir an der Wand: etwas mit Rädern.
+299|Ein Fahrrad, nach Ljubljana aufgegeben. Für eine Flucht aus dem fahrenden Zug eher ungeeignet.
+300|Weiche, schwere Säcke. Post, vermutlich.
+301|Postsäcke mit Plomben und Kisten. Das Briefgeheimnis ist heilig – und hier ist nichts für dich.
+302|Am Ende des Wagens: eine Tür. Sie führt nach vorn.
+303|Die Stirntür nach vorn – zum Salonwagen der Gräfin. Erst willst du wissen, was die Gräfin hier versteckt hat.
+304|Das Pult des Gepäckschaffners. Im Mondlicht: eine Blechdose, ein Klemmbrett
+305| und eine kleine Schachtel.
+306|Das Pult des Gepäckmeisters. Er selbst sitzt wohl im Speisewagen beim Kartenspiel.
+307|Ein Klemmbrett mit einer Liste. Viel zu dunkel zum Lesen.
+308|Gepäckliste
+309|Die Gepäckliste: Nummer, Reisender, Ziel, Gewicht.
+310|Die Blechdose ist leer. Der Gepäckmeister wird sich wundern.
+311|Eine Blechdose. Du tastest am Verschluss – drinnen riecht es nach Wurst. Aber im Dunkeln willst du nicht herumfummeln.
+312|Die Jause des Gepäckmeisters: Brot und ein Stück <b>Wurst</b>. Du nimmst die Wurst. Verzeihung, Herr Gepäckmeister.
+313|Eine kleine Schachtel <b>Streichhölzer</b>!
+314|Runde Umrisse übereinander. Hutschachteln?
+315|Hutschachteln der Gräfin, mit Wappen. Darin nur Hüte, Federn und Seidenpapier.
+316|Bijou kaut selig an der Wurst. Ohne Halsband sieht er fast zerzaust aus.
+317|Aus dem Dunkeln funkeln zwei Augen – und darunter etwas Glitzerndes. Ein leises Knurren.
+318|Bijou knurrt. An seinem Halsband: ein Schlüssel und ein funkelnder Stein.
+319|Im Dunkeln willst du ihm die Hand nicht hinhalten.
+320|Bijou schnuppert … und schnappt sich die Wurst. Während er glücklich schmatzt, öffnest du vorsichtig die Schnalle und nimmst das <b>Halsband</b> ab. Ein kleiner Kofferschlüssel und ein funkelnder Glasstein hängen daran.
+321|Einem Hund mit Feuer drohen? Niemals.
+322|Bijou schnüffelt am Löschblatt und niest.
+323|Ein großes eisernes Gestell. Eine Waage? Viel zu dunkel, um etwas abzulesen.
+324|Die Dezimalwaage. Du weißt jetzt, was du wissen musstest.
+325|Eine Dezimalwaage für Gepäck, mit Laufgewicht.
+326|Zwei dunkle, gleich große Umrisse. Koffer?
+327|Anhänger: <b>Nr. 23 – Gräfin I. Varga – Trieste</b>. Ein brauner Lederkoffer mit Messingecken, abgeschlossen.
+328|Zu dunkel, um das Schloss zu finden.
+329|Du steckst den kleinen Schlüssel vom Halsband ins Schloss. Er passt <b>nicht</b>! Seltsam – der Schlüssel der Gräfin passt nicht in den Koffer mit ihrem Namen?
+330|Der Koffer hat keinen Hunger.
+331|Anhänger: <b>Nr. 31 – L. Ferri – Venezia</b>. Genau derselbe Koffer wie der daneben – wie ein Zwilling.
+332|Auf dem Anhänger steht „L. Ferri“. Fräulein Ferris Koffer aufschließen? Ohne Beweis wühlst du nicht in fremdem Gepäck – du bist Reporterin, keine Diebin.
+333|Der Koffer der Gräfin
+334|Klick! Der Schlüssel passt. Seide, Handschuhe, ein leeres Samtsäckchen – und ein <b>Telegramm</b> aus Triest. Da rumpelt der Zug: Bremsen quietschen. Die Grenze!
+335|Der offene Koffer der Gräfin. Seide, Handschuhe, ein leeres Samtsäckchen.
+336|Es ist stockdunkel. Was erkennst du im Mondlicht?
+337|Auf dem Pult liegt etwas Kleines.
+338|Nimm die Streichhölzer vom Pult (links).
+339|Du brauchst Licht.
+340|Über dem Pult hängt eine Laterne.
+341|Benutze die Streichhölzer an der Laterne.
+342|Bijou trägt etwas an seinem Halsband. Aber er schnappt zu.
+343|Hunde lassen sich bestechen. Der Gepäckmeister hat seine Jause auf dem Pult gelassen.
+344|Nimm die Wurst aus der Blechdose und gib sie Bijou.
+345|Am Halsband hängt ein Kofferschlüssel. Welcher Koffer gehört der Gräfin?
+346|Probier den Schlüssel am Koffer mit dem Namen der Gräfin.
+347|Der Schlüssel passt nicht in den Koffer „Varga“. Sind die Anhänger vielleicht vertauscht?
+348|Die Gepäckliste auf dem Pult nennt das Gewicht jedes Koffers. Was wiegen die beiden Koffer wirklich?
+349|Lies die Gepäckliste auf dem Pult und wiege beide Koffer auf der Waage: Nr. 23 wiegt 9 kg, Nr. 31 wiegt 21 kg – genau umgekehrt.
+350|Jetzt hast du den Beweis: Der Koffer „Ferri“ gehört der Gräfin.
+351|Benutze das Halsband (mit dem Schlüssel) am rechten Koffer, Nr. 31.
+352|Kapitel 3 geschafft
+353|Der Zug hält in Spielfeld, an der Grenze. Draußen Stimmen, Laternen, Stiefelschritte – der Zoll kommt zum Gepäckwagen!<br><br>Du steckst das Telegramm ein, behältst das Halsband und huschst durch die Stirntür nach vorn. Vor dir: der Salonwagen der Gräfin. Das Siegel des Schaffners hängt lose am Griff. Die Tür ist nur angelehnt.
+354|Alles läuft nach Plan.
+355|Abholung im Gepäckwagen.
+356|Die Polizei ist gewarnt.
+357|Die Ware reist mit dem Hund.
+358|Die Ware reist im Koffer.
+359|Treffen im Hotel.
+360|Bezahlung bei Übergabe.
+361|Police Nr. 7/1936 – Schmuck und Juwelen
+362|Gräfin Ilona Varga
+363|Diamant „Träne von Ragusa“
+364|Tropfenschliff, 31 Karat, farblos. Kennzeichen: ein winziger Einschluss in Form eines <b>Sterns</b>.
+365|2 000 000 Schilling
+366|bei Diebstahl binnen 30 Tagen
+367|Begleitung auf Reisen
+368|Wien, am 30. September 1936
+369|Privat – nur für I. V. und B.
+370|Eine Zahl ohne Code bedeutet: die Zeile im Fahrplan des Zuges – dort ist der Ort.
+371|Für den Gast, der hierher findet:
+372|Das Fach im Sekretär öffnet sich, wenn man das Wappen der Familie drückt – im Uhrzeigersinn, oben links beginnend.
+373|Darin liegt alles, was Sie brauchen.
+374|– Ein Freund
+375|Der Sekretär
+376|Sechs eingelegte Medaillons. Sie geben nach, wenn man darauf drückt.
+377|0 0 0 3px #ffd98a, 0 0 16px #ffcf6a
+378|Die Medaillons klemmen noch. Warte einen Moment.
+379|Klick – klick – klick – klick. Unter den Medaillons springt eine schmale <b>Geheimschublade</b> auf! Darin: eine <b>Versicherungspolice</b> und ein kleines grünes <b>Codebuch</b>.
+380|Klack. Nichts. Die Medaillons springen zurück in ihre Fassung.
+381| <b>Jetzt verstehst du den ganzen Plan.</b> Da knarrt hinter dir die Tür …
+382|Der Salonwagen
+383|Kapitel 4
+384|3:30. Die Grenze liegt hinter dir. Der Zug rollt durch die Nacht nach Süden.
+385|Der Salonwagen der Gräfin. Hier verschwand die Träne. Hier lag dein Füller.
+386|Die Gräfin schläft für den Rest der Nacht im Schlafwagen. Der Salon ist versiegelt – und leer.
+387|Der Salon der Gräfin. Im ersten Morgengrauen glänzen Samt und Messing.
+388|Schon entschlüsselt: 4711 – die Ware reist mit dem Hund. 2316 – Abholung im Gepäckwagen. Und 14 ist eine Zeile im Fahrplan.
+389|Du legst das Telegramm neben das Codebuch. <b>4711</b>: „Die Ware reist mit dem Hund.“ <b>2316</b>: „Abholung im Gepäckwagen.“ Und die <b>14</b> hat keinen Code – also eine Zeile im Fahrplan.
+390|Die 14 könnte eine Zeile im Fahrplan sein – Villa Opicina. Aber was bedeuten 4711 und 2316? Dafür brauchst du den Schlüssel zum Code.
+391|Zeile 14: Villa Opicina, an 7:22.
+392|Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22 – der letzte Halt vor Triest. Dort soll jemand im Gepäckwagen „die Ware“ abholen, die mit dem Hund reist.
+393|Durch die Lupe: ein tropfenförmiger, geschliffener Stein. Hübsch. Glas, vermutlich – du verstehst nichts von Edelsteinen.
+394|Durch die Lupe
+395|Unter der Lupe: tief im Stein ein winziger Einschluss in Form eines <b>Sterns</b> – wie in der Police! Das ist kein Glas. <b>Das ist die Träne von Ragusa.</b> Du trägst sie seit dem Gepäckwagen mit dir herum!
+396| Aber warum hängt sie an Bijous Halsband? Das Telegramm muss es verraten.
+397|Das Codebuch sagt: Eine Zahl ohne Code ist eine Zeile im Fahrplan. Aber welche Zahl? Die steht im Telegramm.
+398|Die Police beschreibt die Träne genau. Um den Stein zu vergleichen, müsstest du ihn genauer ansehen können.
+399|Durch die Lupe sind die Zahlen auch nicht klüger: 4711 · 2316 · 14.
+400|Unter der Lupe: das Kleingedruckte. Auszahlung bei Diebstahl binnen 30 Tagen.
+401|Grüne Tinte, ganz frisch. Deine Tinte.
+402|Ein Beweis für die Gelegenheit, einer für das Motiv. Fehlt noch die Beute.
+403|Ölbild
+404|Ein Ölbild von Bijou. Sein Halsband trägt auf dem Bild keinen Stein.
+405|Draußen dämmert es. Nebel liegt über bewaldeten Hügeln. Bald seid ihr in Ljubljana.
+406|Ein Grammophon. Auf dem Teller eine Platte: Lucia Ferri singt Puccini. Die Gräfin hat Geschmack – und Fräulein Ferri eine Bewunderin.
+407|Ein rotes Samtsofa. Zwischen den Polstern steckt nichts außer einer Haarnadel.
+408|Die Tür nach vorn – zum Tender und zur Lok.
+409|Die Tür nach vorn – zum Tender und zur Lokomotive. Erst brauchst du Beweise, sonst glaubt dir niemand.
+410|Die Geheimschublade steht offen. Leer.
+411|Ein Sekretär mit eingelegten Medaillons. Verschlossen – aber das Schlüsselloch ist nur Zierde.
+412|Der kleine Kofferschlüssel ist viel zu klein für den Sekretär.
+413|Unter der Lupe: feinste Intarsien. Hirsch, Krone, Rose, Stern, Lilie, Anker.
+414|Die Schmuckschatulle der Gräfin. Leer. Im blauen Samt ein Abdruck in Form eines <b>Tropfens</b>, etwa so groß wie ein Daumennagel. Hier lag die Träne.
+415|Du hältst den Stein über den Abdruck im Samt. Er passt. Genau.
+416|Ein Silbertablett mit Telegrammen an die Gräfin. Glückwünsche, eine Einladung nach Venedig – und eins von der Donau-Versicherung: „POLICE BESTAETIGT. DR LENZ BEGLEITET.“
+417|Briefpapier mit dem Wappen der Familie Varga.
+418|Ein Bogen in der Schreibmaschine
+419|Getippt – auf <b>Antons</b> Schreibmaschine! Und unterschrieben wie die Zettel: „Ein Freund“. Der Freund ist <b>Anton Weiss</b>, der Sekretär der Gräfin.
+420|Antons Bogen: Das Wappen im Uhrzeigersinn drücken, oben links beginnend.
+421|Antons Briefmarkensammlung. Ordentlich, in Reih und Glied.
+422| Obendrauf liegt eine <b>Lupe</b>.
+423|Du nimmst die <b>Lupe</b>. Anton wird sie dir sicher leihen.
+424|Anton hat hier gearbeitet. Was liegt auf seinem Tischchen?
+425|In der Schreibmaschine steckt ein Bogen.
+426|Lies den Bogen in der Schreibmaschine (rechts).
+427|Antons Bogen spricht vom Wappen der Familie. Wo ist es abgebildet?
+428|Schau in die grüne Schreibmappe auf dem runden Tisch.
+429|Das Briefpapier zeigt das Wappen. Dann drück die Medaillons am Sekretär in der Reihenfolge des Wappens.
+430|Welche vier Symbole hat das Wappen – und wo sitzen sie?
+431|Im Uhrzeigersinn, oben links beginnend: oben links, oben rechts, unten rechts, unten links.
+432|Drück am Sekretär: Hirsch, Krone, Rose, Stern.
+433|Das Telegramm ist verschlüsselt. Du hast jetzt den Schlüssel.
+434|Kombiniere das Telegramm mit dem Codebuch.
+435|Die 14 im Telegramm hat keinen Code. Was sagt das Codebuch dazu?
+436|Kombiniere das Telegramm mit dem Fahrplan.
+437|„Die Ware reist mit dem Hund.“ Was hast du von Bijou mitgenommen?
+438|Schau dir den Stein am Halsband genauer an. Auf Antons Briefmarkenkasten liegt eine Lupe.
+439|Kombiniere die Lupe mit dem Halsband und vergleiche mit der Police.
+440|Gleich ist es geschafft.
+441|Kapitel 4 geschafft
+442|In der Tür steht <b>Anton Weiss</b>, blass, das Haar zerzaust. „Sie haben es gefunden“, flüstert er. „Ich habe gesehen, wie die Gräfin Ihren Füller nahm. Und wie sie Bijou den Stein umhängte. Ich hatte Angst – sie hätte mich entlassen, und niemand hätte mir geglaubt.“<br><br>„Jetzt glaubt man uns beiden“, sagst du. „Aber nur, wenn in Opicina die Polizei wartet, nicht der Käufer.“<br><br>Anton nickt zur Stirntür. „Dann müssen wir zur Lok. Nur der Lokführer kann den Bahnhof warnen.“
+443|grün
+444|weiß
+445|Sofort halten! Gefahr auf der Strecke.
+446|Arzt an den Zug.
+447|Polizei an die Lokomotive.
+448|Polizei an den Gepäckwagen.
+449|Polizei an den Speisewagen.
+450|Verspätung, sonst alles in Ordnung.
+451|Einen Wagen abhängen.
+452|Laternensignale an den Stationsvorsteher – drei Farben nacheinander
+453|Lokführer Zanetti
+454|„Gelegenheit, Motiv, Beute – wie vor Gericht. Zeigen Sie es mir, Fräulein.“ Tippe auf ein Feld, um ein Beweisstück hineinzulegen.
+455|Beweise vorlegen
+456|– leer –
+457|Zanetti wartet. „Drei Dinge, Fräulein. Nicht weniger.“
+458|Zanetti winkt ab. „Denken Sie erst nach.“
+459|Zanetti betrachtet das Löschblatt, liest die Police, hält den Stein ins Morgenlicht. Lange sagt er nichts. Dann: „Grüne Tinte. Zwei Millionen. Und der Diamant am Hund … <b>Ich glaube Ihnen.</b> In Opicina gebe ich dem Vorsteher ein Laternensignal. Zünden Sie die Signallaterne an – ich muss den Regler halten. Das Signalbuch liegt im Spind.“
+460|Zanetti schüttelt den Kopf. „Das beweist gar nichts. Ein Richter würde Sie auslachen.“
+461|Stell die drei Farben ein, die Zanetti in Opicina nacheinander zeigen soll.
+462|Signal geben
+463|Ein Signal hat drei Farben.
+464|Zanetti hebt die Hand. „Ruhig. Noch einmal überlegen.“
+465|Zanetti zieht an der Pfeife. Der Zug rollt in Villa Opicina ein. Er hebt die Laterne: <b>Blau – Weiß – Rot.</b> Auf dem Bahnsteig reißt der Vorsteher die Augen auf – und läuft zum Telefon …
+466|Zanetti zögert. „Sind Sie sicher? Ein falsches Signal – und der Käufer ist gewarnt.“
+467|Die Lokomotive
+468|Kapitel 5
+469|6:55. Postumia. Die Sonne geht über dem Karst auf.
+470|Anton und du klettert über die Kohlen des Tenders nach vorn. Der Wind reißt an deinem Mantel.
+471|Auf dem Führerstand fährt Lokführer Bruno Zanetti herum. „Die Diebin! Was wollen Sie auf meiner Lok?“
+472|Noch eine halbe Stunde bis Villa Opicina. Dort wartet der Käufer.
+473|Der Führerstand. Lokführer Zanetti lehnt am rechten Fenster, die Hand am Regler, und lässt dich nicht aus den Augen.
+474|Ende. Danke fürs Spielen!
+475|Das Signalbuch anzünden? Bist du verrückt?
+476|Die Handschuhe brauchst du für die heiße Feuertür, nicht für den Span.
+477|Zwei Codes: einer für Telegramme, einer für Laternen. Was im Telegramm stand, sagt dir, welches Laternensignal passt.
+478|„Abholung im Gepäckwagen.“ Dorthin muss die Polizei. Such im Signalbuch das passende Signal.
+479|Den Diamanten mit Handschuhen anfassen? Gute Idee für die Fingerabdrücke – aber jetzt nicht wichtig.
+480|„Die Laterne brennt. Welches Signal soll ich geben, Fräulein?“
+481|„Zünden Sie die Laterne an. Das Signalbuch ist im Spind. Ich halte den Regler.“
+482|„Gelegenheit, Motiv, Beute“, brummt Zanetti. „Zeigen Sie es mir.“
+483|Die Sonne geht über dem Karst auf. Weiße Steine, Wacholder, der Wind pfeift durch den Führerstand.
+484|Durch die runden Fenster: die Gleise, die sich durch die Steinwüste winden. Irgendwo dahinter liegt Opicina.
+485|Manometer, Wasserstandsgläser, der Regler. Zanetti hat alles im Blick.
+486|Die Zeiger zittern. Volle Fahrt.
+487|Der Zug für die Dampfpfeife. Lieber nicht – sonst weckst du den ganzen Zug. Und die Gräfin.
+488|Der Bremshebel. Zanetti knurrt: „Finger weg.“
+489|Die <b>Handschuhe</b> des Heizers. Er ist hinten im Tender und schaufelt Kohlen.
+490|Eine Kiste mit Anzündspänen.
+491|Du nimmst einen <b>Span</b> aus der Kiste.
+492|Die Feuertür steht offen. Die Glut brüllt.
+493|Die Feuertür. Durch die Ritzen leuchtet rote Glut. Der Griff ist glühend heiß.
+494|Die Tür ist schon offen.
+495|Mit den dicken Handschuhen packst du den Griff und reißt die Feuertür auf. Hitze schlägt dir entgegen.
+496|Die Feuertür ist zu – und der Griff viel zu heiß, um ihn mit bloßen Händen anzufassen.
+497|Du hältst den Span in die Glut. Er fängt sofort Feuer.
+498|Das Signalbuch ins Feuer? Niemals!
+499|Den Beweis verbrennen? Genau das würde der Gräfin gefallen.
+500|Die Kohlenschaufel des Heizers.
+501|Der Spind ist offen. Mützen, Ölkanne, Lappen.
+502|Im Spind: Mützen, eine Ölkanne – und das <b>Signalbuch</b>.
+503|Die Signallaterne mit Farbscheiben: rot, grün, weiß, blau. Sie ist aus.
+504|Die Laterne brennt. Aber Zanetti glaubt dir noch nicht – er wird kein Signal geben.
+505|Die Signallaterne brennt. Welche Farben?
+506|Du hältst den brennenden Span an den Docht. Die Signallaterne leuchtet auf – rot, grün, weiß, blau.
+507|Der Span brennt nicht. Du brauchst Feuer.
+508|Die Laterne ist kalt. Handschuhe brauchst du woanders.
+509|Zanetti will Beweise: Gelegenheit, Motiv, Beute.
+510|Dein Notizbuch stellt die drei Fragen. Wer hatte deinen Füller? Warum der Diebstahl? Wo ist die Träne?
+511|Tippe auf Zanetti (rechtes Fenster): Gelegenheit = Löschblatt, Motiv = Police, Beute = Halsband.
+512|Die Signallaterne muss brennen. Woher bekommst du Feuer?
+513|Die Feuertür ist glühend heiß. Am Haken links hängt etwas.
+514|Nimm die Handschuhe und benutze sie an der Feuertür.
+515|Das Feuer brennt. Wie bringst du es zur Laterne?
+516|In der Kiste links liegen Anzündspäne.
+517|Halte einen Span ins Feuer und benutze den brennenden Span an der Laterne.
+518|Zanetti sagt: Das Signalbuch ist im Spind.
+519|Öffne den Spind rechts.
+520|Welche Signale gibt es? Lies das Signalbuch.
+521|Wo soll der Käufer die „Ware“ abholen? Das steht im entschlüsselten Telegramm.
+522|Polizei an den Gepäckwagen: Blau – Weiß – Rot. Tippe auf die Laterne.
+523|Ende – Nachtzug nach Triest
+524|In Villa Opicina warten keine Käufer auf Bijou, sondern zwei Carabinieri. Herr Bassi, Juwelier aus Triest, wird am Hundekorb verhaftet – mit einem Gepäckschein auf den Namen „L. Ferri“ in der Tasche.<br><br>Um 7:48, im goldenen Morgenlicht, rollt der Zug in Trieste Centrale ein. Auf dem Bahnsteig wartet die Polizei, wie versprochen. Aber sie nimmt nicht dich mit. Gräfin Ilona Varga verlässt den Zug in Handschellen, Anton Weiss sagt als Zeuge aus, und Bijou bekommt ein neues Halsband.<br><br>Und du? Du bekommst deinen grünen Füller zurück. Die Titelgeschichte schreibst du noch am selben Morgen, in einem Café am Hafen:<br><b>„Die Träne von Ragusa – eine Nacht im D 211“.</b>
+525|Nachtzug nach Triest
+526|Herbst 1936. Ein gestohlener Diamant, ein falscher Verdacht – und nur eine Nacht bis Triest.
+527|Tippe auf Dinge, um sie zu untersuchen.
+528|Notizbuch
+529|Fahrplan
+530|Zettel
+531|Puderdose
+532|Rechnungen
+533|Wurst
+534|Halsband
+535|Telegramm
+536|Lupe
+537|Versicherungspolice
+538|Codebuch
+539|Handschuhe
+540|Span
+541|Signalbuch
+542|Krimi
+543|Anker
+544|Hirsch
+545|Krone
+546|Lilie
+547|Rose
+548|Stern
+549|Auszahlung
+550|Beschreibung
+551|Gegenstand
+552|Versicherungsnehmerin
+553|Versicherungssumme
+554|DONAU-VERSICHERUNG · WIEN
+555|Bahnhof
+556|Nr.
+557|an
+558|ab
+559|Grenze
+560|nach
+561|Reisender
+562|Fahrrad
+563|Beute
+564|Gelegenheit
+565|Motiv
+566|Bijou
+567|Briefpapier
+568|Reisewecker
+569|Signallaterne
+570|Streckenkarte
+571|Semmeringbahn
+572|Tunnel
+573|Telegrafen-Code
+574|Telegrafen-Codebuch
+575|Mitreisende
+576|Zunge
+577|Mila
+578|Lucia
+579|Major
+580|Lenz
+581|Anton
+582|rot
+583|blau
+584|TRIESTE 20 OKT 1936 18H40 =
+585|AN GRAEFIN I VARGA = D 211 WIEN-TRIESTE =
+586|B =
+587|Du schiebst die offene Puderdose flach an den Spalt und kippst den Spiegel. Auf der anderen Seite, ganz unten an der Tür: ein <b>Fußriegel</b> aus Messing, fest in seine Öse geschoben.
+588|Bijou fletscht die winzigen Zähne. Am roten Halsband baumeln ein kleiner <b>Schlüssel</b> und ein funkelnder <b>Stein</b>. Wenn du die Hand ausstreckst, schnappt er zu.
+589|Der Schlüssel dreht sich. Seidenkleider der Gräfin, Abendhandschuhe, ein leeres Samtsäckchen – und obenauf ein <b>Telegramm</b>.
+590|Tief im Inneren des Steins: ein winziger <b>Stern</b>. Genau wie in der Police beschrieben.
+591|Bijou auf seinem Samtkissen, stolz wie ein Kaiser. Am roten Halsband: nur die Schnalle. <b>Kein Stein.</b>
+592|Das Briefpapier der Gräfin, mit eingeprägtem Familienwappen: ein Schild mit vier Feldern.

@@ -1,0 +1,593 @@
+0|Wien Südbahnhof
+1|Wiener Neustadt
+2|Mürzzuschlag
+3|Bruck an der Mur
+4|Spielfeld-Straß
+5|Zidani Most
+6|Villa Opicina
+7|Trieste Centrale
+8|Sleeping car · Dining car
+9|Wednesday, 21 October 1936
+10|Night train D 211, Vienna – Trieste.
+11|Dinner in the dining car. The Countess turned down my interview – “no newspapers”. At 22:45, shouting from the salon car: the <b>Tear of Ragusa</b> is gone.
+12|And next to the empty case lay <b>my green fountain pen</b>. At dinner it was still lying beside my plate! Now I'm the thief. The conductor has locked me in. The police are waiting in Trieste.
+13|<b>Countess Ilona Varga</b> – the owner. Elegant, cool, cherry-red lipstick.
+14|<b>Anton Weiss</b> – her secretary. Shy. Nodded at me during dinner, as if he wanted to say something.
+15|<b>Retired Major Konrad Hollenstein</b> – loud, cigar. Rumour has it he has gambling debts.
+16|<b>Lucia Ferri</b> – opera singer from Trieste, travelling on to Venice.
+17|<b>Dr Felix Lenz</b> – Danube Insurance. Supposed to guard the diamond. Some guard.
+18|A friend?
+19|Someone wants to help me: “A friend”. He writes about the <b>long tunnel</b>.
+20|The next compartment belongs to <b>Anton Weiss</b>. Could he be the friend?
+21|At dinner
+22|I sat at <b>table 1, seat 2</b>. After the main course I went back to my compartment with a headache – <b>before dessert</b>. My fountain pen stayed on the table!
+23|<b>The Countess</b> drinks only champagne. And that cherry-red lipstick …
+24|<b>Lucia Ferri</b> is saving her voice for her performance in Trieste: no alcohol, nothing cold.
+25|<b>Major Hollenstein</b>: slivovitz and cigars, one after another.
+26|<b>Dr Lenz</b>: no alcohol on duty. And he never touches sugar – “for the waistline”.
+27|<b>Anton Weiss</b>: never drinks alcohol, but nibbles sweets like a schoolboy.
+28|The Countess!
+29|<b>At dessert the Countess sat right next to my seat – next to my pen!</b> She swapped seats with Lucia Ferri.
+30|On the blotter, in <b>green ink</b> – my ink: “Food for Bijou in the baggage car. Mail lock: departure Graz.”
+31|<b>Bijou</b>, the Countess's dog, wears a red collar with a small <b>key</b> and a sparkling glass stone.
+32|Baggage list: suitcase <b>no. 23</b> (Countess Varga, to Trieste) <b>21 kg</b> · suitcase <b>no. 31</b> (L. Ferri, to Venice) <b>9 kg</b>.
+33|Weighed: no. 23 – {0} · no. 31 – {1}
+34|<b>The tags have been swapped!</b> The “Ferri” suitcase really belongs to the Countess. It's meant to go to Venice – under a false name.
+35|In the suitcase: a telegram from “B.” in Trieste. Only numbers: <b>4711 · 2316 · 14</b>. A code?
+36|In the baggage car
+37|The sheet in the typewriter is signed “A friend”. <b>The friend is Anton Weiss!</b>
+38|In the secret compartment: an <b>insurance policy</b> for 2,000,000 schillings for the Tear – payable in case of theft. Taken out three weeks before the journey!
+39|The telegram, decoded: <b>4711</b> = “The goods travel with the dog”. <b>2316</b> = “Pick-up in the baggage car”. <b>14</b> = line 14 of the timetable.
+40|Line 14 of the timetable: <b>Villa Opicina</b>, arr. 7:22. The last stop before Trieste!
+41|<b>The “glass stone” on Bijou's collar is the Tear of Ragusa!</b> Under the magnifying glass: the star-shaped inclusion, exactly as described in the policy.
+42|In the salon car
+43|Zanetti doesn't believe me. A judge would ask three questions:
+44|<b>Opportunity:</b> Who could take my pen – and wrote with it?
+45|<b>Motive:</b> Why would anyone steal their own diamond?
+46|<b>Loot:</b> Where is the Tear now?
+47|<b>Zanetti believes me!</b> At Opicina he'll give the stationmaster a lantern signal. But which one?
+48|On the engine
+49|Page {0} of {1}
+50|Mila's notebook
+51|Coin
+52|A schilling with an edelweiss. Thin and firm – the edge fits exactly into a screw slot.
+53|A note from the ventilation grille
+54|Miss Novak,<br><br>I know it wasn't you. Your pen was stolen from you. Come to the <b>dining car</b> – you'll find more there.<br><br>The compartment next to yours is empty.<br><br>The conductor leaves his seat only once: in the <b>long tunnel</b>. Then he has to close all the corridor windows because of the smoke.<br><br>– A friend
+55|Your powder compact. A small round mirror sits in the lid.
+56|Shoehorn
+57|A long, flat brass shoehorn. Thin enough to slide under a door.
+58|A note under your napkin
+59|Miss Novak,<br><br>the place cards are lying.<br><br>Ask yourself who sat next to your seat at <b>dessert</b> – next to your pen.<br><br>– A friend
+60|Bills from the spike
+61|Matches
+62|A box of matches. Three left.
+63|A piece of Krakauer sausage from the baggage master's snack. Smells strong.
+64|Bijou's red collar. On it: a small suitcase key and a sparkling teardrop-shaped stone – glass, presumably.
+65|Anton's brass stamp magnifier. It magnifies a lot.
+66|The fireman's thick leather gloves, black with coal dust. Good for grabbing hot iron.
+67|A thin wooden splint for lighting fires.
+68|Burning splint
+69|The splint is burning. Quick, before it goes out!
+70|Blotter
+71|When do you want to go? Set the alarm. You'll put the clock under your pillow – only you will hear the buzzing.
+72|Your travel alarm clock. The luminous hands show <b>23:31</b>.
+73|Set the alarm
+74|Back
+75|You're still hesitating. Better work it out again.
+76|You set the alarm for <b>{0}</b>, slide it under the pillow and wait in the dark … The train stops at Semmering. Then it jolts forward again – and plunges into the tunnel.
+77|You work it out again … No. At that time the conductor is sure to be sitting on his folding seat in the corridor. Far too risky.
+78|In the mirror
+79|The Compartment
+80|Chapter 1
+81|October 1936. Night train D 211 from Vienna to Trieste is crawling through the night up the Semmering.
+82|An hour ago, the “Tear of Ragusa” vanished from the salon car – Countess Varga's famous diamond.
+83|Next to the empty case they found a green fountain pen. Yours.
+84|The conductor has locked you in your compartment. At sunrise the police will be waiting in Trieste.
+85|You are Mila Novak, reporter. And you haven't stolen anything.
+86|Locked in. With you: your <b>notebook</b>. Tap it twice below to read it.
+87|The note tells you <i>what</i> happens, the timetable <i>when</i> the train is where. All that's missing is <i>where</i> the long tunnel is.
+88|Polish the mirror with the coin? It's clean enough.
+89|Mirror and shoehorn. Sounds like a trick – but both belong at the door, not together.
+90|You tuck the note into the notebook. The handwriting is neat and slanted. A man, presumably.
+91|Behind the grille there's only an air shaft to the corridor. Far too small for you.
+92|A brass ventilation grille, fixed with four <b>slotted screws</b>. A <b>corner of paper</b> is stuck between the slats – someone pushed it in from the corridor. You can't get hold of it with your fingers.
+93|You poke between the slats with the shoehorn. The note only slips in deeper.
+94|In the mirror you see it: there really is a folded note behind the grille.
+95|The notebook is too thick for the slats.
+96|The grille is already off.
+97|The coin fits the slots exactly. Screw by screw … the grille comes loose. The note falls towards you: it's addressed to <b>you</b>.
+98|You rattle the handle. Locked. Outside, a folding seat creaks. “Quiet in there, miss! You can tell the police everything in Trieste.”
+99|You knock. The conductor coughs. “I'm here all night. Go to sleep.”
+100|The corridor door is tight at the bottom. And the conductor sits right outside. You won't get out this way.
+101|You push the coin into the door crack. “Keep your money, miss!” growls the conductor.
+102|There's no gap under the corridor door. And the conductor sits outside.
+103|There's no gap under the corridor door for the mirror to look through.
+104|Push the note back into the corridor? Then the conductor will find it.
+105|The conductor doesn't read out timetables, least of all to thieves.
+106|The ceiling lamp. The switch is on the left wall, next to the coat.
+107|You search your coat. In the pocket: your <b>powder compact</b>. And, of course, no pen.
+108|Your wool coat. Just a handkerchief and the ticket to Trieste.
+109|Click. Only blue night light now. And suddenly: under the <b>connecting door</b> glows a <b>strip of light</b>. The light is on next door – there's a gap down there!
+110|Click. Blue night light. Under the connecting door the strip of light glows.
+111|Click. The ceiling light comes back on.
+112|Tucked under the framed panorama is a small map of the line over the Semmering.
+113|In the dark you can see more outside: moonlight on snow, a stone viaduct, and far above the lights of a station.
+114|The train winds its way up the mountain in hairpin bends. Below, a stone viaduct in the moonlight. The window only opens a crack.
+115|Throw a coin out of the window and make a wish? Better not.
+116|Throw the note out of the window? Then you'd lose your only friend.
+117|A small folding mahogany table. A carafe, your travel alarm clock
+118| and a coin.
+119|A <b>coin</b> – the tip you wanted to give the conductor. He left it lying there. “I take nothing from a thief.”
+120|A carafe of water. It clinks softly in time with the rails.
+121|Your travel alarm clock. Now you just need the right time.
+122|Your travel alarm clock. It's <b>23:31</b>.
+123|Timetable and alarm clock – they belong together. But first you have to get out of the compartment at all.
+124|A narrow connecting door to the next compartment. Your bolt is open – still it won't budge. It must be bolted <b>from the other side</b>.
+125|The connecting door is bolted from the other side. At the bottom there's a narrow <b>gap</b>
+126|, with light shining through.
+127| Behind it sits the foot bolt.
+128|The coin slides under the door … and almost rolls away on the other side. Luckily you caught it in time.
+129|The notebook doesn't fit through the gap.
+130|You push the note under the door and pull it back. As you do, you feel it: the gap is wide enough for something flat.
+131|You hold the mirror to the door. You see … a door. At the bottom it seems to close tightly.
+132|In the mirror: a <b>foot bolt</b> on the other side. If only you could push it back …
+133|Where would the shoehorn go through? The door seems to close tightly at the bottom.
+134|You push the shoehorn through the gap and poke around blindly. Where is the bolt, anyway? You'd need to be able to <b>see</b> the other side.
+135|You slide the shoehorn flat under the door, feel for the knob of the bolt … a jerk, a click. The connecting door swings open!
+136|The next compartment is empty and tidy. On the suitcase a monogram: <b>A. W.</b> – Anton Weiss, the Countess's secretary! On the little table lies a <b>timetable</b>. You pocket it.
+137|Anton's compartment. The corridor door over there isn't locked. But at the end of the corridor the conductor sits on watch.
+138|A small marble washbasin. Soap with the crest of the sleeping-car company.
+139|Powder your nose? Later. First you have to get out of here.
+140|In the mirror: your tired face. You certainly don't look like a thief.
+141|In the luggage rack: your suitcase and your hatbox. Clothes, writing paper, a travel guide, a hat with a feather. Nothing that gets you out of here.
+142|Under the pillow you can hardly hear an alarm clock.
+143|The bed is freshly made. Sleep is out of the question.
+144|Your shoes. For an escape along the corridor, stockings would be quieter.
+145|You take the <b>shoehorn</b>. Long, flat, made of brass.
+146|Something is stuck in the ventilation grille above the corridor door.
+147|The grille is fixed with slotted screws. What fits into a slot like that?
+148|Take the coin from the folding table and use it on the ventilation grille.
+149|The ventilation grille is fixed with slotted screws.
+150|Use the coin on the ventilation grille.
+151|The note says: the compartment next door is empty. How do you get there?
+152|The connecting door is bolted from the other side. In the light you can't see anything special about it.
+153|Turn off the light (switch on the left wall) and look at the connecting door.
+154|There's a gap under the connecting door. How can you see the other side?
+155|You have something with a mirror – in your coat.
+156|Take the powder compact from the coat and use it on the connecting door.
+157|How can you see through the gap to the other side?
+158|Use the powder compact (with its mirror) on the connecting door.
+159|There's a foot bolt on the other side. You need something long and flat.
+160|Look by your shoes.
+161|Take the shoehorn and use it on the connecting door.
+162|The connecting door is open. Look into the next compartment.
+163|Tap the open connecting door.
+164|The conductor only leaves in the long tunnel. When is the train there?
+165|The route map shows where the long tunnel begins – right after a station. The timetable tells you when the train leaves it.
+166|The long tunnel begins right after Semmering (dep. 23:47). Set the alarm for 23:47.
+167|Chapter 1 complete
+168|Under the pillow the alarm buzzes. At the same moment the train thunders into the tunnel. Smoke stings your nose, out in the corridor windows slam shut – the conductor is at the other end of the car.<br><br>You slip out through Anton's compartment. The folding seat is empty, his cap lies on it. At the end of the corridor: the door to the <b>dining car</b>. That's where it all began.
+169|Countess
+170|Lucia Ferri
+171|Mila Novak
+172|Major Hollenstein
+173|Dr Felix Lenz
+174|Countess Varga
+175|Anton Weiss
+176|1 slice of Sacher torte
+177|½ bottle of champagne
+178|1 Turkish coffee – not served, guest left
+179|2 × slivovitz
+180|1 Virginia cigar
+181|1 mineral water
+182|1 chamomile tea with honey
+183|1 raspberry lemonade
+184|1 apple strudel
+185|Dining car D 211
+186|Dessert and drinks, after the main course
+187|Table {0} · Seat {1}
+188|Waiter – at 1 o'clock please take
+189|food for Bijou
+190|to the baggage car.
+191|The mail lock:
+192|departure Graz!
+193|rotate(-3 360 270)
+194|In the mirror of the powder compact the green writing becomes readable.
+195|Pink blotting paper full of blots. On it green writing – but back to front. Mirror writing!
+196|Seating at dessert
+197|Tap a seat to put a person there. Seat 2 is yours.
+198|Check seating plan
+199|That was your seat – until you left before dessert.
+200|People are still missing. Every seat was taken.
+201|Each person can only sit in one seat.
+202|Better read through everything again calmly.
+203|Of course! At dessert the <b>Countess</b> swapped seats with Lucia Ferri – the place cards still show the old order. The Countess sat right next to your empty seat. <b>Next to your pen.</b>
+204|Something doesn't add up. Compare the bills, your notebook and the leftovers on the tables again.
+205|Table {0}, seat {1}.
+206|The place card says: <b>{0}</b>.
+207|There's a <b>note</b> under your napkin!
+208|The Dining Car
+209|Chapter 2
+210|23:52. The train has left the tunnel and is rolling down into the Mürz valley.
+211|The dining car is empty. Behind a curtain the waiter is snoring.
+212|This is where your pen lay when you left before dessert. Who took it?
+213|The dining car after dinner. You sat at <b>table 1, seat 2</b> – back left, on the aisle.
+214|In the mirror it reads, in green ink: “Waiter – at 1 o'clock please take food for Bijou to the baggage car. The mail lock: <b>departure Graz</b>! – I. V.” <b>I. V. – Ilona Varga.</b> And the ink is green. Your ink.
+215|The times in the timetable won't help you with the seating plan.
+216|That's exactly how it works: who drinks what – and what was ordered at which seat? Tap a seat to draw the seating plan.
+217|The bills are written quite normally. No reason for a mirror.
+218|The note is written quite normally.
+219|First you have to be able to read what's on the blotter.
+220|You could copy the blotter – if you could read the writing.
+221|Outside the Mürz glitters in the moonlight. The train rolls downhill, the rails sing.
+222|Behind the heavy curtain the waiter snores on a stool. If you wake him, he'll fetch the conductor at once.
+223|Wake the waiter and ask him? Then you'll be locked up again faster than you can say “dessert”.
+224|Carafes, glasses, a bottle of slivovitz – almost empty. The Major has been busy.
+225|On the spike are the <b>bills</b> from dessert, neatly by seat. You pull them off.
+226|The bill spike is empty.
+227|Sleeping-car company writing paper. Nothing else.
+228|A writing folder for the guests: writing paper and a <b>blotter</b> full of blots. Could be from anyone.
+229|The Countess sat next to your pen. Did she write with it? You take the <b>blotter</b> from the folder: fresh marks in <b>green</b> – the colour of your ink!
+230|Take the blotter out of the folder first.
+231|The Mail Lock
+232|Clack! The lock springs open. The door to the baggage car swings open …
+233|The door to the baggage car. A heavy <b>mail lock</b> with four number wheels.
+234|The mirror writing won't give you the code as long as you can't read it.
+235|In the mirror you see the back of the lock. No numbers.
+236|A champagne glass with a <b>cherry-red lip print</b>, crumbs of Sacher torte.
+237|Your seat. Your napkin, your half glass of red wine. The pen is gone.
+238|An ashtray with a <b>cigar stub</b>, an empty schnapps glass.
+239|A glass of <b>water</b>, a clean plate. Not a crumb.
+240|A teacup – still warm, it smells of <b>chamomile</b>.
+241|A glass of <b>raspberry lemonade</b> with a straw. Next to it, strudel crumbs.
+242|Start at your own seat.
+243|Your seat: table 1, seat 2 – back left, on the aisle. Tap it.
+244|Who sat where at dessert? The waiter writes everything down.
+245|Something is stuck on a spike on the bar.
+246|Take the bills from the spike on the bar.
+247|The place cards show the old seating. Who really sat where at dessert?
+248|The bills say what was ordered at which seat. Your notebook says who drinks what. Tap a seat to draw the seating plan.
+249|Seat 1 Countess, 3 Major, 4 Lenz, 5 Lucia, 6 Anton.
+250|The Countess sat next to your pen. Did she write anything with it?
+251|There's a writing folder on the bar.
+252|Take the blotter from the writing folder on the bar.
+253|The green writing on the blotter is mirror-reversed.
+254|You have something with a mirror on you.
+255|Combine the blotter with the powder compact.
+256|The mail lock: “departure Graz”. Where does it say when the train leaves Graz?
+257|Look at the timetable: Graz, column “dep”.
+258|Graz dep. 1:50 – set the mail lock on the door to 0150.
+259|Chapter 2 complete
+260|Clack. Behind the door: darkness, the smell of leather, coal and mail sacks – and a soft, indignant yapping.<br><br>Bijou, the Countess's dog. What did she send to the baggage car with him? You slip inside and pull the door shut behind you.
+261|Hollenstein, K., retired Major
+262|Lenz, F., Dr
+263|Mail (6 sacks)
+264|Varga, I., Countess
+265|Ferri, L.
+266|Dog “Bijou” in basket
+267|style="text-align:left;border-bottom:1.5px solid #3b3a52;padding:3px 4px;font:600 11px Georgia,serif;text-transform:uppercase;color:#3b3a52"
+268|Baggage list D 211
+269|Wien Südbahnhof, 21 October 1936
+270|Weighed and tagged: baggage master J. Pototschnig
+271|A telegram from Trieste to the Countess. Instead of words, only numbers – a code.
+272| <b>Now it's clear:</b> according to the baggage list no. 23 (Countess) weighs 21 kg and no. 31 (Ferri) 9 kg. On the scale it's exactly the other way round. <b>The tags have been swapped!</b> The suitcase marked “Ferri” belongs to the Countess.
+273|The Scale
+274|Suitcase no. {0} is on the scale. Slide the weight until the pointer on the right is exactly level.
+275|Weigh suitcase no. {0} instead
+276|The pointer is exactly level. Suitcase no. {0} weighs <b>{1} kg</b>.
+277|The pointer points up – the sliding weight is set too light.
+278|The pointer points down – the sliding weight is too far out.
+279|Which suitcase do you put on the scale?
+280|Suitcase no. {0}
+281|The Baggage Car
+282|Chapter 3
+283|0:50. The door clicks shut behind you. Pitch dark.
+284|It smells of leather, coal and mail sacks. Somewhere in the dark a little dog growls.
+285|Bijou. What did the Countess send to the baggage car with him?
+286|Pitch dark. Only a little moonlight falls through a barred window.
+287|Bijou doesn't have the collar any more – and the sausage is his now.
+288|The number 14 … line 14 of the timetable would be Villa Opicina. But what do 4711 and 2316 mean? You still need a key for that.
+289|Two documents that both lead to the Countess. But the code remains a mystery.
+290|You note: collar with a key and a sparkling glass stone.
+291|You copy the numbers: 4711 · 2316 · 14. You don't know yet what they mean.
+292|A barred window. Outside: the moon, forest and the lights of a village flitting by.
+293|The lantern burns steadily and bathes the car in warm light.
+294|A paraffin lantern on a hook. Cold. You need fire.
+295|The lantern is already burning.
+296|Scratch – the match flares up. The wick catches, and warm light fills the car: mail sacks, crates, hatboxes – and in a basket a small, very indignant <b>Pekingese</b>.
+297|The blotter as a spill? It's evidence!
+298|Above you on the wall: something with wheels.
+299|A bicycle, checked through to Ljubljana. Hardly suitable for escaping from a moving train.
+300|Soft, heavy sacks. Mail, presumably.
+301|Sealed mail sacks and crates. The privacy of the post is sacred – and there's nothing here for you.
+302|At the end of the car: a door. It leads forward.
+303|The end door forward – to the Countess's salon car. First you want to know what the Countess has hidden here.
+304|The baggage master's desk. In the moonlight: a tin box, a clipboard
+305| and a small box.
+306|The baggage master's desk. He's probably in the dining car playing cards.
+307|A clipboard with a list. Far too dark to read.
+308|Baggage list
+309|The baggage list: number, passenger, destination, weight.
+310|The tin box is empty. The baggage master will wonder.
+311|A tin box. You feel the catch – inside it smells of sausage. But you don't want to fumble around in the dark.
+312|The baggage master's snack: bread and a piece of <b>sausage</b>. You take the sausage. Sorry, Mr Baggage Master.
+313|A small box of <b>matches</b>!
+314|Round shapes stacked on top of each other. Hatboxes?
+315|The Countess's hatboxes, with her crest. Inside only hats, feathers and tissue paper.
+316|Bijou chews blissfully on the sausage. Without his collar he looks almost scruffy.
+317|Two eyes sparkle in the darkness – and below them something glittering. A soft growl.
+318|Bijou growls. On his collar: a key and a sparkling stone.
+319|You don't want to hold out your hand to him in the dark.
+320|Bijou sniffs … and snaps up the sausage. While he munches happily, you carefully open the buckle and take off the <b>collar</b>. A small suitcase key and a sparkling glass stone hang from it.
+321|Threaten a dog with fire? Never.
+322|Bijou sniffs the blotter and sneezes.
+323|A big iron frame. A scale? Far too dark to read anything.
+324|The decimal scale. You now know what you needed to know.
+325|A decimal scale for luggage, with a sliding weight.
+326|Two dark shapes of the same size. Suitcases?
+327|Tag: <b>No. 23 – Countess I. Varga – Trieste</b>. A brown leather suitcase with brass corners, locked.
+328|Too dark to find the lock.
+329|You put the little key from the collar into the lock. It does <b>not</b> fit! Strange – the Countess's key doesn't fit the suitcase with her name on it?
+330|The suitcase isn't hungry.
+331|Tag: <b>No. 31 – L. Ferri – Venezia</b>. Exactly the same suitcase as the one next to it – like a twin.
+332|The tag says “L. Ferri”. Unlock Miss Ferri's suitcase? You don't rummage through other people's luggage without proof – you're a reporter, not a thief.
+333|The Countess's suitcase
+334|Click! The key fits. Silk, gloves, an empty velvet pouch – and a <b>telegram</b> from Trieste. Then the train rumbles: brakes screech. The border!
+335|The Countess's open suitcase. Silk, gloves, an empty velvet pouch.
+336|It's pitch dark. What can you make out in the moonlight?
+337|There's something small on the desk.
+338|Take the matches from the desk (left).
+339|You need light.
+340|A lantern hangs above the desk.
+341|Use the matches on the lantern.
+342|Bijou is wearing something on his collar. But he snaps.
+343|Dogs can be bribed. The baggage master left his snack on the desk.
+344|Take the sausage from the tin box and give it to Bijou.
+345|A suitcase key hangs on the collar. Which suitcase belongs to the Countess?
+346|Try the key on the suitcase with the Countess's name.
+347|The key doesn't fit the “Varga” suitcase. Could the tags have been swapped?
+348|The baggage list on the desk gives the weight of each suitcase. What do the two suitcases really weigh?
+349|Read the baggage list on the desk and weigh both suitcases on the scale: no. 23 weighs 9 kg, no. 31 weighs 21 kg – exactly the other way round.
+350|Now you have proof: the “Ferri” suitcase belongs to the Countess.
+351|Use the collar (with the key) on the right-hand suitcase, no. 31.
+352|Chapter 3 complete
+353|The train stops at Spielfeld, at the border. Outside: voices, lanterns, boots – customs are coming to the baggage car!<br><br>You pocket the telegram, keep the collar and slip forward through the end door. Ahead of you: the Countess's salon car. The conductor's seal hangs loose on the handle. The door is only ajar.
+354|Everything is going to plan.
+355|Pick-up in the baggage car.
+356|The police have been warned.
+357|The goods travel with the dog.
+358|The goods travel in the suitcase.
+359|Meeting at the hotel.
+360|Payment on handover.
+361|Policy no. 7/1936 – jewellery and gems
+362|Countess Ilona Varga
+363|Diamond “Tear of Ragusa”
+364|Pear cut, 31 carats, colourless. Distinguishing mark: a tiny inclusion in the shape of a <b>star</b>.
+365|2,000,000 schillings
+366|in case of theft within 30 days
+367|Escort when travelling
+368|Vienna, 30 September 1936
+369|Private – only for I. V. and B.
+370|A number without a code means: the line in the train's timetable – that is the place.
+371|For the guest who finds the way here:
+372|The compartment in the secretary desk opens when you press the family crest – clockwise, starting at the top left.
+373|Inside is everything you need.
+374|– A friend
+375|The Secretary Desk
+376|Six inlaid medallions. They give way when you press them.
+377|0 0 0 3px #ffd98a, 0 0 16px #ffcf6a
+378|The medallions are still stuck. Wait a moment.
+379|Click – click – click – click. Below the medallions a narrow <b>secret drawer</b> springs open! Inside: an <b>insurance policy</b> and a small green <b>code book</b>.
+380|Clack. Nothing. The medallions spring back into place.
+381| <b>Now you understand the whole plan.</b> Then the door creaks behind you …
+382|The Salon Car
+383|Chapter 4
+384|3:30. The border lies behind you. The train rolls south through the night.
+385|The Countess's salon car. This is where the Tear vanished. This is where your pen lay.
+386|The Countess is sleeping in the sleeping car for the rest of the night. The salon is sealed – and empty.
+387|The Countess's salon. In the first light of dawn, velvet and brass gleam.
+388|Already decoded: 4711 – the goods travel with the dog. 2316 – pick-up in the baggage car. And 14 is a line in the timetable.
+389|You lay the telegram next to the code book. <b>4711</b>: “The goods travel with the dog.” <b>2316</b>: “Pick-up in the baggage car.” And the <b>14</b> has no code – so it's a line in the timetable.
+390|The 14 could be a line in the timetable – Villa Opicina. But what do 4711 and 2316 mean? For that you need the key to the code.
+391|Line 14: Villa Opicina, arr. 7:22.
+392|Line 14 of the timetable: <b>Villa Opicina</b>, arr. 7:22 – the last stop before Trieste. There someone is to pick up “the goods” travelling with the dog in the baggage car.
+393|Through the magnifying glass: a teardrop-shaped, cut stone. Pretty. Glass, presumably – you know nothing about gems.
+394|Through the Magnifying Glass
+395|Under the magnifying glass: deep inside the stone a tiny inclusion in the shape of a <b>star</b> – just like in the policy! That's not glass. <b>That's the Tear of Ragusa.</b> You've been carrying it around since the baggage car!
+396| But why does it hang on Bijou's collar? The telegram must reveal it.
+397|The code book says: a number without a code is a line in the timetable. But which number? That's in the telegram.
+398|The policy describes the Tear exactly. To compare the stone, you'd need to look at it more closely.
+399|The numbers don't get any wiser under the magnifying glass: 4711 · 2316 · 14.
+400|Under the magnifying glass: the small print. Payment in case of theft within 30 days.
+401|Green ink, quite fresh. Your ink.
+402|One piece of evidence for opportunity, one for motive. Still missing: the loot.
+403|Oil painting
+404|An oil painting of Bijou. In the picture his collar has no stone.
+405|Dawn is breaking outside. Mist lies over wooded hills. Soon you'll be in Ljubljana.
+406|A gramophone. On the turntable a record: Lucia Ferri sings Puccini. The Countess has taste – and Miss Ferri an admirer.
+407|A red velvet sofa. Nothing between the cushions except a hairpin.
+408|The door forward – to the tender and the engine.
+409|The door forward – to the tender and the locomotive. First you need evidence, otherwise no one will believe you.
+410|The secret drawer stands open. Empty.
+411|A secretary desk with inlaid medallions. Locked – but the keyhole is just decoration.
+412|The little suitcase key is far too small for the secretary desk.
+413|Under the magnifying glass: the finest marquetry. Stag, crown, rose, star, lily, anchor.
+414|The Countess's jewellery case. Empty. In the blue velvet an impression in the shape of a <b>teardrop</b>, about the size of a thumbnail. This is where the Tear lay.
+415|You hold the stone over the impression in the velvet. It fits. Exactly.
+416|A silver tray with telegrams to the Countess. Congratulations, an invitation to Venice – and one from Danube Insurance: “POLICY CONFIRMED. DR LENZ ESCORTS.”
+417|Writing paper with the Varga family crest.
+418|A sheet in the typewriter
+419|Typed – on <b>Anton's</b> typewriter! And signed like the notes: “A friend”. The friend is <b>Anton Weiss</b>, the Countess's secretary.
+420|Anton's sheet: press the crest clockwise, starting at the top left.
+421|Anton's stamp collection. Neat, in rank and file.
+422| On top lies a <b>magnifying glass</b>.
+423|You take the <b>magnifying glass</b>. Anton will surely lend it to you.
+424|Anton worked here. What's on his little table?
+425|There's a sheet in the typewriter.
+426|Read the sheet in the typewriter (right).
+427|Anton's sheet talks about the family crest. Where is it shown?
+428|Look in the green writing folder on the round table.
+429|The writing paper shows the crest. Then press the medallions on the secretary desk in the order of the crest.
+430|Which four symbols are on the crest – and where are they?
+431|Clockwise, starting at the top left: top left, top right, bottom right, bottom left.
+432|Press on the secretary desk: stag, crown, rose, star.
+433|The telegram is encrypted. Now you have the key.
+434|Combine the telegram with the code book.
+435|The 14 in the telegram has no code. What does the code book say about that?
+436|Combine the telegram with the timetable.
+437|“The goods travel with the dog.” What did you take from Bijou?
+438|Take a closer look at the stone on the collar. There's a magnifying glass on Anton's stamp box.
+439|Combine the magnifying glass with the collar and compare with the policy.
+440|Almost done.
+441|Chapter 4 complete
+442|In the doorway stands <b>Anton Weiss</b>, pale, his hair tousled. “You found it,” he whispers. “I saw the Countess take your pen. And hang the stone on Bijou. I was afraid – she would have dismissed me, and no one would have believed me.”<br><br>“Now they'll believe us both,” you say. “But only if the police are waiting at Opicina, not the buyer.”<br><br>Anton nods towards the end door. “Then we must get to the engine. Only the driver can warn the station.”
+443|green
+444|white
+445|Stop at once! Danger on the line.
+446|Doctor to the train.
+447|Police to the locomotive.
+448|Police to the baggage car.
+449|Police to the dining car.
+450|Delay, otherwise all in order.
+451|Uncouple a car.
+452|Lantern signals to the stationmaster – three colours one after another
+453|Engine driver Zanetti
+454|“Opportunity, motive, loot – as in court. Show me, miss.” Tap a field to put a piece of evidence in it.
+455|Present the evidence
+456|– empty –
+457|Zanetti waits. “Three things, miss. No fewer.”
+458|Zanetti waves you off. “Think first.”
+459|Zanetti looks at the blotter, reads the policy, holds the stone up to the morning light. For a long time he says nothing. Then: “Green ink. Two million. And the diamond on the dog … <b>I believe you.</b> At Opicina I'll give the stationmaster a lantern signal. Light the signal lantern – I have to hold the regulator. The signal book is in the locker.”
+460|Zanetti shakes his head. “That proves nothing at all. A judge would laugh at you.”
+461|Set the three colours Zanetti should show one after another at Opicina.
+462|Give the signal
+463|A signal has three colours.
+464|Zanetti raises his hand. “Easy. Think again.”
+465|Zanetti pulls the whistle. The train rolls into Villa Opicina. He raises the lantern: <b>blue – white – red.</b> On the platform the stationmaster's eyes go wide – and he runs to the telephone …
+466|Zanetti hesitates. “Are you sure? One wrong signal – and the buyer is warned.”
+467|The Locomotive
+468|Chapter 5
+469|6:55. Postumia. The sun is rising over the Karst.
+470|You and Anton climb forward over the coal in the tender. The wind tugs at your coat.
+471|On the footplate, engine driver Bruno Zanetti spins round. “The thief! What do you want on my engine?”
+472|Half an hour to Villa Opicina. The buyer is waiting there.
+473|The footplate. Engine driver Zanetti leans at the right-hand window, his hand on the regulator, and doesn't take his eyes off you.
+474|The end. Thanks for playing!
+475|Set fire to the signal book? Are you mad?
+476|You need the gloves for the hot firebox door, not for the splint.
+477|Two codes: one for telegrams, one for lanterns. What was in the telegram tells you which lantern signal fits.
+478|“Pick-up in the baggage car.” That's where the police must go. Find the matching signal in the signal book.
+479|Handle the diamond with gloves? Good idea for the fingerprints – but not important right now.
+480|“The lantern is burning. Which signal should I give, miss?”
+481|“Light the lantern. The signal book is in the locker. I'm holding the regulator.”
+482|“Opportunity, motive, loot,” growls Zanetti. “Show me.”
+483|The sun is rising over the Karst. White stones, juniper, the wind whistles through the footplate.
+484|Through the round windows: the tracks winding through the stone desert. Somewhere beyond lies Opicina.
+485|Pressure gauges, water gauge glasses, the regulator. Zanetti keeps an eye on everything.
+486|The needles tremble. Full steam ahead.
+487|The cord for the steam whistle. Better not – you'd wake the whole train. And the Countess.
+488|The brake lever. Zanetti growls: “Hands off.”
+489|The fireman's <b>gloves</b>. He's back in the tender shovelling coal.
+490|A box of kindling splints.
+491|You take a <b>splint</b> from the box.
+492|The firebox door stands open. The fire roars.
+493|The firebox door. Red embers glow through the cracks. The handle is red-hot.
+494|The door is already open.
+495|With the thick gloves you grab the handle and pull the firebox door open. Heat hits you in the face.
+496|The firebox door is shut – and the handle far too hot to touch with bare hands.
+497|You hold the splint into the embers. It catches fire at once.
+498|The signal book into the fire? Never!
+499|Burn the evidence? That's exactly what the Countess would like.
+500|The fireman's coal shovel.
+501|The locker is open. Caps, an oil can, rags.
+502|In the locker: caps, an oil can – and the <b>signal book</b>.
+503|The signal lantern with coloured discs: red, green, white, blue. It's out.
+504|The lantern is burning. But Zanetti doesn't believe you yet – he won't give a signal.
+505|The signal lantern is burning. Which colours?
+506|You hold the burning splint to the wick. The signal lantern lights up – red, green, white, blue.
+507|The splint isn't burning. You need fire.
+508|The lantern is cold. You need the gloves elsewhere.
+509|Zanetti wants evidence: opportunity, motive, loot.
+510|Your notebook asks the three questions. Who had your pen? Why the theft? Where is the Tear?
+511|Tap Zanetti (right-hand window): opportunity = blotter, motive = policy, loot = collar.
+512|The signal lantern has to be lit. Where do you get fire?
+513|The firebox door is red-hot. Something hangs on the hook on the left.
+514|Take the gloves and use them on the firebox door.
+515|The fire is burning. How do you get it to the lantern?
+516|There are kindling splints in the box on the left.
+517|Hold a splint into the fire and use the burning splint on the lantern.
+518|Zanetti says: the signal book is in the locker.
+519|Open the locker on the right.
+520|Which signals are there? Read the signal book.
+521|Where is the buyer to pick up “the goods”? That's in the decoded telegram.
+522|Police to the baggage car: blue – white – red. Tap the lantern.
+523|The End – Night Train to Trieste
+524|At Villa Opicina it's not a buyer waiting for Bijou but two carabinieri. Signor Bassi, a jeweller from Trieste, is arrested at the dog basket – with a baggage ticket in the name of “L. Ferri” in his pocket.<br><br>At 7:48, in the golden morning light, the train rolls into Trieste Centrale. On the platform the police are waiting, as promised. But they don't take you away. Countess Ilona Varga leaves the train in handcuffs, Anton Weiss testifies as a witness, and Bijou gets a new collar.<br><br>And you? You get your green fountain pen back. You write the front-page story that same morning, in a café by the harbour:<br><b>“The Tear of Ragusa – one night on the D 211”.</b>
+525|Night Train to Trieste
+526|Autumn 1936. A stolen diamond, a false suspicion – and only one night until Trieste.
+527|Tap things to examine them.
+528|Notebook
+529|Timetable
+530|Note
+531|Powder compact
+532|Bills
+533|Sausage
+534|Collar
+535|Telegram
+536|Magnifying glass
+537|Insurance policy
+538|Code book
+539|Gloves
+540|Splint
+541|Signal book
+542|Crime
+543|Anchor
+544|Stag
+545|Crown
+546|Lily
+547|Rose
+548|Star
+549|Payment
+550|Description
+551|Item
+552|Policyholder
+553|Sum insured
+554|DANUBE INSURANCE · VIENNA
+555|Station
+556|No.
+557|arr.
+558|dep.
+559|border
+560|to
+561|Passenger
+562|Bicycle
+563|Loot
+564|Opportunity
+565|Motive
+566|Bijou
+567|Writing paper
+568|Travel alarm clock
+569|Signal lantern
+570|Route map
+571|Semmering Railway
+572|Tunnel
+573|Telegraph code
+574|Telegraph code book
+575|Fellow passengers
+576|Pointer
+577|Mila
+578|Lucia
+579|Major
+580|Lenz
+581|Anton
+582|red
+583|blue
+584|TRIESTE 20 OCT 1936 18H40 =
+585|TO COUNTESS I VARGA = D 211 VIENNA-TRIESTE =
+586|B =
+587|You slide the open powder compact flat against the gap and tilt the mirror. On the other side, right at the bottom of the door: a brass <b>foot bolt</b>, pushed firmly into its catch.
+588|Bijou bares his tiny teeth. From his red collar dangle a small <b>key</b> and a sparkling <b>stone</b>. If you reach out your hand, he snaps.
+589|The key turns. The Countess's silk dresses, evening gloves, an empty velvet pouch – and on top a <b>telegram</b>.
+590|Deep inside the stone: a tiny <b>star</b>. Exactly as described in the policy.
+591|Bijou on his velvet cushion, proud as an emperor. On his red collar: only the buckle. <b>No stone.</b>
+592|The Countess's writing paper, embossed with the family crest: a shield with four quarters.

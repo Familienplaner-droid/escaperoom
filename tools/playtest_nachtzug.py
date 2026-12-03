@@ -2,7 +2,11 @@
 # Aufruf: im Zielordner  python3 tools/playtest_nachtzug.py http://localhost:8765/ [de|en|fr|es|pt] [breite höhe]
 from playwright.sync_api import sync_playwright
 import sys
+import json, os
 url = sys.argv[1]; LANG = sys.argv[2] if len(sys.argv) > 2 else 'de'
+_tp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'www', 'books', 'nachtzug', 'i18n', LANG + '.json')
+TRD = json.load(open(_tp, encoding='utf-8')) if LANG != 'de' and os.path.exists(_tp) else {}
+T = lambda w: TRD.get(w, w)
 VW, VH = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (360, 640)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': VW, 'height': VH}, device_scale_factor=3)
@@ -74,7 +78,7 @@ with sync_playwright() as p:
     hot('platz3'); snap('n_sitzplan_leer.png')
     def setze(p, name):
         for _ in range(8):
-            if pg.inner_text(f'.nzChip[data-p="{p}"]').split()[-1] == name: return
+            if pg.inner_text(f'.nzChip[data-p="{p}"]').split('\n')[-1].strip() == T(name): return
             pg.click(f'.nzChip[data-p="{p}"]'); pg.wait_for_timeout(40)
     # falsch: Tischkarten glauben
     for p_, n_ in ((1,'Lucia'),(3,'Major'),(4,'Lenz'),(5,'Gräfin'),(6,'Anton')): setze(p_, n_)
@@ -149,7 +153,7 @@ with sync_playwright() as p:
     hot('lokfuehrer'); snap('n_beweise_leer.png')
     def bw(k, name):
         for _ in range(10):
-            if name in pg.inner_text(f'.nzBw[data-k="{k}"]'): return
+            if T(name) in pg.inner_text(f'.nzBw[data-k="{k}"]'): return
             pg.click(f'.nzBw[data-k="{k}"]'); pg.wait_for_timeout(40)
     bw('gelegenheit','Fahrplan'); bw('motiv','Telegramm'); bw('beute','Halsband')
     pg.click('.nzBwOk'); pg.wait_for_timeout(200); print('Beweise falsch:', pg.inner_text('.nzBwMsg')); close()
@@ -164,12 +168,12 @@ with sync_playwright() as p:
     hot('laterne'); snap('n_signal_leer.png')
     def sg(k, c):
         for _ in range(6):
-            if pg.get_attribute(f'.nzSg[data-k="{k}"]','aria-label') == c: return
+            if pg.get_attribute(f'.nzSg[data-k="{k}"]','aria-label') == T(c): return
             pg.click(f'.nzSg[data-k="{k}"]'); pg.wait_for_timeout(40)
     sg(0,'rot'); sg(1,'weiß'); sg(2,'blau'); pg.click('.nzSgOk'); pg.wait_for_timeout(200); print('Signal falsch:', pg.inner_text('.nzSgMsg'))
     pg.wait_for_timeout(5200)
     sg(0,'blau'); sg(1,'weiß'); sg(2,'rot'); snap('n_signal.png'); pg.click('.nzSgOk'); pg.wait_for_timeout(300); msg('Signal:')
     pg.wait_for_timeout(4800); print('ENDE5:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); snap('n_end5.png')
     print('Fehler:', errs)
-    print('trMiss:', pg.evaluate('[...window.__trMiss].slice(0,10)'))
+    print('trMiss:'); [print('   ', m.replace(chr(10),' ')[:160]) for m in pg.evaluate('[...window.__trMiss]')]
     b.close()

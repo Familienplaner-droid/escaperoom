@@ -166,7 +166,7 @@ function openWecker(){
  };
 }
 function openSpiegel(){
- dialog('Im Spiegel',`<div style="border-radius:12px;overflow:hidden">${img('spiegel.jpg','width:100%;display:block')}</div><p>Du schiebst die offene Puderdose flach an den Spalt und kippst den Spiegel. Auf der anderen Seite, ganz unten an der Tür: ein <b>Fußriegel</b> aus Messing, fest in seine Öse geschoben.</p>`);
+ dialog('Im Spiegel',`<div style="border-radius:12px;overflow:hidden">${img('spiegel.jpg','width:100%;display:block')}</div><p>${tr('Du schiebst die offene Puderdose flach an den Spalt und kippst den Spiegel. Auf der anderen Seite, ganz unten an der Tür: ein <b>Fußriegel</b> aus Messing, fest in seine Öse geschoben.')}</p>`);
 }
 
 const R1={
@@ -432,7 +432,7 @@ const R3={
   {id:'bijou',r:[712,520,330,230],act(){
    if(S.f.halsband) return 'Bijou kaut selig an der Wurst. Ohne Halsband sieht er fast zerzaust aus.';
    if(dunkel()) return 'Aus dem Dunkeln funkeln zwei Augen – und darunter etwas Glitzerndes. Ein leises Knurren.';
-   dialog('Bijou',`<div style="border-radius:12px;overflow:hidden">${img('bijou.jpg','width:100%;display:block')}</div><p>Bijou fletscht die winzigen Zähne. Am roten Halsband baumeln ein kleiner <b>Schlüssel</b> und ein funkelnder <b>Stein</b>. Wenn du die Hand ausstreckst, schnappt er zu.</p>`);
+   dialog('Bijou',`<div style="border-radius:12px;overflow:hidden">${img('bijou.jpg','width:100%;display:block')}</div><p>${tr('Bijou fletscht die winzigen Zähne. Am roten Halsband baumeln ein kleiner <b>Schlüssel</b> und ein funkelnder <b>Stein</b>. Wenn du die Hand ausstreckst, schnappt er zu.')}</p>`);
    return 'Bijou knurrt. An seinem Halsband: ein Schlüssel und ein funkelnder Stein.'; },
    use:{wurst(){ if(dunkel()) return 'Im Dunkeln willst du ihm die Hand nicht hinhalten.'; S.f.halsband=1; take('wurst'); give('halsband'); sfx('pick'); render();
     return 'Bijou schnuppert … und schnappt sich die Wurst. Während er glücklich schmatzt, öffnest du vorsichtig die Schnalle und nimmst das <b>Halsband</b> ab. Ein kleiner Kofferschlüssel und ein funkelnder Glasstein hängen daran.'; }},
@@ -447,7 +447,7 @@ const R3={
    use:{halsband(){ if(dunkel()) return 'Zu dunkel, um das Schloss zu finden.';
     if(!S.f.beweis) return 'Auf dem Anhänger steht „L. Ferri“. Fräulein Ferris Koffer aufschließen? Ohne Beweis wühlst du nicht in fremdem Gepäck – du bist Reporterin, keine Diebin.';
     S.f.offen=1; S.f.telegramm=1; give('telegramm'); sfx('unlock'); render();
-    dialog('Der Koffer der Gräfin',`<div style="border-radius:12px;overflow:hidden">${img('koffer_offen.jpg','width:100%;display:block')}</div><p>Der Schlüssel dreht sich. Seidenkleider der Gräfin, Abendhandschuhe, ein leeres Samtsäckchen – und obenauf ein <b>Telegramm</b>.</p>`);
+    dialog('Der Koffer der Gräfin',`<div style="border-radius:12px;overflow:hidden">${img('koffer_offen.jpg','width:100%;display:block')}</div><p>${tr('Der Schlüssel dreht sich. Seidenkleider der Gräfin, Abendhandschuhe, ein leeres Samtsäckchen – und obenauf ein <b>Telegramm</b>.')}</p>`);
     setTimeout(win,4200);
     return 'Klick! Der Schlüssel passt. Seide, Handschuhe, ein leeres Samtsäckchen – und ein <b>Telegramm</b> aus Triest. Da rumpelt der Zug: Bremsen quietschen. Die Grenze!'; }},
    no:{wurst:'Der Koffer hat keinen Hunger.'}},
@@ -529,7 +529,7 @@ const R4={
    return 'Zeile 14 im Fahrplan: <b>Villa Opicina</b>, an 7:22 – der letzte Halt vor Triest. Dort soll jemand im Gepäckwagen „die Ware“ abholen, die mit dem Hund reist.'+pruefeK4(); }},
   {a:'halsband',b:'lupe',t(){
    if(!S.f.fach) return 'Durch die Lupe: ein tropfenförmiger, geschliffener Stein. Hübsch. Glas, vermutlich – du verstehst nichts von Edelsteinen.';
-   if(!S.f.traene){ S.f.traene=1; render(); dialog('Durch die Lupe',`<div style="border-radius:12px;overflow:hidden">${img('lupenblick.jpg','width:100%;display:block')}</div><p>Tief im Inneren des Steins: ein winziger <b>Stern</b>. Genau wie in der Police beschrieben.</p>`); }
+   if(!S.f.traene){ S.f.traene=1; render(); dialog('Durch die Lupe',`<div style="border-radius:12px;overflow:hidden">${img('lupenblick.jpg','width:100%;display:block')}</div><p>${tr('Tief im Inneren des Steins: ein winziger <b>Stern</b>. Genau wie in der Police beschrieben.')}</p>`); }
    return 'Unter der Lupe: tief im Stein ein winziger Einschluss in Form eines <b>Sterns</b> – wie in der Police! Das ist kein Glas. <b>Das ist die Träne von Ragusa.</b> Du trägst sie seit dem Gepäckwagen mit dir herum!'+(S.f.ort?pruefeK4():' Aber warum hängt sie an Bijous Halsband? Das Telegramm muss es verraten.'); }}
  ],
  comboNo:{
@@ -537,12 +537,12 @@ const R4={
   'halsband+police':'Die Police beschreibt die Träne genau. Um den Stein zu vergleichen, müsstest du ihn genauer ansehen können.',
   'lupe+telegramm':'Durch die Lupe sind die Zahlen auch nicht klüger: 4711 · 2316 · 14.',
   'lupe+police':'Unter der Lupe: das Kleingedruckte. Auszahlung bei Diebstahl binnen 30 Tagen.',
-  'lupe+loeschblatt':'Grüne Tinte, ganz frisch. Deine Tinte.',
+  'loeschblatt+lupe':'Grüne Tinte, ganz frisch. Deine Tinte.',
   'loeschblatt+police':'Ein Beweis für die Gelegenheit, einer für das Motiv. Fehlt noch die Beute.'
  },
  cuts:[],
  hot:[
-  {id:'bild',r:[45,78,208,392],act(){ dialog('Ölbild',`<div style="border-radius:12px;overflow:hidden">${img('portraet.jpg','width:100%;display:block')}</div><p>Bijou auf seinem Samtkissen, stolz wie ein Kaiser. Am roten Halsband: nur die Schnalle. <b>Kein Stein.</b></p>`); return 'Ein Ölbild von Bijou. Sein Halsband trägt auf dem Bild keinen Stein.'; }},
+  {id:'bild',r:[45,78,208,392],act(){ dialog('Ölbild',`<div style="border-radius:12px;overflow:hidden">${img('portraet.jpg','width:100%;display:block')}</div><p>${tr('Bijou auf seinem Samtkissen, stolz wie ein Kaiser. Am roten Halsband: nur die Schnalle. <b>Kein Stein.</b>')}</p>`); return 'Ein Ölbild von Bijou. Sein Halsband trägt auf dem Bild keinen Stein.'; }},
   {id:'fenster',r:[408,248,302,272],act:()=>'Draußen dämmert es. Nebel liegt über bewaldeten Hügeln. Bald seid ihr in Ljubljana.'},
   {id:'grammophon',r:[788,358,150,220],act:()=>'Ein Grammophon. Auf dem Teller eine Platte: Lucia Ferri singt Puccini. Die Gräfin hat Geschmack – und Fräulein Ferri eine Bewunderin.'},
   {id:'sofa',r:[320,545,490,250],act:()=>'Ein rotes Samtsofa. Zwischen den Polstern steckt nichts außer einer Haarnadel.'},
@@ -552,7 +552,7 @@ const R4={
   {id:'schatulle',r:[360,732,212,258],act:()=>'Die Schmuckschatulle der Gräfin. Leer. Im blauen Samt ein Abdruck in Form eines <b>Tropfens</b>, etwa so groß wie ein Daumennagel. Hier lag die Träne.',
    no:{halsband:'Du hältst den Stein über den Abdruck im Samt. Er passt. Genau.'}},
   {id:'tablett',r:[580,846,214,86],act:()=>'Ein Silbertablett mit Telegrammen an die Gräfin. Glückwünsche, eine Einladung nach Venedig – und eins von der Donau-Versicherung: „POLICE BESTAETIGT. DR LENZ BEGLEITET.“'},
-  {id:'mappe',r:[516,928,272,150],act(){ S.f.wappen=1; render(); dialog('Briefpapier',`<div style="border-radius:12px;overflow:hidden">${img('briefkopf.jpg','width:100%;display:block')}</div><p>Das Briefpapier der Gräfin, mit eingeprägtem Familienwappen: ein Schild mit vier Feldern.</p>`); return 'Briefpapier mit dem Wappen der Familie Varga.'; }},
+  {id:'mappe',r:[516,928,272,150],act(){ S.f.wappen=1; render(); dialog('Briefpapier',`<div style="border-radius:12px;overflow:hidden">${img('briefkopf.jpg','width:100%;display:block')}</div><p>${tr('Das Briefpapier der Gräfin, mit eingeprägtem Familienwappen: ein Schild mit vier Feldern.')}</p>`); return 'Briefpapier mit dem Wappen der Familie Varga.'; }},
   {id:'schreibmaschine',r:[842,640,220,170],act(){ const neu=!S.f.anton; S.f.anton=1; render(); openPaperHTML('Ein Bogen in der Schreibmaschine',antonHTML());
    return neu?'Getippt – auf <b>Antons</b> Schreibmaschine! Und unterschrieben wie die Zettel: „Ein Freund“. Der Freund ist <b>Anton Weiss</b>, der Sekretär der Gräfin.':'Antons Bogen: Das Wappen im Uhrzeigersinn drücken, oben links beginnend.'; }},
   {id:'marken',r:[850,815,215,205],act:()=>'Antons Briefmarkensammlung. Ordentlich, in Reih und Glied.'+(S.f.lupe?'':' Obendrauf liegt eine <b>Lupe</b>.')},
