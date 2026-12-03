@@ -229,6 +229,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Video `video/intro1.mp4`: Werkzeug lieferte 1280 × 720 mit schwarzen Rändern → auf 400 × 720 zugeschnitten, 6 s, mit Ton.
   **Kapitel 1 hat damit keine Platzhalter mehr.** `tools/aurora_platzhalter.py` würde die echten Bilder überschreiben –
   nicht mehr ausführen (nur als Vorlage für spätere Kapitel).
+- 03.12. nachts: Nutzer-Rückmeldung „schwarzer Streifen zwischen den Wänden“ → Drehen neu gebaut: Wände hängen
+  nahtlos aneinander und folgen beim Wischen dem Finger.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

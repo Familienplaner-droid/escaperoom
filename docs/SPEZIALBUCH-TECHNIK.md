@@ -76,7 +76,7 @@ Alles optional; Räume ohne diese Felder verhalten sich wie bisher (alle 6 norma
   Vom Raum kommen weiter `combos`, `comboNo`, `noUse`, `hint`, `code/onCode`, `end` usw. Klickflächen-IDs
   müssen im ganzen Raum eindeutig sein (Lupe/`S.seen`).
 - **Ansichten:** `views:[{id, name, img|imgFor, hot, ov, cuts, fx, enter()}]`, `view:'startId'`, `viewLoop:true`,
-  `viewAxis:'y'` (oben/unten). Wischen oder Pfeile; `name` wird beim Drehen kurz eingeblendet. Zustand: `S.view`.
+  `viewAxis:'y'` (oben/unten). Wischen (Wände folgen dem Finger, liegen nahtlos nebeneinander; ab gut 1/5 Breite oder schnellem Wisch wird gedreht, sonst schnappt es zurück) oder Pfeile; `name` wird beim Drehen kurz eingeblendet. Zustand: `S.view`.
   Die Lupe lässt auch Pfeile zu Richtungen mit Unentdecktem leuchten.
 - **Nahszenen:** `scenes:{name:{img|imgFor, from:[x,y,w,h], hot, ov, fx, enter()}}`, Klickfläche `zoom:'name'`
   (darf eine Funktion sein). Ohne `from` wird aus der Klickfläche gezoomt. Gleiche Bildgröße wie der Raum (1086 × 1448).

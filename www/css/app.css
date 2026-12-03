@@ -212,7 +212,9 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 #fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #stage.hasViews{touch-action:none}
 #stage.panning{overflow:hidden;pointer-events:none}
-#scene.snap{position:absolute;margin:0;pointer-events:none;z-index:1}
+#scene.snap,.snap{position:absolute;margin:0;pointer-events:none;z-index:1;aspect-ratio:auto;overflow:hidden;background:#0d1a1c}
+.snap img.room,.snap .ov,.snap canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(min-width:601px){.snap{border-radius:14px}}
 .zoomCover{position:absolute;object-fit:cover;pointer-events:none;z-index:3;border-radius:14px}
 .vNav{position:absolute;top:50%;z-index:4;width:40px;height:56px;margin-top:-28px;border:0;border-radius:12px;background:#0b141699;display:flex;align-items:center;justify-content:center;padding:0;backdrop-filter:blur(2px)}
 .vNav svg{width:26px;height:26px}
@@ -243,3 +245,8 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 #vName{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:4;pointer-events:none;opacity:0;font:16px/1 "IM Fell English SC",serif;color:var(--amber);background:#0b1416cc;padding:7px 14px;border-radius:14px;white-space:nowrap}
 #vName.on{animation:vName 2.2s ease}
 @keyframes vName{0%{opacity:0;transform:translate(-50%,-6px)}15%,70%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
+.peek{position:absolute;overflow:hidden;pointer-events:none;z-index:1;background:#0d1a1c;border-radius:inherit}
+.peek img.room,.peek .ov{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stage.dragging{overflow:hidden}
+#stage.dragging .vNav,#stage.dragging #vDots{opacity:0}
+@media(min-width:601px){.peek{border-radius:14px}}

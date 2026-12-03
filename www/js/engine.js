@@ -147,28 +147,73 @@ function snapshot() {
   c.style.left = sceneEl.offsetLeft + 'px'; c.style.top = sceneEl.offsetTop + 'px'; c.style.width = sceneEl.offsetWidth + 'px'; c.style.height = sceneEl.offsetHeight + 'px';
   stage.appendChild(c); return c;
 }
-function goView(to, dir) {
+// Nachbarwand als Vorschau-Ebene (Bild + Overlays), liegt nahtlos neben der aktuellen Ansicht
+function peek(k) {
+  const v = views()[k], el = document.createElement('div'); el.className = 'peek';
+  const [o1, o2] = ovOf(v), vb = `viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"`;
+  el.innerHTML = `<img class="room" src="${imgOf(v)}" alt=""><svg class="ov" ${vb}>${o1}</svg><svg class="ov" ${vb}>${o2}</svg>`;
+  Object.assign(el.style, { left: sceneEl.offsetLeft + 'px', top: sceneEl.offsetTop + 'px', width: sceneEl.offsetWidth + 'px', height: sceneEl.offsetHeight + 'px' });
+  stage.appendChild(el); return el;
+}
+const axY = () => room().viewAxis === 'y';
+const span = () => axY() ? sceneEl.offsetHeight : sceneEl.offsetWidth;
+const tr8 = px => axY() ? `translateY(${px}px)` : `translateX(${px}px)`;
+// Ansicht wechseln: dir +1 = die nächste Wand kommt von rechts (unten) herein. from = bereits gezogene Strecke (Wischen)
+function goView(to, dir, from = 0, pk = null) {
   const v = views(); if (!v || busy) return;
   const k = typeof to === 'string' ? v.findIndex(x => x.id === to) : to; if (k < 0 || k === viewIdx()) return;
   dir = dir || (k > viewIdx() ? 1 : -1);
-  const old = snapshot(); S.view = v[k].id; loadRoom(); render(); sfx('swish');
+  const w = span(), old = snapshot(); old.style.transform = tr8(from);
+  if (pk) pk.remove();
+  S.view = v[k].id; loadRoom(); render(); sfx('swish');
   if (v[k].enter) { const t = v[k].enter(); if (t) say(t); }
   showViewName();
-  const y = room().viewAxis === 'y', ax = y ? 'Y' : 'X';
   busy = true; stage.classList.add('panning');
-  const o = { duration: 520, easing: 'cubic-bezier(.45,.05,.25,1)' };
-  old.animate([{ transform: 'none', filter: 'brightness(1)' }, { transform: `translate${ax}(${-dir * 100}%) scale(.94)`, filter: 'brightness(.55)' }], o);
-  sceneEl.animate([{ transform: `translate${ax}(${dir * 100}%) scale(.94)`, filter: 'brightness(.55)' }, { transform: 'none', filter: 'brightness(1)' }], o)
-    .finished.then(() => { old.remove(); busy = false; stage.classList.remove('panning'); });
+  const rest = Math.abs(dir * w + from) / w, o = { duration: Math.max(180, 480 * rest), easing: from ? 'cubic-bezier(.2,.7,.3,1)' : 'cubic-bezier(.45,.05,.25,1)', fill: 'forwards' };
+  old.animate([{ transform: tr8(from) }, { transform: tr8(-dir * w) }], o);
+  const a = sceneEl.animate([{ transform: tr8(from + dir * w) }, { transform: 'none' }], o);
+  a.finished.then(() => { old.remove(); a.cancel(); busy = false; stage.classList.remove('panning'); });
 }
 document.querySelectorAll('.vNav').forEach(b => b.onclick = e => { e.stopPropagation(); const k = +b.dataset.to; if (k >= 0) goView(k, +b.dataset.d); });
-// Wischen
+// Wischen: die Wände folgen dem Finger; loslassen nach gut einem Fünftel (oder schnellem Wisch) dreht weiter
 let sw = null, swiped = 0;
-stage.addEventListener('pointerdown', e => { sw = views() && !S.zoom.length && !busy ? { x: e.clientX, y: e.clientY, t: Date.now() } : null; });
-stage.addEventListener('pointerup', e => {
-  if (!sw) return; const dx = e.clientX - sw.x, dy = e.clientY - sw.y, y = room().viewAxis === 'y', a = y ? dy : dx, b = y ? dx : dy; sw = null;
-  if (Math.abs(a) > 45 && Math.abs(a) > Math.abs(b) * 1.4) { swiped = Date.now(); const d = a < 0 ? 1 : -1, k = nIdx(d); if (k >= 0) goView(k, d); }
+stage.addEventListener('pointerdown', e => { sw = views() && !S.zoom.length && !busy ? { x: e.clientX, y: e.clientY, t: Date.now(), drag: false, id: e.pointerId } : null; });
+stage.addEventListener('pointermove', e => {
+  if (!sw || sw.id !== e.pointerId) return;
+  const y = axY(), a = y ? e.clientY - sw.y : e.clientX - sw.x, b = y ? e.clientX - sw.x : e.clientY - sw.y;
+  if (!sw.drag) {
+    if (Math.abs(a) < 10 || Math.abs(a) < Math.abs(b) * 1.2) return;
+    sw.drag = true; try { stage.setPointerCapture(e.pointerId); } catch (x) {}
+    stage.classList.add('dragging'); sw.w = span();
+    sw.kn = nIdx(1); sw.kp = nIdx(-1);
+    sw.pn = sw.kn >= 0 ? peek(sw.kn) : null; sw.pp = sw.kp >= 0 ? peek(sw.kp) : null;
+  }
+  let d = a; if ((d < 0 && !sw.pn) || (d > 0 && !sw.pp)) d *= .25;      // am Ende: nur leicht nachgeben
+  sw.d = d; sw.lt = Date.now(); sw.v = (d - (sw.ld || 0)) / Math.max(1, sw.lt - (sw.lt0 || sw.t)); sw.ld = d; sw.lt0 = sw.lt;
+  sceneEl.style.transform = tr8(d);
+  if (sw.pn) sw.pn.style.transform = tr8(d + sw.w);
+  if (sw.pp) sw.pp.style.transform = tr8(d - sw.w);
 });
+function endDrag(e, cancel) {
+  if (!sw) return; const s = sw; sw = null;
+  if (!s.drag) {     // kurzer Wisch ohne Ziehen (z. B. Maus): wie bisher
+    if (cancel) return; const y = axY(), a = y ? e.clientY - s.y : e.clientX - s.x, b = y ? e.clientX - s.x : e.clientY - s.y;
+    if (Math.abs(a) > 45 && Math.abs(a) > Math.abs(b) * 1.4) { swiped = Date.now(); const d = a < 0 ? 1 : -1, k = nIdx(d); if (k >= 0) goView(k, d); }
+    return;
+  }
+  swiped = Date.now(); stage.classList.remove('dragging');
+  const d = s.d || 0, dir = d < 0 ? 1 : -1, k = dir > 0 ? s.kn : s.kp, pk = dir > 0 ? s.pn : s.pp, other = dir > 0 ? s.pp : s.pn;
+  if (other) other.remove();
+  sceneEl.style.transform = '';
+  if (!cancel && k >= 0 && (Math.abs(d) > s.w * .22 || (Math.abs(s.v || 0) > .45 && Math.sign(s.v) === Math.sign(d)))) return goView(k, dir, d, pk);
+  // zurückschnappen
+  busy = true;
+  const o = { duration: 220, easing: 'ease-out' };
+  if (pk) pk.animate([{ transform: tr8(d + dir * s.w) }, { transform: tr8(dir * s.w) }], o).finished.then(() => pk.remove());
+  sceneEl.animate([{ transform: tr8(d) }, { transform: 'none' }], o).finished.then(() => { busy = false; });
+}
+stage.addEventListener('pointerup', e => endDrag(e, false));
+stage.addEventListener('pointercancel', e => endDrag(e, true));
 stage.addEventListener('click', e => { if (Date.now() - swiped < 400) { e.stopPropagation(); e.preventDefault(); } }, true);
 
 // Hineinzoomen: Klickfläche {zoom:'name'} → room.scenes[name] = {img, from:[x,y,w,h], hot, ov, cuts, fx}
