@@ -199,3 +199,11 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 .langList{display:grid;gap:8px}
 .langList button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:#22322f;font-size:17px}
 .langList button.on{border-color:var(--amber);box-shadow:0 0 0 2px var(--amber)}
+
+/* Kapitel gelöst: Raum ruht, nur „Weiter“ unter der letzten Meldung ist aktiv */
+.winWait #hs,.winWait #bLook,.winWait #bHint{pointer-events:none}
+.winWait #bLook,.winWait #bHint{opacity:.45;transition:opacity .6s}
+.winWait #inv{display:none}
+.msgNext{display:block;margin:10px auto calc(10px + var(--sab,0px));min-width:60%;flex:none;animation:msgNextIn .5s ease-out both,msgNextPulse 2.4s ease-in-out 1.5s infinite}
+@keyframes msgNextIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes msgNextPulse{50%{box-shadow:0 0 0 6px rgba(242,179,91,.18)}}

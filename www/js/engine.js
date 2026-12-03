@@ -207,7 +207,25 @@ function intro() {
 $('bIntro').onclick = () => { clearInterval(ty); enterRoom(room().firstMsg || book.firstMsg); };
 function enterRoom(m) { sel = null; S.playing = true; loadRoom(); render(); renderInv(); ui.screen('sGame'); say(m); if (book.onEnter) book.onEnter(); tutorial(); }
 
+// Kapitel gelöst: Fortschritt sofort speichern, aber im Raum bleiben, bis die letzte Meldung gelesen
+// und „Weiter“ angetippt wurde. Erst dann kommt der Kapitelabschluss.
+let winWait = null;
 function win() {
+  if (winWait) return;
+  S.maxDone = Math.max(S.maxDone || 0, S.room + 1); save();
+  const scr = $('sGame');
+  if (!scr.classList.contains('on')) return showEnd();
+  scr.classList.add('winWait');
+  winWait = setTimeout(() => {
+    const b = document.createElement('button');
+    b.className = 'btn pri msgNext'; b.textContent = tr('Weiter');
+    b.onclick = e => { e.stopPropagation(); showEnd(); };
+    invEl.after(b); msgEl.scrollTop = 0;
+  }, 900);
+}
+function showEnd() {
+  clearTimeout(winWait); winWait = null; $('sGame').classList.remove('winWait');
+  document.querySelectorAll('.msgNext').forEach(b => b.remove());
   const r = room(), s = Math.max(1, Math.round((Date.now() - S.t0) / 60000));
   $('endTitle').textContent = tr(r.end[0]);
   const ei = $('endImg'); ei.hidden = !r.endImg; if (r.endImg) ei.src = r.endImg;
@@ -230,7 +248,7 @@ export function startChapter(n) {
 }
 export function resume() { if (S.playing) enterRoom('Willkommen zurück.'); else startChapter(Math.min(S.maxDone || 0, book.rooms.length - 1)); }
 export function restartBook() { resetState({}); save(); startChapter(0); }
-export function leaveToBook() { clearInterval(ty); save(); }
+export function leaveToBook() { clearInterval(ty); if (winWait) { clearTimeout(winWait); winWait = null; $('sGame').classList.remove('winWait'); document.querySelectorAll('.msgNext').forEach(b => b.remove()); S.playing = false; S.f.done = 1; } save(); }
 
 // Buch laden: die Buch-Funktion bekommt die Engine-Schnittstelle
 const api = { tr, tf, lang: getLang, S, give, take, has, say, sfx, tone, render, win, openLock, openSafe, openPaper, openPaperHTML, flash, cutStyle, room, dialog, closeDialog };

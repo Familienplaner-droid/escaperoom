@@ -8,6 +8,7 @@ BOOKS={'de':['Das Meer','Der Sturm','Das Licht','Der Turm'],'en':['The Sea','The
 WORD={'de':'MUT','en':'HOPE','fr':'FOI','es':'AMOR','pt':'AMOR'}[LANG]
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':360,'height':640},device_scale_factor=3)
+    pg.add_init_script("new MutationObserver(()=>{const b=document.querySelector('.msgNext');if(b&&!b.dataset.t){b.dataset.t=1;setTimeout(()=>b.click(),60);}}).observe(document,{subtree:true,childList:true})")  # Kapitelende: „Weiter“ antippen
     errs=[]; pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('console',lambda m: errs.append(m.text) if m.type=='error' and 'fonts' not in m.text else None)
     pg.goto(url); pg.evaluate(f"localStorage.clear();localStorage.setItem('eb:lang','{LANG}')"); pg.reload(); pg.evaluate('window.__trMiss=new Set()'); pg.wait_for_timeout(800); pg.screenshot(path='f_lib.png')
     pg.click('.bk[data-k="0"]'); pg.wait_for_timeout(300); pg.screenshot(path='f_book.png')

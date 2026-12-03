@@ -6,6 +6,7 @@ url=sys.argv[1]; LANG=sys.argv[2] if len(sys.argv)>2 else 'de'
 VW,VH=(int(sys.argv[3]),int(sys.argv[4])) if len(sys.argv)>4 else (360,640)
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':VW,'height':VH},device_scale_factor=3)
+    pg.add_init_script("new MutationObserver(()=>{const b=document.querySelector('.msgNext');if(b&&!b.dataset.t){b.dataset.t=1;setTimeout(()=>b.click(),60);}}).observe(document,{subtree:true,childList:true})")  # Kapitelende: „Weiter“ antippen
     errs=[]; pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('response',lambda r: errs.append('404 '+r.url) if r.status==404 else None)
     pg.goto(url); pg.evaluate(f"localStorage.clear();localStorage.setItem('eb:lang','{LANG}');localStorage.setItem('eb:tutorial','1')"); pg.reload(); pg.evaluate('window.__trMiss=new Set()'); pg.wait_for_timeout(800)
     pg.screenshot(path='n_lib.png')
@@ -55,7 +56,7 @@ with sync_playwright() as p:
     hot('k1'); msg('Kapsel Sela Strom:'); hot('tuer'); msg('Tür:')
     item('armband'); hot('panel'); msg('Armband:'); pg.wait_for_timeout(2200); pg.screenshot(path='n_kristall.png')
     close(); pg.wait_for_timeout(900)
-    print('ENDE1:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end1.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print('ENDE1:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end1.png')
     pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro2.png')
     for _ in range(8):
         try: pg.click('#bIntro',timeout=1500)
@@ -92,7 +93,7 @@ with sync_playwright() as p:
     hot('luke'); msg('Luke:'); item('algenstarter'); hot('reaktor'); msg('Reaktor:'); pg.wait_for_timeout(300); pg.screenshot(path='n_k2_algen.png')
     pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint2.png'); pg.click('#bNo')
     hot('luke'); msg('Luke:'); pg.wait_for_timeout(2000); pg.screenshot(path='n_kristall2.png'); close(); pg.wait_for_timeout(900)
-    print('ENDE2:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end2.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print('ENDE2:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end2.png')
     pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro3.png')
     for _ in range(8):
         try: pg.click('#bIntro',timeout=1500)
@@ -121,7 +122,7 @@ with sync_playwright() as p:
     pg.wait_for_timeout(3100)
     for t in ['dreieck','stern','kreis','quadrat']: pg.click(f'.nyxKey[data-t="{t}"]')
     pg.wait_for_timeout(500); msg('Tür:'); pg.screenshot(path='n_k3_offen.png'); pg.wait_for_timeout(1500); pg.screenshot(path='n_kristall3.png'); close(); pg.wait_for_timeout(900)
-    print('ENDE3:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end3.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print('ENDE3:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end3.png')
     pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro4.png')
     for _ in range(8):
         try: pg.click('#bIntro',timeout=1500)
@@ -148,7 +149,7 @@ with sync_playwright() as p:
     setd([6,2,4]); pg.screenshot(path='n_funk_ok.png'); pg.click('.nyxSend'); pg.wait_for_timeout(600); msg('Erde:')
     pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint4.png'); pg.click('#bNo')
     pg.wait_for_timeout(2200); pg.screenshot(path='n_kristall4.png'); close(); pg.wait_for_timeout(900)
-    print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end4.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print('ENDE4:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end4.png')
     pg.click('#bNext'); pg.wait_for_timeout(2500); pg.screenshot(path='n_intro5.png')
     for _ in range(8):
         try: pg.click('#bIntro',timeout=1500)
@@ -172,6 +173,6 @@ with sync_playwright() as p:
     pg.click('#bHint'); pg.wait_for_timeout(200); pg.screenshot(path='n_hint5.png'); pg.click('#bNo')
     hot('hebel'); pg.wait_for_timeout(800); pg.screenshot(path='n_k5_neu.png'); pg.wait_for_timeout(3300); pg.screenshot(path='n_finale.png')
     pg.click('#dClose'); pg.wait_for_timeout(900)
-    print('ENDE5:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end5.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print('ENDE5:', pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='n_end5.png')
     miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss[:20]]
     print('ERR',errs); b.close()
