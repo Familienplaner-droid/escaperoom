@@ -6,6 +6,7 @@ const {tr,tf,lang,S,give,take,has,say,sfx,tone,render,win,openLock,openSafe,open
 const A=name=>'books/aurora/img/'+name;
 const V=name=>'books/aurora/video/'+name;
 const W=1086, H=1448;
+const jf=(x,y,fs)=>`<g font-family="Georgia,serif" font-weight="700" font-size="${fs}" text-anchor="middle" dominant-baseline="middle" letter-spacing="${fs/8}"><text x="${x+1.5}" y="${y+1.5}" fill="#ffe9a8" opacity=".45">J.F.</text><text x="${x}" y="${y}" fill="#3b2a10" opacity=".85">J.F.</text></g>`;
 const img=(src,st='')=>`<img src="${A(src)}" alt="" style="display:block;width:100%;${st}">`;
 
 /* ================= BILDZEICHEN (sprachneutral, SVG) ================= */
@@ -63,63 +64,63 @@ const R1={
  noUse:(i,id)=>i==='notizbuch'?'Dein Notizbuch hilft dir beim Nachdenken – nicht beim Anfassen.':'',
  views:[
   // SÜD: Adas Versteck
-  {id:'sued', name:'Südwand – dein Versteck', imgFor:f=>A(f.haken?'sued_leer.jpg':'sued.jpg'), fx:[{...LAMP,x:560,y:-220,len:340,throw:180,drop:620,r:720},{type:'dust',clip:[300,250,520,700],n:30}],
+  {id:'sued', name:'Südwand – dein Versteck', imgFor:f=>A(f.haken?'sued_leer.jpg':'sued.jpg'), fx:[{...LAMP,x:560,y:-220,len:340,throw:180,drop:620,r:720},{type:'dust',clip:[200,200,700,800],n:30}],
    hot:[
-    {id:'hutschachtel',r:[372,860,360,380],act:()=>'Deine Hutschachtel. Drinnen liegen noch dein Kissen und die Krümel von drei Butterbroten. Zwei Tage hast du hier durchgehalten.'},
-    {id:'stapel',r:[40,420,300,720],act:()=>'Hutschachteln über Hutschachteln. Auf einer steht in goldener Schrift ein Pariser Modehaus. Die Damen an Bord reisen nicht mit leichtem Gepäck.'},
-    {id:'schrank',r:[760,470,300,760],no:{englaender:'Den Koffer des Barons aufbrechen? Mama würde Ärger bekommen, nicht er.',stablampe:'Du leuchtest auf das Schloss: ein Wappen mit den Buchstaben v. A. – Baron von Ahlen.'},act:()=>'Ein riesiger Schrankkoffer mit Messingecken, Monogramm <b>v. A.</b> Der Koffer des Barons von Ahlen. Fest verschlossen.'},
-    {id:'stange',r:[380,180,330,150],vis:()=>S.f.haken,act:()=>'Die Garderobenstange. Leere Bügel schaukeln im Takt des Schiffs.'},
-    {id:'haken',r:[480,170,150,190],vis:()=>!S.f.haken,act(){ S.f.haken=1; give('haken'); return 'An der Garderobenstange hängt ein großer eiserner <b>S-Haken</b>. Du hakst ihn aus.'; }}
+    {id:'hutschachtel',r:[285,910,460,380],act:()=>'Deine Hutschachtel. Drinnen liegen noch dein Kissen und die Krümel von drei Butterbroten. Zwei Tage hast du hier durchgehalten.'},
+    {id:'stapel',r:[0,400,275,900],act:()=>'Hutschachteln über Hutschachteln. Auf einer steht in goldener Schrift ein Pariser Modehaus. Die Damen an Bord reisen nicht mit leichtem Gepäck.'},
+    {id:'schrank',r:[765,385,321,915],no:{englaender:'Den Koffer des Barons aufbrechen? Mama würde Ärger bekommen, nicht er.',stablampe:'Du leuchtest auf das Schloss: ein Wappen mit den Buchstaben v. A. – Baron von Ahlen.'},act:()=>'Ein riesiger Schrankkoffer mit Messingecken, Monogramm <b>v. A.</b> Der Koffer des Barons von Ahlen. Fest verschlossen.'},
+    {id:'stange',r:[130,220,830,70],vis:()=>S.f.haken,act:()=>'Die Garderobenstange. Leere Bügel schaukeln im Takt des Schiffs.'},
+    {id:'haken',r:[480,225,150,185],vis:()=>!S.f.haken,act(){ S.f.haken=1; give('haken'); return 'An der Garderobenstange hängt ein großer eiserner <b>S-Haken</b>. Du hakst ihn aus.'; }}
    ]},
   // WEST: Postsäcke über der Luke, Ballastnetz, dunkle Ecke
   {id:'west', name:'Westwand – die Postluke', imgFor:f=>A(f.luke?'west_offen.jpg':f.sacks?'west_frei.jpg':'west.jpg'),
    fx:f=>FX_WEST,
    hot:[
-    {id:'ballast',r:[30,300,330,620],act:()=>'Ein Netz voller Sandsäcke: <b>Ballast</b>. Wirft man ihn ab, steigt das Schiff. Mama sagt, ein Luftschiff ist eine schwebende Waage.'},
-    {id:'ecke',r:[760,780,300,460],no:{englaender:'Du stocherst mit dem Engländer im Dunkeln herum. Er stößt gegen etwas Weiches.'},
+    {id:'ballast',r:[20,390,330,610],act:()=>'Ein Netz voller Sandsäcke: <b>Ballast</b>. Wirft man ihn ab, steigt das Schiff. Mama sagt, ein Luftschiff ist eine schwebende Waage.'},
+    {id:'ecke',r:[840,700,246,600],no:{englaender:'Du stocherst mit dem Engländer im Dunkeln herum. Er stößt gegen etwas Weiches.'},
      act:()=>S.f.leine?'Die Ecke ist leer – bis auf Staub und eine tote Motte.':'Diese Ecke ist <b>stockdunkel</b>. Das Licht der schwingenden Lampe reicht nicht bis hierher. Ab und zu meinst du, etwas schimmern zu sehen.',
      use:{stablampe(){ if(S.f.leine) return 'Nur Staub. Hier ist nichts mehr.'; S.f.leine=1; give('leine'); return 'Der Lichtkegel fällt in die Ecke. Dort liegt eine aufgerollte <b>Halteleine</b> mit einem Messingring – du nimmst sie mit.'; }}},
-    {id:'saecke',r:[250,860,600,400],vis:()=>!S.f.sacks,no:{stablampe:'Im Licht siehst du: Die Säcke liegen auf einer <b>Klappe im Boden</b>.',haken:'Du ziehst mit dem Haken am Riemen. Er gibt keinen Millimeter nach – die Mutter hält ihn fest.'},
+    {id:'saecke',r:[190,900,650,350],vis:()=>!S.f.sacks,no:{stablampe:'Im Licht siehst du: Die Säcke liegen auf einer <b>Klappe im Boden</b>.',haken:'Du ziehst mit dem Haken am Riemen. Er gibt keinen Millimeter nach – die Mutter hält ihn fest.'},
      act:()=>'Drei schwere Postsäcke, festgezurrt mit einem Lederriemen. Der Riemen ist mit einer großen <b>Flügelmutter</b> an einem Ring im Boden befestigt – völlig festgerostet. Unter den Säcken zeichnet sich eine Kante ab.',
      use:{englaender(){ S.f.sacks=1; sfx('slide'); return 'Du setzt den Engländer an. Ein Ruck – die Mutter dreht sich quietschend. Der Riemen fällt, du rollst die Säcke beiseite. Darunter: die <b>Postluke</b>! Durch sie wirft man über den Städten die Luftpost ab.'; }}},
-    {id:'luke',r:[330,960,420,300],vis:()=>S.f.sacks,zoom:'luke',act:()=>S.f.luke?'':'Die Postluke. Ein Hebel hält sie verschlossen.'}
+    {id:'luke',r:[260,1080,580,360],vis:()=>S.f.sacks,zoom:'luke',act:()=>S.f.luke?'':'Die Postluke. Ein Hebel hält sie verschlossen.'}
    ]},
   // NORD: Tür, Pult, Bauplan
   {id:'nord', name:'Nordwand – die Tür', img:A('nord.jpg'), fx:[{...LAMP,x:540,y:-240,len:360,throw:-160,drop:600,r:760}],
    hot:[
-    {id:'tuer',r:[380,300,330,800],no:{englaender:'Innen hat die Tür keine Schrauben – nur das Schloss. Und der Riegel sitzt draußen.',stablampe:'Durch den Türspalt fällt kein Licht. Draußen im Gang ist alles dunkel.',haken:'Du schiebst den Haken durch den Spalt. Den Riegel draußen erreichst du nicht.'},
+    {id:'tuer',r:[300,420,470,780],no:{englaender:'Innen hat die Tür keine Schrauben – nur das Schloss. Und der Riegel sitzt draußen.',stablampe:'Durch den Türspalt fällt kein Licht. Draußen im Gang ist alles dunkel.',haken:'Du schiebst den Haken durch den Spalt. Den Riegel draußen erreichst du nicht.'},
      act(){ if(!S.f.tuer){ S.f.tuer=1; sfx('door'); return 'Du rüttelst an der Tür. <b>Von außen verriegelt!</b> Draußen entfernen sich Schritte. Eine Stimme, die du kennst – der Baron: „… und hier kommt vor dem Morgen niemand heraus.“<br>Hat er dich gehört?'; } return 'Die Tür ist von außen verriegelt. Hier kommst du nicht hinaus.'; }},
-    {id:'pult',r:[40,700,320,470],act:()=>'Das Pult des Gepäckmeisters. Im Frachtbuch steht Zeile um Zeile Gepäck. Ganz unten, in Eile gekritzelt: „Schrankkoffer v. A. – <b>nicht</b> wiegen, <b>nicht</b> öffnen. Anweisung des Barons.“'},
-    {id:'plan',r:[720,300,320,300],zoom:'bauplan',act:()=>'Ein gerahmter Bauplan der Aurora.'},
-    {id:'eimer',r:[790,900,200,280],act:()=>'Ein Feuereimer – voller Sand, nicht Wasser. Über euch schweben Tausende Kubikmeter Gas. Ein einziger Funke …'}
+    {id:'pult',r:[0,630,345,670],act:()=>'Das Pult des Gepäckmeisters. Im Frachtbuch steht Zeile um Zeile Gepäck. Ganz unten, in Eile gekritzelt: „Schrankkoffer v. A. – <b>nicht</b> wiegen, <b>nicht</b> öffnen. Anweisung des Barons.“'},
+    {id:'plan',r:[800,600,245,200],zoom:'bauplan',act:()=>'Ein gerahmter Bauplan der Aurora.'},
+    {id:'eimer',r:[825,995,195,240],act:()=>'Ein Feuereimer – voller Sand, nicht Wasser. Über euch schweben Tausende Kubikmeter Gas. Ein einziger Funke …'}
    ]},
   // OST: Kofferstapel, Bullauge, die Lampe selbst
-  {id:'ost', name:'Ostwand – das Bullauge', img:A('ost.jpg'), fx:[{...LAMP,x:600,y:0,len:250,throw:60,drop:520,r:720,sprite:A('lampe_fx.png'),sw:150,sh:190},{type:'lightning',clip:{c:[850,450,130]},every:[7,13],room:.1},{type:'drops',clip:{c:[850,450,130]},n:14}],
+  {id:'ost', name:'Ostwand – das Bullauge', img:A('ost.jpg'), fx:[{...LAMP,x:543,y:185,len:240,spriteY:0,throw:60,drop:420,r:720,sprite:A('lampe_fx.png'),sw:230,sh:296},{type:'lightning',clip:{c:[826,441,128]},every:[7,13],room:.1},{type:'drops',clip:{c:[826,441,128]},n:14}],
    hot:[
-    {id:'koffer',r:[40,560,580,780],zoom:'stapel',act:()=>'Ein wackliger Turm aus Koffern.'},
-    {id:'bullauge',r:[700,300,300,300],zoom:'bullauge',act:()=>''},
-    {id:'lampe',r:[500,120,200,330],act:()=>'Die Deckenlampe pendelt hin und her. Das ganze Schiff schaukelt – als triebe es steuerlos im Wind.'}
+    {id:'koffer',r:[0,210,760,1110],zoom:'stapel',act:()=>'Ein wackliger Turm aus Koffern.'},
+    {id:'bullauge',r:[650,265,350,360],zoom:'bullauge',act:()=>''},
+    {id:'lampe',r:[430,180,230,310],act:()=>'Die Deckenlampe pendelt hin und her. Das ganze Schiff schaukelt – als triebe es steuerlos im Wind.'}
    ]}
  ],
  scenes:{
   bauplan:{img:A('bauplan_nah.jpg'),
    ov:f=>[bauplanSVG().replace(/^<svg[^>]*>|<\/svg>$/g,''),''],
-   hot:[{id:'plan2',r:[120,420,850,560],act(){ S.f.plan=1; return 'Der Längsschnitt der Aurora, mit weißer Tusche gezeichnet. Mamas Handschrift erkennst du sofort, auch ohne Worte: oben die <b>Gaszellen</b>, unten die <b>Motorgondeln</b> mit ihren Propellern.'; }}]},
-  stapel:{img:A('stapel_nah.jpg'),
+   hot:[{id:'plan2',r:[80,400,925,640],act(){ S.f.plan=1; return 'Der Längsschnitt der Aurora, mit weißer Tusche gezeichnet. Mamas Handschrift erkennst du sofort, auch ohne Worte: oben die <b>Gaszellen</b>, unten die <b>Motorgondeln</b> mit ihren Propellern.'; }}]},
+  stapel:{img:A('stapel_nah.jpg'), ov:f=>[jf(541,1044,34),''],
    hot:[
-    {id:'mamakoffer',r:[260,880,560,400],zoom:'koffer',act:()=>S.f.koffer?'':'Ganz unten im Stapel: ein abgewetzter Werkzeugkoffer mit den Buchstaben <b>J.F.</b> – Johanna Falk. Mamas Koffer!'},
-    {id:'hutkoffer',r:[200,180,680,330],act:()=>'Ein Hutkoffer aus Krokodilleder. Ein Schild verspricht: „Mit größter Sorgfalt behandeln“. Du behandelst ihn mit größter Vorsicht und lässt ihn stehen.'},
-    {id:'mitte',r:[140,520,800,340],act:()=>'Koffer mit Aufklebern aus Hamburg, Paris und New York. Einer riecht nach Zigarren.'}
+    {id:'mamakoffer',r:[85,830,905,520],zoom:'koffer',act:()=>S.f.koffer?'':'Ganz unten im Stapel: ein abgewetzter Werkzeugkoffer mit den Buchstaben <b>J.F.</b> – Johanna Falk. Mamas Koffer!'},
+    {id:'hutkoffer',r:[330,20,520,330],act:()=>'Ein Hutkoffer aus Krokodilleder. Ein Schild verspricht: „Mit größter Sorgfalt behandeln“. Du behandelst ihn mit größter Vorsicht und lässt ihn stehen.'},
+    {id:'mitte',r:[40,340,1000,480],act:()=>'Koffer mit Aufklebern aus Hamburg, Paris und New York. Einer riecht nach Zigarren.'}
    ]},
-  koffer:{imgFor:f=>A(f.kofferLeer?'koffer_leer.jpg':f.koffer?'koffer_offen.jpg':'koffer_zu.jpg'),
+  koffer:{imgFor:f=>A(f.kofferLeer?'koffer_leer.jpg':f.koffer?'koffer_offen.jpg':'koffer_zu.jpg'), ov:f=>[f.koffer?jf(543,162,26):jf(529,628,46),''],
    hot:[
-    {id:'schloss',r:[380,560,330,300],vis:()=>!S.f.koffer,no:{englaender:'Mamas Koffer aufbrechen? Mit ihrem eigenen Engländer? Das würde sie dir nie verzeihen.'},
+    {id:'schloss',r:[340,700,410,270],vis:()=>!S.f.koffer,no:{englaender:'Mamas Koffer aufbrechen? Mit ihrem eigenen Engländer? Das würde sie dir nie verzeihen.'},
      act(){ openLock({title:'Mamas Koffer',vals:[0,1,2,3,4,5,6,7,8,9],show:x=>x,code:[4,1,2],start:[0,0,0],ok(){ S.f.koffer=1; sfx('unlock'); say('Klack! Der Deckel springt auf. Mamas Werkzeug – sauber in Reih und Glied. Zwei Plätze sind leer, zwei Dinge liegen obenauf.'); render(); }}); return 'Ein Messingschloss mit <b>drei Zahlenrädchen</b>. Es öffnet sich erst, wenn alle drei richtig stehen.'; }},
-    {id:'inhalt',r:[180,380,720,640],vis:()=>S.f.koffer,act(){ if(S.f.kofferLeer) return 'Zangen, Feilen, Schraubendreher – und ein leeres Fach in Form eines großen Ventilschlüssels. Wo ist der?'; S.f.kofferLeer=1; give('stablampe'); give('englaender'); return 'Obenauf liegen Mamas <b>Stablampe</b> und ihr <b>Engländer</b>. Du nimmst beide. Seltsam: Ein Fach ist leer – geformt wie ein großer Ventilschlüssel.'; }}
+    {id:'inhalt',r:[90,630,920,460],vis:()=>S.f.koffer,act(){ if(S.f.kofferLeer) return 'Zangen, Feilen, Schraubendreher – und ein leeres Fach in Form eines großen Ventilschlüssels. Wo ist der?'; S.f.kofferLeer=1; give('stablampe'); give('englaender'); return 'Obenauf liegen Mamas <b>Stablampe</b> und ihr <b>Engländer</b>. Du nimmst beide. Seltsam: Ein Fach ist leer – geformt wie ein großer Ventilschlüssel.'; }}
    ]},
   bullauge:{img:A('bullauge_nah.jpg'),
-   fx:[{type:'clouds',clip:{c:[543,700,330]},speed:60,color:'120,135,165',alpha:.35},{type:'rain',clip:{c:[543,700,330]},n:60,angle:22},{type:'lightning',clip:{c:[543,700,330]},every:[4,8],room:.12},{type:'drops',clip:{c:[543,700,330]},n:22}],
-   hot:[{id:'draussen',r:[230,390,626,620],act(){ S.f.aussen=1; return 'Draußen: Wolken, Regen, Nacht. Beim nächsten Blitz siehst du die Motorgondel auf dieser Seite – <b>ihr Propeller steht still</b>. Die Aurora treibt.'; }}]},
+   fx:[{type:'clouds',clip:{c:[543,604,372]},speed:60,color:'120,135,165',alpha:.3},{type:'rain',clip:{c:[543,604,372]},n:60,angle:22},{type:'lightning',clip:{c:[543,604,372]},every:[4,8],room:.12},{type:'drops',clip:{c:[543,604,372]},n:22}],
+   hot:[{id:'draussen',r:[170,232,745,745],act(){ S.f.aussen=1; return 'Draußen: Wolken, Regen, Nacht. Beim nächsten Blitz siehst du die Motorgondel auf dieser Seite – <b>ihr Propeller steht still</b>. Die Aurora treibt.'; }}]},
   luke:{imgFor:f=>A(f.luke?'luke_offen.jpg':'luke_zu.jpg'),
    ov:f=>[f.luke&&f.lit?`<defs><radialGradient id="lkL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="543" cy="830" rx="280" ry="220" fill="url(#lkL)"/>`:'',''],
    fx:f=>f.luke?[{type:'dust',clip:[240,520,600,560],n:26,color:'210,220,240,.5'}]:null,
@@ -149,7 +150,7 @@ const R1={
  soon:'Kapitel 2: Der Speisesalon – bald verfügbar'
 };
 // Westwand: Lampenlicht + kurzes Schimmern in der dunklen Ecke, wenn die Lampe ganz ausschwingt (Hinweis auf die Leine)
-const FX_WEST=[{...LAMP,x:520,y:-240,len:360,throw:120,drop:600,r:700,dark:.5},{type:'glint',x:900,y:1050,r:12,sync:'lamp',side:1,vis:()=>!S.f.leine}];
+const FX_WEST=[{...LAMP,x:520,y:-240,len:360,throw:120,drop:600,r:700,dark:.5},{type:'glint',x:960,y:1060,r:12,sync:'lamp',side:1,vis:()=>!S.f.leine}];
 
 return {
  id:'aurora',

@@ -219,5 +219,12 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   (Glaskreis Mitte 543/700, Radius 330), `luke_zu.jpg`, `luke_offen.jpg`; `intro1.jpg` (9:16, Startbild Video),
   `ende1.jpg` (Kamerafahrt), `cover.jpg`; Icons `notizbuch, stablampe, englaender, leine, haken, leineHaken`.png.
   Video: `video/intro1.mp4`.
-- Offen: echte Bilder einbauen (Koordinaten neu ausmessen!), Nutzer-Test auf dem Handy, dann Kapitel 2.
+- 03.12. abends: 14 echte Bilder eingebaut und Klickflächen neu ausgemessen: sued, sued_leer, west, west_frei, west_offen,
+  nord, ost, lampe_fx.png (freigestellt, 230 × 296, hängt am gemalten Kettenende 543/185), bauplan_nah, stapel_nah,
+  koffer_zu/offen/leer (Gravur „J.F.“ kommt als SVG aufs leere Schild), bullauge_nah (Glas: Mitte 543/604, Radius 372;
+  in ost.jpg: Mitte 826/441, Radius 128).
+- **Nachbessern:** west, west_frei, west_offen und nord haben die Kleiderstange mit S-Haken aus sued.jpg übernommen →
+  Nutzer bearbeitet sie (Stange, Bügel, Haken entfernen). Danach nur neu einsetzen, Koordinaten bleiben.
+- Noch Platzhalter: luke_zu, luke_offen, intro1 (+ Video), ende1, cover, 6 Icons.
+- Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

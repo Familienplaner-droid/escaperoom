@@ -44,7 +44,7 @@ const MAKE = {
       w.addColorStop(0, o.color || 'rgba(255,200,120,.32)'); w.addColorStop(1, 'rgba(255,200,120,0)');
       ctx.fillStyle = w; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
       const sp = o.sprite && img(o.sprite);
-      if (sp) { ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(-a); ctx.drawImage(sp, -(o.sw || 120) / 2, len - (o.sh || 160) * .8, o.sw || 120, o.sh || 160); ctx.restore(); }
+      if (sp) { ctx.save(); ctx.translate(o.x, o.y); ctx.rotate(-a); ctx.drawImage(sp, -(o.sw || 120) / 2, o.spriteY ?? len - (o.sh || 160) * .8, o.sw || 120, o.sh || 160); ctx.restore(); }
       else if (o.cord !== false && o.sprite !== undefined) { ctx.strokeStyle = '#1a1512'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(o.x, o.y); ctx.lineTo(lx, ly); ctx.stroke(); }
       fxState.lampPhase = Math.sin(t / per * Math.PI * 2);          // −1 … 1
     };
@@ -188,8 +188,9 @@ export function setFx(canvas, scene, cfg, w, h) {
   if (key === cur) return; cur = key;
   list = (cfg || []).map(o => MAKE[o.type] ? MAKE[o.type](o) : null).filter(Boolean);
   ctx = ctx || cv.getContext('2d');
-  if (!list.length) { cancelAnimationFrame(raf); raf = 0; ctx.clearRect(0, 0, cv.width, cv.height); return; }
+  if (!list.length) { cancelAnimationFrame(raf); raf = 0; wipe(); return; }
   if (!T0) T0 = performance.now();
   if (!raf) { last = 0; raf = requestAnimationFrame(frame); }
 }
-export function stopFx() { cur = null; list = []; cancelAnimationFrame(raf); raf = 0; if (ctx && cv) ctx.clearRect(0, 0, cv.width, cv.height); }
+function wipe() { if (ctx && cv) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); } }
+export function stopFx() { cur = null; list = []; cancelAnimationFrame(raf); raf = 0; wipe(); }
