@@ -69,3 +69,27 @@ ersten Spezialbuchs einbauen (z. B. Einstieg `index.js` mit einem Build-Schalter
 2. Engine-Erweiterung für `views`, `scenes`, `fx` und Video – mit einem Test-Raum aus Platzhaltern.
 3. Prototyp-Raum mit echten Bildern → Nutzer testet auf dem Handy → Anpassungen.
 4. Restliche Kapitel. „Stand“ im Konzept aktuell halten.
+
+## Umsetzung (Stand 03.12.2026, gebaut mit der Aurora)
+Alles optional; Räume ohne diese Felder verhalten sich wie bisher (alle 6 normalen Bücher getestet).
+- **Oberfläche** = aktuelle Ansicht bzw. Nahszene. Von ihr kommen `img/imgFor`, `hot`, `ov`, `cuts`, `fx`.
+  Vom Raum kommen weiter `combos`, `comboNo`, `noUse`, `hint`, `code/onCode`, `end` usw. Klickflächen-IDs
+  müssen im ganzen Raum eindeutig sein (Lupe/`S.seen`).
+- **Ansichten:** `views:[{id, name, img|imgFor, hot, ov, cuts, fx, enter()}]`, `view:'startId'`, `viewLoop:true`,
+  `viewAxis:'y'` (oben/unten). Wischen oder Pfeile; `name` wird beim Drehen kurz eingeblendet. Zustand: `S.view`.
+  Die Lupe lässt auch Pfeile zu Richtungen mit Unentdecktem leuchten.
+- **Nahszenen:** `scenes:{name:{img|imgFor, from:[x,y,w,h], hot, ov, fx, enter()}}`, Klickfläche `zoom:'name'`
+  (darf eine Funktion sein). Ohne `from` wird aus der Klickfläche gezoomt. Gleiche Bildgröße wie der Raum (1086 × 1448).
+  Verschachtelt möglich; Zurück-Knopf unten links und Android-Zurück. Zustand: `S.zoom` (Stapel).
+- **Effekte** (`www/js/fx.js`): `fx:[{type, …}]` oder `fx:f=>[…]`. Typen: `lamp` (pendelnder Lichtfleck, optional
+  `sprite`), `glint` (`sync:'lamp'|'lightning'`, `vis()`), `lightning` (`clip`, Donner), `rain`, `drops`, `dust`,
+  `clouds`, `steam`, `gust`. `clip`: `[x,y,w,h]`, `{c:[cx,cy,r]}` oder `{poly:[…]}`. Max. 30 Bilder/s,
+  „weniger Bewegung“ wird respektiert, pausiert im Hintergrund. Die Zeit läuft über Ansichtswechsel weiter.
+- **Filme:** Raumfelder `introVideo` (vor dem Intro-Text), `endVideo` (vor dem Kapitelende), `films:[…]`.
+  Ein Film ist `{src:'….mp4', fit:'cover', subs:[[von,bis,'Text']]}` oder eine Kamerafahrt
+  `{pan:{layers:[{src,depth}], from:[x%,y%,zoom], to:[…], dur}, subs}`. Tippen überspringt; fehlt die Datei, wird
+  übersprungen. Gesehene Filme (`localStorage eb:films:<buch>`) lassen sich auf der Buchseite neben dem Kapitel
+  erneut abspielen. Aus dem Buch: `api.playFilm(film, fertig)`.
+- **API zusätzlich:** `surf()`, `goView(id)`, `zoomIn(name)`, `zoomOut()`, `playFilm()`, `fxNow()`.
+- **Schüler-Datei:** Spezialbücher stehen in `www/books/index.js` unter `SPECIAL`/`SPECIAL_DIRS`;
+  `tools/html_datei.py` lässt sie aus (geprüft).

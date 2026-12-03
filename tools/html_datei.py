@@ -46,12 +46,18 @@ def _squeeze(ext, raw):
         return raw
 
 
+# Spezialbücher (nur App) auslassen: Ordnerliste steht in www/books/index.js (SPECIAL_DIRS)
+_idx = open(os.path.join(WWW, 'books', 'index.js'), encoding='utf-8').read()
+_m = re.search(r"SPECIAL_DIRS\s*=\s*\[([^\]]*)\]", _idx)
+SPECIAL = [d.strip().strip("'\"") + '/' for d in (_m.group(1).split(',') if _m else []) if d.strip()]
+
 assets = {}
 for dp, _, fs in os.walk(WWW):
     for f in fs:
         ext = f.rsplit('.', 1)[-1].lower()
         if ext in ('js', 'html', 'css', 'txt', 'md') or ext not in MIME: continue
         p = os.path.join(dp, f); rel = os.path.relpath(p, WWW).replace(os.sep, '/')
+        if any(rel.startswith(d) for d in SPECIAL): continue
         raw = open(p, 'rb').read()
         data = squeeze(p, ext, raw)
         mime = 'image/webp' if data[:4] == b'RIFF' else MIME[ext]
@@ -71,6 +77,7 @@ def css_url(m):
 css = re.sub(r'url\((["\']?)([^)"\']+)\1\)', css_url, css)
 
 SHIM = r"""
+window.__questoryStudent=true;
 (()=>{const A=JSON.parse(document.getElementById('questory-assets').textContent),U={};
 const url=p=>{if(U[p])return U[p];const a=A[p];if(!a)return null;const s=atob(a[1]),n=s.length,b=new Uint8Array(n);for(let i=0;i<n;i++)b[i]=s.charCodeAt(i);const o=URL.createObjectURL(new Blob([b],{type:a[0]}));(window.__questoryPath||(window.__questoryPath={}))[o]=p;return U[p]=o;};
 const RX=/(?:\.\/)?((?:books|img|fonts|i18n)\/[\w\-\/.%]+?\.(?:jpe?g|png|webp|svg|gif|woff2|json|mp3|ogg))(?=[^\w\-\/.]|$)/g;

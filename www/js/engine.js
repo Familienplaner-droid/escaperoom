@@ -4,12 +4,13 @@
 import { sfx, tone, sound } from './audio.js';
 import { rewardedAd } from './ads.js';
 import { tr, tf, getLang } from './i18n.js';
+import { setFx, stopFx, fxNow } from './fx.js';
 
 const $ = id => document.getElementById(id);
-const hs = $('hs'), msgEl = $('msg'), invEl = $('inv'), ov = $('ov'), ov2 = $('ov2'), cutsEl = $('cuts');
+const hs = $('hs'), msgEl = $('msg'), invEl = $('inv'), ov = $('ov'), ov2 = $('ov2'), cutsEl = $('cuts'), stage = $('stage'), sceneEl = $('scene'), fxCv = $('fx');
 
 // Der Spielstand ist EIN Objekt, das nie ersetzt wird – Bücher halten eine Referenz darauf.
-const FRESH = () => ({ room: 0, f: {}, inv: [], hints: 0, t0: 0, maxDone: 0, playing: false, seen: [], hintLv: {}, freeHint: true });
+const FRESH = () => ({ room: 0, f: {}, inv: [], hints: 0, t0: 0, maxDone: 0, playing: false, seen: [], hintLv: {}, freeHint: true, view: '', zoom: [] });
 const S = FRESH();
 let book = null, sel = null, W = 1086, H = 1448;
 let ui = { screen() {}, onWin() {} };
@@ -42,22 +43,39 @@ function cutStyle(src, [x, y, w, h]) {
   return `left:${x / W * 100}%;top:${y / H * 100}%;width:${w / W * 100}%;height:${h / H * 100}%;background-image:url(${src});background-size:${W / w * 100}% ${H / h * 100}%;background-position:${x / (W - w) * 100}% ${y / (H - h) * 100}%`;
 }
 
+/* ---------- Oberflächen: Raum, Blickrichtung (views) oder Nahszene (scenes) ----------
+   Ein Raum ohne views/scenes verhält sich wie bisher. Mit views ist die aktuelle Ansicht die Oberfläche,
+   in einer Nahszene die Szene. Bild, Klickflächen, Overlays, Cuts und Effekte kommen von der Oberfläche,
+   Zustand, Kombinationen, Hinweise und Code vom Raum. */
+const views = () => room().views || null;
+const viewIdx = () => { const v = views(); if (!v) return -1; const k = v.findIndex(x => x.id === S.view); return k < 0 ? Math.max(0, v.findIndex(x => x.id === room().view)) : k; };
+const sceneOf = n => room().scenes && room().scenes[n];
+function surf() {
+  const z = S.zoom && S.zoom.length && sceneOf(S.zoom[S.zoom.length - 1]);
+  if (z) return z;
+  const v = views(); return v ? v[viewIdx()] : room();
+}
+const hotOf = s => s.hot || [];
+const cutsOf = s => s.cuts || [];
+const ovOf = s => s.ov ? s.ov(S.f) : ['', ''];
+const fxOf = s => typeof s.fx === 'function' ? s.fx(S.f) : s.fx;
 let curImg = '';
 const imgOf = r => r.imgFor ? r.imgFor(S.f) : r.img;
 function loadRoom() {
-  const r = room(); curImg = imgOf(r);
+  const r = room(), s = surf(); curImg = imgOf(s);
   $('roomImg').src = curImg; $('roomTitle').textContent = tr(r.title);
   ov.setAttribute('viewBox', `0 0 ${W} ${H}`); ov2.setAttribute('viewBox', `0 0 ${W} ${H}`);
   $('scene').style.aspectRatio = `${W}/${H}`;
-  cutsEl.innerHTML = r.cuts.map((c, k) => `<div class="cut ${c.kind}" data-k="${k}" style="${cutStyle(c.src || curImg, c.r)};${c.origin ? 'transform-origin:' + c.origin + ';' : ''}${c.clip ? 'clip-path:' + c.clip : ''}"></div>`).join('');
+  cutsEl.innerHTML = cutsOf(s).map((c, k) => `<div class="cut ${c.kind}" data-k="${k}" style="${cutStyle(c.src || curImg, c.r)};${c.origin ? 'transform-origin:' + c.origin + ';' : ''}${c.clip ? 'clip-path:' + c.clip : ''}"></div>`).join('');
 }
 function render() {
-  const r = room(), src = imgOf(r);
-  if (src !== curImg) { curImg = src; $('roomImg').src = src; cutsEl.querySelectorAll('.cut').forEach(el => { if (!r.cuts[el.dataset.k].src) el.style.backgroundImage = `url(${src})`; }); }
-  const [a, b] = r.ov(S.f); ov.innerHTML = a; ov2.innerHTML = b;
-  cutsEl.querySelectorAll('.cut').forEach(el => el.classList.toggle('on', !!r.cuts[el.dataset.k].on(S.f)));
+  const r = surf(), src = imgOf(r), cs = cutsOf(r);
+  if (src !== curImg) { curImg = src; $('roomImg').src = src; cutsEl.querySelectorAll('.cut').forEach(el => { if (!cs[el.dataset.k].src) el.style.backgroundImage = `url(${src})`; }); }
+  const [a, b] = ovOf(r); ov.innerHTML = a; ov2.innerHTML = b;
+  cutsEl.querySelectorAll('.cut').forEach(el => el.classList.toggle('on', !!cs[el.dataset.k].on(S.f)));
   if (book.afterRender) book.afterRender();
-  hs.innerHTML = r.hot.filter(h => !h.vis || h.vis()).map(h => `<button class="h" data-id="${h.id}" aria-label="${h.id}" style="left:${h.r[0] / W * 100}%;top:${h.r[1] / H * 100}%;width:${h.r[2] / W * 100}%;height:${h.r[3] / H * 100}%"></button>`).join('');
+  setFx(fxCv, sceneEl, fxOf(r), W, H); renderNav();
+  hs.innerHTML = hotOf(r).filter(h => !h.vis || h.vis()).map(h => `<button class="h" data-id="${h.id}" aria-label="${h.id}" style="left:${h.r[0] / W * 100}%;top:${h.r[1] / H * 100}%;width:${h.r[2] / W * 100}%;height:${h.r[3] / H * 100}%"></button>`).join('');
   save();
 }
 function renderInv(fresh) {
@@ -73,14 +91,17 @@ function flash() { setTimeout(() => { const g = $('gFlash'); if (!g) return; g.s
 hs.addEventListener('click', e => {
   const b = e.target.closest('.h'); if (!b) return;
   b.classList.remove('tap'); void b.offsetWidth; b.classList.add('tap');
-  const h = room().hot.find(x => x.id === b.dataset.id); let t;
+  const h = hotOf(surf()).find(x => x.id === b.dataset.id); let t;
   if (!S.seen.includes(h.id)) S.seen.push(h.id);
   if (sel) {
     const fn = h.use && h.use[sel];
     if (fn) t = fn();
     else { t = pick(h.no && h.no[sel]) || (room().noUse && room().noUse(sel, h.id)) || nope(nm(sel)); sfx('no'); }
     sel = null; renderInv();
-  } else { t = h.act(); sfx('click'); }
+  } else {
+    t = h.act ? h.act() : ''; sfx('click');
+    const z = pick(h.zoom); if (z && sceneOf(z)) { if (t) say(t); zoomIn(z, h.r); return; }
+  }
   if (t) say(t); render();
 });
 invEl.addEventListener('click', e => {
@@ -95,6 +116,132 @@ invEl.addEventListener('click', e => {
     sfx('no'); sel = null; renderInv();
   }
 });
+
+
+/* ---------- Spezialbücher: Blickrichtungen, Hineinzoomen, Filme ---------- */
+// Blickrichtungen: room.views=[{id,img,hot,ov,cuts,fx}], room.view = Start, room.viewAxis 'x' (Standard) oder 'y', room.viewLoop
+let busy = false;
+const nIdx = d => { const v = views(), k = viewIdx() + d; if (!v) return -1; if (room().viewLoop) return (k + v.length) % v.length; return k >= 0 && k < v.length ? k : -1; };
+function viewHasNew(k) {
+  const v = views() && views()[k]; if (!v) return false;
+  return hotOf(v).some(h => (!h.vis || h.vis()) && !S.seen.includes(h.id));
+}
+function renderNav() {
+  const v = views(), zoomed = S.zoom.length > 0, y = room().viewAxis === 'y';
+  stage.classList.toggle('hasViews', !!v && !zoomed); stage.classList.toggle('axisY', y);
+  document.querySelectorAll('.vNav').forEach(b => {
+    const k = v && !zoomed ? nIdx(+b.dataset.d) : -1; b.hidden = k < 0; b.dataset.to = k;
+    if (k >= 0) b.setAttribute('aria-label', tr(v[k].label || (y ? (+b.dataset.d < 0 ? 'Nach oben schauen' : 'Nach unten schauen') : (+b.dataset.d < 0 ? 'Nach links drehen' : 'Nach rechts drehen'))));
+  });
+  $('vDots').innerHTML = v && !zoomed ? v.map((x, k) => `<i class="${k === viewIdx() ? 'on' : ''}"></i>`).join('') : '';
+  $('bZoomOut').hidden = !zoomed;
+}
+function showViewName() {
+  const v = views(), el = $('vName'); if (!v || !v[viewIdx()].name) return;
+  el.textContent = tr(v[viewIdx()].name); el.classList.remove('on'); void el.offsetWidth; el.classList.add('on');
+}
+function snapshot() {
+  const c = sceneEl.cloneNode(true); c.removeAttribute('id'); c.classList.add('snap'); c.querySelector('#hs')?.remove();
+  c.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+  const f = c.querySelector('canvas'); if (f) { const g = f.getContext('2d'); f.width = fxCv.width; f.height = fxCv.height; try { g.drawImage(fxCv, 0, 0); } catch (e) {} }
+  c.style.left = sceneEl.offsetLeft + 'px'; c.style.top = sceneEl.offsetTop + 'px'; c.style.width = sceneEl.offsetWidth + 'px'; c.style.height = sceneEl.offsetHeight + 'px';
+  stage.appendChild(c); return c;
+}
+function goView(to, dir) {
+  const v = views(); if (!v || busy) return;
+  const k = typeof to === 'string' ? v.findIndex(x => x.id === to) : to; if (k < 0 || k === viewIdx()) return;
+  dir = dir || (k > viewIdx() ? 1 : -1);
+  const old = snapshot(); S.view = v[k].id; loadRoom(); render(); sfx('swish');
+  if (v[k].enter) { const t = v[k].enter(); if (t) say(t); }
+  showViewName();
+  const y = room().viewAxis === 'y', ax = y ? 'Y' : 'X';
+  busy = true; stage.classList.add('panning');
+  const o = { duration: 520, easing: 'cubic-bezier(.45,.05,.25,1)' };
+  old.animate([{ transform: 'none', filter: 'brightness(1)' }, { transform: `translate${ax}(${-dir * 100}%) scale(.94)`, filter: 'brightness(.55)' }], o);
+  sceneEl.animate([{ transform: `translate${ax}(${dir * 100}%) scale(.94)`, filter: 'brightness(.55)' }, { transform: 'none', filter: 'brightness(1)' }], o)
+    .finished.then(() => { old.remove(); busy = false; stage.classList.remove('panning'); });
+}
+document.querySelectorAll('.vNav').forEach(b => b.onclick = e => { e.stopPropagation(); const k = +b.dataset.to; if (k >= 0) goView(k, +b.dataset.d); });
+// Wischen
+let sw = null, swiped = 0;
+stage.addEventListener('pointerdown', e => { sw = views() && !S.zoom.length && !busy ? { x: e.clientX, y: e.clientY, t: Date.now() } : null; });
+stage.addEventListener('pointerup', e => {
+  if (!sw) return; const dx = e.clientX - sw.x, dy = e.clientY - sw.y, y = room().viewAxis === 'y', a = y ? dy : dx, b = y ? dx : dy; sw = null;
+  if (Math.abs(a) > 45 && Math.abs(a) > Math.abs(b) * 1.4) { swiped = Date.now(); const d = a < 0 ? 1 : -1, k = nIdx(d); if (k >= 0) goView(k, d); }
+});
+stage.addEventListener('click', e => { if (Date.now() - swiped < 400) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+// Hineinzoomen: Klickfläche {zoom:'name'} → room.scenes[name] = {img, from:[x,y,w,h], hot, ov, cuts, fx}
+function zoomXf(r) {
+  const [x, y, w, h] = r, s = Math.min(W / w, H / h);
+  return `translate(${(W / 2 - (x + w / 2) * s) / W * 100}%,${(H / 2 - (y + h / 2) * s) / H * 100}%) scale(${s})`;
+}
+function cover(src) {
+  const i = document.createElement('img'); i.className = 'zoomCover'; i.src = src;
+  Object.assign(i.style, { left: sceneEl.offsetLeft + 'px', top: sceneEl.offsetTop + 'px', width: sceneEl.offsetWidth + 'px', height: sceneEl.offsetHeight + 'px' });
+  stage.appendChild(i); return i;
+}
+function zoomIn(name, rect) {
+  const sc = sceneOf(name); if (!sc || busy) return; busy = true; stage.classList.add('panning');
+  const from = sc.from || rect || [0, 0, W, H], xf = zoomXf(from); sfx('zoom');
+  sceneEl.style.transformOrigin = '0 0';
+  const a = sceneEl.animate([{ transform: 'none' }, { transform: xf }], { duration: 560, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
+  const c = cover(imgOf(sc)); c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 330, fill: 'forwards' });
+  setTimeout(() => {
+    S.zoom.push(name); loadRoom(); render(); a.cancel(); sceneEl.style.transformOrigin = '';
+    if (sc.enter) { const t = sc.enter(); if (t) say(t); }
+    setTimeout(() => { c.remove(); busy = false; stage.classList.remove('panning'); }, 60);
+  }, 660);
+}
+function zoomOut() {
+  if (!S.zoom.length || busy) return false; busy = true; stage.classList.add('panning');
+  const name = S.zoom[S.zoom.length - 1], sc = sceneOf(name), c = cover(imgOf(sc));
+  S.zoom.pop(); loadRoom(); render(); sfx('zoom');
+  const from = sc.from || [0, 0, W, H];
+  sceneEl.style.transformOrigin = '0 0';
+  sceneEl.animate([{ transform: zoomXf(from) }, { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.4,0,.3,1)' })
+    .finished.then(() => { sceneEl.style.transformOrigin = ''; busy = false; stage.classList.remove('panning'); });
+  c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260 }).finished.then(() => c.remove());
+  return true;
+}
+$('bZoomOut').onclick = e => { e.stopPropagation(); zoomOut(); };
+// Android-Zurück: erst Film, dann Nahszene schließen
+export function zoomBack() { if (filmOn) { endFilm(); return true; } return $('sGame').classList.contains('on') && zoomOut(); }
+
+// Filme: {src:'….mp4', subs:[[von,bis,'Text']], fit:'cover'} oder Kamerafahrt {pan:{layers:[{src,depth}], from:[x%,y%,zoom], to:[…], dur}, subs}
+let filmOn = null;
+const filmKey = f => f.src || (f.pan && f.pan.layers[0].src);
+const seenFilms = () => { try { return JSON.parse(localStorage.getItem('eb:films:' + book.id) || '[]'); } catch (e) { return []; } };
+function playFilm(f, done) {
+  const box = $('film'), v = $('filmV'), pan = $('filmPan'), sub = $('filmSub');
+  closeFilm(); filmOn = { done, raf: 0 };
+  box.classList.add('on'); box.classList.toggle('cover', f.fit === 'cover'); sub.textContent = ''; sub.hidden = true;
+  const subs = (f.subs || []).map(([a, b, t]) => [a, b, tr(t)]);
+  const showSub = t => { const s = subs.find(([a, b]) => t >= a && t < b); sub.hidden = !s; if (s && sub.textContent !== s[2]) sub.textContent = s[2]; };
+  try { const l = seenFilms(); const k = filmKey(f); if (!l.includes(k)) { l.push(k); localStorage.setItem('eb:films:' + book.id, JSON.stringify(l)); } } catch (e) {}
+  if (f.src) {
+    pan.hidden = true; v.hidden = false; v.src = f.src; if (f.poster) v.poster = f.poster;
+    v.onended = endFilm; v.onerror = endFilm; v.ontimeupdate = () => showSub(v.currentTime);
+    const p = v.play(); if (p && p.catch) p.catch(() => { v.muted = true; v.play().catch(endFilm); });
+  } else {
+    v.hidden = true; pan.hidden = false; const P = f.pan, dur = (P.dur || 8) * 1000;
+    pan.innerHTML = P.layers.map(l => `<img src="${l.src}" alt="">`).join('');
+    const xf = (p, d) => `scale(${1 + (p[2] - 1) * d}) translate(${(50 - p[0]) * d}%,${(50 - p[1]) * d}%)`;
+    [...pan.children].forEach((im, k) => { const d = P.layers[k].depth ?? 1; im.animate([{ transform: xf(P.from, d) }, { transform: xf(P.to, d) }], { duration: dur, easing: 'ease-in-out', fill: 'forwards' }); });
+    const t0 = performance.now(); const tick = () => { const t = (performance.now() - t0) / 1000; showSub(t); if (t * 1000 >= dur + 600) return endFilm(); filmOn.raf = requestAnimationFrame(tick); };
+    filmOn.raf = requestAnimationFrame(tick);
+  }
+}
+function closeFilm() {
+  const v = $('filmV'); if (filmOn) cancelAnimationFrame(filmOn.raf);
+  v.onended = v.onerror = v.ontimeupdate = null; v.pause(); v.removeAttribute('src'); v.load();
+  $('filmPan').innerHTML = ''; $('film').classList.remove('on'); const f = filmOn; filmOn = null; return f;
+}
+function endFilm() { const f = closeFilm(); if (f && f.done) f.done(); }
+$('film').onclick = endFilm;
+// Kapitelmenü: bereits gesehene Filme eines Kapitels erneut abspielen
+export function chapterFilms(k) { const r = book.rooms[k], l = seenFilms(); return [r.introVideo, ...(r.films || []), r.endVideo].filter(f => f && l.includes(filmKey(f))); }
+export function replayFilms(k, done) { const l = chapterFilms(k); const next = i => i < l.length ? playFilm(l[i], () => next(i + 1)) : done && done(); next(0); }
 
 /* ---------- Dialoge ---------- */
 export function closeModals() { let any = false; document.querySelectorAll('.modal.on').forEach(m => { m.classList.remove('on'); any = true; }); return any; }
@@ -164,6 +311,10 @@ $('bHint').onclick = () => { showHints(); $('mHint').classList.add('on'); };
 // Lupe: zeigt nur Stellen, die noch nicht untersucht wurden
 $('bLook').onclick = () => {
   const fresh = [...hs.querySelectorAll('.h')].filter(h => !S.seen.includes(h.dataset.id));
+  // Spezialbücher: auch Blickrichtungen mit Unentdecktem anzeigen
+  const navs = S.zoom.length ? [] : [...document.querySelectorAll('.vNav:not([hidden])')].filter(b => viewHasNew(+b.dataset.to));
+  navs.forEach(b => { b.classList.add('show'); setTimeout(() => b.classList.remove('show'), 1400); });
+  if (!fresh.length && navs.length) { say(tr('Hier hast du alles untersucht – aber in einer anderen Richtung gibt es noch etwas.')); return; }
   if (!fresh.length) { say(tr('Du hast hier schon alles untersucht. Vielleicht hilft einer deiner Gegenstände weiter?')); return; }
   fresh.forEach(h => h.classList.add('show')); setTimeout(() => fresh.forEach(h => h.classList.remove('show')), 1400);
 };
@@ -196,16 +347,19 @@ function tutorial(force) {
 export const showTutorial = () => tutorial(true);
 
 /* ---------- Ablauf ---------- */
-let ty = null;
+let ty = null, introFilmDone = false;
 function intro() {
-  const r = room(), el = $('introText'); $('introTitle').textContent = `${tr(r.chapter)}: ${tr(r.title)}`;
+  const r = room();
+  if (r.introVideo && !introFilmDone) { introFilmDone = true; return playFilm(r.introVideo, intro); }
+  introFilmDone = false;
+  const el = $('introText'); $('introTitle').textContent = `${tr(r.chapter)}: ${tr(r.title)}`;
   const lines = r.intro.map(tr);
   const ii = $('introImg'); ii.hidden = !r.introImg; if (r.introImg) ii.src = r.introImg; el.innerHTML = ''; let p = 0, c = 0; clearInterval(ty);
   ui.screen('sIntro');
   ty = setInterval(() => { if (p >= lines.length) { clearInterval(ty); return; } if (c === 0) el.insertAdjacentHTML('beforeend', '<p></p>'); el.lastElementChild.textContent = lines[p].slice(0, ++c); $('sIntro').scrollTop = 1e6; if (c >= lines[p].length) { p++; c = 0; } }, 26);
 }
 $('bIntro').onclick = () => { clearInterval(ty); enterRoom(room().firstMsg || book.firstMsg); };
-function enterRoom(m) { sel = null; S.playing = true; loadRoom(); render(); renderInv(); ui.screen('sGame'); say(m); if (book.onEnter) book.onEnter(); tutorial(); }
+function enterRoom(m) { sel = null; S.playing = true; if (!S.zoom) S.zoom = []; loadRoom(); render(); renderInv(); ui.screen('sGame'); say(m); if (book.onEnter) book.onEnter(); tutorial(); if (!S.zoom.length) showViewName(); }
 
 // Kapitel gelöst: Fortschritt sofort speichern, aber im Raum bleiben, bis die letzte Meldung gelesen
 // und „Weiter“ angetippt wurde. Erst dann kommt der Kapitelabschluss.
@@ -223,9 +377,11 @@ function win() {
     invEl.after(b); msgEl.scrollTop = 0;
   }, 900);
 }
-function showEnd() {
+function showEnd(filmDone) {
   clearTimeout(winWait); winWait = null; $('sGame').classList.remove('winWait');
   document.querySelectorAll('.msgNext').forEach(b => b.remove());
+  if (!filmDone && room().endVideo) { stopFx(); return playFilm(room().endVideo, () => showEnd(true)); }
+  stopFx();
   const r = room(), s = Math.max(1, Math.round((Date.now() - S.t0) / 60000));
   $('endTitle').textContent = tr(r.end[0]);
   const ei = $('endImg'); ei.hidden = !r.endImg; if (r.endImg) ei.src = r.endImg;
@@ -241,17 +397,19 @@ $('bNext').onclick = () => startChapter(S.room + 1);
 
 // Kapitel n frisch starten. Gegenstände aus "keep" werden mitgenommen bzw. ergänzt.
 export function startChapter(n) {
-  const r = book.rooms[n]; S.room = n; S.f = {};
+  const r = book.rooms[n]; S.room = n; S.f = {}; S.zoom = []; S.view = r.view || (r.views ? r.views[0].id : '');
   if (r.keep) { S.inv = S.inv.filter(i => r.keep.includes(i)); r.keep.forEach(i => { if (!has(i)) S.inv.push(i); }); } else S.inv = [];
   if (r.onStart) r.onStart();
   S.t0 = Date.now(); S.hints = 0; S.seen = []; S.hintLv = {}; S.freeHint = true; S.playing = false; save(); intro();
 }
 export function resume() { if (S.playing) enterRoom('Willkommen zurück.'); else startChapter(Math.min(S.maxDone || 0, book.rooms.length - 1)); }
 export function restartBook() { resetState({}); save(); startChapter(0); }
-export function leaveToBook() { clearInterval(ty); if (winWait) { clearTimeout(winWait); winWait = null; $('sGame').classList.remove('winWait'); document.querySelectorAll('.msgNext').forEach(b => b.remove()); S.playing = false; S.f.done = 1; } save(); }
+export function leaveToBook() { clearInterval(ty); stopFx(); closeFilm(); if (winWait) { clearTimeout(winWait); winWait = null; $('sGame').classList.remove('winWait'); document.querySelectorAll('.msgNext').forEach(b => b.remove()); S.playing = false; S.f.done = 1; } save(); }
 
 // Buch laden: die Buch-Funktion bekommt die Engine-Schnittstelle
-const api = { tr, tf, lang: getLang, S, give, take, has, say, sfx, tone, render, win, openLock, openSafe, openPaper, openPaperHTML, flash, cutStyle, room, dialog, closeDialog };
+const api = { tr, tf, lang: getLang, S, give, take, has, say, sfx, tone, render, win, openLock, openSafe, openPaper, openPaperHTML, flash, cutStyle, room, dialog, closeDialog,
+  // Spezialbücher
+  surf, goView, zoomIn: n => zoomIn(n), zoomOut, playFilm, fxNow };
 const cache = new Map();
 export function useBook(factory, hooks) {
   if (!cache.has(factory)) cache.set(factory, factory(api));

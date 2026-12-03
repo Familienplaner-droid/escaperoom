@@ -46,7 +46,7 @@ Gradzahlen, Uhrzeiten, Symbole auf dem Maschinentelegrafen. Kein Text in Videos 
 Cover: Die Aurora nachts im Gewitter, angestrahlt von einem Blitz, ein einzelnes erleuchtetes Fenster.
 Finale (Video + Standbild): Landung im Morgenlicht, Menschenmenge, Johanna und Ada auf der Gangway.
 
-## Ausgearbeitetes Konzept (Entwurf – wartet auf Freigabe)
+## Ausgearbeitetes Konzept (vom Nutzer freigegeben, 03.12.2026)
 
 ### Figuren
 - **Ada Falk** (12) – du. Blinde Passagierin, neugierig, mutig, zeichnet alles in ihr **Notizbuch**.
@@ -109,7 +109,7 @@ klirren die Gläser und das Bild ruckt leicht.
 Ende: Im Gang brennt Licht in der Funkstation. Der Funker schläft auf der Pritsche – und das Antennenkabel ist durchgeschnitten.
 Gegenstände: schlafpulver (→ 6), kelle, stock, kellenStock, kurbel, dienstschluessel.
 Geprüft: 109 = Zettel (was) + Speisekarte (Preise) + Tisch (Gerichte). 3 Stellen, Rückmeldung erst nach der Kurbel.
-*Hinweis:* Das Rechnen erinnert etwas an die Rechnungen im Nachtzug – Alternative wäre ein Gegengewicht-Rätsel am Speiseaufzug.
+Entschieden: Registrierkasse bleibt (passt zum Dinner, dreistelliger Code ist schwer zu erraten).
 
 ### Kapitel 3 – Funkstation und Kartenkammer (~11 Schritte)
 Ziel: Funkgerät reparieren und einen Notruf mit der Position senden.
@@ -205,5 +205,19 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
 (z. B. Kling, Runway, Luma oder Google Veo).
 
 ## Stand
-- 03.12.2026: Konzept ausgearbeitet (oben), **wartet auf Freigabe** durch den Nutzer.
-- Danach: Engine-Erweiterung + Kapitel 1 als Prototyp. Noch kein Code, keine Bilder.
+- 03.12.2026: Konzept vom Nutzer freigegeben.
+- **Engine erweitert** (siehe `docs/SPEZIALBUCH-TECHNIK.md`, Abschnitt „Umsetzung“): `views`, `scenes`, `www/js/fx.js`,
+  Filme/Kamerafahrten, Wandname beim Drehen, Film-Knopf im Kapitelmenü, `special`-Filter für die Schüler-Datei.
+  Alle 6 normalen Bücher mit ihren `tools/playtest*.py` fehlerfrei durchgespielt.
+- **Kapitel 1 (Gepäckraum) als Prototyp eingebaut – mit PLATZHALTER-Bildern** (`tools/aurora_platzhalter.py`,
+  inkl. Platzhalter-Video `video/intro1.mp4`). `tools/playtest_aurora.py` spielt Kap. 1 fehlerfrei durch.
+  Buch ist in `www/books/index.js` angemeldet (als Spezialbuch, letztes im Regal).
+- Bild-Prompts für Kap. 1 im Chat geliefert. Benötigte Dateien (`www/books/aurora/img/`):
+  Ansichten `sued.jpg`, `sued_leer.jpg` (ohne S-Haken), `west.jpg`, `west_frei.jpg` (Säcke beiseite, Luke zu),
+  `west_offen.jpg`, `nord.jpg`, `ost.jpg` (ohne Deckenlampe, die ist `lampe_fx.png`); Nahszenen `bauplan_nah.jpg`
+  (leeres Blaupapier, Schiff kommt als SVG), `stapel_nah.jpg`, `koffer_zu/offen/leer.jpg`, `bullauge_nah.jpg`
+  (Glaskreis Mitte 543/700, Radius 330), `luke_zu.jpg`, `luke_offen.jpg`; `intro1.jpg` (9:16, Startbild Video),
+  `ende1.jpg` (Kamerafahrt), `cover.jpg`; Icons `notizbuch, stablampe, englaender, leine, haken, leineHaken`.png.
+  Video: `video/intro1.mp4`.
+- Offen: echte Bilder einbauen (Koordinaten neu ausmessen!), Nutzer-Test auf dem Handy, dann Kapitel 2.
+- Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
