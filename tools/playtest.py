@@ -65,7 +65,7 @@ with sync_playwright() as p:
     item('zahnradGross'); hot('drehwerk'); item('zahnradKlein'); hot('drehwerk'); pg.wait_for_timeout(1300); pg.screenshot(path='f_zahn.png')
     item('kanisterT'); hot('brenner'); item('docht'); hot('brenner'); item('feuerzeugAn'); hot('brenner')
     hot('kurbel'); pg.wait_for_timeout(5600); pg.screenshot(path='f_opa.png'); pg.click('#dClose'); pg.wait_for_timeout(700)
-    print(pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='f_end.png')
+    pg.wait_for_selector('#sEnd.on', timeout=15000); print(pg.inner_text('#endTitle'), '|', pg.inner_text('#endSoon')); pg.screenshot(path='f_end.png')
     pg.click('#bToBook'); pg.wait_for_timeout(300); pg.screenshot(path='f_book2.png')
     pg.click('#bBookBack'); pg.wait_for_timeout(300); pg.screenshot(path='f_lib2.png')
     miss=pg.evaluate("[...(window.__trMiss||[])]"); print('UNEXACT',len(miss)); [print('  ',m.replace(chr(10),' ')[:150]) for m in miss]; print('ERR',errs); b.close()
