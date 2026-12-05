@@ -208,7 +208,7 @@ const R2={
     {id:'fenster',r:[40,210,960,450],act:()=>'Riesige, schräge Fenster. Dahinter nur Wolkenfetzen, Regen und Blitze. Kein Licht unten, keine Küste – nur das schwarze Meer.'},
     {id:'tisch',r:[80,660,830,660],zoom:'tisch',act:()=>'Der Kapitänstisch, noch gedeckt.'}
    ]},
-  {id:'bar', name:'Die Bar', img:A('bar.jpg'), fx:[GUST,{type:'dust',clip:[100,250,900,700],n:24}],
+  {id:'bar', name:'Die Bar', imgFor:f=>A(f.kurbel?'bar_kurbel.jpg':'bar.jpg'), fx:[GUST,{type:'dust',clip:[100,250,900,700],n:24}],
    hot:[
     {id:'regal',r:[50,280,900,190],act:()=>'Flaschen in allen Farben. Bei jeder Böe klirren sie leise gegeneinander – zum Glück sind sie festgezurrt.'},
     {id:'tresen',r:[580,470,400,360],zoom:'barnah',act:()=>''}
