@@ -234,27 +234,37 @@ function cover(src) {
   Object.assign(i.style, { left: sceneEl.offsetLeft + 'px', top: sceneEl.offsetTop + 'px', width: sceneEl.offsetWidth + 'px', height: sceneEl.offsetHeight + 'px' });
   stage.appendChild(i); return i;
 }
+// Weicher Übergang: Die Kamera fährt in den Ausschnitt (das alte Bild wird dabei leicht unscharf), die Nahansicht
+// blendet schon während der Fahrt ein und fährt selbst noch ein Stück nach vorn. Start erst, wenn das Bild bereit ist.
+const ready = (img, ms = 500) => Promise.race([img.decode ? img.decode().catch(() => {}) : Promise.resolve(), new Promise(r => setTimeout(r, ms))]);
+const ZD = 720;
 function zoomIn(name, rect) {
   const sc = sceneOf(name); if (!sc || busy) return; busy = true; stage.classList.add('panning');
-  const from = sc.from || rect || [0, 0, W, H], xf = zoomXf(from); sfx('zoom');
-  sceneEl.style.transformOrigin = '0 0';
-  const a = sceneEl.animate([{ transform: 'none' }, { transform: xf }], { duration: 560, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
-  const c = cover(imgOf(sc)); c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: 330, fill: 'forwards' });
-  setTimeout(() => {
-    S.zoom.push(name); loadRoom(); render(); a.cancel(); sceneEl.style.transformOrigin = '';
-    if (sc.enter) { const t = sc.enter(); if (t) say(t); }
-    setTimeout(() => { c.remove(); busy = false; stage.classList.remove('panning'); }, 60);
-  }, 660);
+  const from = sc.from || rect || [0, 0, W, H], xf = zoomXf(from);
+  const c = cover(imgOf(sc)); c.style.opacity = 0;
+  ready(c).then(() => {
+    sfx('zoom'); sceneEl.style.transformOrigin = '0 0';
+    const a = sceneEl.animate([{ transform: 'none', filter: 'none' }, { transform: xf, filter: 'blur(2px) brightness(.85)' }], { duration: ZD, easing: 'cubic-bezier(.55,0,.35,1)', fill: 'forwards' });
+    c.animate([{ opacity: 0, transform: 'scale(1.16)' }, { opacity: 0, transform: 'scale(1.16)', offset: .28 }, { opacity: 1, transform: 'scale(1)' }], { duration: ZD + 120, easing: 'cubic-bezier(.3,.1,.3,1)', fill: 'forwards' });
+    setTimeout(() => {
+      S.zoom.push(name); loadRoom(); render(); a.cancel(); sceneEl.style.transformOrigin = '';
+      if (sc.enter) { const t = sc.enter(); if (t) say(t); }
+      ready($('roomImg'), 300).then(() => requestAnimationFrame(() => { c.remove(); busy = false; stage.classList.remove('panning'); }));
+    }, ZD + 140);
+  });
 }
 function zoomOut() {
   if (!S.zoom.length || busy) return false; busy = true; stage.classList.add('panning');
   const name = S.zoom[S.zoom.length - 1], sc = sceneOf(name), c = cover(imgOf(sc));
-  S.zoom.pop(); loadRoom(); render(); sfx('zoom');
-  const from = sc.from || [0, 0, W, H];
-  sceneEl.style.transformOrigin = '0 0';
-  sceneEl.animate([{ transform: zoomXf(from) }, { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.4,0,.3,1)' })
-    .finished.then(() => { sceneEl.style.transformOrigin = ''; busy = false; stage.classList.remove('panning'); });
-  c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260 }).finished.then(() => c.remove());
+  S.zoom.pop(); loadRoom(); render();
+  const from = sc.from || [0, 0, W, H], xf = zoomXf(from);
+  sceneEl.style.transformOrigin = '0 0'; const hold = sceneEl.animate([{ transform: xf }, { transform: xf }], { duration: 1, fill: 'forwards' });
+  ready($('roomImg'), 300).then(() => {
+    sfx('zoom'); hold.cancel();
+    sceneEl.animate([{ transform: xf, filter: 'blur(2px) brightness(.85)' }, { transform: 'none', filter: 'none' }], { duration: ZD - 80, easing: 'cubic-bezier(.3,0,.25,1)' })
+      .finished.then(() => { sceneEl.style.transformOrigin = ''; busy = false; stage.classList.remove('panning'); });
+    c.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(1.16)' }], { duration: 420, easing: 'ease-in' }).finished.then(() => c.remove());
+  });
   return true;
 }
 $('bZoomOut').onclick = e => { e.stopPropagation(); zoomOut(); };

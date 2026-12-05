@@ -242,6 +242,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
 - 05.12. abends: alle Kap.-2-Bilder eingebaut (Panoramen geteilt, Klickflächen ausgemessen), Spazierstock-Overlay
   `stock_fx.png` (gespiegelt an die Garderobe gelehnt). Kap. 2 hat keine Platzhalter mehr. Nächster Schritt: Nutzer-Test,
   dann Kapitel 3 (Funkstation und Kartenkammer) – wieder mit Panorama-Prompts.
+- 05.12. spät: Nutzer: Zoom in den Tisch wirkt wie „draufgelegt“ → Zoom neu: Nahansicht blendet während der Kamerafahrt ein
+  und fährt selbst nach (scale 1.16 → 1), altes Bild wird leicht unscharf, Start erst nach dem Dekodieren.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
