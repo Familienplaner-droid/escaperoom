@@ -239,6 +239,9 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Kap.-2-Bilder: fenster, bar, eingang, fluegel (aus Panoramen), tisch, tisch_ohne_kelle, bar_nah, bar_nah_kurbel,
   bar_nah_offen, unter_fluegel, unter_fluegel_leer, ende2; Icons schlafpulver, kelle, spazierstock, kellenStock, kurbel,
   dienstschluessel. Prompts im Chat geliefert. Danach Klickflächen neu ausmessen.
+- 05.12. abends: alle Kap.-2-Bilder eingebaut (Panoramen geteilt, Klickflächen ausgemessen), Spazierstock-Overlay
+  `stock_fx.png` (gespiegelt an die Garderobe gelehnt). Kap. 2 hat keine Platzhalter mehr. Nächster Schritt: Nutzer-Test,
+  dann Kapitel 3 (Funkstation und Kartenkammer) – wieder mit Panorama-Prompts.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

@@ -192,7 +192,7 @@ function kasse(){
  };
 }
 const GUST={type:'gust',every:[16,26]};
-const WIN_CLIP={poly:[60,170,1026,170,1026,760,60,760]};
+const WIN_CLIP={poly:[40,215,1000,215,1000,690,40,690]};
 const R2={
  title:'Der Speisesalon', chapter:'Kapitel 2', introImg:A('fenster.jpg'),
  intro:['Der Kiel-Laufgang endet an einer schmalen Wendeltreppe. Oben drückst du eine Klappe auf – und stehst mitten im Speisesalon der Aurora.','Kerzenförmige Lampen flackern, die Tische sind noch gedeckt. Niemand ist hier. Draußen vor den großen Fenstern zucken Blitze.','Da packt eine Böe das Schiff. Gläser klirren – und etwas fällt klappernd von der Bar und rollt quer über das Parkett, bis unter den Flügel.'],
@@ -205,48 +205,48 @@ const R2={
  views:[
   {id:'fenster', name:'Die Fensterfront', img:A('fenster.jpg'), fx:[{type:'clouds',clip:WIN_CLIP,speed:50,color:'110,125,160',alpha:.28},{type:'lightning',clip:WIN_CLIP,every:[6,12],room:.12},{type:'rain',clip:WIN_CLIP,n:50,angle:25},GUST],
    hot:[
-    {id:'fenster',r:[60,170,966,590],act:()=>'Riesige, schräge Fenster. Dahinter nur Wolkenfetzen, Regen und Blitze. Kein Licht unten, keine Küste – nur das schwarze Meer.'},
-    {id:'tisch',r:[220,840,650,430],zoom:'tisch',act:()=>'Der Kapitänstisch, noch gedeckt.'}
+    {id:'fenster',r:[40,210,960,450],act:()=>'Riesige, schräge Fenster. Dahinter nur Wolkenfetzen, Regen und Blitze. Kein Licht unten, keine Küste – nur das schwarze Meer.'},
+    {id:'tisch',r:[80,660,830,660],zoom:'tisch',act:()=>'Der Kapitänstisch, noch gedeckt.'}
    ]},
-  {id:'bar', name:'Die Bar', img:A('bar.jpg'), fx:[GUST,{type:'dust',clip:[100,150,900,700],n:24}],
+  {id:'bar', name:'Die Bar', img:A('bar.jpg'), fx:[GUST,{type:'dust',clip:[100,250,900,700],n:24}],
    hot:[
-    {id:'regal',r:[60,170,966,450],act:()=>'Flaschen in allen Farben. Bei jeder Böe klirren sie leise gegeneinander – zum Glück sind sie festgezurrt.'},
-    {id:'tresen',r:[420,600,560,420],zoom:'barnah',act:()=>''}
+    {id:'regal',r:[50,280,900,190],act:()=>'Flaschen in allen Farben. Bei jeder Böe klirren sie leise gegeneinander – zum Glück sind sie festgezurrt.'},
+    {id:'tresen',r:[580,470,400,360],zoom:'barnah',act:()=>''}
    ]},
   {id:'eingang', name:'Der Eingang', img:A('eingang.jpg'),
-   ov:f=>[f.stock?'':`<image href="${A('spazierstock.png')}" x="150" y="700" width="260" height="260" transform="rotate(18 280 830)"/>`,''],
+   ov:f=>[f.stock?'':`<image href="${A('stock_fx.png')}" x="148" y="660" width="443" height="470" transform="matrix(-1 0 0 1 739 0)"/>`,''],
    fx:[GUST],
    hot:[
-    {id:'garderobe',r:[50,360,330,870],act(){ if(S.f.stock) return 'Die Garderobe. Ein Zylinder, ein Damenhut mit Federn – die Mäntel sind mit ihren Besitzern in die Kabinen gegangen.'; S.f.stock=1; give('spazierstock'); return 'An der Garderobe lehnt ein schwarzer <b>Spazierstock</b> mit Silberknauf – v. A. Der Baron hat ihn nach dem Dinner vergessen. Du nimmst ihn mit.'; }},
-    {id:'staender',r:[410,580,200,580],act(){ S.f.karte=1; speisekarte(); return ''; }},
-    {id:'dienstuer',r:[670,290,330,870],no:{englaender:'Die Tür ist aus Eiche und hat ein Sicherheitsschloss. Da hilft kein Engländer.',stablampe:'Im Licht siehst du einen kleinen Messinganker über dem Schlüsselloch.'},
+    {id:'garderobe',r:[140,350,450,800],act(){ if(S.f.stock) return 'Die Garderobe. Ein Zylinder, ein Damenhut mit Federn – die Mäntel sind mit ihren Besitzern in die Kabinen gegangen.'; S.f.stock=1; give('spazierstock'); return 'An der Garderobe lehnt ein schwarzer <b>Spazierstock</b> mit Silberknauf – v. A. Der Baron hat ihn nach dem Dinner vergessen. Du nimmst ihn mit.'; }},
+    {id:'staender',r:[450,600,210,540],act(){ S.f.karte=1; speisekarte(); return ''; }},
+    {id:'dienstuer',r:[680,280,300,810],no:{englaender:'Die Tür ist aus Eiche und hat ein Sicherheitsschloss. Da hilft kein Engländer.',stablampe:'Im Licht siehst du einen kleinen Messinganker über dem Schlüsselloch.'},
      act:()=>'Die <b>Dienstür</b> zum Mannschaftsgang. Verschlossen. Über dem Schlüsselloch ist ein kleiner Messinganker eingelassen.',
      use:{dienstschluessel(){ take('dienstschluessel'); sfx('unlock'); setTimeout(win,1800); return 'Der Schlüssel passt. Klack – die Dienstür schwingt auf. Dahinter ein schmaler Gang, ganz am Ende brennt Licht.'; }}}
    ]},
   {id:'fluegel', name:'Der Flügel', img:A('fluegel.jpg'), fx:[GUST],
    hot:[
-    {id:'fluegel',r:[160,580,760,440],act(){ [523,659,784,1047].forEach((n,i)=>tone(n,.9,'triangle',.05,i*.12)); return 'Du schlägst einen Akkord an. Er klingt viel zu laut im leeren Salon. Schnell lässt du die Tasten wieder los.'; }},
-    {id:'unterfluegel',r:[250,1020,580,280],zoom:'unter',act:()=>''}
+    {id:'fluegel',r:[300,600,620,350],act(){ [523,659,784,1047].forEach((n,i)=>tone(n,.9,'triangle',.05,i*.12)); return 'Du schlägst einen Akkord an. Er klingt viel zu laut im leeren Salon. Schnell lässt du die Tasten wieder los.'; }},
+    {id:'unterfluegel',r:[380,955,560,240],zoom:'unter',act:()=>''}
    ]}
  ],
  scenes:{
   tisch:{imgFor:f=>A(f.kelle?'tisch_ohne_kelle.jpg':'tisch.jpg'),
    hot:[
-    {id:'p_kapitaen',r:[380,240,330,300],act:()=>'Neben dem Gedeck liegt die <b>Schirmmütze des Kapitäns</b>. Sein Platz: ein leerer Suppenteller, ein Teller mit Fischgräten und ein Tortenteller voller Krümel.'},
-    {id:'p_baron',r:[720,560,330,330],act(){ if(S.f.pulver) return 'Der Platz des Barons: ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Und sein vergessenes Monokel.'; S.f.pulver=1; give('schlafpulver'); return 'Ein vergessenes <b>Monokel</b> – der Platz des Barons. Ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Unter der Serviette knistert etwas: ein Papierbriefchen mit weißem Pulver. <b>Schlafpulver!</b> Darum schlafen alle so tief.'; }},
-    {id:'p_mama',r:[380,940,330,320],act:()=>'<b>Mamas Rechenschieber!</b> Sie hat nur Fisch gegessen, und auch den nur halb – als wäre sie früh aufgesprungen. Auf ihre Serviette hat sie mit Bleistift die Aurora gezeichnet: ein Pfeil zum Gasraum und ein dickes Ausrufezeichen.'},
-    {id:'p_funker',r:[36,560,330,330],act:()=>'Über der Stuhllehne hängen die <b>Kopfhörer des Funkers</b>. Ein leerer Suppenteller, ein Teller mit Bratensoße und ein Tortenteller.'},
-    {id:'bowle',r:[420,590,250,260],act(){ if(S.f.kelle) return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter.'; S.f.kelle=1; give('kelle'); return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter. Du nimmst die silberne <b>Bowlenkelle</b> mit.'; }}
+    {id:'p_kapitaen',r:[400,160,480,260],act:()=>'Neben dem Gedeck liegt die <b>Schirmmütze des Kapitäns</b>. Sein Platz: ein leerer Suppenteller, ein Teller mit Fischgräten und ein Tortenteller voller Krümel.'},
+    {id:'p_baron',r:[740,420,330,480],act(){ if(S.f.pulver) return 'Der Platz des Barons: ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Und sein vergessenes Monokel.'; S.f.pulver=1; give('schlafpulver'); return 'Ein vergessenes <b>Monokel</b> – der Platz des Barons. Ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Unter der Serviette knistert etwas: ein Papierbriefchen mit weißem Pulver. <b>Schlafpulver!</b> Darum schlafen alle so tief.'; }},
+    {id:'p_mama',r:[130,830,830,330],act:()=>'<b>Mamas Rechenschieber!</b> Sie hat nur Fisch gegessen, und auch den nur halb – als wäre sie früh aufgesprungen. Auf ihre Serviette hat sie mit Bleistift die Aurora gezeichnet: ein Pfeil zum Gasraum und ein dickes Ausrufezeichen.'},
+    {id:'p_funker',r:[0,390,340,500],act:()=>'Über der Stuhllehne hängen die <b>Kopfhörer des Funkers</b>. Ein leerer Suppenteller, ein Teller mit Bratensoße und ein Tortenteller.'},
+    {id:'bowle',r:[375,440,330,380],act(){ if(S.f.kelle) return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter.'; S.f.kelle=1; give('kelle'); return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter. Du nimmst die silberne <b>Bowlenkelle</b> mit.'; }}
    ]},
   barnah:{imgFor:f=>A(f.offen?'bar_nah_offen.jpg':f.kurbel?'bar_nah_kurbel.jpg':'bar_nah.jpg'),
    hot:[
-    {id:'zettel',r:[40,280,260,330],act(){ openPaperHTML('Ein Zettel an der Bar','An den Nachtsteward:<br><br>Der Schlüssel zur Dienstür liegt heute in der Kasse. Die Lade öffnet sich erst, wenn du die <b>Rechnung vom Kapitänstisch</b> eintippst und die Kurbel drehst.<br><br>– Brenner, Obersteward'); return ''; }},
-    {id:'kasse',r:[300,500,500,520],no:{englaender:'Die Kasse aufbrechen? Das gäbe einen Höllenlärm – und der Baron ist irgendwo an Bord.'},
+    {id:'zettel',r:[55,350,180,260],act(){ openPaperHTML('Ein Zettel an der Bar','An den Nachtsteward:<br><br>Der Schlüssel zur Dienstür liegt heute in der Kasse. Die Lade öffnet sich erst, wenn du die <b>Rechnung vom Kapitänstisch</b> eintippst und die Kurbel drehst.<br><br>– Brenner, Obersteward'); return ''; }},
+    {id:'kasse',r:[250,300,840,750],no:{englaender:'Die Kasse aufbrechen? Das gäbe einen Höllenlärm – und der Baron ist irgendwo an Bord.'},
      act(){ kasse(); return ''; },
      use:{kurbel(){ take('kurbel'); S.f.kurbel=1; sfx('unlock'); return 'Die Kurbel rastet mit einem satten Klack auf dem Vierkant ein. Jetzt fehlt nur noch der richtige Betrag.'; }}}
    ]},
   unter:{imgFor:f=>A(f.kurbelWeg?'unter_fluegel_leer.jpg':'unter_fluegel.jpg'),
-   ov:f=>[f.lit2&&!f.kurbelWeg?`<defs><radialGradient id="ufL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="700" cy="820" rx="260" ry="200" fill="url(#ufL)"/>`:'',''],
+   ov:f=>[f.lit2&&!f.kurbelWeg?`<defs><radialGradient id="ufL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="812" cy="745" rx="210" ry="130" fill="url(#ufL)"/>`:'',''],
    hot:[
     {id:'tiefe',r:[150,450,800,650],
      no:{kelle:'Die Kelle allein ist viel zu kurz. Du müsstest ganz unter den Flügel kriechen – zwischen Pedale und Kabel.',englaender:'Zu kurz. Die Kurbel liegt ganz hinten an der Wand.'},
