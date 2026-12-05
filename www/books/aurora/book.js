@@ -306,12 +306,12 @@ function karteSVG(){
  return `<g fill="none" stroke="#5a4a3a" stroke-width="2" opacity=".85">${g}</g><g font-family="Georgia,serif" font-size="30" font-weight="700" fill="#2a2a3a" text-anchor="middle">${L}</g>${coast}${cross}${storm}${rose}`;
 }
 // Windkompass (Nadel nach Südost, zittert) und Chronometer (01:00, Sekundenzeiger läuft)
-function instrSVG(kx,ky,kr,ux,uy,ur){
+function instrSVG(kx,ky,kr,ux,uy,ur,plate=true){
  return `<g transform="translate(${kx} ${ky})"><text y="${-kr*.72}" font-family="Georgia,serif" font-size="${kr*.2}" font-weight="700" fill="#2a1d10" text-anchor="middle">N</text>
   <g><animateTransform attributeName="transform" type="rotate" values="131;138;133;136;131" dur="2.6s" repeatCount="indefinite"/>
   <path d="M0 ${-kr*.62}L${kr*.07} 0 0 ${kr*.18}${-kr*.07} 0z" fill="#9a2a1a" stroke="#2a1d10" stroke-width="2"/><path d="M0 ${kr*.18}L${kr*.05} 0H${-kr*.05}z" fill="#2a1d10"/></g><circle r="${kr*.06}" fill="#c9a24a" stroke="#2a1d10" stroke-width="2"/></g>
-  <g transform="translate(${kx} ${ky+kr*1.18})"><rect x="${-kr*.42}" y="${-kr*.16}" width="${kr*.84}" height="${kr*.32}" rx="8" fill="#c9a24a" stroke="#6a4a1a" stroke-width="3"/>
-   <g fill="none" stroke="#2a1d10" stroke-width="4" stroke-linecap="round"><path d="M${-kr*.34} ${-kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0M${-kr*.34} ${kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0"/><path d="M${kr*.0} 0H${kr*.3}M${kr*.22} ${-kr*.07}L${kr*.3} 0 ${kr*.22} ${kr*.07}"/></g></g>
+  ${plate?'':'<!--'}<g transform="translate(${kx} ${ky+kr*1.45})"><rect x="${-kr*.42}" y="${-kr*.16}" width="${kr*.84}" height="${kr*.32}" rx="8" fill="#c9a24a" stroke="#6a4a1a" stroke-width="3"/>
+   <g fill="none" stroke="#2a1d10" stroke-width="4" stroke-linecap="round"><path d="M${-kr*.34} ${-kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0M${-kr*.34} ${kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0"/><path d="M${kr*.0} 0H${kr*.3}M${kr*.22} ${-kr*.07}L${kr*.3} 0 ${kr*.22} ${kr*.07}"/></g></g>${plate?'':'-->'}
   <g transform="translate(${ux} ${uy})" stroke="#1a1410" stroke-linecap="round"><path d="M0 0L${ur*.42*Math.sin(Math.PI/6)} ${-ur*.42*Math.cos(Math.PI/6)}" stroke-width="${ur*.06}"/><path d="M0 0V${-ur*.66}" stroke-width="${ur*.04}"/>
   <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/><path d="M0 ${ur*.12}V${-ur*.72}" stroke="#9a2a1a" stroke-width="${ur*.015}"/></g><circle r="${ur*.05}" fill="#c9a24a"/></g>`;
 }
@@ -346,51 +346,51 @@ const R3={
  views:[
   {id:'funk', name:'Das Funkgerät', img:A('funk.jpg'), fx:f=>f.funk?FX3_FUNK:null,
    hot:[
-    {id:'geraet',r:[200,420,700,420],zoom:'geraet',act:()=>''},
-    {id:'merkblatt',r:[80,180,240,260],act(){ S.f.merk=1; merkblatt(); return ''; }},
-    {id:'schublade',r:[380,930,330,170],zoom:'schublade',act:()=>''}
+    {id:'geraet',r:[190,500,800,400],zoom:'geraet',act:()=>''},
+    {id:'merkblatt',r:[140,240,265,265],act(){ S.f.merk=1; merkblatt(); return ''; }},
+    {id:'schublade',r:[520,905,390,150],zoom:'schublade',act:()=>''}
    ]},
-  {id:'instrumente', name:'Die Instrumentenwand', img:A('instrumente.jpg'), fx:[{type:'rain',clip:{c:[260,350,165]},n:30,angle:30},{type:'lightning',clip:{c:[260,350,165]},every:[7,13],room:.1},{type:'drops',clip:{c:[260,350,165]},n:12}],
+  {id:'instrumente', name:'Die Instrumentenwand', img:A('instrumente.jpg'), ov:f=>[instrSVG(639,444,85,864,444,90,false),''], fx:[{type:'rain',clip:{c:[256,340,155]},n:30,angle:30},{type:'lightning',clip:{c:[256,340,155]},every:[7,13],room:.1},{type:'drops',clip:{c:[256,340,155]},n:12}],
    hot:[
-    {id:'fenster3',r:[80,170,360,360],act:()=>'Ein rundes Fenster. Draußen tobt das Gewitter – und das Schiff treibt mitten hinein.'},
-    {id:'instr',r:[470,300,560,330],zoom:'instr',act:()=>''},
-    {id:'kartenschrank',r:[120,760,860,560],no:{englaender:'Da ist nichts zu schrauben. Du brauchst etwas, das Kabel durchkneift.'},
+    {id:'fenster3',r:[60,120,400,440],act:()=>'Ein rundes Fenster. Draußen tobt das Gewitter – und das Schiff treibt mitten hinein.'},
+    {id:'instr',r:[500,290,490,320],zoom:'instr',act:()=>''},
+    {id:'kartenschrank',r:[100,700,870,640],no:{englaender:'Da ist nichts zu schrauben. Du brauchst etwas, das Kabel durchkneift.'},
      act:()=>S.f.kabel?'Seekarten, Ersatzteile – und die Kabelrolle, von der du ein Stück abgekniffen hast.':'Flache Schubladen voller Seekarten. Ganz unten: Ersatzteile und eine Rolle <b>Kupferkabel</b>, fest auf einer Spule. Mit bloßen Händen bekommst du kein Stück ab.',
      use:{zange(){ if(S.f.kabel) return 'Du hast schon genug Kabel.'; S.f.kabel=1; give('kabel'); sfx('click'); return 'Knips! Du kneifst ein gutes Stück <b>Kabel</b> von der Rolle.'; }}}
    ]},
   {id:'kartentisch', name:'Der Kartentisch', img:A('kartentisch.jpg'), fx:[{type:'dust',clip:[200,200,700,600],n:22}],
-   hot:[{id:'ktisch',r:[80,620,920,600],zoom:'ktisch',act:()=>'Der Kartentisch des Navigators.'}]},
+   hot:[{id:'ktisch',r:[100,560,980,500],zoom:'ktisch',act:()=>'Der Kartentisch des Navigators.'}]},
   {id:'pritsche', name:'Die Pritsche', img:A('pritsche.jpg'),
    hot:[
-    {id:'vorhang',r:[150,250,600,950],act:()=>'Hinter dem Vorhang schnarcht <b>Funker Lenz</b>. Du rüttelst ihn sanft an der Schulter. Er murmelt nur „… noch ein Glas Bowle …“ und schläft weiter.'},
-    {id:'jacke',r:[780,300,260,600],act(){ if(S.f.schl) return 'Die Uniformjacke des Funkers. Die Taschen sind leer.'; S.f.schl=1; give('schluesselchen'); return 'Die Uniformjacke des Funkers. In der Brusttasche klimpert etwas: ein <b>kleiner Schlüssel</b>.'; }}
+    {id:'vorhang',r:[70,200,610,1060],act:()=>'Hinter dem Vorhang schnarcht <b>Funker Lenz</b>. Du rüttelst ihn sanft an der Schulter. Er murmelt nur „… noch ein Glas Bowle …“ und schläft weiter.'},
+    {id:'jacke',r:[720,280,280,560],act(){ if(S.f.schl) return 'Die Uniformjacke des Funkers. Die Taschen sind leer.'; S.f.schl=1; give('schluesselchen'); return 'Die Uniformjacke des Funkers. In der Brusttasche klimpert etwas: ein <b>kleiner Schlüssel</b>.'; }}
    ]}
  ],
  scenes:{
   geraet:{imgFor:f=>A(f.funk?'geraet_heil.jpg':'geraet_kaputt.jpg'), fx:f=>f.funk?FX3_GERAET:null,
    hot:[
-    {id:'kabelende',r:[600,300,350,400],
+    {id:'kabelende',r:[770,160,300,580],
      no:{kabel:'Die Enden sind noch isoliert – so fließt kein Strom. Das Kupfer muss blank sein.',zange:'Die Enden sind zu kurz, um sie zusammenzudrehen. Es fehlt ein Stück Kabel dazwischen.'},
      act:()=>S.f.funk?'Das neue Kabelstück hält. Das Gerät summt.':'Das Antennenkabel ist <b>glatt durchgeschnitten</b>! Zwischen den beiden Enden fehlt ein Stück. Das war kein Unfall.',
      use:{kabelAb(){ take('kabelAb'); S.f.funk=1; sfx('unlock'); flash(); return 'Du verdrillst die blanken Enden mit dem neuen Kabelstück. Ein Knistern – das Funkgerät <b>summt</b>! Zwischen den Messingkugeln der Funkenstrecke springt ein blauer Funke.'; }}},
-    {id:'taste',r:[300,950,450,300],act(){ morsetaste(); return ''; }}
+    {id:'taste',r:[140,960,780,350],act(){ morsetaste(); return ''; }}
    ]},
   schublade:{imgFor:f=>A(f.lade?'schublade_offen.jpg':'schublade_zu.jpg'),
-   hot:[{id:'lade',r:[150,400,800,700],no:{englaender:'Aufbrechen würde krachen. Und der Baron ist irgendwo an Bord.'},
+   hot:[{id:'lade',r:[80,600,920,520],no:{englaender:'Aufbrechen würde krachen. Und der Baron ist irgendwo an Bord.'},
     act:()=>S.f.lade?'Die Schublade ist leer bis auf ein paar Papierschnipsel.':'Eine verschlossene Werkzeugschublade mit einem kleinen Schloss.',
     use:{schluesselchen(){ take('schluesselchen'); S.f.lade=1; give('zange'); give('telegramm'); sfx('unlock'); return 'Der kleine Schlüssel passt! In der Schublade: eine <b>Zange</b> – und darunter ein <b>Telegramm-Durchschlag</b>. Du liest ihn und erstarrst.'; }}}]},
   ktisch:{img:A('kartentisch_nah.jpg'),
    hot:[
-    {id:'karte',r:[120,300,700,700],zoom:'karte',act:()=>''},
-    {id:'logbuch',r:[790,420,270,420],act(){ S.f.log=1; openPaperHTML('Das Logbuch','<i>Eintrag des Navigators:</i><br><br><b>22:00</b> – Position auf der Karte markiert. Beide Motorgondeln melden Ausfall! Wir treiben mit dem Wind – nach meiner Schätzung <b>ein Feld pro Stunde</b>. Windrichtung: siehe Windkompass.<br><br>Mir ist so seltsam müde … Falls jemand Hilfe rufen muss: <b>SOS</b> funken, dann <b>das Feld</b>, in dem wir sind.'); return ''; }},
-    {id:'besteck',r:[150,1050,750,250],act:()=>'Zirkel, Kursdreieck, ein angespitzter Bleistift. Der Navigator ist mitten in der Arbeit eingeschlafen.'}
+    {id:'karte',r:[60,370,750,560],zoom:'karte',act:()=>''},
+    {id:'logbuch',r:[800,440,286,360],act(){ S.f.log=1; openPaperHTML('Das Logbuch','<i>Eintrag des Navigators:</i><br><br><b>22:00</b> – Position auf der Karte markiert. Beide Motorgondeln melden Ausfall! Wir treiben mit dem Wind – nach meiner Schätzung <b>ein Feld pro Stunde</b>. Windrichtung: siehe Windkompass.<br><br>Mir ist so seltsam müde … Falls jemand Hilfe rufen muss: <b>SOS</b> funken, dann <b>das Feld</b>, in dem wir sind.'); return ''; }},
+    {id:'besteck',r:[100,910,980,200],act:()=>'Zirkel, Kursdreieck, ein angespitzter Bleistift. Der Navigator ist mitten in der Arbeit eingeschlafen.'}
    ]},
   karte:{img:A('karte_nah.jpg'), ov:f=>[karteSVG(),''],
    hot:[{id:'karte2',r:[100,250,900,950],act(){ S.f.karte3=1; return 'Die Seekarte mit Planquadraten. Mit Bleistift hat der Navigator ein <b>Kreuz</b> gemacht und die Uhrzeit danebengeschrieben. Und jemand hat eine Gewitterwolke eingezeichnet.'; }}]},
-  instr:{img:A('instrumente_nah.jpg'), ov:f=>[instrSVG(290,700,220,800,700,200),''],
+  instr:{img:A('instrumente_nah.jpg'), ov:f=>[instrSVG(324,687,172,762,687,176),''],
    hot:[
-    {id:'kompass',r:[60,470,460,460],act:()=>'Der <b>Windkompass</b>. Das Schild darunter zeigt: Der Pfeil geht vom Wind weg. Die Nadel zeigt also, <b>wohin</b> der Wind das Schiff treibt. Sie zittert, bleibt aber in derselben Richtung.'},
-    {id:'chrono',r:[590,490,420,420],act:()=>'Der Bordchronometer. Er tickt unbeirrt – die genaueste Uhr an Bord.'}
+    {id:'kompass',r:[140,500,370,370],act:()=>'Der <b>Windkompass</b>. Das Schild darunter zeigt: Der Pfeil geht vom Wind weg. Die Nadel zeigt also, <b>wohin</b> der Wind das Schiff treibt. Sie zittert, bleibt aber in derselben Richtung.'},
+    {id:'chrono',r:[575,500,370,370],act:()=>'Der Bordchronometer. Er tickt unbeirrt – die genaueste Uhr an Bord.'}
    ]}
  },
  hint(){ const f=S.f;
@@ -408,8 +408,8 @@ const R3={
  end:['Kapitel 3 geschafft','Hilfe weiß jetzt, wo ihr seid. Aber Hilfe kommt nicht vor dem Morgen.<br><br>Durch das Fenster siehst du, was der Funkspruch meinte: eine schwarze Wand aus Wolken, von Blitzen zerrissen. Ohne Motoren treibt die Aurora genau darauf zu.<br><br>Mama hat dir einmal gezeigt, wie man einen Motor weckt. Die hintere Motorgondel – über den Außensteg ist sie erreichbar.'],
  soon:'Kapitel 4: Der Maschinengondel-Steg – bald verfügbar'
 };
-const FX3_FUNK=[{type:'glint',x:560,y:520,r:10,phase:1}];
-const FX3_GERAET=[{type:'glint',x:420,y:360,r:14},{type:'glint',x:470,y:340,r:9,phase:2}];
+const FX3_FUNK=[{type:'glint',x:500,y:555,r:9,phase:1}];
+const FX3_GERAET=[{type:'glint',x:414,y:351,r:14},{type:'glint',x:440,y:340,r:9,phase:2}];
 
 return {
  id:'aurora',

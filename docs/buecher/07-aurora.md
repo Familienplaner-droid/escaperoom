@@ -252,6 +252,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   (01:00, Sekundenzeiger läuft) = SVG mit SMIL-Animation; Instrumente/Karte werden OHNE Nadel/Zeiger/Gitter gemalt.
   Spezial-UI Morsetaste (kurz/lang/Lücke, Senden; akzeptiert auch ohne Lücken). Telegramm (21:40, vor dem Ausfall um 22:00)
   ist Beweis 2. Playtest Kap. 1–3 fehlerfrei. Prompts im Chat geliefert.
+- 06.12.: alle Kap.-3-Bilder eingebaut, Klickflächen ausgemessen; Nadel/Zeiger auch an der Instrumentenwand im Raum (SVG).
+  Kap. 3 hat keine Platzhalter mehr. Nächster Schritt: Nutzer-Test, dann Kapitel 4 (Maschinengondel-Steg, Video Propeller).
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
