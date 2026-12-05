@@ -231,6 +231,14 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   nicht mehr ausführen (nur als Vorlage für spätere Kapitel).
 - 03.12. nachts: Nutzer-Rückmeldung „schwarzer Streifen zwischen den Wänden“ → Drehen neu gebaut: Wände hängen
   nahtlos aneinander und folgen beim Wischen dem Finger.
+- 05.12.: Kapitel 2 (Speisesalon) gebaut, mit Platzhaltern (`tools/aurora_platzhalter2.py` – legt nur fehlende Dateien an).
+  `tools/playtest_aurora.py` spielt Kap. 1 + 2 fehlerfrei durch. Engine: Nachbarwände/Nahszenen werden vorab geladen.
+  **Neu: Panorama-Verfahren** – pro Raum zwei 3:2-Bilder mit je zwei Wänden, `tools/panorama.py pano.png links.jpg rechts.jpg`
+  teilt sie in 1086 × 1448. Kap. 2: Panorama A = fenster|bar, Panorama B = eingang|fluegel (Ring fenster → bar → eingang → fluegel).
+  Spazierstock an der Garderobe ist ein Overlay (Icon `spazierstock.png`), damit die Wand keine Zustandsvarianten braucht.
+  Kap.-2-Bilder: fenster, bar, eingang, fluegel (aus Panoramen), tisch, tisch_ohne_kelle, bar_nah, bar_nah_kurbel,
+  bar_nah_offen, unter_fluegel, unter_fluegel_leer, ende2; Icons schlafpulver, kelle, spazierstock, kellenStock, kurbel,
+  dienstschluessel. Prompts im Chat geliefert. Danach Klickflächen neu ausmessen.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

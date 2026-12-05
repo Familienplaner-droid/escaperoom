@@ -26,7 +26,13 @@ const ITEMS={
  englaender:{n:'Engländer',i:'englaender.png',d:'Mamas Engländer – ein verstellbarer Schraubenschlüssel. In den Griff sind die Buchstaben J.F. geritzt.'},
  leine:{n:'Halteleine',i:'leine.png',d:'Eine lange, feste Leine, wie man sie beim Landen zum Festmachen braucht.'},
  haken:{n:'S-Haken',i:'haken.png',d:'Ein großer eiserner S-Haken. Daran hängt man schwere Gepäckstücke auf.'},
- leineHaken:{n:'Leine mit Haken',i:'leineHaken.png',d:'Die Halteleine, fest an den S-Haken geknotet. Damit kann man sich irgendwo einhaken – und hinabklettern.'}
+ leineHaken:{n:'Leine mit Haken',i:'leineHaken.png',d:'Die Halteleine, fest an den S-Haken geknotet. Damit kann man sich irgendwo einhaken – und hinabklettern.'},
+ schlafpulver:{n:'Schlafpulver',i:'schlafpulver.png',d:'Ein gefaltetes Papierbriefchen mit Resten von weißem Pulver. Es riecht bitter. Das hat der Baron in die Bowle gemischt – darum schläft die ganze Mannschaft. <b>Ein Beweis!</b>'},
+ kelle:{n:'Bowlenkelle',i:'kelle.png',d:'Eine silberne Bowlenkelle mit langem Stiel und tiefer Schöpfkelle.'},
+ spazierstock:{n:'Spazierstock',i:'spazierstock.png',d:'Der Spazierstock des Barons: schwarzes Holz, ein Silberknauf mit den Buchstaben v. A.'},
+ kellenStock:{n:'Stock mit Kelle',i:'kellenStock.png',d:'Der Spazierstock, die Bowlenkelle fest in den Griff geklemmt. Eine lange Schaufel – damit kommt man auch ganz nach hinten.'},
+ kurbel:{n:'Kurbel',i:'kurbel.png',d:'Eine Messingkurbel mit Holzgriff. Sie gehört an die Registrierkasse.'},
+ dienstschluessel:{n:'Dienstschlüssel',i:'dienstschluessel.png',d:'Ein großer Schlüssel mit einem Messinganhänger in Form eines Ankers. Er öffnet die Dienstür zum Mannschaftsgang.'}
 };
 
 /* ================= BAUPLAN (SVG, zählbar: 4 Motorgondeln, 12 Gaszellen) ================= */
@@ -147,10 +153,129 @@ const R1={
  endVideo:{pan:{layers:[{src:A('ende1.jpg'),depth:1}],from:[50,30,1.35],to:[50,70,1.05],dur:7},subs:[[.5,6.5,'Der Kiel-Laufgang: ein schmaler Steg zwischen Himmel und Meer.']]},
  endImg:A('ende1.jpg'),
  end:['Kapitel 1 geschafft','Du landest auf dem schmalen Steg. Über dir knattert die Hülle im Sturm, links und rechts nur gespannter Stoff – und darunter die Nacht über dem Meer.<br><br>Weiter vorn verschwindet ein Lichtschein Richtung Salon. Eine Stimme, kühl und zufrieden: <b>„Falk ist verstaut. Bis zum Morgen ist alles vorbei.“</b><br><br>Der Baron. Und er spricht von Mama.'],
- soon:'Kapitel 2: Der Speisesalon – bald verfügbar'
+ soon:''
 };
 // Westwand: Lampenlicht + kurzes Schimmern in der dunklen Ecke, wenn die Lampe ganz ausschwingt (Hinweis auf die Leine)
 const FX_WEST=[{...LAMP,x:520,y:-240,len:360,throw:120,drop:600,r:700,dark:.5},{type:'glint',x:960,y:1060,r:12,sync:'lamp',side:1,vis:()=>!S.f.leine}];
+
+/* ================= KAPITEL 2: DER SPEISESALON ================= */
+// Wände: zwei Panoramen (fenster|bar und eingang|fluegel), mit tools/panorama.py in je zwei Ansichten geteilt.
+const PICTO2={
+ suppe:'<path d="M5 18h30a15 11 0 0 1-30 0z"/><path d="M14 13c-2-3 2-4 0-7M20 13c-2-3 2-4 0-7M26 13c-2-3 2-4 0-7"/>',
+ fisch:'<path d="M4 20c6-8 18-8 24 0-6 8-18 8-24 0z"/><path d="M28 20l8-6v12z"/><circle cx="11" cy="18" r="1.4"/>',
+ braten:'<path d="M8 27c-4-9 4-19 14-17 8 2 11 10 8 16-3 5-15 7-22 1z"/><path d="M30 26l6 6M33 34l4-1-1-4"/>',
+ torte:'<path d="M6 30L34 30 34 20 6 12z"/><path d="M6 20l28 4"/><circle cx="14" cy="9" r="2"/>',
+ bowle:'<path d="M5 14h30c0 10-6 16-15 16S5 24 5 14z"/><path d="M13 30l-2 5h18l-2-5"/><path d="M26 6l-6 14"/>'
+};
+const pic2=k=>`<svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#3b2a10" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">${PICTO2[k]}</svg>`;
+const KARTE=[['suppe','Suppe',3],['fisch','Fisch',14],['braten','Braten',18],['torte','Torte',5],['bowle','Bowle (eine Schüssel für den ganzen Tisch)',21]];
+function speisekarte(){
+ openPaperHTML('Die Speisekarte','<div style="text-align:center;font-style:italic;margin-bottom:8px">Kapitänsdinner an Bord der Aurora</div>'+
+  KARTE.map(([k,n,p])=>`<div style="display:flex;align-items:center;gap:12px;border-bottom:1px dotted #8a6a3a;padding:5px 0">${pic2(k)}<span style="flex:1">${tr(n)}</span><b style="font:700 20px Georgia,serif">${p} M</b></div>`).join(''));
+}
+// Registrierkasse: je Spalte (Hunderter, Zehner, Einer) eine Taste drücken, dann die Kurbel drehen.
+// Rückmeldung erst beim Kurbeln – kein Erraten Stelle für Stelle.
+function kasse(){
+ if(!S.f.kurbel) return say('Eine prächtige Registrierkasse aus Messing. Drei Reihen Tasten mit Zahlen – aber an der Seite, wo die <b>Kurbel</b> sitzen sollte, ist nur ein leerer Vierkant.');
+ if(S.f.offen) return say('Die Lade ist offen und leer.');
+ const sel=[null,null,null], col=['100','10','1'];
+ const body=dialog('Die Registrierkasse','<div class="kasse">'+[0,1,2].map(c=>`<div class="kcol"><div class="khead">${col[c]}</div>${[9,8,7,6,5,4,3,2,1,0].map(n=>`<button class="kkey" data-c="${c}" data-n="${n}">${n}</button>`).join('')}</div>`).join('')+
+  '</div><button class="kcrank btn">'+tr('Kurbel drehen')+'</button>','Zurück');
+ body.querySelectorAll('.kkey').forEach(b=>b.onclick=()=>{ const c=+b.dataset.c; sel[c]=+b.dataset.n; sfx('click');
+  body.querySelectorAll(`.kkey[data-c="${c}"]`).forEach(x=>x.classList.toggle('on',x===b)); });
+ body.querySelector('.kcrank').onclick=()=>{
+  sfx('slide');
+  if(sel.join('')==='109'){ S.f.offen=1; closeDialog(); setTimeout(()=>{ tone(1568,.35,'sine',.08); tone(2093,.5,'sine',.06,.12); },300); give('dienstschluessel');
+   say('Rrrrt – <b>Kling!</b> Oben springen die Fähnchen auf <b>109 Mark</b>, die Lade schießt heraus. Darin: der <b>Dienstschlüssel</b> mit dem Ankeranhänger!'); render(); return; }
+  sel.fill(null); body.querySelectorAll('.kkey').forEach(x=>x.classList.remove('on'));
+  closeDialog(); say('Rrrrt – die Kasse rattert, die Fähnchen klappen zurück auf null. Die Lade bleibt zu. Das war nicht die Rechnung vom Kapitänstisch.');
+ };
+}
+const GUST={type:'gust',every:[16,26]};
+const WIN_CLIP={poly:[60,170,1026,170,1026,760,60,760]};
+const R2={
+ title:'Der Speisesalon', chapter:'Kapitel 2', introImg:A('fenster.jpg'),
+ intro:['Der Kiel-Laufgang endet an einer schmalen Wendeltreppe. Oben drückst du eine Klappe auf – und stehst mitten im Speisesalon der Aurora.','Kerzenförmige Lampen flackern, die Tische sind noch gedeckt. Niemand ist hier. Draußen vor den großen Fenstern zucken Blitze.','Da packt eine Böe das Schiff. Gläser klirren – und etwas fällt klappernd von der Bar und rollt quer über das Parkett, bis unter den Flügel.'],
+ keep:['notizbuch','stablampe','englaender'],
+ firstMsg:'Der Speisesalon. Irgendwo muss es weitergehen – zur Mannschaft, zum Kapitän, zu Mama.',
+ view:'bar', viewLoop:true,
+ combos:[{a:'kelle',b:'spazierstock',t:()=>{ take('kelle'); take('spazierstock'); give('kellenStock'); return 'Du klemmst den Stiel der Bowlenkelle fest in den Griff des Spazierstocks. Eine lange Schaufel: der <b>Stock mit Kelle</b>.'; }}],
+ comboNo:{'englaender+spazierstock':'Den Silberknauf abschrauben? Er sitzt bombenfest. Und du brauchst den Stock lang, nicht kurz.','kelle+stablampe':'Licht in der Kelle? Hübsch – aber nicht hilfreich.','englaender+kelle':'Die Kelle ist aus einem Stück. Da gibt es nichts zu schrauben.','schlafpulver+stablampe':'Im Licht glitzern die Pulverkrümel. Ganz klar: Schlafpulver.'},
+ noUse:(i,id)=>i==='schlafpulver'?'Das Briefchen ist ein Beweis. Das hebst du gut auf.':i==='notizbuch'?'Dein Notizbuch hilft dir beim Nachdenken – nicht beim Anfassen.':'',
+ views:[
+  {id:'fenster', name:'Die Fensterfront', img:A('fenster.jpg'), fx:[{type:'clouds',clip:WIN_CLIP,speed:50,color:'110,125,160',alpha:.28},{type:'lightning',clip:WIN_CLIP,every:[6,12],room:.12},{type:'rain',clip:WIN_CLIP,n:50,angle:25},GUST],
+   hot:[
+    {id:'fenster',r:[60,170,966,590],act:()=>'Riesige, schräge Fenster. Dahinter nur Wolkenfetzen, Regen und Blitze. Kein Licht unten, keine Küste – nur das schwarze Meer.'},
+    {id:'tisch',r:[220,840,650,430],zoom:'tisch',act:()=>'Der Kapitänstisch, noch gedeckt.'}
+   ]},
+  {id:'bar', name:'Die Bar', img:A('bar.jpg'), fx:[GUST,{type:'dust',clip:[100,150,900,700],n:24}],
+   hot:[
+    {id:'regal',r:[60,170,966,450],act:()=>'Flaschen in allen Farben. Bei jeder Böe klirren sie leise gegeneinander – zum Glück sind sie festgezurrt.'},
+    {id:'tresen',r:[420,600,560,420],zoom:'barnah',act:()=>''}
+   ]},
+  {id:'eingang', name:'Der Eingang', img:A('eingang.jpg'),
+   ov:f=>[f.stock?'':`<image href="${A('spazierstock.png')}" x="150" y="700" width="260" height="260" transform="rotate(18 280 830)"/>`,''],
+   fx:[GUST],
+   hot:[
+    {id:'garderobe',r:[50,360,330,870],act(){ if(S.f.stock) return 'Die Garderobe. Ein Zylinder, ein Damenhut mit Federn – die Mäntel sind mit ihren Besitzern in die Kabinen gegangen.'; S.f.stock=1; give('spazierstock'); return 'An der Garderobe lehnt ein schwarzer <b>Spazierstock</b> mit Silberknauf – v. A. Der Baron hat ihn nach dem Dinner vergessen. Du nimmst ihn mit.'; }},
+    {id:'staender',r:[410,580,200,580],act(){ S.f.karte=1; speisekarte(); return ''; }},
+    {id:'dienstuer',r:[670,290,330,870],no:{englaender:'Die Tür ist aus Eiche und hat ein Sicherheitsschloss. Da hilft kein Engländer.',stablampe:'Im Licht siehst du einen kleinen Messinganker über dem Schlüsselloch.'},
+     act:()=>'Die <b>Dienstür</b> zum Mannschaftsgang. Verschlossen. Über dem Schlüsselloch ist ein kleiner Messinganker eingelassen.',
+     use:{dienstschluessel(){ take('dienstschluessel'); sfx('unlock'); setTimeout(win,1800); return 'Der Schlüssel passt. Klack – die Dienstür schwingt auf. Dahinter ein schmaler Gang, ganz am Ende brennt Licht.'; }}}
+   ]},
+  {id:'fluegel', name:'Der Flügel', img:A('fluegel.jpg'), fx:[GUST],
+   hot:[
+    {id:'fluegel',r:[160,580,760,440],act(){ [523,659,784,1047].forEach((n,i)=>tone(n,.9,'triangle',.05,i*.12)); return 'Du schlägst einen Akkord an. Er klingt viel zu laut im leeren Salon. Schnell lässt du die Tasten wieder los.'; }},
+    {id:'unterfluegel',r:[250,1020,580,280],zoom:'unter',act:()=>''}
+   ]}
+ ],
+ scenes:{
+  tisch:{imgFor:f=>A(f.kelle?'tisch_ohne_kelle.jpg':'tisch.jpg'),
+   hot:[
+    {id:'p_kapitaen',r:[380,240,330,300],act:()=>'Neben dem Gedeck liegt die <b>Schirmmütze des Kapitäns</b>. Sein Platz: ein leerer Suppenteller, ein Teller mit Fischgräten und ein Tortenteller voller Krümel.'},
+    {id:'p_baron',r:[720,560,330,330],act(){ if(S.f.pulver) return 'Der Platz des Barons: ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Und sein vergessenes Monokel.'; S.f.pulver=1; give('schlafpulver'); return 'Ein vergessenes <b>Monokel</b> – der Platz des Barons. Ein leerer Suppenteller, ein Teller mit Bratensoße, ein Tortenteller. Unter der Serviette knistert etwas: ein Papierbriefchen mit weißem Pulver. <b>Schlafpulver!</b> Darum schlafen alle so tief.'; }},
+    {id:'p_mama',r:[380,940,330,320],act:()=>'<b>Mamas Rechenschieber!</b> Sie hat nur Fisch gegessen, und auch den nur halb – als wäre sie früh aufgesprungen. Auf ihre Serviette hat sie mit Bleistift die Aurora gezeichnet: ein Pfeil zum Gasraum und ein dickes Ausrufezeichen.'},
+    {id:'p_funker',r:[36,560,330,330],act:()=>'Über der Stuhllehne hängen die <b>Kopfhörer des Funkers</b>. Ein leerer Suppenteller, ein Teller mit Bratensoße und ein Tortenteller.'},
+    {id:'bowle',r:[420,590,250,260],act(){ if(S.f.kelle) return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter.'; S.f.kelle=1; give('kelle'); return 'Die Bowleschüssel – eine für den ganzen Tisch, fast leer. Es riecht süß und ein bisschen bitter. Du nimmst die silberne <b>Bowlenkelle</b> mit.'; }}
+   ]},
+  barnah:{imgFor:f=>A(f.offen?'bar_nah_offen.jpg':f.kurbel?'bar_nah_kurbel.jpg':'bar_nah.jpg'),
+   hot:[
+    {id:'zettel',r:[40,280,260,330],act(){ openPaperHTML('Ein Zettel an der Bar','An den Nachtsteward:<br><br>Der Schlüssel zur Dienstür liegt heute in der Kasse. Die Lade öffnet sich erst, wenn du die <b>Rechnung vom Kapitänstisch</b> eintippst und die Kurbel drehst.<br><br>– Brenner, Obersteward'); return ''; }},
+    {id:'kasse',r:[300,500,500,520],no:{englaender:'Die Kasse aufbrechen? Das gäbe einen Höllenlärm – und der Baron ist irgendwo an Bord.'},
+     act(){ kasse(); return ''; },
+     use:{kurbel(){ take('kurbel'); S.f.kurbel=1; sfx('unlock'); return 'Die Kurbel rastet mit einem satten Klack auf dem Vierkant ein. Jetzt fehlt nur noch der richtige Betrag.'; }}}
+   ]},
+  unter:{imgFor:f=>A(f.kurbelWeg?'unter_fluegel_leer.jpg':'unter_fluegel.jpg'),
+   ov:f=>[f.lit2&&!f.kurbelWeg?`<defs><radialGradient id="ufL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient></defs><ellipse cx="700" cy="820" rx="260" ry="200" fill="url(#ufL)"/>`:'',''],
+   hot:[
+    {id:'tiefe',r:[150,450,800,650],
+     no:{kelle:'Die Kelle allein ist viel zu kurz. Du müsstest ganz unter den Flügel kriechen – zwischen Pedale und Kabel.',englaender:'Zu kurz. Die Kurbel liegt ganz hinten an der Wand.'},
+     act:()=>S.f.kurbelWeg?'Nur noch Staub und ein verlorener Manschettenknopf.':S.f.lit2?'Ganz hinten an der Wand, zwischen Staubflocken: die <b>Kurbel</b>. Viel zu weit weg für deinen Arm.':'Unter dem Flügel ist es <b>stockdunkel</b>. Irgendwo dahinten muss die Kurbel liegen.',
+     use:{
+      stablampe(){ S.f.lit2=1; return 'Der Lichtkegel tastet über das Parkett … da! Ganz hinten an der Wand liegt die <b>Kurbel</b>. Viel zu weit weg für deinen Arm.'; },
+      spazierstock(){ if(!S.f.lit2) return 'Du stocherst blind im Dunkeln. Erst einmal sehen, wo die Kurbel überhaupt liegt.'; return 'Du stupst die Kurbel mit dem Stock an – sie rollt nur noch weiter nach hinten. Damit kannst du sie nicht greifen. Du bräuchtest eine Art Schaufel.'; },
+      kellenStock(){ if(!S.f.lit2) return 'Du stocherst blind im Dunkeln. Erst einmal sehen, wo die Kurbel überhaupt liegt.'; S.f.kurbelWeg=1; give('kurbel'); return 'Du schiebst die Kelle unter die Kurbel, hebst sie vorsichtig an … und ziehst sie heraus. Du hast die <b>Kurbel</b>!'; }
+     }}
+   ]}
+ },
+ hint(){ const f=S.f;
+  if(!f.kurbel&&!has('kurbel')){
+   if(!f.lit2) return ['Etwas ist vorhin unter den Flügel gerollt.','Unter dem Flügel ist es dunkel. Du hast Licht dabei.','Sieh dir den Platz unter dem Flügel aus der Nähe an und benutze dort die Stablampe.'];
+   if(!has('kellenStock')){
+    if(!f.stock) return ['Für die Kurbel brauchst du etwas Langes.','An der Garderobe beim Eingang lehnt etwas Langes.','Nimm den Spazierstock von der Garderobe.'];
+    if(!f.kelle) return ['Ein Stock allein schubst die Kurbel nur weg. Du brauchst etwas zum Schaufeln.','Auf dem Kapitänstisch steht eine Bowle.','Nimm die Bowlenkelle vom Kapitänstisch und kombiniere sie mit dem Spazierstock.'];
+    return ['Stock und Kelle gehören zusammen.','Kombiniere Spazierstock und Bowlenkelle im Inventar.'];
+   }
+   return ['Jetzt erreichst du die Kurbel.','Benutze den Stock mit Kelle unter dem Flügel.'];
+  }
+  if(!f.kurbel) return ['Wohin gehört die Kurbel?','Benutze die Kurbel an der Registrierkasse an der Bar.'];
+  if(!f.offen) return ['Lies den Zettel an der Bar. Welche Rechnung brauchst du?','Die Preise stehen auf der Speisekarte am Eingang. Was gegessen wurde, siehst du an den vier Plätzen am Kapitänstisch – vergiss die Bowle nicht.','Suppe 3×3, Fisch 2×14, Braten 2×18, Torte 3×5, eine Bowle 21: zusammen 109. Tippe 1 – 0 – 9 und dreh die Kurbel.'];
+  return ['Du hast den Dienstschlüssel.','Benutze ihn an der Dienstür beim Eingang.']; },
+ endVideo:{pan:{layers:[{src:A('ende2.jpg'),depth:1}],from:[50,60,1.05],to:[50,45,1.4],dur:7},subs:[[.5,6.5,'Der Mannschaftsgang. Ganz am Ende: die Funkstation.']]},
+ endImg:A('ende2.jpg'),
+ end:['Kapitel 2 geschafft','Du schleichst den schmalen Gang entlang. Hinter einer Tür schnarcht jemand – die Mannschaft schläft tief und fest.<br><br>Am Ende des Gangs steht eine Tür halb offen: die <b>Funkstation</b>. Über dem Funkgerät brennt eine kleine Lampe. Der Funker liegt schlafend auf seiner Pritsche.<br><br>Und das dicke Antennenkabel, das aus dem Gerät führt … ist <b>durchgeschnitten</b>.'],
+ soon:'Kapitel 3: Funkstation und Kartenkammer – bald verfügbar'
+};
 
 return {
  id:'aurora',
@@ -162,7 +287,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1],
+ rooms:[R1,R2],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

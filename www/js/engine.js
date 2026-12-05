@@ -61,6 +61,14 @@ const ovOf = s => s.ov ? s.ov(S.f) : ['', ''];
 const fxOf = s => typeof s.fx === 'function' ? s.fx(S.f) : s.fx;
 let curImg = '';
 const imgOf = r => r.imgFor ? r.imgFor(S.f) : r.img;
+// Spezialbücher: Bilder aller Wände und Nahszenen (im aktuellen Zustand) vorab laden und dekodieren,
+// damit beim Wischen und Zoomen nichts nachlädt.
+const pre = new Map();
+function preload() {
+  const r = room(), list = [...(r.views || []), ...Object.values(r.scenes || {})];
+  for (const s of list) { const src = imgOf(s); if (!src || pre.has(src)) continue;
+    const i = new Image(); i.decoding = 'async'; i.src = src; pre.set(src, i); if (i.decode) i.decode().catch(() => {}); }
+}
 function loadRoom() {
   const r = room(), s = surf(); curImg = imgOf(s);
   $('roomImg').src = curImg; $('roomTitle').textContent = tr(r.title);
@@ -74,7 +82,7 @@ function render() {
   const [a, b] = ovOf(r); ov.innerHTML = a; ov2.innerHTML = b;
   cutsEl.querySelectorAll('.cut').forEach(el => el.classList.toggle('on', !!cs[el.dataset.k].on(S.f)));
   if (book.afterRender) book.afterRender();
-  setFx(fxCv, sceneEl, fxOf(r), W, H); renderNav();
+  setFx(fxCv, sceneEl, fxOf(r), W, H); renderNav(); if (room().views || room().scenes) setTimeout(preload, 50);
   hs.innerHTML = hotOf(r).filter(h => !h.vis || h.vis()).map(h => `<button class="h" data-id="${h.id}" aria-label="${h.id}" style="left:${h.r[0] / W * 100}%;top:${h.r[1] / H * 100}%;width:${h.r[2] / W * 100}%;height:${h.r[3] / H * 100}%"></button>`).join('');
   save();
 }
