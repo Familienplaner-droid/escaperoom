@@ -32,7 +32,13 @@ const ITEMS={
  spazierstock:{n:'Spazierstock',i:'spazierstock.png',d:'Der Spazierstock des Barons: schwarzes Holz, ein Silberknauf mit den Buchstaben v. A.'},
  kellenStock:{n:'Stock mit Kelle',i:'kellenStock.png',d:'Der Spazierstock, die Bowlenkelle fest in den Griff geklemmt. Eine lange Schaufel – damit kommt man auch ganz nach hinten.'},
  kurbel:{n:'Kurbel',i:'kurbel.png',d:'Eine Messingkurbel mit Holzgriff. Sie gehört an die Registrierkasse.'},
- dienstschluessel:{n:'Dienstschlüssel',i:'dienstschluessel.png',d:'Ein großer Schlüssel mit einem Messinganhänger in Form eines Ankers. Er öffnet die Dienstür zum Mannschaftsgang.'}
+ dienstschluessel:{n:'Dienstschlüssel',i:'dienstschluessel.png',d:'Ein großer Schlüssel mit einem Messinganhänger in Form eines Ankers. Er öffnet die Dienstür zum Mannschaftsgang.'},
+ schluesselchen:{n:'Kleiner Schlüssel',i:'schluesselchen.png',d:'Ein kleiner Messingschlüssel aus der Jacke des Funkers.'},
+ zange:{n:'Zange',i:'zange.png',d:'Eine Kneifzange mit roten Griffen. Sie kneift Draht durch und zieht Isolierung ab.'},
+ telegramm:{n:'Telegramm',i:'telegramm.png',paper:['Telegramm-Durchschlag','<div style="font-family:monospace;font-size:15px;line-height:1.5">AN: REEDEREI AURORA, HAMBURG<br>VON: BARON VON AHLEN, AN BORD<br>ZEIT: 21:40<br><br>MOTOREN DEFEKT = SCHIFF IN GEFAHR = SCHULD TRAEGT ALLEIN KONSTRUKTEURIN JOHANNA FALK = FEHLER IN IHREM ENTWURF = VERSICHERUNG BITTE SOFORT VERSTAENDIGEN =</div><br><i>21:40? Da waren die Motoren noch in Ordnung! Der Baron hat das abgeschickt, <b>bevor</b> sie ausfielen. Er wusste es vorher – und er will Mama die Schuld geben. Ein Beweis!</i>']},
+ kabel:{n:'Kabel',i:'kabel.png',d:'Ein Stück Kupferkabel mit dicker Gummi-Isolierung.'},
+ kabelAb:{n:'Abisoliertes Kabel',i:'kabelAb.png',d:'Das Kabelstück, an beiden Enden blank. Jetzt kann Strom hindurchfließen.'},
+ funkspruch:{n:'Funkspruch',i:'funkspruch.png',paper:['Der Funkspruch','<i>Mitgeschrieben in deinem krakeligen Bleistift:</i><br><br><b>„Verstanden. Gewitterfront reicht bis 900 m. Landeplatz liegt auf Kurs 70.“</b>']}
 };
 
 /* ================= BAUPLAN (SVG, zählbar: 4 Motorgondeln, 12 Gaszellen) ================= */
@@ -274,8 +280,136 @@ const R2={
  endVideo:{pan:{layers:[{src:A('ende2.jpg'),depth:1}],from:[50,60,1.05],to:[50,45,1.4],dur:7},subs:[[.5,6.5,'Der Mannschaftsgang. Ganz am Ende: die Funkstation.']]},
  endImg:A('ende2.jpg'),
  end:['Kapitel 2 geschafft','Du schleichst den schmalen Gang entlang. Hinter einer Tür schnarcht jemand – die Mannschaft schläft tief und fest.<br><br>Am Ende des Gangs steht eine Tür halb offen: die <b>Funkstation</b>. Über dem Funkgerät brennt eine kleine Lampe. Der Funker liegt schlafend auf seiner Pritsche.<br><br>Und das dicke Antennenkabel, das aus dem Gerät führt … ist <b>durchgeschnitten</b>.'],
- soon:'Kapitel 3: Funkstation und Kartenkammer – bald verfügbar'
+ soon:''
 };
+
+/* ================= KAPITEL 3: FUNKSTATION UND KARTENKAMMER ================= */
+// Wände: Panorama A = funk|instrumente, Panorama B = kartentisch|pritsche (Ring funk → instrumente → kartentisch → pritsche)
+const MORSE={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..',1:'.----',2:'..---',3:'...--',4:'....-',5:'.....',6:'-....',7:'--...',8:'---..',9:'----.',0:'-----'};
+const mz=c=>c.replace(/\./g,'•').replace(/-/g,'—');
+function merkblatt(){
+ openPaperHTML('Merkblatt am Funkgerät','<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px 8px;font:600 14px Georgia,serif;letter-spacing:1px">'+
+  [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890'].map(k=>`<div style="white-space:nowrap"><b style="display:inline-block;width:18px">${k}</b>${mz(MORSE[k])}</div>`).join('')+'</div>');
+}
+// Karte: Gitter A–H × 1–8, Kreuz „22:00“ in C3, Gewitterwolke in G7, Windrose (nur N)
+function karteSVG(){
+ const x0=150,y0=330,c=98; let g='';
+ for(let i=0;i<=8;i++) g+=`<path d="M${x0+i*c} ${y0}V${y0+8*c}M${x0} ${y0+i*c}H${x0+8*c}"/>`;
+ const L='ABCDEFGH'.split('').map((l,i)=>`<text x="${x0+i*c+c/2}" y="${y0-16}">${l}</text>`).join('')+[...Array(8)].map((_,i)=>`<text x="${x0-26}" y="${y0+i*c+c/2+9}">${i+1}</text>`).join('');
+ const cx=x0+2*c+c/2, cy=y0+2*c+c/2;
+ const cross=`<g stroke="#2a2a3a" stroke-width="4"><path d="M${cx-16} ${cy-16}l32 32M${cx+16} ${cy-16}l-32 32"/></g><text x="${cx+30}" y="${cy-20}" font-size="34" font-style="italic" font-weight="700" fill="#2a2a3a" stroke="none" text-anchor="start">22:00</text>`;
+ const sx=x0+6*c+c/2, sy=y0+6*c+c/2;
+ const storm=`<g stroke="#3a3a55" stroke-width="3" fill="none"><path d="M${sx-30} ${sy}a14 14 0 0 1 8-24a18 18 0 0 1 34-4a14 14 0 0 1 18 28z"/><path d="M${sx} ${sy+4}l-8 16h10l-6 16" stroke-width="3.5"/></g>`;
+ const rx=x0+8*c-60, ry=y0+8*c+70;
+ const rose=`<g transform="translate(${rx} ${ry})" stroke="#2a2a3a" stroke-width="2.5"><path d="M0-40L9 0 0 40-9 0z" fill="#2a2a3a"/><path d="M-40 0L0 9 40 0 0-9z" fill="none"/><text y="-50" font-size="26" stroke="none" fill="#2a2a3a">N</text></g>`;
+ const coast=`<path d="M${x0+8} ${y0+40}c40 60 10 110 50 160s-10 120 30 170 0 100 20 150" stroke="#6a5a3a" stroke-width="3" opacity=".6"/>`;
+ return `<g fill="none" stroke="#5a4a3a" stroke-width="2" opacity=".85">${g}</g><g font-family="Georgia,serif" font-size="30" font-weight="700" fill="#2a2a3a" text-anchor="middle">${L}</g>${coast}${cross}${storm}${rose}`;
+}
+// Windkompass (Nadel nach Südost, zittert) und Chronometer (01:00, Sekundenzeiger läuft)
+function instrSVG(kx,ky,kr,ux,uy,ur){
+ return `<g transform="translate(${kx} ${ky})"><text y="${-kr*.72}" font-family="Georgia,serif" font-size="${kr*.2}" font-weight="700" fill="#2a1d10" text-anchor="middle">N</text>
+  <g><animateTransform attributeName="transform" type="rotate" values="131;138;133;136;131" dur="2.6s" repeatCount="indefinite"/>
+  <path d="M0 ${-kr*.62}L${kr*.07} 0 0 ${kr*.18}${-kr*.07} 0z" fill="#9a2a1a" stroke="#2a1d10" stroke-width="2"/><path d="M0 ${kr*.18}L${kr*.05} 0H${-kr*.05}z" fill="#2a1d10"/></g><circle r="${kr*.06}" fill="#c9a24a" stroke="#2a1d10" stroke-width="2"/></g>
+  <g transform="translate(${kx} ${ky+kr*1.18})"><rect x="${-kr*.42}" y="${-kr*.16}" width="${kr*.84}" height="${kr*.32}" rx="8" fill="#c9a24a" stroke="#6a4a1a" stroke-width="3"/>
+   <g fill="none" stroke="#2a1d10" stroke-width="4" stroke-linecap="round"><path d="M${-kr*.34} ${-kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0M${-kr*.34} ${kr*.06}q${kr*.06} ${-kr*.06} ${kr*.12} 0t${kr*.12} 0"/><path d="M${kr*.0} 0H${kr*.3}M${kr*.22} ${-kr*.07}L${kr*.3} 0 ${kr*.22} ${kr*.07}"/></g></g>
+  <g transform="translate(${ux} ${uy})" stroke="#1a1410" stroke-linecap="round"><path d="M0 0L${ur*.42*Math.sin(Math.PI/6)} ${-ur*.42*Math.cos(Math.PI/6)}" stroke-width="${ur*.06}"/><path d="M0 0V${-ur*.66}" stroke-width="${ur*.04}"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/><path d="M0 ${ur*.12}V${-ur*.72}" stroke="#9a2a1a" stroke-width="${ur*.015}"/></g><circle r="${ur*.05}" fill="#c9a24a"/></g>`;
+}
+// Morsetaste: Signale eingeben, Lücke zwischen Buchstaben, dann senden. Rückmeldung erst beim Senden.
+function morsetaste(){
+ if(!S.f.funk) return say('Du drückst die Morsetaste. Sie klickt – aber das Gerät bleibt stumm. Ohne Antenne geht kein Funkspruch hinaus.');
+ if(S.f.sent) return say('Der Notruf ist hinaus. Jetzt heißt es: handeln.');
+ let seq=[];
+ const body=dialog('Die Morsetaste','<div class="mdisp" id="mDisp">&nbsp;</div><div class="mkeys"><button class="btn mk" data-k=".">• '+tr('kurz')+'</button><button class="btn mk" data-k="-">— '+tr('lang')+'</button><button class="btn mk" data-k="/">'+tr('Lücke')+'</button><button class="btn mk" data-k="<">⌫</button></div><button class="btn pri msend">'+tr('Senden')+'</button>','Zurück');
+ const disp=body.querySelector('#mDisp'), show=()=>{ disp.textContent=seq.length?seq.map(k=>k==='/'?'  /  ':mz(k)).join(''):' '; };
+ body.querySelectorAll('.mk').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(k==='<') seq.pop(); else { seq.push(k); if(k!=='/') tone(k==='.'?700:700,k==='.'?.09:.27,'square',.05); } show(); });
+ body.querySelector('.msend').onclick=()=>{
+  const str=seq.join(''), want=['S','O','S','F','6'].map(l=>MORSE[l]);
+  const words=str.split('/').filter(Boolean), ok=words.join('|')===want.join('|')||str.replace(/\//g,'')===want.join('');
+  closeDialog();
+  if(!ok){ sfx('slide'); return say('Funken knistern, dein Funkspruch geht hinaus … aber niemand antwortet. Nur Rauschen. Stimmt deine Nachricht?'); }
+  S.f.sent=1; render();
+  say('Du funkst: <b>SOS – F6</b>. Stille. Dann piept es zurück – kurz, lang, kurz … Du schreibst mit:');
+  [0,1,2,3,4,5].forEach(i=>tone(i%2?700:700,i%3?.09:.27,'square',.04,.4+i*.35));
+  setTimeout(()=>{ give('funkspruch'); flash(); say('<b>„Verstanden. Gewitterfront reicht bis 900 m. Landeplatz liegt auf Kurs 70.“</b> Du hast den Funkspruch notiert.'); setTimeout(win,3500); },2800);
+ };
+}
+const R3={
+ title:'Funkstation und Kartenkammer', chapter:'Kapitel 3', introImg:A('ende2.jpg'),
+ intro:['Leise schiebst du die Tür der Funkstation auf. Über dem Funkgerät brennt eine kleine Lampe, hinter einem Vorhang schnarcht jemand.','Daneben liegt die Kartenkammer – hier wird der Kurs der Aurora berechnet. Auf dem Kartentisch ist alles stehen und liegen geblieben.','Du weißt, was zu tun ist: Hilfe rufen. Und dafür musst du wissen, wo ihr gerade seid.'],
+ keep:['notizbuch','stablampe','englaender','schlafpulver'],
+ firstMsg:'Die Funkstation. Das Funkgerät ist die einzige Verbindung zur Welt da unten.',
+ view:'funk', viewLoop:true,
+ combos:[{a:'kabel',b:'zange',t:()=>{ take('kabel'); give('kabelAb'); return 'Du ziehst mit der Zange an beiden Enden die Isolierung ab. Blankes Kupfer glänzt: ein <b>abisoliertes Kabel</b>.'; }}],
+ comboNo:{'englaender+zange':'Zwei Werkzeuge – aber keins davon ist kaputt.','stablampe+zange':'Die Stablampe funktioniert bestens.','kabel+stablampe':'Im Licht siehst du: Das Kabel ist mit dicker Gummi-Isolierung ummantelt.','englaender+kabel':'Mit dem Engländer bekommst du die Isolierung nicht ab. Du brauchst etwas, das zwickt.'},
+ noUse:(i,id)=>i==='telegramm'||i==='schlafpulver'?'Das ist ein Beweis gegen den Baron. Das hebst du gut auf.':i==='notizbuch'?'Dein Notizbuch hilft dir beim Nachdenken – nicht beim Anfassen.':i==='funkspruch'?'Den Funkspruch brauchst du später.':'',
+ views:[
+  {id:'funk', name:'Das Funkgerät', img:A('funk.jpg'), fx:f=>f.funk?FX3_FUNK:null,
+   hot:[
+    {id:'geraet',r:[200,420,700,420],zoom:'geraet',act:()=>''},
+    {id:'merkblatt',r:[80,180,240,260],act(){ S.f.merk=1; merkblatt(); return ''; }},
+    {id:'schublade',r:[380,930,330,170],zoom:'schublade',act:()=>''}
+   ]},
+  {id:'instrumente', name:'Die Instrumentenwand', img:A('instrumente.jpg'), fx:[{type:'rain',clip:{c:[260,350,165]},n:30,angle:30},{type:'lightning',clip:{c:[260,350,165]},every:[7,13],room:.1},{type:'drops',clip:{c:[260,350,165]},n:12}],
+   hot:[
+    {id:'fenster3',r:[80,170,360,360],act:()=>'Ein rundes Fenster. Draußen tobt das Gewitter – und das Schiff treibt mitten hinein.'},
+    {id:'instr',r:[470,300,560,330],zoom:'instr',act:()=>''},
+    {id:'kartenschrank',r:[120,760,860,560],no:{englaender:'Da ist nichts zu schrauben. Du brauchst etwas, das Kabel durchkneift.'},
+     act:()=>S.f.kabel?'Seekarten, Ersatzteile – und die Kabelrolle, von der du ein Stück abgekniffen hast.':'Flache Schubladen voller Seekarten. Ganz unten: Ersatzteile und eine Rolle <b>Kupferkabel</b>, fest auf einer Spule. Mit bloßen Händen bekommst du kein Stück ab.',
+     use:{zange(){ if(S.f.kabel) return 'Du hast schon genug Kabel.'; S.f.kabel=1; give('kabel'); sfx('click'); return 'Knips! Du kneifst ein gutes Stück <b>Kabel</b> von der Rolle.'; }}}
+   ]},
+  {id:'kartentisch', name:'Der Kartentisch', img:A('kartentisch.jpg'), fx:[{type:'dust',clip:[200,200,700,600],n:22}],
+   hot:[{id:'ktisch',r:[80,620,920,600],zoom:'ktisch',act:()=>'Der Kartentisch des Navigators.'}]},
+  {id:'pritsche', name:'Die Pritsche', img:A('pritsche.jpg'),
+   hot:[
+    {id:'vorhang',r:[150,250,600,950],act:()=>'Hinter dem Vorhang schnarcht <b>Funker Lenz</b>. Du rüttelst ihn sanft an der Schulter. Er murmelt nur „… noch ein Glas Bowle …“ und schläft weiter.'},
+    {id:'jacke',r:[780,300,260,600],act(){ if(S.f.schl) return 'Die Uniformjacke des Funkers. Die Taschen sind leer.'; S.f.schl=1; give('schluesselchen'); return 'Die Uniformjacke des Funkers. In der Brusttasche klimpert etwas: ein <b>kleiner Schlüssel</b>.'; }}
+   ]}
+ ],
+ scenes:{
+  geraet:{imgFor:f=>A(f.funk?'geraet_heil.jpg':'geraet_kaputt.jpg'), fx:f=>f.funk?FX3_GERAET:null,
+   hot:[
+    {id:'kabelende',r:[600,300,350,400],
+     no:{kabel:'Die Enden sind noch isoliert – so fließt kein Strom. Das Kupfer muss blank sein.',zange:'Die Enden sind zu kurz, um sie zusammenzudrehen. Es fehlt ein Stück Kabel dazwischen.'},
+     act:()=>S.f.funk?'Das neue Kabelstück hält. Das Gerät summt.':'Das Antennenkabel ist <b>glatt durchgeschnitten</b>! Zwischen den beiden Enden fehlt ein Stück. Das war kein Unfall.',
+     use:{kabelAb(){ take('kabelAb'); S.f.funk=1; sfx('unlock'); flash(); return 'Du verdrillst die blanken Enden mit dem neuen Kabelstück. Ein Knistern – das Funkgerät <b>summt</b>! Zwischen den Messingkugeln der Funkenstrecke springt ein blauer Funke.'; }}},
+    {id:'taste',r:[300,950,450,300],act(){ morsetaste(); return ''; }}
+   ]},
+  schublade:{imgFor:f=>A(f.lade?'schublade_offen.jpg':'schublade_zu.jpg'),
+   hot:[{id:'lade',r:[150,400,800,700],no:{englaender:'Aufbrechen würde krachen. Und der Baron ist irgendwo an Bord.'},
+    act:()=>S.f.lade?'Die Schublade ist leer bis auf ein paar Papierschnipsel.':'Eine verschlossene Werkzeugschublade mit einem kleinen Schloss.',
+    use:{schluesselchen(){ take('schluesselchen'); S.f.lade=1; give('zange'); give('telegramm'); sfx('unlock'); return 'Der kleine Schlüssel passt! In der Schublade: eine <b>Zange</b> – und darunter ein <b>Telegramm-Durchschlag</b>. Du liest ihn und erstarrst.'; }}}]},
+  ktisch:{img:A('kartentisch_nah.jpg'),
+   hot:[
+    {id:'karte',r:[120,300,700,700],zoom:'karte',act:()=>''},
+    {id:'logbuch',r:[790,420,270,420],act(){ S.f.log=1; openPaperHTML('Das Logbuch','<i>Eintrag des Navigators:</i><br><br><b>22:00</b> – Position auf der Karte markiert. Beide Motorgondeln melden Ausfall! Wir treiben mit dem Wind – nach meiner Schätzung <b>ein Feld pro Stunde</b>. Windrichtung: siehe Windkompass.<br><br>Mir ist so seltsam müde … Falls jemand Hilfe rufen muss: <b>SOS</b> funken, dann <b>das Feld</b>, in dem wir sind.'); return ''; }},
+    {id:'besteck',r:[150,1050,750,250],act:()=>'Zirkel, Kursdreieck, ein angespitzter Bleistift. Der Navigator ist mitten in der Arbeit eingeschlafen.'}
+   ]},
+  karte:{img:A('karte_nah.jpg'), ov:f=>[karteSVG(),''],
+   hot:[{id:'karte2',r:[100,250,900,950],act(){ S.f.karte3=1; return 'Die Seekarte mit Planquadraten. Mit Bleistift hat der Navigator ein <b>Kreuz</b> gemacht und die Uhrzeit danebengeschrieben. Und jemand hat eine Gewitterwolke eingezeichnet.'; }}]},
+  instr:{img:A('instrumente_nah.jpg'), ov:f=>[instrSVG(290,700,220,800,700,200),''],
+   hot:[
+    {id:'kompass',r:[60,470,460,460],act:()=>'Der <b>Windkompass</b>. Das Schild darunter zeigt: Der Pfeil geht vom Wind weg. Die Nadel zeigt also, <b>wohin</b> der Wind das Schiff treibt. Sie zittert, bleibt aber in derselben Richtung.'},
+    {id:'chrono',r:[590,490,420,420],act:()=>'Der Bordchronometer. Er tickt unbeirrt – die genaueste Uhr an Bord.'}
+   ]}
+ },
+ hint(){ const f=S.f;
+  if(!f.funk){
+   if(!f.lade&&!has('schluesselchen')) return ['Das Gerät braucht eine Reparatur. Dafür fehlt dir Werkzeug.','Unter dem Funkgerät ist eine verschlossene Schublade. Der Schlüssel gehört bestimmt dem Funker.','Durchsuche die Jacke an der Pritsche und öffne mit dem kleinen Schlüssel die Schublade unter dem Funkgerät.'];
+   if(!f.lade) return ['Du hast einen kleinen Schlüssel.','Benutze ihn an der Schublade unter dem Funkgerät.'];
+   if(!f.kabel) return ['Zwischen den Kabelenden fehlt ein Stück.','Im Kartenschrank an der Instrumentenwand liegt eine Kabelrolle.','Benutze die Zange am Kartenschrank.'];
+   if(has('kabel')) return ['Das Kabel ist noch isoliert.','Kombiniere das Kabel mit der Zange.'];
+   return ['Jetzt kannst du die Antenne flicken.','Benutze das abisolierte Kabel an den Kabelenden im Funkgerät.'];
+  }
+  if(!(f.log&&f.karte3)) return ['Wo seid ihr gerade? Der Navigator hat Notizen hinterlassen.','Auf dem Kartentisch liegen das Logbuch und die Seekarte. Sieh dir beide an.','Lies das Logbuch und sieh dir die Karte aus der Nähe an.'];
+  return ['Von der Position um 22:00 aus: In welche Richtung, wie lange, wie weit?','Die Richtung zeigt der Windkompass, die Uhrzeit der Chronometer. Ein Feld pro Stunde. Dann morsen: SOS und das Feld (Merkblatt), mit Lücken zwischen den Buchstaben.','C3 um 22:00, jetzt ist es 01:00: drei Felder nach Südost → F6. Morse: ••• / ——— / ••• / ••—• / —••••, dann Senden.']; },
+ endVideo:{pan:{layers:[{src:A('ende3.jpg'),depth:1}],from:[50,50,1.05],to:[50,45,1.35],dur:7},subs:[[.5,6.5,'Vor euch: die Gewitterfront. Und die Aurora treibt direkt hinein.']]},
+ endImg:A('ende3.jpg'),
+ end:['Kapitel 3 geschafft','Hilfe weiß jetzt, wo ihr seid. Aber Hilfe kommt nicht vor dem Morgen.<br><br>Durch das Fenster siehst du, was der Funkspruch meinte: eine schwarze Wand aus Wolken, von Blitzen zerrissen. Ohne Motoren treibt die Aurora genau darauf zu.<br><br>Mama hat dir einmal gezeigt, wie man einen Motor weckt. Die hintere Motorgondel – über den Außensteg ist sie erreichbar.'],
+ soon:'Kapitel 4: Der Maschinengondel-Steg – bald verfügbar'
+};
+const FX3_FUNK=[{type:'glint',x:560,y:520,r:10,phase:1}];
+const FX3_GERAET=[{type:'glint',x:420,y:360,r:14},{type:'glint',x:470,y:340,r:9,phase:2}];
 
 return {
  id:'aurora',
@@ -287,7 +421,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2],
+ rooms:[R1,R2,R3],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

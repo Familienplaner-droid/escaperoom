@@ -246,6 +246,12 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   und fährt selbst nach (scale 1.16 → 1), altes Bild wird leicht unscharf, Start erst nach dem Dekodieren.
 - Kurbel war im Panorama an die Kasse gemalt → `bar.jpg` retuschiert (ohne Kurbel), Original als `bar_kurbel.jpg` (nach dem Einsetzen).
   Bei neuen Panoramen darauf achten, dass Gegenstände, die erst später auftauchen, nicht schon gemalt sind.
+- 05.12. nachts: **Kapitel 3** gebaut, mit Platzhaltern (`tools/aurora_platzhalter3.py`). 4 Ansichten statt 3:
+  Panorama A = funk|instrumente, Panorama B = kartentisch|pritsche. Zoom-Kette kartentisch → ktisch → karte.
+  Gitter, Kreuz 22:00 (C3), Gewitterwolke (G7), Windrose = SVG; Windkompass-Nadel (135°, zittert) und Chronometer
+  (01:00, Sekundenzeiger läuft) = SVG mit SMIL-Animation; Instrumente/Karte werden OHNE Nadel/Zeiger/Gitter gemalt.
+  Spezial-UI Morsetaste (kurz/lang/Lücke, Senden; akzeptiert auch ohne Lücken). Telegramm (21:40, vor dem Ausfall um 22:00)
+  ist Beweis 2. Playtest Kap. 1–3 fehlerfrei. Prompts im Chat geliefert.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

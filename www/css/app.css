@@ -259,3 +259,10 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 .kcrank{display:block;margin:0 auto}
 .zoomCover{transform-origin:50% 50%;will-change:transform,opacity}
 #stage .vNav,#vDots,#vName{transition:opacity .2s}#stage.panning .vNav,#stage.panning #vDots{opacity:0}
+/* Morsetaste (Aurora) */
+.mdisp{min-height:56px;background:#14100a;border:2px solid #b8893c;border-radius:10px;color:#f2d58b;font:700 22px/1.4 monospace;padding:10px;word-break:break-all;margin-bottom:12px;text-align:center}
+.mkeys{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.mkeys .mk{min-height:52px;font-size:18px}
+.msend{display:block;width:100%;margin-bottom:6px}
+.mkeys .mk{width:100%;min-width:0;padding:0 6px;margin:0}
+.msend{width:100%;min-width:0}
