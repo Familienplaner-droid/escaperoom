@@ -525,7 +525,7 @@ const R4={
    return ['Jetzt hast du genug Kraft.','Benutze den langen Hebel am Tankhahn an der Luke.'];
   }
   return ['Das Schild zeigt die Schritte 3 bis 5. Woher kennst du den Anfang?','Dein Notizbuch: Du hast gezeichnet, wie Mama einen Motor weckt – Schritte 1 bis 3.','Hebel in dieser Reihenfolge: Tropfen, Funke, Hebel, Druckanzeige, Propeller – dann den Anlasser ziehen.']; },
- endVideo:{src:V('propeller4.mp4'),fit:'cover',subs:[[0,3,'Der Propeller zuckt … dreht sich … immer schneller!'],[3,6.5,'Langsam stemmt sich die Aurora gegen den Sturm.']]},
+ endVideo:{src:V('propeller4.mp4'),fit:'cover',subs:[[0,2.6,'Der Propeller zuckt … dreht sich … immer schneller!'],[2.6,5.1,'Langsam stemmt sich die Aurora gegen den Sturm.']]},
  endImg:A('prop_end.jpg'),
  end:['Kapitel 4 geschafft','Der Propeller verschwimmt zu einer brüllenden Scheibe. Langsam, ganz langsam wendet die Aurora ihre Nase in den Wind.<br><br>Doch als du zurück zur Luke kletterst, siehst du es: Oben am Rumpf flattert die Hülle. Ein <b>Riss</b>! Und weit oben im Gasraum blinkt eine Lampe – kurz, kurz, lang, kurz, kurz …<br><br>Das kennst du. So hat Mama dir früher abends „Gute Nacht“ geblinkt. <b>Mama!</b>'],
  soon:'Kapitel 5: Der Gasraum – bald verfügbar'

@@ -262,7 +262,7 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Engländer + Rohr = langer Hebel, nach dem Tankhahn bekommt man den Engländer zurück (wird in Kap. 6 gebraucht).
   Video `propeller4.mp4`: Start `prop_start.jpg`, Ende `prop_end.jpg` (9:16). Playtest Kap. 1–4 fehlerfrei.
 - 06.12. abends: Kap.-4-Bilder eingebaut (Panorama, Netz, Gondel, Schild, Magnet, Tank, 5 Icons, Gurt/Landehaken als Ebenen).
-  **Noch offen:** prop_start.jpg, prop_end.jpg und Video propeller4.mp4 (Platzhalter aktiv).
+  prop_start/prop_end.jpg und Video propeller4.mp4 (720 × 1280, 5 s) eingebaut – Kap. 4 ohne Platzhalter.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
