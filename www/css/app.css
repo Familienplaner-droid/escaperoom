@@ -266,3 +266,11 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 .msend{display:block;width:100%;margin-bottom:6px}
 .mkeys .mk{width:100%;min-width:0;padding:0 6px;margin:0}
 .msend{width:100%;min-width:0}
+/* Hebelreihe (Aurora) */
+.hrow{display:flex;gap:6px;justify-content:center;margin:6px 0 14px}
+.hlev{position:relative;width:54px;height:150px;border:2px solid #b8893c;border-radius:10px;background:linear-gradient(#2a1d10,#140e08);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:6px 0;min-width:0}
+.hstick{position:absolute;top:26px;left:50%;width:8px;height:70px;margin-left:-4px;background:linear-gradient(90deg,#8a6a2a,#f2d58b,#8a6a2a);border-radius:4px;transform-origin:50% 100%;transform:rotate(-24deg);transition:transform .25s}
+.hstick::before{content:'';position:absolute;top:-12px;left:-6px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d24a3a,#6a1a10)}
+.hlev.on .hstick{transform:rotate(24deg)}
+.hnum{position:absolute;top:4px;right:6px;color:#f2b35b;font:700 16px Georgia,serif}
+.hbtns{display:flex;gap:8px}.hbtns .btn{flex:1;min-width:0}

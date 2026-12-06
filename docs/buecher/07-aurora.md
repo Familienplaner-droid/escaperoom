@@ -254,6 +254,13 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   ist Beweis 2. Playtest Kap. 1–3 fehlerfrei. Prompts im Chat geliefert.
 - 06.12.: alle Kap.-3-Bilder eingebaut, Klickflächen ausgemessen; Nadel/Zeiger auch an der Instrumentenwand im Raum (SVG).
   Kap. 3 hat keine Platzhalter mehr. Nächster Schritt: Nutzer-Test, dann Kapitel 4 (Maschinengondel-Steg, Video Propeller).
+- 06.12.: **Kapitel 4** gebaut, mit Platzhaltern (`tools/aurora_platzhalter4.py`, Platzhalter-Video `video/propeller4.mp4`).
+  2 Ansichten aus einem Panorama (luke|steg, kein Rundblick); Nahszenen gondel (→ schild, magnet), unten (Netz), tank.
+  Gurt und Landehaken sind Ebenen (`gurt_fx.png`, `landehaken_fx.png`, aus den Original-Icons zu schneiden).
+  Zündkappe im Netz nur beim Blitz sichtbar (glint sync lightning; Tippen während `fxNow().flash>.25`).
+  Hebelreihe-UI: Reihenfolge Tropfen, Funke, Hebel, Druck, Propeller (Notizbuch 1–3 + Schild 3–5, Felder 1–2 ganz zerkratzt).
+  Engländer + Rohr = langer Hebel, nach dem Tankhahn bekommt man den Engländer zurück (wird in Kap. 6 gebraucht).
+  Video `propeller4.mp4`: Start `prop_start.jpg`, Ende `prop_end.jpg` (9:16). Playtest Kap. 1–4 fehlerfrei.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

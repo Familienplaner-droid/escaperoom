@@ -38,6 +38,11 @@ const ITEMS={
  telegramm:{n:'Telegramm',i:'telegramm.png',paper:['Telegramm-Durchschlag','<div style="font-family:monospace;font-size:15px;line-height:1.5">AN: REEDEREI AURORA, HAMBURG<br>VON: BARON VON AHLEN, AN BORD<br>ZEIT: 21:40<br><br>MOTOREN DEFEKT = SCHIFF IN GEFAHR = SCHULD TRAEGT ALLEIN KONSTRUKTEURIN JOHANNA FALK = FEHLER IN IHREM ENTWURF = VERSICHERUNG BITTE SOFORT VERSTAENDIGEN =</div><br><i>21:40? Da waren die Motoren noch in Ordnung! Der Baron hat das abgeschickt, <b>bevor</b> sie ausfielen. Er wusste es vorher – und er will Mama die Schuld geben. Ein Beweis!</i>']},
  kabel:{n:'Kabel',i:'kabel.png',d:'Ein Stück Kupferkabel mit dicker Gummi-Isolierung.'},
  kabelAb:{n:'Abisoliertes Kabel',i:'kabelAb.png',d:'Das Kabelstück, an beiden Enden blank. Jetzt kann Strom hindurchfließen.'},
+ gurt:{n:'Sicherheitsgurt',i:'gurt.png',d:'Ein Ledergurt mit einem großen Karabinerhaken. Mamas Regel: Draußen immer angeleint.'},
+ landehaken:{n:'Landehaken',i:'landehaken.png',d:'Eine lange Holzstange mit einem Messinghaken an der Spitze. Damit greift man beim Landen die Leinen.'},
+ zuendkappe:{n:'Zündkappe',i:'zuendkappe.png',d:'Eine kleine Kappe aus Messing und schwarzem Gummi. Sie gehört auf den Zündmagneten des Motors.'},
+ rohr:{n:'Ersatzrohr',i:'rohr.png',d:'Ein Stück Stahlrohr, etwa so lang wie dein Arm.'},
+ langerHebel:{n:'Langer Hebel',i:'langerHebel.png',d:'Mamas Engländer, das Rohr über den Griff geschoben. Ein richtig langer Hebel.'},
  funkspruch:{n:'Funkspruch',i:'funkspruch.png',paper:['Der Funkspruch','<i>Mitgeschrieben in deinem krakeligen Bleistift:</i><br><br><b>„Verstanden. Gewitterfront reicht bis 900 m. Landeplatz liegt auf Kurs 70.“</b>']}
 };
 
@@ -406,10 +411,127 @@ const R3={
  endVideo:{pan:{layers:[{src:A('ende3.jpg'),depth:1}],from:[50,50,1.05],to:[50,45,1.35],dur:7},subs:[[.5,6.5,'Vor euch: die Gewitterfront. Und die Aurora treibt direkt hinein.']]},
  endImg:A('ende3.jpg'),
  end:['Kapitel 3 geschafft','Hilfe weiß jetzt, wo ihr seid. Aber Hilfe kommt nicht vor dem Morgen.<br><br>Durch das Fenster siehst du, was der Funkspruch meinte: eine schwarze Wand aus Wolken, von Blitzen zerrissen. Ohne Motoren treibt die Aurora genau darauf zu.<br><br>Mama hat dir einmal gezeigt, wie man einen Motor weckt. Die hintere Motorgondel – über den Außensteg ist sie erreichbar.'],
- soon:'Kapitel 4: Der Maschinengondel-Steg – bald verfügbar'
+ soon:''
 };
 const FX3_FUNK=[{type:'glint',x:500,y:555,r:9,phase:1}];
 const FX3_GERAET=[{type:'glint',x:414,y:351,r:14},{type:'glint',x:440,y:340,r:9,phase:2}];
+
+/* ================= KAPITEL 4: DER MASCHINENGONDEL-STEG ================= */
+// Wände: ein Panorama = luke|steg (2 Ansichten, kein Rundblick). Gondel-Innenraum, Netz und Tankhahn sind Nahszenen.
+PICTO.druck='<circle cx="20" cy="21" r="14"/><path d="M20 21l7-7"/><path d="M11 30h18"/><circle cx="20" cy="21" r="2"/>';
+PICTO.propeller='<circle cx="20" cy="20" r="3"/><path d="M20 17C16 9 18 4 22 5s2 8-2 12zM23 22c8 2 11 7 8 10s-8-2-8-10zM17 22c-6 6-11 6-12 2s5-6 12-2z"/>';
+const SEQ=['tropfen','funke','hebel','druck','propeller'];          // richtige Reihenfolge
+const LEVERS=['funke','propeller','tropfen','druck','hebel'];        // Anordnung der Hebel in der Gondel
+const pico=(k,sz=40,col='#2a1d10')=>`<svg viewBox="0 0 40 40" width="${sz}" height="${sz}" fill="none" stroke="${col}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">${PICTO[k]}</svg>`;
+// Anleitungsschild: fünf Felder, die ersten zwei zerkratzt (Baron)
+function schildSVG(x0,y0,w,h){
+ const cw=w/5; let g='';
+ SEQ.forEach((k,i)=>{ const cx=x0+i*cw+cw/2;
+  g+=`<g transform="translate(${cx-cw*.32} ${y0+h*.18}) scale(${cw*.64/40})" fill="none" stroke="#2a1d10" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85">${PICTO[k]}</g>`;
+  g+=`<text x="${cx}" y="${y0+h*.92}" font-family="Georgia,serif" font-size="${h*.17}" font-weight="700" fill="#2a1d10" text-anchor="middle" opacity=".85">${i+1}</text>`;
+  if(i<2){ // Feld blank gekratzt: helle Fläche deckt das Bildzeichen ganz, darüber wilde Kratzer
+   const fx=x0+i*cw+cw*.06, fy=y0+h*.1, fw=cw*.88, fh=h*.66;
+   g+=`<rect x="${fx}" y="${fy}" width="${fw}" height="${fh}" rx="8" fill="#e8c878" opacity=".97"/>`;
+   let sc=''; for(let j=0;j<30;j++){ const a=fx+((j*37)%100)/100*fw*.3, b=fy+((j*53)%100)/100*fh; sc+=`M${a} ${b}l${fw*(.5+((j*29)%50)/100)} ${((j*41)%60-30)/100*fh}`; }
+   g+=`<path d="${sc}" stroke="#7a5418" stroke-width="2.2" opacity=".75"/><path d="${sc}" stroke="#fff3c8" stroke-width="1.4" opacity=".8" transform="translate(-1.5 -1.5)"/>`; }
+  if(i) g+=`<path d="M${x0+i*cw} ${y0+h*.1}V${y0+h*.9}" stroke="#5a3e12" stroke-width="2" opacity=".5"/>`;
+ });
+ return g;
+}
+// Hebelreihe: der Reihe nach ziehen, dann Anlasser. Rückmeldung erst beim Anlassen.
+function hebelreihe(){
+ if(S.f.motor) return say('Der Motor läuft. Er brüllt so laut, dass du dein eigenes Herz nicht mehr hörst.');
+ let ord=[];
+ const body=dialog('Die Hebelreihe','<div class="hrow">'+LEVERS.map((k,i)=>`<button class="hlev" data-i="${i}"><span class="hnum"></span><span class="hstick"></span>${pico(k,34,'#f2d58b')}</button>`).join('')+
+  '</div><div class="hbtns"><button class="btn hreset">'+tr('Alle zurück')+'</button><button class="btn pri hstart">'+tr('Anlasser ziehen')+'</button></div>','Zurück');
+ const draw=()=>body.querySelectorAll('.hlev').forEach(b=>{ const n=ord.indexOf(+b.dataset.i); b.classList.toggle('on',n>=0); b.querySelector('.hnum').textContent=n>=0?n+1:''; });
+ body.querySelectorAll('.hlev').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; if(ord.includes(i)) return; ord.push(i); sfx('click'); draw(); });
+ body.querySelector('.hreset').onclick=()=>{ ord=[]; sfx('slide'); draw(); };
+ body.querySelector('.hstart').onclick=()=>{
+  closeDialog();
+  const ok=ord.length===5&&ord.every((i,n)=>LEVERS[i]===SEQ[n])&&S.f.kappe&&S.f.tank;
+  if(!ok){ sfx('slide'); setTimeout(()=>tone(90,.6,'sawtooth',.06),100); return say('Der Anlasser rattert. Der Motor hustet einmal, zweimal … und erstirbt. Irgendetwas stimmt noch nicht. Die Hebel schnappen zurück.'); }
+  S.f.motor=1; render(); tone(70,1.6,'sawtooth',.07); tone(110,1.4,'sawtooth',.05,.3);
+  say('Der Anlasser rattert – der Motor hustet – und dann <b>brüllt er los!</b>'); setTimeout(win,1600);
+ };
+}
+const STORM=[{type:'clouds',clip:[0,0,1086,1448],speed:90,color:'90,105,135',alpha:.22},{type:'rain',n:90,angle:28,speed:1700},{type:'lightning',clip:[0,0,1086,700],every:[5,10],room:.18},{type:'gust',every:[9,16],sound:'wind'}];
+const R4={
+ title:'Der Maschinengondel-Steg', chapter:'Kapitel 4', introImg:A('luke.jpg'),
+ intro:['Durch eine Luke im Kiel kletterst du hinaus – unter den Bauch der Aurora. Sofort reißt der Sturm an deinen Haaren.','Ein schmaler Steg mit Seilgeländer führt durch Regen und Dunkelheit zur hinteren Motorgondel. Unter dem Steg: ein Netz. Darunter: nichts als Wolken und das Meer.','Mama hat dir einmal erklärt, wie man einen Motor weckt. Du hast es sogar aufgezeichnet.'],
+ keep:['notizbuch','stablampe','englaender','schlafpulver','telegramm','funkspruch','zange'],
+ firstMsg:'Draußen unter dem Schiff. Halt dich gut fest!',
+ view:'luke',
+ combos:[{a:'englaender',b:'rohr',t:()=>{ take('rohr'); take('englaender'); give('langerHebel'); return 'Du schiebst das Rohr über den Griff des Engländers. Jetzt hast du einen <b>langen Hebel</b> – Mama sagt immer: Mit einem langen Hebel bewegst du die Welt.'; }}],
+ comboNo:{'gurt+landehaken':'Den Gurt brauchst du für dich, nicht für den Haken.','landehaken+rohr':'Zwei lange Stangen – aber keine hilft dir beim Drehen.','englaender+landehaken':'Der Landehaken ist zu dünn für einen Hebel.'},
+ noUse:(i,id)=>['telegramm','schlafpulver','funkspruch'].includes(i)?'Das brauchst du später. Hier draußen hältst du es lieber gut fest.':i==='notizbuch'?'Dein Notizbuch hilft dir beim Nachdenken – nicht beim Anfassen.':'',
+ views:[
+  {id:'luke', name:'Die Luke', img:A('luke.jpg'), fx:STORM,
+   ov:f=>[(f.gurt?'':`<image href="${A('gurt_fx.png')}" x="120" y="380" width="230" height="330"/>`)+(f.lhaken?'':`<image href="${A('landehaken_fx.png')}" x="560" y="300" width="160" height="760"/>`),''],
+   hot:[
+    {id:'gurthaken',r:[100,360,280,380],act(){ if(S.f.gurt) return 'Ein leerer Haken an der Strebe.'; S.f.gurt=1; give('gurt'); return 'An einem Haken hängt ein <b>Sicherheitsgurt</b> mit Karabiner. Mamas Regel: Draußen immer angeleint! Du nimmst ihn.'; }},
+    {id:'lhaken',r:[540,280,200,800],act(){ if(S.f.lhaken) return 'Die Halterung ist leer.'; S.f.lhaken=1; give('landehaken'); return 'In einer Halterung steckt ein langer <b>Landehaken</b> – eine Stange mit Haken, mit der man beim Landen die Leinen greift. Du nimmst ihn mit.'; }},
+    {id:'tank',r:[780,700,300,400],zoom:'tank',act:()=>''},
+    {id:'lukeoben',r:[200,40,500,240],act:()=>'Die Luke, durch die du gekommen bist. Drinnen ist es trocken und still. Aber dort drinnen hilft dir niemand.'}
+   ]},
+  {id:'steg', name:'Der Steg', img:A('steg.jpg'), fx:STORM,
+   hot:[
+    {id:'leine',r:[0,560,1086,160],act:()=>S.f.gesichert?'Dein Karabiner gleitet an der Sicherungsleine entlang.':'Am Geländer entlang läuft eine straffe <b>Sicherungsleine</b> aus Stahl.',
+     use:{gurt(){ take('gurt'); S.f.gesichert=1; sfx('unlock'); return 'Du legst den Gurt an und klinkst den Karabiner in die Sicherungsleine. Klick. Jetzt kann dich der Sturm nicht mehr fortreißen.'; }}},
+    {id:'gondeltuer',r:[560,380,420,520],zoom:()=>S.f.gesichert?'gondel':null,act:()=>S.f.gesichert?'':'Ohne Sicherung auf den schmalen Steg? Mamas Regel: <b>Draußen immer angeleint.</b> Der nächste Windstoß würde dich fortwehen.'},
+    {id:'netz',r:[0,1060,1086,388],zoom:()=>S.f.gesichert?'unten':null,act:()=>S.f.gesichert?'':'Unter dem Steg hängt ein Netz. Um hinunterzuschauen, müsstest du dich weit übers Geländer beugen – nicht ohne Sicherung!'}
+   ]}
+ ],
+ scenes:{
+  unten:{imgFor:f=>A(f.kappeRaus?'unten_leer.jpg':'unten.jpg'),
+   fx:f=>f.kappeRaus?FX4_UNTEN_LEER:FX4_UNTEN,
+   hot:[{id:'netzgrund',r:[80,200,926,1100],
+    no:{stablampe:'Der Lichtstrahl verliert sich im Regen. Viel zu weit weg. Aber vielleicht hilft dir das Gewitter …'},
+    act(){ if(S.f.kappeRaus) return 'Nur das Netz, die Wolken – und tief unten das Meer.'; if(api.fxNow().flash>.25){ S.f.kappeSeen=1; return '<b>Da!</b> Im Licht des Blitzes glitzert etwas im Netz: eine kleine Kappe aus Messing und Gummi. Die hat jemand hier hinuntergeworfen!'; } return S.f.kappeSeen?'Es ist wieder dunkel, aber du weißt jetzt, wo die Kappe liegt. Mit dem Arm reichst du nicht hin.':'Stockdunkel. Du siehst nur das Netz und darunter Wolkenfetzen. Wenn es doch nur einmal hell würde …'; },
+    use:{landehaken(){ if(!S.f.kappeSeen) return 'Du stocherst blind im Netz herum. Erst einmal sehen, ob dort überhaupt etwas liegt!'; S.f.kappeRaus=1; give('zuendkappe'); return 'Du lehnst dich in den Gurt, angelst mit dem Landehaken … erwischt! Du ziehst eine <b>Zündkappe</b> herauf.'; }}}]},
+  tank:{imgFor:f=>A(f.tank?'tank_offen.jpg':'tank_zu.jpg'),
+   hot:[{id:'tankrad',r:[200,350,690,690],
+    no:{englaender:'Du setzt den Engländer an und ziehst mit aller Kraft. Nichts. Jemand hat das Rad mit einem Hammer festgeschlagen. Du bräuchtest einen viel längeren Hebel.',rohr:'Das Rohr allein greift nicht am Rad.'},
+    act:()=>S.f.tank?'Der Hahn ist offen. Im Schauglas fließt Benzin zur Gondel.':'Der <b>Tankhahn</b> der Kraftstoffleitung zur hinteren Gondel. Zugedreht – und das Rad ist ganz verbeult, als hätte jemand mit dem Hammer draufgeschlagen.',
+    use:{langerHebel(){ S.f.tank=1; take('langerHebel'); give('englaender'); sfx('slide'); return 'Du setzt den langen Hebel an und stemmst dich dagegen … <b>knirsch!</b> Das Rad dreht sich. Im Schauglas gluckert Benzin. Du nimmst den Engländer wieder vom Rohr.'; }}}]},
+  gondel:{img:A('gondel.jpg'), fx:[{type:'dust',clip:[100,200,900,900],n:26},{type:'lamp',x:540,y:-200,len:330,throw:100,drop:520,r:700,period:3.4,amp:7,dark:.35}],
+   ov:f=>[f.rohr?'':'',''],
+   hot:[
+    {id:'motor',r:[160,520,760,560],act:()=>'Der Motor: sechs Zylinder, Kupferrohre, Öl. Er ist kalt und stumm. Mama hat ihn mit konstruiert.'},
+    {id:'hebel',r:[120,1060,850,280],act(){ hebelreihe(); return ''; }},
+    {id:'schild',r:[640,180,380,220],zoom:'schild',act:()=>''},
+    {id:'magnet',r:[60,330,330,300],zoom:'magnet',act:()=>''},
+    {id:'ersatzrohr',r:[860,500,200,520],vis:()=>!S.f.rohrWeg,act(){ S.f.rohrWeg=1; give('rohr'); return 'An der Wand ist ein <b>Ersatzrohr</b> festgeklemmt. Du nimmst es mit.'; }}
+   ]},
+  schild:{img:A('schild_nah.jpg'), ov:f=>[schildSVG(110,560,866,320),''],
+   hot:[{id:'schild2',r:[80,500,926,440],act(){ S.f.schild=1; return 'Ein Messingschild: <b>So wird der Motor angelassen.</b> Fünf Schritte in Bildzeichen. Die ersten beiden hat jemand mit einem Messer zerkratzt – frische Kratzer.'; }}]},
+  magnet:{imgFor:f=>A(f.kappe?'magnet_mit.jpg':'magnet_ohne.jpg'),
+   hot:[{id:'magnet2',r:[200,350,690,690],act:()=>S.f.kappe?'Die Zündkappe sitzt fest. Jetzt kann der Funke springen.':'Der <b>Zündmagnet</b>. Die Kappe darauf fehlt – nur die blanken Kontakte gucken heraus. Ohne Kappe kein Funke, ohne Funke kein Motor.',
+    use:{zuendkappe(){ take('zuendkappe'); S.f.kappe=1; sfx('unlock'); return 'Du drückst die Zündkappe auf den Magneten. Klick – sie sitzt.'; }}}]}
+ },
+ hint(){ const f=S.f;
+  if(!f.gesichert){ if(!f.gurt) return ['Bevor du auf den Steg gehst: Mamas Regel!','An der Luke hängt ein Sicherheitsgurt.','Nimm den Gurt vom Haken an der Luke und benutze ihn an der Sicherungsleine am Steg.']; return ['Du hast den Gurt.','Benutze ihn an der Sicherungsleine am Geländer des Stegs.']; }
+  if(!f.schild) return ['In der Gondel hängt eine Anleitung.','Sieh dir das Schild in der Motorgondel aus der Nähe an.'];
+  if(!f.kappe){
+   if(!has('zuendkappe')){
+    if(!f.kappeSeen) return ['Am Zündmagneten fehlt die Kappe. Hat der Baron sie weggeworfen?','Schau vom Steg hinunter ins Netz. Es ist dunkel – warte auf einen Blitz.','Tippe ins Netz, während es blitzt.'];
+    if(!f.lhaken) return ['Die Kappe liegt zu weit weg für deinen Arm.','An der Luke steckt ein langer Landehaken.','Nimm den Landehaken und benutze ihn im Netz.'];
+    return ['Du weißt, wo die Kappe liegt.','Benutze den Landehaken im Netz.'];
+   }
+   return ['Wohin gehört die Kappe?','Benutze die Zündkappe am Zündmagneten in der Gondel.'];
+  }
+  if(!f.tank){
+   if(!has('langerHebel')){ if(!f.rohrWeg) return ['Ohne Benzin läuft kein Motor. Der Tankhahn an der Luke klemmt.','Der Engländer allein ist zu kurz. In der Gondel hängt ein Ersatzrohr.','Nimm das Ersatzrohr und kombiniere es mit dem Engländer.']; return ['Engländer und Rohr gehören zusammen.','Kombiniere den Engländer mit dem Rohr.']; }
+   return ['Jetzt hast du genug Kraft.','Benutze den langen Hebel am Tankhahn an der Luke.'];
+  }
+  return ['Das Schild zeigt die Schritte 3 bis 5. Woher kennst du den Anfang?','Dein Notizbuch: Du hast gezeichnet, wie Mama einen Motor weckt – Schritte 1 bis 3.','Hebel in dieser Reihenfolge: Tropfen, Funke, Hebel, Druckanzeige, Propeller – dann den Anlasser ziehen.']; },
+ endVideo:{src:V('propeller4.mp4'),fit:'cover',subs:[[0,3,'Der Propeller zuckt … dreht sich … immer schneller!'],[3,6.5,'Langsam stemmt sich die Aurora gegen den Sturm.']]},
+ endImg:A('prop_end.jpg'),
+ end:['Kapitel 4 geschafft','Der Propeller verschwimmt zu einer brüllenden Scheibe. Langsam, ganz langsam wendet die Aurora ihre Nase in den Wind.<br><br>Doch als du zurück zur Luke kletterst, siehst du es: Oben am Rumpf flattert die Hülle. Ein <b>Riss</b>! Und weit oben im Gasraum blinkt eine Lampe – kurz, kurz, lang, kurz, kurz …<br><br>Das kennst du. So hat Mama dir früher abends „Gute Nacht“ geblinkt. <b>Mama!</b>'],
+ soon:'Kapitel 5: Der Gasraum – bald verfügbar'
+};
+const FX4_UNTEN=[{type:'clouds',clip:[0,0,1086,1448],speed:120,color:'80,95,125',alpha:.3},{type:'rain',n:70,angle:15,speed:1900},{type:'lightning',clip:[0,0,1086,1448],every:[4,7],room:.22,bolt:false},{type:'glint',x:640,y:760,r:16,sync:'lightning',vis:()=>!S.f.kappeRaus}];
+const FX4_UNTEN_LEER=[{type:'clouds',clip:[0,0,1086,1448],speed:120,color:'80,95,125',alpha:.3},{type:'rain',n:70,angle:15,speed:1900},{type:'lightning',clip:[0,0,1086,1448],every:[4,7],room:.22,bolt:false}];
 
 return {
  id:'aurora',
@@ -421,7 +543,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3],
+ rooms:[R1,R2,R3,R4],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }
