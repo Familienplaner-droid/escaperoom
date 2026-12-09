@@ -43,6 +43,11 @@ const ITEMS={
  zuendkappe:{n:'Zündkappe',i:'zuendkappe.png',d:'Eine kleine Kappe aus Messing und schwarzem Gummi. Sie gehört auf den Zündmagneten des Motors.'},
  rohr:{n:'Ersatzrohr',i:'rohr.png',d:'Ein Stück Stahlrohr, etwa so lang wie dein Arm.'},
  langerHebel:{n:'Langer Hebel',i:'langerHebel.png',d:'Mamas Engländer, das Rohr über den Griff geschoben. Ein richtig langer Hebel.'},
+ oel:{n:'Ölkanne',i:'oel.png',d:'Eine kleine Ölkanne mit langem Schnabel. Öl löst Rost.'},
+ lack:{n:'Spannlack',i:'lack.png',d:'Eine Dose Spannlack mit Pinsel. Damit wird die Stoffhülle gestrafft und geklebt.'},
+ segeltuch:{n:'Segeltuch',i:'segeltuch.png',d:'Ein Stück festes Segeltuch aus der Segelmacherkammer.'},
+ flicken:{n:'Flicken',i:'flicken.png',d:'Segeltuch, dick mit Spannlack bestrichen. Bereit zum Aufkleben.'},
+ police:{n:'Versicherungspolice',i:'police.png',paper:['Versicherungspolice','<div style="font-family:Georgia,serif"><div style="text-align:center;font-weight:700">HANSEATISCHE LUFTFAHRT-VERSICHERUNG</div><br>Versicherungsnehmer: <b>Baron Konrad von Ahlen</b><br>Versichert: Luftschiff <b>Aurora</b><br>Bei Totalverlust zahlbar: <b>2.000.000 Mark</b><br>Abgeschlossen: 3 Tage vor der ersten Fahrt<br><br><i>Mama tippt auf das Datum: „Drei Tage vorher. Und am selben Abend hat er seine Schulden bei der Bank nicht bezahlt. Er braucht das Geld – und dafür muss die Aurora abstürzen.“</i></div>']},
  funkspruch:{n:'Funkspruch',i:'funkspruch.png',paper:['Der Funkspruch','<i>Mitgeschrieben in deinem krakeligen Bleistift:</i><br><br><b>„Verstanden. Gewitterfront reicht bis 900 m. Landeplatz liegt auf Kurs 70.“</b>']}
 };
 
@@ -528,10 +533,148 @@ const R4={
  endVideo:{src:V('propeller4.mp4'),fit:'cover',subs:[[0,2.6,'Der Propeller zuckt … dreht sich … immer schneller!'],[2.6,5.1,'Langsam stemmt sich die Aurora gegen den Sturm.']]},
  endImg:A('prop_end.jpg'),
  end:['Kapitel 4 geschafft','Der Propeller verschwimmt zu einer brüllenden Scheibe. Langsam, ganz langsam wendet die Aurora ihre Nase in den Wind.<br><br>Doch als du zurück zur Luke kletterst, siehst du es: Oben am Rumpf flattert die Hülle. Ein <b>Riss</b>! Und weit oben im Gasraum blinkt eine Lampe – kurz, kurz, lang, kurz, kurz …<br><br>Das kennst du. So hat Mama dir früher abends „Gute Nacht“ geblinkt. <b>Mama!</b>'],
- soon:'Kapitel 5: Der Gasraum – bald verfügbar'
+ soon:''
 };
 const FX4_UNTEN=[{type:'clouds',clip:[0,0,1086,1448],speed:120,color:'80,95,125',alpha:.3},{type:'rain',n:70,angle:15,speed:1900},{type:'lightning',clip:[0,0,1086,1448],every:[4,7],room:.22,bolt:false},{type:'glint',x:648,y:740,r:16,sync:'lightning',vis:()=>!S.f.kappeRaus}];
 const FX4_UNTEN_LEER=[{type:'clouds',clip:[0,0,1086,1448],speed:120,color:'80,95,125',alpha:.3},{type:'rain',n:70,angle:15,speed:1900},{type:'lightning',clip:[0,0,1086,1448],every:[4,7],room:.22,bolt:false}];
+
+/* ================= KAPITEL 5: DER GASRAUM ================= */
+// Senkrechte Ansichten (viewAxis 'y'): oben (Gaszellen, Riss) – mitte (Laufgang, Tür, Tafel, Anzeige) – kiel (Schrank, Plan)
+const SYM={
+ kreis:'<circle cx="20" cy="20" r="12"/>', quadrat:'<rect x="9" y="9" width="22" height="22"/>', dreieck:'<path d="M20 7L33 31H7z"/>',
+ stern:'<path d="M20 5l4.4 9.6 10.4 1.2-7.7 7.1 2.1 10.3L20 28l-9.2 5.2 2.1-10.3-7.7-7.1 10.4-1.2z"/>', raute:'<path d="M20 5l13 15-13 15L7 20z"/>',
+ kreuz:'<path d="M20 7v26M7 20h26" stroke-width="5"/>', mond:'<path d="M26 7a13 13 0 1 0 0 26a10 10 0 1 1 0-26z"/>',
+ welle:'<path d="M5 16c5-6 10 6 15 0s10 6 15 0M5 26c5-6 10 6 15 0s10 6 15 0"/>', pfeil:'<path d="M20 5v30M9 16l11-11 11 11"/>',
+ ring:'<circle cx="20" cy="20" r="13"/><circle cx="20" cy="20" r="6"/>', sechseck:'<path d="M13 8h14l7 12-7 12H13L6 20z"/>', blitz:'<path d="M23 4L10 22h9l-3 14 14-19h-9z"/>'
+};
+const ZELLE=['kreis','dreieck','stern','quadrat','welle','mond','raute','kreuz','sechseck','pfeil','ring','blitz']; // Zelle 1–12 → Symbol
+const LECK=[3,8,11];
+const TAFEL=['mond','kreuz','kreis','blitz','stern','welle','quadrat','ring','pfeil','dreieck','sechseck','raute'];
+const sym=(k,sz=30,col='#2a1d10')=>`<svg viewBox="0 0 40 40" width="${sz}" height="${sz}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${SYM[k]}</svg>`;
+// Gasanzeige: 12 Glassäulen; die Lecks sinken live, bis die Ventile zu sind
+function anzeigeSVG(x0,y0,w,h){
+ const cw=w/12; let g='';
+ for(let i=0;i<12;i++){ const cx=x0+i*cw+cw/2, tw=cw*.42, leck=LECK.includes(i+1);
+  const lo=h*.22, full=leck?(S.f.ventile?h*.3:null):h*(.74+((i*7)%5)/50);
+  // sinkt über 90 s vom Kapitelstart an; bei jedem Neuzeichnen geht es dort weiter, wo die Säule gerade steht
+  if(!S.f.t5) S.f.t5=Date.now();
+  const left=Math.max(1,90-(Date.now()-S.f.t5)/1000), cur=lo+(h*.62-lo)*left/90;
+  const lvl=full===null?`<rect x="${cx-tw/2}" width="${tw}" fill="#c9d9e8" opacity=".85"><animate attributeName="height" values="${cur};${lo}" dur="${left}s" fill="freeze"/><animate attributeName="y" values="${y0+h-cur};${y0+h-lo}" dur="${left}s" fill="freeze"/></rect>`
+   :`<rect x="${cx-tw/2}" y="${y0+h-full}" width="${tw}" height="${full}" fill="#c9d9e8" opacity=".85"/>`;
+  g+=lvl+`<rect x="${cx-tw/2}" y="${y0}" width="${tw}" height="${h}" rx="${tw/2}" fill="none" stroke="#e9f0f6" stroke-width="2" opacity=".5"/>`;
+  g+=`<text x="${cx}" y="${y0+h+cw*.55}" font-family="Georgia,serif" font-size="${cw*.42}" font-weight="700" fill="#f2d58b" text-anchor="middle">${i+1}</text>`;
+ }
+ return g;
+}
+// Wartungsplan: Längsschnitt mit 12 Zellen, in jeder Zelle Nummer und Symbol des Ventilzugs
+function planSVG(x0,y0,w,h){
+ // zwei Reihen: Bug (1–6) oben, Heck (7–12) unten – jeweils als halber Schiffsrumpf
+ const cw=w/6, rh=h/2; let g='';
+ for(let r=0;r<2;r++){ const y=y0+r*rh+10, hh=rh-30;
+  g+=r===0?`<path d="M${x0+w} ${y}H${x0+60}C${x0} ${y} ${x0-30} ${y+hh/2} ${x0-30} ${y+hh/2}S${x0} ${y+hh} ${x0+60} ${y+hh}H${x0+w}" fill="none" stroke="#2a3a5a" stroke-width="3"/>`
+   :`<path d="M${x0} ${y}H${x0+w-60}C${x0+w} ${y} ${x0+w+30} ${y+hh/2} ${x0+w+30} ${y+hh/2}S${x0+w} ${y+hh} ${x0+w-60} ${y+hh}H${x0}" fill="none" stroke="#2a3a5a" stroke-width="3"/>`;
+  for(let c=0;c<6;c++){ const i=r*6+c, x=x0+c*cw;
+   g+=`<rect x="${x+5}" y="${y+6}" width="${cw-10}" height="${hh-12}" rx="12" fill="none" stroke="#2a3a5a" stroke-width="2" stroke-dasharray="7 5"/>`;
+   g+=`<text x="${x+cw/2}" y="${y+hh*.32}" font-family="Georgia,serif" font-size="${cw*.34}" font-weight="700" fill="#2a3a5a" text-anchor="middle">${i+1}</text>`;
+   g+=`<g transform="translate(${x+cw*.2} ${y+hh*.42}) scale(${cw*.6/40})" fill="none" stroke="#2a3a5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${SYM[ZELLE[i]]}</g>`;
+  }
+ }
+ return g;
+}
+function ventiltafel(){
+ if(S.f.ventile) return say('Die drei Ventile sind zu. Die Säulen der Gasanzeige stehen still.');
+ const on=new Set();
+ const body=dialog('Die Ventilzug-Tafel','<div class="vgrid">'+TAFEL.map(k=>`<button class="vgrip" data-k="${k}">${sym(k,30,'#f2d58b')}<span class="vring"></span></button>`).join('')+'</div><button class="btn pri vmain">'+tr('Hauptzug ziehen')+'</button>','Zurück');
+ body.querySelectorAll('.vgrip').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; on.has(k)?on.delete(k):on.add(k); b.classList.toggle('on',on.has(k)); sfx('click'); });
+ body.querySelector('.vmain').onclick=()=>{
+  closeDialog(); sfx('slide');
+  const want=LECK.map(n=>ZELLE[n-1]);
+  if(on.size!==3||!want.every(k=>on.has(k))) return say('Es zischt und rumpelt in den Leitungen – dann springen alle Griffe zurück. Auf der Gasanzeige sinken die Säulen weiter. Das waren nicht die richtigen Ventile.');
+  S.f.ventile=1; render(); flash();
+  say('Ein tiefes Klonk geht durch das Gerüst. Auf der Gasanzeige bleiben die drei Säulen stehen. <b>Die Ventile sind zu!</b>'+(S.f.frei?'':' Hinter der Tür ruft Mama: „Gut gemacht, Ada!“')); fertig5();
+ };
+}
+function fertig5(){ if(S.f.ventile&&S.f.frei&&S.f.flick) setTimeout(win,2200); }
+const R5={
+ title:'Der Gasraum', chapter:'Kapitel 5', introImg:A('mitte.jpg'),
+ intro:['Durch eine Luke im Kiel steigst du hinauf in den Gasraum. Riesige Zellen aus Stoff füllen den Rumpf, gehalten von Netzen und Ringen aus Aluminium.','Bei jedem Blitz leuchtet die Hülle auf, und die Zellen werden zu dunklen Riesen. Es riecht seltsam. Irgendwo zischt es leise.','Und irgendwo hier ist das Blinklicht gewesen. Mamas Gute-Nacht-Zeichen.'],
+ keep:['stablampe','englaender','schlafpulver','telegramm','funkspruch','zange'],
+ firstMsg:'Der Gasraum. <b>Wische nach oben oder unten</b>, um dich umzusehen.',
+ view:'mitte', viewAxis:'y',
+ combos:[{a:'lack',b:'segeltuch',t:()=>{ take('lack'); take('segeltuch'); give('flicken'); return 'Du bestreichst das Segeltuch dick mit Spannlack. Mama nickt: „Genau so. Jetzt schnell, bevor er trocknet.“ Ein <b>Flicken</b>, klebrig und bereit.'; }}],
+ comboNo:{'oel+zange':'Die Zange ist nicht das Problem – der Bolzen ist es.','englaender+zange':'Zwei Werkzeuge – aber erst einmal musst du wissen, wofür.','lack+oel':'Öl und Lack zusammen? Das gibt nur eine Schmiererei.'},
+ noUse:(i,id)=>['telegramm','schlafpulver','police'].includes(i)?'Das ist ein Beweis gegen den Baron. Den brauchst du später.':i==='funkspruch'?'Den Funkspruch brauchst du später auf der Brücke.':'',
+ views:[
+  {id:'oben', name:'Oben: die Gaszellen', imgFor:f=>A(f.flick?'oben_geflickt.jpg':'oben.jpg'),
+   fx:f=>f.flick?FX5_OBEN_ZU:FX5_OBEN,
+   hot:[
+    {id:'zellen',r:[60,300,700,700],act:()=>'Die Gaszellen – riesige Säcke aus dünner Haut. Manche hängen schlaff herunter. Bei jedem Blitz siehst du ihre Umrisse durch die Hülle.'},
+    {id:'riss',r:[620,80,440,380],no:{segeltuch:'Nur Stoff hält nicht – der Wind reißt ihn sofort wieder weg. Er muss kleben.',lack:'Lack allein klebt nichts zusammen. Du brauchst etwas zum Draufkleben.'},
+     act:()=>S.f.flick?'Der Flicken hält. Die Hülle ist wieder dicht.':'Oben in der Außenhülle klafft ein <b>Riss</b>. Wind und Regen peitschen herein. Wenn der Sturm ihn weiter aufreißt …',
+     use:{flicken(){ if(!S.f.frei) return 'Allein kommst du nicht an den Riss heran – die Leiter schwankt zu sehr. Du brauchst jemanden, der sie hält.'; take('flicken'); S.f.flick=1; sfx('slide'); render(); setTimeout(fertig5,100); return 'Mama hält die Leiter, du kletterst hinauf und drückst den Flicken auf den Riss. Fest, fester … er hält! <b>Die Hülle ist dicht.</b>'; }}}
+   ]},
+  {id:'mitte', name:'Der Laufgang', img:A('mitte.jpg'), fx:[{type:'lightning',clip:[0,0,1086,500],every:[6,11],room:.12,bolt:false},{type:'dust',clip:[100,200,900,900],n:24}],
+   hot:[
+    {id:'tuer5',r:[80,330,370,900],zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
+    {id:'tafel',r:[540,360,460,330],act(){ ventiltafel(); return ''; }},
+    {id:'anzeige',r:[540,780,460,370],zoom:'anzeige',act:()=>''}
+   ]},
+  {id:'kiel', name:'Unten: der Kiel', img:A('kiel5.jpg'), fx:[{type:'dust',clip:[100,300,900,900],n:20}],
+   hot:[
+    {id:'schrank5',r:[100,560,400,620],zoom:'schrank',act:()=>''},
+    {id:'plan5',r:[600,420,380,440],zoom:'plan',act:()=>''}
+   ]}
+ ],
+ scenes:{
+  anzeige:{img:A('anzeige_nah.jpg'), ov:f=>[anzeigeSVG(120,420,846,560),''],
+   hot:[{id:'anzeige2',r:[80,380,926,700],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still. Drei sind niedrig – aber sie sinken nicht mehr.':'Die Gasanzeige: zwölf Glassäulen, eine für jede Gaszelle. Die meisten stehen hoch. Aber <b>drei Säulen sinken</b>, ganz langsam, während du zusiehst.'; }}]},
+  plan:{img:A('plan_nah.jpg'), ov:f=>[planSVG(150,400,786,600),''],
+   hot:[{id:'plan2',r:[80,420,926,600],act(){ S.f.plan5=1; return 'Der Wartungsplan: alle zwölf Gaszellen der Aurora, jede mit ihrer Nummer – und dem Zeichen, das auf ihrem Griff an der Ventiltafel steht.'; }}]},
+  schrank:{imgFor:f=>A(f.schrank?'schrank_offen.jpg':'schrank_zu.jpg'),
+   hot:[{id:'schrank2',r:[150,250,790,950],
+    act(){ if(!S.f.schrank) return 'Ein Wartungsschrank aus Blech. Statt eines Schlosses hält eine dicke <b>Sechskantmutter</b> die Tür zu – mit bloßen Händen bewegt sie sich nicht.'; if(!S.f.schrankLeer){ S.f.schrankLeer=1; give('oel'); give('lack'); return 'Im Schrank: eine <b>Ölkanne</b> und eine Dose <b>Spannlack</b> mit Pinsel. Damit wird die Hülle repariert. Du nimmst beides.'; } return 'Der Schrank ist leer.'; },
+    use:{englaender(){ if(S.f.schrank) return 'Der Schrank ist schon offen.'; S.f.schrank=1; sfx('slide'); return 'Mamas Engländer passt genau. Die Mutter quietscht – und die Schranktür schwingt auf.'; }}}]},
+  tuer:{imgFor:f=>A(f.frei?'tuer_offen.jpg':'tuer_nah.jpg'),
+   hot:[
+    {id:'klopfen',r:[300,300,500,800],vis:()=>!S.f.frei,act:()=>S.f.mama?'„Ich bin hier, Ada“, sagt Mama durch die Tür. „Die Angeln! Und die Ventile!“':'Du klopfst. Stille. Dann eine gedämpfte Stimme: „Wer ist da?“ Das ist <b>Mama</b>! Geh einen Schritt zurück und klopf noch einmal richtig.'},
+    {id:'angel_o',r:[80,260,200,260],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
+     act:()=>S.f.oelO?'Der obere Bolzen glänzt vom Öl.':'Die <b>obere Angel</b>. Der Bolzen ist völlig festgerostet.',
+     use:{zange(){ if(!S.f.oelO) return 'Du ziehst mit aller Kraft – der Bolzen ist festgerostet und rührt sich nicht.'; S.f.bolzenO=1; sfx('click'); return angelnFertig('Mit einem Quietschen gleitet der obere Bolzen heraus.'); },
+          oel(){ S.f.oelO=1; return 'Du träufelst Öl auf die rostige Angel. Es zischt leise und zieht in die Ritzen.'; }}},
+    {id:'angel_u',r:[80,980,200,260],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
+     act:()=>'Die <b>untere Angel</b>. Ein langer Bolzen hält sie zusammen.',
+     use:{zange(){ S.f.bolzenU=1; sfx('click'); return angelnFertig('Du packst den unteren Bolzen mit der Zange und ziehst. Er gleitet heraus!'); },
+          oel(){ return 'Die untere Angel ist gar nicht verrostet.'; }}},
+    {id:'kammer',r:[150,250,800,1000],vis:()=>S.f.frei,act:()=>'Die Segelmacherkammer: Rollen von Segeltuch, Nadeln, Garn. Hier hat der Baron Mama eingesperrt.'}
+   ]}
+ },
+ hint(){ const f=S.f;
+  if(!f.mama) return ['Hinter einer Tür im Laufgang ist jemand.','Klopf an die Tür im Laufgang.'];
+  if(!f.ventile){
+   if(!f.anz) return ['Mama hat dir gesagt, worauf du schauen sollst.','Sieh dir die Gasanzeige im Laufgang aus der Nähe an.','Welche Säulen sinken? Merk dir ihre Nummern.'];
+   if(!f.plan5) return ['Welcher Griff gehört zu welcher Zelle?','Der Wartungsplan hängt unten im Kiel.','Sieh dir den Wartungsplan an: Jede Zelle hat ihr Zeichen.'];
+   return ['Du kennst die Zellen und ihre Zeichen.','Säulen 3, 8 und 11 sinken. Such ihre Zeichen auf dem Wartungsplan.','Zieh an der Ventiltafel die Griffe mit Stern, Kreuz und Ring – dann den Hauptzug.'];
+  }
+  if(!f.frei){
+   if(!has('zange')&&!f.bolzenU) return ['Du hast eine Zange aus der Funkstation.'];
+   if(!f.bolzenU) return ['Die Angeln sind auf deiner Seite.','Geh nah an die Tür und benutze die Zange an der unteren Angel.'];
+   if(!f.oelO){ if(!f.schrank) return ['Der obere Bolzen ist festgerostet. Du brauchst Öl.','Unten im Kiel steht ein Wartungsschrank. Seine Tür hält eine dicke Mutter.','Öffne den Wartungsschrank mit dem Engländer.']; if(!f.schrankLeer) return ['Der Schrank ist offen.','Nimm heraus, was darin steht.']; return ['Rost löst man mit Öl.','Benutze die Ölkanne an der oberen Angel.']; }
+   return ['Das Öl wirkt.','Jetzt die Zange an der oberen Angel.'];
+  }
+  if(!f.flick){ if(!has('flicken')) return ['Mama hat dir Segeltuch gegeben. Damit flickt man die Hülle – aber es muss kleben.','Im Wartungsschrank war Spannlack.','Kombiniere Segeltuch und Spannlack.']; return ['Der Riss ist oben.','Schau nach oben und benutze den Flicken am Riss.']; }
+  return ['Fast geschafft.']; },
+ endVideo:{pan:{layers:[{src:A('oben_geflickt.jpg'),depth:1}],from:[60,30,1.4],to:[50,55,1.05],dur:7},subs:[[.5,6.5,'Die Hülle ist dicht. Die Gaszellen halten.']]},
+ endImg:A('oben_geflickt.jpg'),
+ end:['Kapitel 5 geschafft','Mama drückt dich so fest, dass du kaum Luft bekommst. „Du solltest gar nicht hier sein“, flüstert sie. „Zum Glück bist du es.“<br><br>Dann wird sie ernst. „Der Baron will die Aurora abstürzen lassen. Für die Versicherung – und mir will er die Schuld geben. Aber wir haben Beweise.“<br><br>Sie nimmt deine Hand. „Komm. Zur <b>Brücke</b>. Wir müssen durch die Gewitterfront.“'],
+ soon:'Kapitel 6: Die Brücke – bald verfügbar'
+};
+function angelnFertig(t){
+ if(!(S.f.bolzenO&&S.f.bolzenU)) return t;
+ S.f.frei=1; give('police'); give('segeltuch'); render(); setTimeout(fertig5,100);
+ return t+' Die Tür kippt aus den Angeln – und <b>Mama</b> stolpert heraus! Sie drückt dich an sich, dann hält sie dir ein Papier hin: „Das ist dem Baron aus der Tasche gefallen, als er mich eingesperrt hat.“ Eine <b>Versicherungspolice</b>. Dazu reicht sie dir ein Stück <b>Segeltuch</b>: „Für den Riss oben in der Hülle.“';
+}
+const FX5_OBEN=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false},{type:'rain',clip:[640,90,400,360],n:40,angle:35,speed:1500},{type:'gust',every:[8,14],sound:'wind'}];
+const FX5_OBEN_ZU=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false}];
 
 return {
  id:'aurora',
@@ -543,7 +686,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4],
+ rooms:[R1,R2,R3,R4,R5],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }

@@ -263,6 +263,12 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Video `propeller4.mp4`: Start `prop_start.jpg`, Ende `prop_end.jpg` (9:16). Playtest Kap. 1–4 fehlerfrei.
 - 06.12. abends: Kap.-4-Bilder eingebaut (Panorama, Netz, Gondel, Schild, Magnet, Tank, 5 Icons, Gurt/Landehaken als Ebenen).
   prop_start/prop_end.jpg und Video propeller4.mp4 (720 × 1280, 5 s) eingebaut – Kap. 4 ohne Platzhalter.
+- 09.12.: **Kapitel 5** gebaut, mit Platzhaltern (`tools/aurora_platzhalter5.py`). Senkrechte Ansichten (viewAxis 'y'):
+  oben | mitte | kiel – drei Einzelbilder (Panorama geht senkrecht nicht), Ränder in den Prompts abgestimmt.
+  Gasanzeige (SVG: 12 Säulen, 3/8/11 sinken über 90 s ab Kapitelstart), Wartungsplan (SVG, 2 Reihen à 6, Zelle → Symbol),
+  Ventiltafel-UI (Stern, Kreuz, Ring + Hauptzug). Tür: unterer Bolzen mit Zange, oberer erst nach Öl. Mama frei → Police
+  (Beweis 3) + Segeltuch; Segeltuch + Spannlack = Flicken; Riss nur mit Mama (hält die Leiter). Sieg, wenn Ventile, Mama, Flicken.
+  Bilder heißen kiel5.jpg (nicht unten.jpg – das gehört zu Kap. 4). Playtest Kap. 1–5 fehlerfrei.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

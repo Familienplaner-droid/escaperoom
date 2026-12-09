@@ -274,3 +274,9 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 .hlev.on .hstick{transform:rotate(24deg)}
 .hnum{position:absolute;top:4px;right:6px;color:#f2b35b;font:700 16px Georgia,serif}
 .hbtns{display:flex;gap:8px}.hbtns .btn{flex:1;min-width:0}
+/* Ventilzug-Tafel (Aurora) */
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}
+.vgrip{position:relative;height:72px;border:2px solid #b8893c;border-radius:10px;background:linear-gradient(#2a1d10,#140e08);display:flex;align-items:center;justify-content:center;min-width:0;padding:0;transition:transform .2s}
+.vgrip .vring{position:absolute;bottom:6px;left:50%;width:18px;height:10px;margin-left:-9px;border:3px solid #b8893c;border-top:0;border-radius:0 0 10px 10px}
+.vgrip.on{transform:translateY(8px);background:linear-gradient(#5a3a10,#2a1d10);box-shadow:inset 0 3px 8px #000a}
+.vmain{display:block;width:100%}
