@@ -123,9 +123,9 @@ with sync_playwright() as p:
     hot('tuer5'); pg.wait_for_timeout(300); print('MAMA:', msg()[:70]); back()
     hot('anzeige'); pg.wait_for_timeout(1000); hot('anzeige2'); pg.wait_for_timeout(1500); pg.screenshot(path='e_anzeige.png'); back()
     def tafel(keys):
-        hot('tafel'); pg.wait_for_timeout(200)
+        hot('tafel'); pg.wait_for_timeout(1000); pg.screenshot(path='e_tafelnah.png'); hot('griffe'); pg.wait_for_timeout(200)
         for k in keys: pg.click(f'.vgrip[data-k="{k}"]')
-        pg.screenshot(path='e_tafel.png'); pg.click('.vmain'); pg.wait_for_timeout(300)
+        pg.screenshot(path='e_tafel.png'); pg.click('.vmain'); pg.wait_for_timeout(300); back()
     tafel(['stern', 'kreuz', 'kreis']); print('FALSCH5:', msg()[:50])
     nav(1); pg.screenshot(path='e_kiel.png'); hot('plan5'); pg.wait_for_timeout(1000); hot('plan2'); pg.screenshot(path='e_plan.png'); back()
     hot('schrank5'); pg.wait_for_timeout(1000); hot('schrank2'); item('englaender'); hot('schrank2'); hot('schrank2'); print('SCHRANK5:', msg()[:50]); back()

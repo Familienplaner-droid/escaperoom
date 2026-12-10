@@ -269,6 +269,9 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Ventiltafel-UI (Stern, Kreuz, Ring + Hauptzug). Tür: unterer Bolzen mit Zange, oberer erst nach Öl. Mama frei → Police
   (Beweis 3) + Segeltuch; Segeltuch + Spannlack = Flicken; Riss nur mit Mama (hält die Leiter). Sieg, wenn Ventile, Mama, Flicken.
   Bilder heißen kiel5.jpg (nicht unten.jpg – das gehört zu Kap. 4). Playtest Kap. 1–5 fehlerfrei.
+- 10.12.: Kap.-5-Bilder eingebaut (oben/mitte/kiel5, Nahansichten, Icons), Koordinaten angepasst. Zusätzliche
+  Nahansicht `tafel_nah.jpg` (Szene 'tafel'): Symbole per SVG auf die 12 Plaketten, Gasanzeige im Fenster darunter;
+  Griffe antippen → Ventiltafel-UI. Kap. 5 ohne Platzhalter, Playtest Kap. 1–5 fehlerfrei.
+  Offen: Police-Icon zeigt englisch „INSURANCE" (ggf. neu erzeugen). Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
-- Offen danach: Nutzer-Test auf dem Handy, dann Kapitel 2.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

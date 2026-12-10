@@ -581,6 +581,13 @@ function planSVG(x0,y0,w,h){
  }
  return g;
 }
+// Zeichen auf den 12 runden Plaketten der Tafel (4 Spalten × 3 Reihen)
+function tafelSVG(){
+ const xs=[202,430,655,885], ys=[150,352,552]; let g='';
+ TAFEL.forEach((k,i)=>{ const x=xs[i%4], y=ys[Math.floor(i/4)];
+  g+=`<g transform="translate(${x-30} ${y-30}) scale(1.5)" fill="none" stroke="#3a2608" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85">${SYM[k]}</g>`; });
+ return g;
+}
 function ventiltafel(){
  if(S.f.ventile) return say('Die drei Ventile sind zu. Die Säulen der Gasanzeige stehen still.');
  const on=new Set();
@@ -608,44 +615,49 @@ const R5={
   {id:'oben', name:'Oben: die Gaszellen', imgFor:f=>A(f.flick?'oben_geflickt.jpg':'oben.jpg'),
    fx:f=>f.flick?FX5_OBEN_ZU:FX5_OBEN,
    hot:[
-    {id:'zellen',r:[60,300,700,700],act:()=>'Die Gaszellen – riesige Säcke aus dünner Haut. Manche hängen schlaff herunter. Bei jedem Blitz siehst du ihre Umrisse durch die Hülle.'},
-    {id:'riss',r:[620,80,440,380],no:{segeltuch:'Nur Stoff hält nicht – der Wind reißt ihn sofort wieder weg. Er muss kleben.',lack:'Lack allein klebt nichts zusammen. Du brauchst etwas zum Draufkleben.'},
+    {id:'zellen',r:[0,150,600,900],act:()=>'Die Gaszellen – riesige Säcke aus dünner Haut. Manche hängen schlaff herunter. Bei jedem Blitz siehst du ihre Umrisse durch die Hülle.'},
+    {id:'riss',r:[600,50,486,420],no:{segeltuch:'Nur Stoff hält nicht – der Wind reißt ihn sofort wieder weg. Er muss kleben.',lack:'Lack allein klebt nichts zusammen. Du brauchst etwas zum Draufkleben.'},
      act:()=>S.f.flick?'Der Flicken hält. Die Hülle ist wieder dicht.':'Oben in der Außenhülle klafft ein <b>Riss</b>. Wind und Regen peitschen herein. Wenn der Sturm ihn weiter aufreißt …',
      use:{flicken(){ if(!S.f.frei) return 'Allein kommst du nicht an den Riss heran – die Leiter schwankt zu sehr. Du brauchst jemanden, der sie hält.'; take('flicken'); S.f.flick=1; sfx('slide'); render(); setTimeout(fertig5,100); return 'Mama hält die Leiter, du kletterst hinauf und drückst den Flicken auf den Riss. Fest, fester … er hält! <b>Die Hülle ist dicht.</b>'; }}}
    ]},
   {id:'mitte', name:'Der Laufgang', img:A('mitte.jpg'), fx:[{type:'lightning',clip:[0,0,1086,500],every:[6,11],room:.12,bolt:false},{type:'dust',clip:[100,200,900,900],n:24}],
    hot:[
-    {id:'tuer5',r:[80,330,370,900],zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
-    {id:'tafel',r:[540,360,460,330],act(){ ventiltafel(); return ''; }},
-    {id:'anzeige',r:[540,780,460,370],zoom:'anzeige',act:()=>''}
+    {id:'tuer5',r:[30,290,260,980],zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
+    {id:'tafel',r:[660,290,340,460],zoom:'tafel',act:()=>''},
+    {id:'anzeige',r:[660,830,380,250],zoom:'anzeige',act:()=>''}
    ]},
   {id:'kiel', name:'Unten: der Kiel', img:A('kiel5.jpg'), fx:[{type:'dust',clip:[100,300,900,900],n:20}],
    hot:[
-    {id:'schrank5',r:[100,560,400,620],zoom:'schrank',act:()=>''},
-    {id:'plan5',r:[600,420,380,440],zoom:'plan',act:()=>''}
+    {id:'schrank5',r:[90,500,330,620],zoom:'schrank',act:()=>''},
+    {id:'plan5',r:[700,470,300,410],zoom:'plan',act:()=>''}
    ]}
  ],
  scenes:{
-  anzeige:{img:A('anzeige_nah.jpg'), ov:f=>[anzeigeSVG(120,420,846,560),''],
-   hot:[{id:'anzeige2',r:[80,380,926,700],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still. Drei sind niedrig – aber sie sinken nicht mehr.':'Die Gasanzeige: zwölf Glassäulen, eine für jede Gaszelle. Die meisten stehen hoch. Aber <b>drei Säulen sinken</b>, ganz langsam, während du zusiehst.'; }}]},
-  plan:{img:A('plan_nah.jpg'), ov:f=>[planSVG(150,400,786,600),''],
-   hot:[{id:'plan2',r:[80,420,926,600],act(){ S.f.plan5=1; return 'Der Wartungsplan: alle zwölf Gaszellen der Aurora, jede mit ihrer Nummer – und dem Zeichen, das auf ihrem Griff an der Ventiltafel steht.'; }}]},
+  anzeige:{img:A('anzeige_nah.jpg'), ov:f=>[anzeigeSVG(140,370,806,360),''],
+   hot:[{id:'anzeige2',r:[90,330,900,480],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still. Drei sind niedrig – aber sie sinken nicht mehr.':'Die Gasanzeige: zwölf Glassäulen, eine für jede Gaszelle. Die meisten stehen hoch. Aber <b>drei Säulen sinken</b>, ganz langsam, während du zusiehst.'; }}]},
+  tafel:{img:A('tafel_nah.jpg'), ov:f=>[tafelSVG()+anzeigeSVG(130,885,826,165),''],
+   hot:[
+    {id:'griffe',r:[100,70,890,640],act(){ ventiltafel(); return ''; }},
+    {id:'fenster5',r:[100,860,890,230],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still.':'Im Fenster unter der Tafel: die Gasanzeige. <b>Drei Säulen sinken.</b>'; }}
+   ]},
+  plan:{img:A('plan_nah.jpg'), ov:f=>[planSVG(260,420,566,680),''],
+   hot:[{id:'plan2',r:[200,310,680,890],act(){ S.f.plan5=1; return 'Der Wartungsplan: alle zwölf Gaszellen der Aurora, jede mit ihrer Nummer – und dem Zeichen, das auf ihrem Griff an der Ventiltafel steht.'; }}]},
   schrank:{imgFor:f=>A(f.schrank?'schrank_offen.jpg':'schrank_zu.jpg'),
-   hot:[{id:'schrank2',r:[150,250,790,950],
+   hot:[{id:'schrank2',r:[230,100,680,1120],
     act(){ if(!S.f.schrank) return 'Ein Wartungsschrank aus Blech. Statt eines Schlosses hält eine dicke <b>Sechskantmutter</b> die Tür zu – mit bloßen Händen bewegt sie sich nicht.'; if(!S.f.schrankLeer){ S.f.schrankLeer=1; give('oel'); give('lack'); return 'Im Schrank: eine <b>Ölkanne</b> und eine Dose <b>Spannlack</b> mit Pinsel. Damit wird die Hülle repariert. Du nimmst beides.'; } return 'Der Schrank ist leer.'; },
     use:{englaender(){ if(S.f.schrank) return 'Der Schrank ist schon offen.'; S.f.schrank=1; sfx('slide'); return 'Mamas Engländer passt genau. Die Mutter quietscht – und die Schranktür schwingt auf.'; }}}]},
   tuer:{imgFor:f=>A(f.frei?'tuer_offen.jpg':'tuer_nah.jpg'),
    hot:[
-    {id:'klopfen',r:[300,300,500,800],vis:()=>!S.f.frei,act:()=>S.f.mama?'„Ich bin hier, Ada“, sagt Mama durch die Tür. „Die Angeln! Und die Ventile!“':'Du klopfst. Stille. Dann eine gedämpfte Stimme: „Wer ist da?“ Das ist <b>Mama</b>! Geh einen Schritt zurück und klopf noch einmal richtig.'},
-    {id:'angel_o',r:[80,260,200,260],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
+    {id:'klopfen',r:[470,250,340,1000],vis:()=>!S.f.frei,act:()=>S.f.mama?'„Ich bin hier, Ada“, sagt Mama durch die Tür. „Die Angeln! Und die Ventile!“':'Du klopfst. Stille. Dann eine gedämpfte Stimme: „Wer ist da?“ Das ist <b>Mama</b>! Geh einen Schritt zurück und klopf noch einmal richtig.'},
+    {id:'angel_o',r:[170,300,290,250],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
      act:()=>S.f.oelO?'Der obere Bolzen glänzt vom Öl.':'Die <b>obere Angel</b>. Der Bolzen ist völlig festgerostet.',
      use:{zange(){ if(!S.f.oelO) return 'Du ziehst mit aller Kraft – der Bolzen ist festgerostet und rührt sich nicht.'; S.f.bolzenO=1; sfx('click'); return angelnFertig('Mit einem Quietschen gleitet der obere Bolzen heraus.'); },
           oel(){ S.f.oelO=1; return 'Du träufelst Öl auf die rostige Angel. Es zischt leise und zieht in die Ritzen.'; }}},
-    {id:'angel_u',r:[80,980,200,260],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
+    {id:'angel_u',r:[170,990,290,250],vis:()=>!S.f.frei,no:{englaender:'Der Bolzen hat keinen Kopf zum Schrauben. Du musst ihn herausziehen.'},
      act:()=>'Die <b>untere Angel</b>. Ein langer Bolzen hält sie zusammen.',
      use:{zange(){ S.f.bolzenU=1; sfx('click'); return angelnFertig('Du packst den unteren Bolzen mit der Zange und ziehst. Er gleitet heraus!'); },
           oel(){ return 'Die untere Angel ist gar nicht verrostet.'; }}},
-    {id:'kammer',r:[150,250,800,1000],vis:()=>S.f.frei,act:()=>'Die Segelmacherkammer: Rollen von Segeltuch, Nadeln, Garn. Hier hat der Baron Mama eingesperrt.'}
+    {id:'kammer',r:[430,180,450,1100],vis:()=>S.f.frei,act:()=>'Die Segelmacherkammer: Rollen von Segeltuch, Nadeln, Garn. Hier hat der Baron Mama eingesperrt.'}
    ]}
  },
  hint(){ const f=S.f;
@@ -671,9 +683,9 @@ const R5={
 function angelnFertig(t){
  if(!(S.f.bolzenO&&S.f.bolzenU)) return t;
  S.f.frei=1; give('police'); give('segeltuch'); render(); setTimeout(fertig5,100);
- return t+' Die Tür kippt aus den Angeln – und <b>Mama</b> stolpert heraus! Sie drückt dich an sich, dann hält sie dir ein Papier hin: „Das ist dem Baron aus der Tasche gefallen, als er mich eingesperrt hat.“ Eine <b>Versicherungspolice</b>. Dazu reicht sie dir ein Stück <b>Segeltuch</b>: „Für den Riss oben in der Hülle.“';
+ return t+' Ohne Bolzen gibt die Tür nach, Mama stemmt sie von innen auf – und stolpert heraus! <b>Mama!</b> Sie drückt dich an sich, dann hält sie dir ein Papier hin: „Das ist dem Baron aus der Tasche gefallen, als er mich eingesperrt hat.“ Eine <b>Versicherungspolice</b>. Dazu reicht sie dir ein Stück <b>Segeltuch</b>: „Für den Riss oben in der Hülle.“';
 }
-const FX5_OBEN=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false},{type:'rain',clip:[640,90,400,360],n:40,angle:35,speed:1500},{type:'gust',every:[8,14],sound:'wind'}];
+const FX5_OBEN=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false},{type:'rain',clip:[620,60,466,380],n:40,angle:35,speed:1500},{type:'gust',every:[8,14],sound:'wind'}];
 const FX5_OBEN_ZU=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false}];
 
 return {
