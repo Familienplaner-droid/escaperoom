@@ -26,7 +26,9 @@ function give(i) { if (!has(i)) { S.inv.push(i); sfx('pick'); renderInv(i); } }
 function take(i) { S.inv = S.inv.filter(x => x !== i); if (sel === i) sel = null; renderInv(); }
 function say(t) { msgEl.classList.add('fade'); setTimeout(() => { msgEl.innerHTML = tr(t); msgEl.classList.remove('fade'); }, 120); }
 const desc = i => typeof book.items[i].d === 'function' ? book.items[i].d() : book.items[i].d;
-const icon = i => `<img src="${book.asset(book.items[i].i)}" alt="">`;
+// Aufschrift auf dem Bild (übersetzbar): lbl:{t, x, y, s, c, f} – Mitte in %, Größe in % der Breite
+const lbl = i => { const l = book.items[i].lbl; return l ? `<span class="iLbl" style="left:${l.x ?? 50}%;top:${l.y ?? 50}%;font-size:${l.s ?? 8}cqw;color:${l.c || '#2b2a26'};${l.f ? 'font-family:' + l.f : ''}">${tr(l.t)}</span>` : ''; };
+const icon = i => { const im = `<img src="${book.asset(book.items[i].i)}" alt="">`; return book.items[i].lbl ? `<span class="iWrap">${im}${lbl(i)}</span>` : im; };
 
 const NOPE = [
   n => tf('Mit <b>{0}</b> kommst du hier nicht weiter.', n),
@@ -313,7 +315,7 @@ function openPaperHTML(t, h) { $('pTitle').textContent = tr(t); $('pText').inner
 function openPaper(i) { openPaperHTML(book.items[i].paper[0], book.items[i].paper[1]); }
 function closeUp(i) {
   const it = book.items[i], big = book.asset('big/' + it.i.replace(/\.\w+$/, '.webp'));
-  dialog(nm(i), `<div class="closeUp"><img src="${big}" alt="" onerror="this.onerror=null;this.src='${book.asset(it.i)}'"></div><p>${desc(i)}</p>`);
+  dialog(nm(i), `<div class="closeUp"><span class="iWrap"><img src="${big}" alt="" onerror="this.onerror=null;this.src='${book.asset(it.i)}'">${lbl(i)}</span></div><p>${desc(i)}</p>`);
   sfx('slide');
 }
 function dialog(title, html, closeLabel = 'Schließen') { $('dTitle').textContent = tr(title); $('dBody').innerHTML = tr(html); $('dClose').textContent = tr(closeLabel); $('mDlg').classList.add('on'); return $('dBody'); }

@@ -131,6 +131,7 @@ with sync_playwright() as p:
     hot('schrank5'); pg.wait_for_timeout(1000); hot('schrank2'); item('englaender'); hot('schrank2'); hot('schrank2'); print('SCHRANK5:', msg()[:50]); back()
     nav(-1); tafel(['stern', 'kreuz', 'ring']); print('VENTILE:', msg()[:50])
     hot('tuer5'); pg.wait_for_timeout(1000); item('zange'); hot('angel_o'); print('ROST:', msg()[:40]); item('zange'); hot('angel_u'); item('oel'); hot('angel_o'); item('zange'); hot('angel_o'); pg.wait_for_timeout(200); print('FREI:', msg()[:60]); back()
+    pg.wait_for_timeout(300); pg.screenshot(path='e_police_inv.png'); pg.locator('.slot[data-i="police"]').screenshot(path='e_police.png')
     nav(-1); item('segeltuch'); hot('riss'); print('RISS:', msg()[:40]); item('segeltuch'); item('lack'); pg.wait_for_timeout(200)
     pg.click('#bHint'); pg.wait_for_timeout(200); pg.click('#bHintGo'); pg.wait_for_timeout(200); print('HINT5:', pg.inner_text('#hintBody')[:60].replace('\n', ' ')); pg.click('#bNo')
     item('flicken'); hot('riss'); pg.wait_for_timeout(200); print('FLICK:', msg()[:50])

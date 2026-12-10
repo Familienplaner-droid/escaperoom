@@ -272,6 +272,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
 - 10.12.: Kap.-5-Bilder eingebaut (oben/mitte/kiel5, Nahansichten, Icons), Koordinaten angepasst. Zusätzliche
   Nahansicht `tafel_nah.jpg` (Szene 'tafel'): Symbole per SVG auf die 12 Plaketten, Gasanzeige im Fenster darunter;
   Griffe antippen → Ventiltafel-UI. Kap. 5 ohne Platzhalter, Playtest Kap. 1–5 fehlerfrei.
-  Offen: Police-Icon zeigt englisch „INSURANCE" (ggf. neu erzeugen). Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
+  Police-Icon: englisches Wort per Inpainting entfernt; Aufschrift kommt jetzt übersetzbar aus dem Spiel
+  (Item-Feld `lbl`). Regel für neue Bilder: **keine Schrift im Bild**, Wörter legt das Spiel darüber.
+  Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

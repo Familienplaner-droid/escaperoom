@@ -93,3 +93,8 @@ Alles optional; Räume ohne diese Felder verhalten sich wie bisher (alle 6 norma
 - **API zusätzlich:** `surf()`, `goView(id)`, `zoomIn(name)`, `zoomOut()`, `playFilm()`, `fxNow()`.
 - **Schüler-Datei:** Spezialbücher stehen in `www/books/index.js` unter `SPECIAL`/`SPECIAL_DIRS`;
   `tools/html_datei.py` lässt sie aus (geprüft).
+
+### Aufschriften auf Gegenständen
+Bilder enthalten keine Schrift (Mehrsprachigkeit). Ein Gegenstand kann eine übersetzbare Aufschrift bekommen:
+`lbl:{t:'VERSICHERUNG', x:50, y:34, s:5.6, c:'#3d3b36', f:'Georgia'}` – Mitte in % des Bilds, Größe `s` in % der Bildbreite.
+Gilt für Inventar-Icon und Nahansicht. `t` läuft durch `tr()`.

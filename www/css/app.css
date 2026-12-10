@@ -124,6 +124,9 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 
 /* Nahansicht */
 .closeUp{background:radial-gradient(closest-side,#2a3b37,#162523);border-radius:14px;padding:14px;margin-bottom:8px}
+.iWrap{position:relative;display:block;width:max-content;margin:0 auto;container-type:inline-size}
+.slot .iWrap{width:46px;height:46px}
+.iLbl{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 8cqw/1 Georgia,'Times New Roman',serif;letter-spacing:.06em;pointer-events:none}
 .closeUp img{display:block;width:min(240px,70vw);height:min(240px,70vw);object-fit:contain;margin:0 auto;filter:drop-shadow(0 8px 14px #000b)}
 /* Intro-Bild */
 #introImg{flex:none;width:min(78vw,340px,calc(40dvh * .75));aspect-ratio:3/4;object-fit:cover;border-radius:6px;box-shadow:0 12px 40px #000a;margin-bottom:14px}
