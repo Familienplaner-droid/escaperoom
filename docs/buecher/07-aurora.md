@@ -280,5 +280,12 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   auf der Schlossseite nach rechts auf (passt zum Rätsel). Kammer-Fläche angepasst.
   `mitte_offen.jpg` (Laufgang mit offener Tür) ab Mamas Befreiung; Türfläche dann 'tuer5b'.
   Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
+- 11.12. abends: **Kapitel 6** gebaut, mit Platzhaltern (`tools/aurora_platzhalter6.py`). 4 Wände im Kreis:
+  west (Höhenruderrad, Höhenmesser) | nord (Fensterfront, Steuerrad mit Kette, Kompass) | ost (Ballast-Tafel, Telegraf) |
+  sued (Kapitänskajüte). Panorama 1 = West|Nord, Panorama 2 = Ost|Süd. Varianten: nord6_frei (Kette ab), *_morgen
+  (nach dem Durchbruch). Nahszenen kompass/hoehe/ballast/tele – Zahlen, Buchstaben und Bildzeichen per SVG.
+  Steuerstand-UI (Kurs ±10, Tanks A–F, Telegraf 4 Kreis-Zeichen), Prüfung erst bei „Los!“ → Film durchbruch6.mp4.
+  Beweismappe (Telegramm+Police, +Schlafpulver) unter der Kajütentür durch → Sieg, Endfilm landung6.mp4,
+  endImg landung_end.jpg. Playtest Kap. 1–6 fehlerfrei. Prompts im Chat geliefert.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

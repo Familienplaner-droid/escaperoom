@@ -283,3 +283,18 @@ header h1{flex:1;font:20px/1 "IM Fell English SC",serif;margin:0;color:var(--amb
 .vgrip .vring{position:absolute;bottom:6px;left:50%;width:18px;height:10px;margin-left:-9px;border:3px solid #b8893c;border-top:0;border-radius:0 0 10px 10px}
 .vgrip.on{transform:translateY(8px);background:linear-gradient(#5a3a10,#2a1d10);box-shadow:inset 0 3px 8px #000a}
 .vmain{display:block;width:100%}
+/* Steuerstand (Aurora, Kap. 6) */
+.stSec{display:flex;align-items:center;gap:10px;margin:4px 0 12px}
+.stLbl{flex:none;width:36px;display:grid;place-items:center}
+.stKurs{display:flex;align-items:center;gap:10px;flex:1}
+.stKurs .btn{flex:none;min-width:58px;padding:10px 6px}
+.stNum{flex:1;text-align:center;font:700 30px/1 Georgia,serif;color:#f2d58b}
+.stNum.dim{color:#5a5040}
+.stNote{flex-basis:100%;margin:6px 0 0;font-size:14px;opacity:.75}
+.stSec:has(.stNote){flex-wrap:wrap}
+.stBal,.stTel{flex:1;display:grid;gap:6px;min-width:0}
+.stBal{grid-template-columns:repeat(6,1fr)}
+.stTel{grid-template-columns:repeat(4,1fr)}
+.stB,.stT{height:50px;min-width:0;padding:0;border:2px solid #b8893c;border-radius:10px;background:linear-gradient(#2a1d10,#140e08);color:#f2d58b;font:700 20px Georgia,serif;display:grid;place-items:center;transition:transform .15s}
+.stB.on,.stT.on{background:linear-gradient(#7a5418,#3a2608);box-shadow:inset 0 3px 8px #000a,0 0 0 2px #f2d58b}
+.stGo{display:block;width:100%;margin-top:4px}

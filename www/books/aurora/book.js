@@ -48,6 +48,8 @@ const ITEMS={
  segeltuch:{n:'Segeltuch',i:'segeltuch.png',d:'Ein Stück festes Segeltuch aus der Segelmacherkammer.'},
  flicken:{n:'Flicken',i:'flicken.png',d:'Segeltuch, dick mit Spannlack bestrichen. Bereit zum Aufkleben.'},
  police:{n:'Versicherungspolice',i:'police.png',lbl:{t:'VERSICHERUNG',x:50,y:33.8,s:5.6,c:'#3d3b36'},paper:['Versicherungspolice','<div style="font-family:Georgia,serif"><div style="text-align:center;font-weight:700">HANSEATISCHE LUFTFAHRT-VERSICHERUNG</div><br>Versicherungsnehmer: <b>Baron Konrad von Ahlen</b><br>Versichert: Luftschiff <b>Aurora</b><br>Bei Totalverlust zahlbar: <b>2.000.000 Mark</b><br>Abgeschlossen: 3 Tage vor der ersten Fahrt<br><br><i>Mama tippt auf das Datum: „Drei Tage vorher. Und am selben Abend hat er seine Schulden bei der Bank nicht bezahlt. Er braucht das Geld – und dafür muss die Aurora abstürzen.“</i></div>']},
+ mappe:{n:'Beweismappe',i:'mappe.png',d:'Eine Mappe aus Wachstuch mit dem Telegramm und der Police. Sie zeigt, warum der Baron die Aurora opfern will – aber noch nicht, wie er es angestellt hat.'},
+ mappeVoll:{n:'Vollständige Beweismappe',i:'mappe.png',d:'Telegramm, Police und das Schlafpulver aus der Bowle. Alles, was der Kapitän wissen muss.'},
  funkspruch:{n:'Funkspruch',i:'funkspruch.png',paper:['Der Funkspruch','<i>Mitgeschrieben in deinem krakeligen Bleistift:</i><br><br><b>„Verstanden. Gewitterfront reicht bis 900 m. Landeplatz liegt auf Kurs 70.“</b>']}
 };
 
@@ -677,7 +679,7 @@ const R5={
  endVideo:{pan:{layers:[{src:A('oben_geflickt.jpg'),depth:1}],from:[60,30,1.4],to:[50,55,1.05],dur:7},subs:[[.5,6.5,'Die Hülle ist dicht. Die Gaszellen halten.']]},
  endImg:A('oben_geflickt.jpg'),
  end:['Kapitel 5 geschafft','Mama drückt dich so fest, dass du kaum Luft bekommst. „Du solltest gar nicht hier sein“, flüstert sie. „Zum Glück bist du es.“<br><br>Dann wird sie ernst. „Der Baron will die Aurora abstürzen lassen. Für die Versicherung – und mir will er die Schuld geben. Aber wir haben Beweise.“<br><br>Sie nimmt deine Hand. „Komm. Zur <b>Brücke</b>. Wir müssen durch die Gewitterfront.“'],
- soon:'Kapitel 6: Die Brücke – bald verfügbar'
+ soon:''
 };
 function angelnFertig(t){
  if(!(S.f.bolzenO&&S.f.bolzenU)) return t;
@@ -686,6 +688,158 @@ function angelnFertig(t){
 }
 const FX5_OBEN=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false},{type:'rain',clip:[620,60,466,380],n:40,angle:35,speed:1500},{type:'gust',every:[8,14],sound:'wind'}];
 const FX5_OBEN_ZU=[{type:'lightning',clip:[0,0,1086,1448],every:[5,9],room:.25,bolt:false}];
+
+/* ================= KAPITEL 6: DIE BRÜCKE ================= */
+// Ballast-Tanks: kg und gefüllt? A und D sind leer (Falle: A + D + F ergibt auch 1000)
+const TANKS=[['A',300,0],['B',400,1],['C',200,1],['D',600,0],['E',500,1],['F',100,1]];
+// Maschinentelegraf: Bildzeichen statt Wörter (Kreis, gefüllt nach Kraft)
+const TELE=['stopp','langsam','halb','voll'];
+const teleSym=(k,r,col)=>{ const f={stopp:0,langsam:.25,halb:.5,voll:1}[k];
+ const fill=f===1?`<circle r="${r}" fill="${col}"/>`:f===0?'':`<path d="M0 0L0 ${-r}A${r} ${r} 0 ${f>.5?1:0} 1 ${r*Math.sin(f*2*Math.PI)} ${-r*Math.cos(f*2*Math.PI)}Z" fill="${col}"/>`;
+ return fill+`<circle r="${r}" fill="none" stroke="${col}" stroke-width="${r*.18}"/>`+(f===0?`<path d="M${-r*.45} ${-r*.45}L${r*.45} ${r*.45}M${r*.45} ${-r*.45}L${-r*.45} ${r*.45}" stroke="${col}" stroke-width="${r*.18}" stroke-linecap="round"/>`:''); };
+const teleIcon=(k,sz=40,col='#f2d58b')=>`<svg viewBox="-24 -24 48 48" width="${sz}" height="${sz}">${teleSym(k,19,col)}</svg>`;
+const G6=(t,x,y,fs,col='#2a1d10',a='middle')=>`<text x="${x}" y="${y}" font-family="Georgia,serif" font-size="${fs}" font-weight="700" fill="${col}" text-anchor="${a}" dominant-baseline="middle">${t}</text>`;
+const KURS0=210; // so treibt die Aurora gerade
+
+// Kompassrose: Gradzahlen, Steuerstrich oben zeigt den Kurs; ohne Licht fast schwarz
+function kompassSVG(cx,cy,r){
+ const kurs=S.f.durch?70:KURS0; let g=`<g transform="rotate(${-kurs} ${cx} ${cy})">`;
+ for(let d=0;d<360;d+=10){ const a=d*Math.PI/180, l=d%30?r*.06:r*.12, s=Math.sin(a), c=-Math.cos(a);
+  g+=`<line x1="${cx+s*r}" y1="${cy+c*r}" x2="${cx+s*(r-l)}" y2="${cy+c*(r-l)}" stroke="#2a1d10" stroke-width="${d%30?2:4}"/>`;
+  if(d%30===0) g+=`<g transform="rotate(${d} ${cx} ${cy})">${G6(d,cx,cy-r*.75,r*.12)}</g>`; }
+ g+=`<path d="M${cx} ${cy-r*.55}L${cx+r*.08} ${cy}L${cx} ${cy+r*.55}L${cx-r*.08} ${cy}Z" fill="#7a2418" opacity=".85"/></g>`;
+ g+=`<path d="M${cx} ${cy-r-14}l-16 -26h32z" fill="#c43a22"/>`;
+ if(!S.f.licht) g+=`<circle cx="${cx}" cy="${cy}" r="${r+20}" fill="#05070a" opacity=".93"/>`;
+ return g;
+}
+// Höhenmesser: 0–1500 m, Zeiger auf 500 (nach dem Durchbruch auf 1000)
+function hoeheSVG(cx,cy,r){
+ const ang=m=>(-135+m/1500*270)*Math.PI/180; let g='';
+ for(let m=0;m<=1500;m+=100){ const a=ang(m), s=Math.sin(a), c=-Math.cos(a), l=m%500?r*.08:r*.16;
+  g+=`<line x1="${cx+s*r}" y1="${cy+c*r}" x2="${cx+s*(r-l)}" y2="${cy+c*(r-l)}" stroke="#2a1d10" stroke-width="${m%500?3:6}"/>`;
+  if(m%500===0) g+=G6(m,cx+s*r*.68,cy+c*r*.68,r*.15); }
+ g+=G6('m',cx,cy+r*.45,r*.16);
+ const a=ang(S.f.durch?1000:500);
+ g+=`<line x1="${cx-Math.sin(a)*r*.15}" y1="${cy+Math.cos(a)*r*.15}" x2="${cx+Math.sin(a)*r*.82}" y2="${cy-Math.cos(a)*r*.82}" stroke="#1a1208" stroke-width="10" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${r*.07}" fill="#b8893c" stroke="#1a1208" stroke-width="4"/>`;
+ return g;
+}
+// Ballast-Tafel: 6 Glasröhren, Buchstabe oben, kg unten
+function ballastSVG(x0,y0,w,h){
+ const cw=w/6; let g='';
+ TANKS.forEach(([k,kg,voll],i)=>{ const cx=x0+i*cw+cw/2, tw=cw*.42, ab=S.f.durch&&['B','E','F'].includes(k);
+  const lv=voll&&!ab?h*.86:h*.03;
+  g+=`<rect x="${cx-tw/2}" y="${y0+h-lv}" width="${tw}" height="${lv}" fill="#7fb2c9" opacity=".8"/><rect x="${cx-tw/2}" y="${y0}" width="${tw}" height="${h}" rx="${tw/2}" fill="none" stroke="#e9f0f6" stroke-width="2" opacity=".55"/>`;
+  g+=G6(k,cx,y0-cw*.42,cw*.4,'#f2d58b')+G6(kg,cx,y0+h+cw*.36,cw*.32,'#f2d58b')+G6('kg',cx,y0+h+cw*.7,cw*.22,'#f2d58b'); });
+ return g;
+}
+// Maschinentelegraf: vier Felder im oberen Halbkreis, Zeiger auf dem gewählten Feld
+function teleSVG(cx,cy,r){
+ let g=''; const pos=S.f.durch?2:0;
+ TELE.forEach((k,i)=>{ const a=(-67.5+i*45)*Math.PI/180, x=cx+Math.sin(a)*r*.7, y=cy-Math.cos(a)*r*.7;
+  g+=`<g transform="translate(${x} ${y})">${teleSym(k,r*.14,'#2a1d10')}</g>`; });
+ const a=(-67.5+pos*45)*Math.PI/180;
+ g+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a)*r*.5}" y2="${cy-Math.cos(a)*r*.5}" stroke="#7a2418" stroke-width="12" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${r*.08}" fill="#b8893c" stroke="#1a1208" stroke-width="4"/>`;
+ return g;
+}
+// Der Steuerstand: Kurs, Ballast und Telegraf einstellen – geprüft wird erst bei „Los!“
+function steuerstand(){
+ if(S.f.durch) return say('Die Aurora fliegt ruhig über den Wolken. Mama hält das Steuerrad, als hätte sie nie etwas anderes getan.');
+ const st=S.f.st||(S.f.st={kurs:KURS0,b:[],t:'stopp'});
+ const kursHTML=()=>S.f.licht?`<span class="stNum">${st.kurs}°</span>`:`<span class="stNum dim">– – –</span>`;
+ const body=dialog('Der Steuerstand',
+  `<div class="stSec"><div class="stLbl">${sym6('kompass')}</div><div class="stKurs"><button class="btn stM">−10</button>${kursHTML()}<button class="btn stP">+10</button></div>${S.f.licht?'':'<p class="stNote">'+tr('Der Kompass ist zu dunkel – du kannst den Kurs nicht ablesen.')+'</p>'}</div>`+
+  `<div class="stSec"><div class="stLbl">${sym6('ballast')}</div><div class="stBal">${TANKS.map(([k])=>`<button class="stB${st.b.includes(k)?' on':''}" data-k="${k}">${k}</button>`).join('')}</div></div>`+
+  `<div class="stSec"><div class="stLbl">${sym6('tele')}</div><div class="stTel">${TELE.map(k=>`<button class="stT${st.t===k?' on':''}" data-k="${k}">${teleIcon(k,34)}</button>`).join('')}</div></div>`+
+  `<button class="btn pri stGo">${tr('Los!')}</button>`,'Zurück');
+ const turn=d=>{ if(!S.f.licht) return; st.kurs=(st.kurs+d+360)%360; body.querySelector('.stNum').textContent=st.kurs+'°'; sfx('click'); };
+ body.querySelector('.stM').onclick=()=>turn(-10); body.querySelector('.stP').onclick=()=>turn(10);
+ body.querySelectorAll('.stB').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; st.b=st.b.includes(k)?st.b.filter(x=>x!==k):[...st.b,k]; b.classList.toggle('on'); sfx('click'); });
+ body.querySelectorAll('.stT').forEach(b=>b.onclick=()=>{ st.t=b.dataset.k; body.querySelectorAll('.stT').forEach(x=>x.classList.toggle('on',x===b)); sfx('click'); });
+ body.querySelector('.stGo').onclick=()=>{
+  closeDialog();
+  const ok=S.f.licht&&st.kurs===70&&st.b.length===3&&['B','E','F'].every(k=>st.b.includes(k))&&st.t==='halb';
+  if(!ok){ sfx('gust'); return say('Die Aurora ruckt, schlingert – Mama reißt alles zurück. „Halt! So fliegen wir mitten ins Gewitter.“ Irgendetwas stimmt noch nicht. Prüf Kurs, Ballast und Telegraf noch einmal.'); }
+  S.f.durch=1; sfx('thunder');
+  playFilm(FILM_DURCH,()=>{ render(); say('Die Aurora steigt über die Front. Unter euch tobt das Gewitter – über euch wird der Himmel golden. Und hinten aus der Kapitänskajüte hört man plötzlich ein <b>Poltern</b>.'); });
+ };
+}
+// kleine Bildzeichen für die Abschnitte des Steuerstands (statt Überschriften)
+function sym6(k){
+ const p={kompass:'<circle cx="20" cy="20" r="15"/><path d="M20 7l4 13-4 13-4-13z" fill="#f2d58b"/>',
+  ballast:'<path d="M10 9h20v22a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path d="M10 20h20" /><path d="M16 38v-3M24 38v-3"/>',
+  tele:'<path d="M5 28a15 15 0 0 1 30 0"/><path d="M20 28L28 15"/><circle cx="20" cy="28" r="3" fill="#f2d58b"/>'}[k];
+ return `<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="#f2d58b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+}
+const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,2.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[2.6,5.2,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
+const FX6_STURM=[{type:'lightning',clip:[40,100,1000,640],every:[4,8],room:.18},{type:'rain',clip:[40,100,1000,640],n:60,angle:20,speed:1600},{type:'clouds',clip:[40,100,1000,640],speed:60,color:'90,100,130',alpha:.3},{type:'gust',every:[8,14],sound:'wind'}];
+const FX6_INNEN=[{type:'lightning',clip:[0,0,1086,1448],every:[6,11],room:.12,bolt:false}];
+const FX6_MORGEN=[{type:'clouds',clip:[40,100,1000,640],speed:25,color:'255,225,180',alpha:.22},{type:'dust',clip:[100,200,900,900],n:24}];
+const R6={
+ title:'Die Brücke', chapter:'Kapitel 6', introImg:A('nord6.jpg'),
+ intro:['Hand in Hand rennt ihr durch den Kiel nach vorn, die Treppe hinunter in die Führergondel: die Brücke der Aurora.','Vorn nur Fenster – und dahinter eine schwarze Wand aus Wolken, in der es unaufhörlich blitzt. Die Gewitterfront. Die Aurora treibt direkt hinein.','Die Mannschaft schläft. Der Kapitän ist in seiner Kajüte eingeschlossen. Mama sieht dich an: „Wir zwei, Ada. Wir fliegen sie da durch.“'],
+ keep:['stablampe','englaender','schlafpulver','telegramm','funkspruch','police'],
+ firstMsg:'Die Brücke. <b>Wische nach links oder rechts</b>, um dich umzusehen.',
+ view:'nord', viewLoop:true, films:[FILM_DURCH],
+ combos:[
+  {a:'police',b:'telegramm',t:()=>{ take('police'); take('telegramm'); give('mappe'); return 'Mama reicht dir eine Mappe aus Wachstuch. Du legst das Telegramm und die Police hinein. „Das zeigt, warum er es getan hat“, sagt sie. „Aber noch nicht, wie.“ – Eine <b>Beweismappe</b>.'; }},
+  {a:'mappe',b:'schlafpulver',t:()=>{ take('mappe'); take('schlafpulver'); give('mappeVoll'); return 'Du legst das Briefchen mit dem Schlafpulver dazu. Jetzt ist alles beisammen: das Motiv, der Plan, das Pulver aus der Bowle. Die <b>vollständige Beweismappe</b>.'; }}
+ ],
+ comboNo:{'police+schlafpulver':'Leg zuerst die beiden Papiere zusammen – das Telegramm und die Police.','schlafpulver+telegramm':'Leg zuerst die beiden Papiere zusammen – das Telegramm und die Police.'},
+ noUse:(i,id)=>['telegramm','schlafpulver','police','mappe','mappeVoll'].includes(i)?'Die Beweise sind für den Kapitän. Er ist in seiner Kajüte eingeschlossen.':i==='funkspruch'?'Lies den Funkspruch noch einmal genau – er sagt dir, wohin und wie hoch.':'',
+ views:[
+  {id:'west', name:'Das Höhenruder', imgFor:f=>A(f.durch?'west6_morgen.jpg':'west6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
+   hot:[
+    {id:'hoehenrad',r:[110,480,520,640],act:()=>S.f.durch?'Das Höhenruderrad steht ruhig. Ihr seid hoch genug.':'Das Höhenruderrad. Mama dreht kurz daran und schüttelt den Kopf: „Das Schiff ist zu schwer, das Ruder allein hebt uns nicht über die Front. Wir müssen <b>Ballast</b> abwerfen.“'},
+    {id:'hoehe',r:[640,300,360,380],zoom:'hoehe',act:()=>''}
+   ]},
+  {id:'nord', name:'Die Fensterfront', imgFor:f=>A(f.durch?'nord6_morgen.jpg':f.kette?'nord6_frei.jpg':'nord6.jpg'), fx:f=>f.durch?FX6_MORGEN:FX6_STURM,
+   hot:[
+    {id:'front',r:[120,110,840,560],act:()=>S.f.durch?'Über den Wolken geht die Sonne auf. Unter euch liegt die Gewitterfront wie ein graues Meer.':'Hinter den Fenstern: die <b>Gewitterfront</b>. Eine schwarze Wolkenwand, so hoch, dass du ihr Ende nicht siehst. Blitze zucken darin, Regen peitscht gegen das Glas.'},
+    {id:'rad',r:[270,700,500,600],no:{stablampe:'Am Steuerrad gibt es nichts abzulesen. Ablesen musst du am Kompass.'},
+     act(){ if(!S.f.kette) return 'Das Steuerrad – mit einer schweren <b>Kette</b> am Boden festgemacht! Ein <b>Schäkel</b> hält sie zusammen, festgedreht. So kann niemand steuern. Das war der Baron.'; steuerstand(); return ''; },
+     use:{englaender(){ if(S.f.kette) return 'Die Kette ist schon ab.'; S.f.kette=1; sfx('slide'); render(); return 'Du setzt Mamas Engländer am Schäkel an. Er sitzt fest … dann gibt er nach. Klirrend fällt die Kette zu Boden. <b>Das Steuerrad ist frei!</b>'; }}},
+    {id:'kompass',r:[790,760,240,420],zoom:'kompass',act:()=>''}
+   ]},
+  {id:'ost', name:'Ballast und Telegraf', imgFor:f=>A(f.durch?'ost6_morgen.jpg':'ost6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
+   hot:[
+    {id:'ballast',r:[90,240,560,660],zoom:'ballast',act:()=>''},
+    {id:'tele',r:[690,560,320,640],zoom:'tele',act:()=>''}
+   ]},
+  {id:'sued', name:'Die Kapitänskajüte', imgFor:f=>A(f.durch?'sued6_morgen.jpg':'sued6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
+   hot:[
+    {id:'kajuete',r:[300,280,480,1020],no:{mappe:'Der Kapitän liest. „Eine Police und ein Telegramm. Das zeigt, dass der Baron Geld braucht – nicht, dass er uns betäubt hat.“ Es fehlt noch etwas.',telegramm:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',police:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',schlafpulver:'Ein Briefchen mit Pulver – allein beweist das nichts. Leg alle Beweise zusammen.'},
+     act:()=>S.f.durch?'Von innen hämmert jemand gegen die Tür. <b>„Wer ist da draußen?!“</b>, brüllt der Kapitän. „Der Baron hat mich gewarnt – Johanna Falk will mein Schiff zerstören! Ich mache nicht auf!“':'Die Tür der Kapitänskajüte ist verschlossen. Von drinnen hörst du lautes <b>Schnarchen</b>. Der Kapitän schläft tief – das Schlafpulver wirkt noch.',
+     use:{mappeVoll(){ if(!S.f.durch) return 'Hinter der Tür schnarcht es nur. Der Kapitän schläft tief.'; take('mappeVoll'); S.f.kapitaen=1; sfx('slide'); render(); setTimeout(win,2600); return 'Du schiebst die Mappe unter der Tür durch. Stille. Papier raschelt. Dann ein langes, tiefes Brummen. Ein Schlüssel dreht sich im Schloss – und der Kapitän steht in der Tür, die Mappe in der Hand. „Frau Falk. Ada.“ Er schluckt. „Ich glaube, ich muss mich entschuldigen.“'; }}}
+   ]}
+ ],
+ scenes:{
+  kompass:{img:A('kompass_nah.jpg'), ov:f=>[kompassSVG(543,640,300),''],
+   hot:[{id:'kompass2',r:[220,320,650,650],no:{englaender:'Am Kompass gibt es nichts zu schrauben.'},
+    act:()=>S.f.licht?(S.f.durch?'Der Kompass zeigt <b>70</b>. Genau auf Kurs.':'Im Lichtkegel siehst du die Kompassrose. Der rote Strich zeigt, wohin die Aurora gerade fliegt: <b>210</b>. Sie treibt mit dem Sturm.'):'Der Kompass ist <b>dunkel</b>. Die Lampe darin ist ausgefallen. Du erkennst keine einzige Zahl.',
+    use:{stablampe(){ if(S.f.licht) return 'Der Kompass ist schon hell.'; S.f.licht=1; sfx('click'); render(); return 'Du klemmst Mamas Stablampe an das Kompassgehäuse. Jetzt ist die Rose hell erleuchtet. Der rote Strich zeigt, wohin die Aurora gerade fliegt: <b>210</b>.'; }}}]},
+  hoehe:{img:A('hoehe_nah.jpg'), ov:f=>[hoeheSVG(543,660,320),''],
+   hot:[{id:'hoehe2',r:[200,320,690,690],act(){ S.f.hoehe=1; return S.f.durch?'Der Höhenmesser zeigt <b>1000 m</b>.':'Der Höhenmesser zeigt <b>500 m</b>. Mama tippt aufs Glas: „Über eine Gewitterfront fliegt man nur mit <b>100 m Abstand</b>. Und merk dir: <b>100 kg</b> Ballast weniger – <b>50 m</b> höher.“'; }}]},
+  ballast:{img:A('ballast_nah.jpg'), ov:f=>[ballastSVG(140,430,806,560),''],
+   hot:[{id:'ballast2',r:[110,300,866,800],act(){ S.f.bal=1; return 'Die Ballast-Tafel: sechs Wassertanks, jeder mit Buchstabe, Gewicht und Füllanzeige. Am Steuerstand legt man fest, welche Tanks sich öffnen.'; }}]},
+  tele:{img:A('tele_nah.jpg'), ov:f=>[teleSVG(543,700,330),''],
+   hot:[{id:'tele2',r:[190,330,700,560],act(){ S.f.tele=1; return 'Der Maschinentelegraf: Mit ihm bekommen die Motorgondeln ihre Befehle. Vier Felder, vier Kräfte. Mama legt die Hand darauf: „Durch die Front nur mit <b>halber Kraft</b>. Sonst reißt uns der Sturm die Hülle wieder auf.“'; }}]}
+ },
+ hint(){ const f=S.f;
+  if(!f.durch){
+   if(!f.kette) return ['Das Steuerrad lässt sich nicht drehen.','Eine Kette blockiert das Steuerrad. Ein festgedrehter Schäkel hält sie.','Benutze den Engländer am Steuerrad.'];
+   if(!f.licht) return ['Wohin muss die Aurora fliegen? Dafür brauchst du den Kompass.','Der Kompass neben dem Steuerrad ist dunkel.','Leuchte mit der Stablampe in den Kompass.'];
+   if(!f.hoehe) return ['Ihr müsst über die Front steigen. Wie hoch seid ihr gerade?','An der Wand beim Höhenruder hängt der Höhenmesser.','Sieh dir den Höhenmesser aus der Nähe an. Mama sagt dir dort, was du wissen musst.'];
+   if(!f.bal) return ['Um zu steigen, wirft man Ballast ab. Aber aus welchen Tanks?','Sieh dir die Ballast-Tafel genau an.'];
+   if(!f.tele) return ['Wie schnell dürft ihr durch die Front fliegen?','Sieh dir den Maschinentelegrafen an.'];
+   return ['Du weißt jetzt alles. Stell es am Steuerrad ein und drück auf Los.','Kurs: Was stand im Funkspruch? Höhe: Front 900 m, dazu 100 m Abstand. Ihr seid auf 500 m. 100 kg Ballast = 50 m.','Kurs 70. 500 m steigen = 1000 kg: die Tanks B, E und F (A und D sind leer). Telegraf auf den halb gefüllten Kreis. Dann Los!'];
+  }
+  if(!has('mappeVoll')&&!f.kapitaen) return ['Der Kapitän glaubt dem Baron. Du brauchst Beweise.','Leg deine Beweise zusammen.','Kombiniere Telegramm und Police, dann das Schlafpulver dazu.'];
+  return ['Der Kapitän ist wach.','Schieb die vollständige Beweismappe unter der Kajütentür durch.']; },
+ endVideo:{src:V('landung6.mp4'),fit:'cover',subs:[[0,2.6,'Am Morgen sinkt die Aurora sanft auf das Landefeld.'],[2.6,5.2,'Tausende Menschen jubeln. Und ganz vorn auf der Gangway: Johanna und Ada.']]},
+ endImg:A('landung_end.jpg'),
+ end:['Geschafft!','Den Baron findet die Mannschaft im Postraum, versteckt zwischen den Postsäcken. Er hatte die Hutschachtel schon ausgeleert – er wollte sich darin davonschleichen. Der Kapitän übergibt ihn der Polizei.<br><br>Am nächsten Morgen steht es in allen Zeitungen: <b>„Johanna Falk landet die Aurora“</b>. Und ganz klein darunter, wenn man genau hinschaut: <i>„… mit ihrer Tochter Ada.“</i>'],
+ soon:'Ende. Danke fürs Spielen!', last:true
+};
 
 return {
  id:'aurora',
@@ -697,7 +851,7 @@ return {
  size:[W,H],
  asset:A,
  items:ITEMS,
- rooms:[R1,R2,R3,R4,R5],
+ rooms:[R1,R2,R3,R4,R5,R6],
  firstMsg:'Tippe auf Dinge, um sie zu untersuchen.'
 };
 }
