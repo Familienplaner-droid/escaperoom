@@ -276,8 +276,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   (Item-Feld `lbl`). Regel für neue Bilder: **keine Schrift im Bild**, Wörter legt das Spiel darüber.
 - 11.12.: Nutzer-Feedback Kap. 5: Gasanzeige-Nahbild entfernt (Anzeige-Fläche zoomt jetzt auf 'tafel', Säulen im
   Fenster dort). Schrank: `schrank_leer.jpg` (retuschiert) nach dem Herausnehmen, `kiel5_offen.jpg` (Kiel mit offenem,
-  leerem Schrank, zusammengesetzt) sobald offen. Offen: **Holztür geht zur falschen Seite auf** – Nutzer sucht passende
-  Bilder (tuer_nah/tuer_offen) heraus, sonst neuer Prompt.
+  leerem Schrank, zusammengesetzt) sobald offen. Neues `tuer_offen.jpg` vom Nutzer: Angeln links leer, Tür schwenkt
+  auf der Schlossseite nach rechts auf (passt zum Rätsel). Kammer-Fläche angepasst.
   Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

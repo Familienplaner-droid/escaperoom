@@ -655,7 +655,7 @@ const R5={
      act:()=>'Die <b>untere Angel</b>. Ein langer Bolzen hält sie zusammen.',
      use:{zange(){ S.f.bolzenU=1; sfx('click'); return angelnFertig('Du packst den unteren Bolzen mit der Zange und ziehst. Er gleitet heraus!'); },
           oel(){ return 'Die untere Angel ist gar nicht verrostet.'; }}},
-    {id:'kammer',r:[430,180,450,1100],vis:()=>S.f.frei,act:()=>'Die Segelmacherkammer: Rollen von Segeltuch, Nadeln, Garn. Hier hat der Baron Mama eingesperrt.'}
+    {id:'kammer',r:[235,240,525,1100],vis:()=>S.f.frei,act:()=>'Die Segelmacherkammer: Rollen von Segeltuch, Nadeln, Garn. Hier hat der Baron Mama eingesperrt.'}
    ]}
  },
  hint(){ const f=S.f;
