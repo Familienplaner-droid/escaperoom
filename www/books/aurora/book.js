@@ -624,25 +624,23 @@ const R5={
    hot:[
     {id:'tuer5',r:[30,290,260,980],zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
     {id:'tafel',r:[660,290,340,460],zoom:'tafel',act:()=>''},
-    {id:'anzeige',r:[660,830,380,250],zoom:'anzeige',act:()=>''}
+    {id:'anzeige',r:[660,830,380,250],zoom:'tafel',act:()=>''}
    ]},
-  {id:'kiel', name:'Unten: der Kiel', img:A('kiel5.jpg'), fx:[{type:'dust',clip:[100,300,900,900],n:20}],
+  {id:'kiel', name:'Unten: der Kiel', imgFor:f=>A(f.schrank?'kiel5_offen.jpg':'kiel5.jpg'), fx:[{type:'dust',clip:[100,300,900,900],n:20}],
    hot:[
     {id:'schrank5',r:[90,500,330,620],zoom:'schrank',act:()=>''},
     {id:'plan5',r:[700,470,300,410],zoom:'plan',act:()=>''}
    ]}
  ],
  scenes:{
-  anzeige:{img:A('anzeige_nah.jpg'), ov:f=>[anzeigeSVG(140,370,806,360),''],
-   hot:[{id:'anzeige2',r:[90,330,900,480],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still. Drei sind niedrig – aber sie sinken nicht mehr.':'Die Gasanzeige: zwölf Glassäulen, eine für jede Gaszelle. Die meisten stehen hoch. Aber <b>drei Säulen sinken</b>, ganz langsam, während du zusiehst.'; }}]},
   tafel:{img:A('tafel_nah.jpg'), ov:f=>[tafelSVG()+anzeigeSVG(130,885,826,165),''],
    hot:[
     {id:'griffe',r:[100,70,890,640],act(){ ventiltafel(); return ''; }},
-    {id:'fenster5',r:[100,860,890,230],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still.':'Im Fenster unter der Tafel: die Gasanzeige. <b>Drei Säulen sinken.</b>'; }}
+    {id:'fenster5',r:[100,860,890,230],act(){ S.f.anz=1; return S.f.ventile?'Alle Säulen stehen still. Drei sind niedrig – aber sie sinken nicht mehr.':'Die Gasanzeige: zwölf Glassäulen, eine für jede Gaszelle. Die meisten stehen hoch. Aber <b>drei Säulen sinken</b>, ganz langsam, während du zusiehst.'; }}
    ]},
   plan:{img:A('plan_nah.jpg'), ov:f=>[planSVG(260,420,566,680),''],
    hot:[{id:'plan2',r:[200,310,680,890],act(){ S.f.plan5=1; return 'Der Wartungsplan: alle zwölf Gaszellen der Aurora, jede mit ihrer Nummer – und dem Zeichen, das auf ihrem Griff an der Ventiltafel steht.'; }}]},
-  schrank:{imgFor:f=>A(f.schrank?'schrank_offen.jpg':'schrank_zu.jpg'),
+  schrank:{imgFor:f=>A(f.schrankLeer?'schrank_leer.jpg':f.schrank?'schrank_offen.jpg':'schrank_zu.jpg'),
    hot:[{id:'schrank2',r:[230,100,680,1120],
     act(){ if(!S.f.schrank) return 'Ein Wartungsschrank aus Blech. Statt eines Schlosses hält eine dicke <b>Sechskantmutter</b> die Tür zu – mit bloßen Händen bewegt sie sich nicht.'; if(!S.f.schrankLeer){ S.f.schrankLeer=1; give('oel'); give('lack'); return 'Im Schrank: eine <b>Ölkanne</b> und eine Dose <b>Spannlack</b> mit Pinsel. Damit wird die Hülle repariert. Du nimmst beides.'; } return 'Der Schrank ist leer.'; },
     use:{englaender(){ if(S.f.schrank) return 'Der Schrank ist schon offen.'; S.f.schrank=1; sfx('slide'); return 'Mamas Engländer passt genau. Die Mutter quietscht – und die Schranktür schwingt auf.'; }}}]},

@@ -21,7 +21,6 @@ S = {
  'oben_geflickt.jpg': [([60, 300, 700, 700], 'Gaszellen', (150, 140, 120)), ([620, 80, 440, 380], 'Flicken', (150, 120, 70))],
  'mitte.jpg': [([80, 330, 370, 900], 'Tür\nSegelmacher-\nkammer', (120, 80, 50)), ([540, 360, 460, 330], 'Ventiltafel\n12 Griffe', (190, 150, 70)), ([540, 780, 460, 370], 'Gasanzeige\n12 Säulen', (90, 110, 130))],
  'kiel5.jpg': [([100, 560, 400, 620], 'Wartungs-\nschrank', (110, 110, 120)), ([600, 420, 380, 440], 'Wartungs-\nplan', (200, 190, 160))],
- 'anzeige_nah.jpg': [],
  'plan_nah.jpg': [],
  'schrank_zu.jpg': [([150, 250, 790, 950], 'Schrank zu\n(Sechskantmutter)', (110, 110, 120))],
  'schrank_offen.jpg': [([150, 250, 790, 950], 'Schrank offen\nÖl + Lack', (110, 130, 110))],
