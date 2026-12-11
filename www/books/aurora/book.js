@@ -771,9 +771,9 @@ function sym6(k){
  return `<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="#f2d58b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 }
 const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,2.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[2.6,5.2,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
-const FX6_STURM=[{type:'lightning',clip:[40,100,1000,640],every:[4,8],room:.18},{type:'rain',clip:[40,100,1000,640],n:60,angle:20,speed:1600},{type:'clouds',clip:[40,100,1000,640],speed:60,color:'90,100,130',alpha:.3},{type:'gust',every:[8,14],sound:'wind'}];
+const FX6_STURM=[{type:'lightning',clip:[0,200,1086,500],every:[4,8],room:.18},{type:'rain',clip:[0,200,1086,500],n:60,angle:20,speed:1600},{type:'clouds',clip:[0,200,1086,500],speed:60,color:'90,100,130',alpha:.3},{type:'gust',every:[8,14],sound:'wind'}];
 const FX6_INNEN=[{type:'lightning',clip:[0,0,1086,1448],every:[6,11],room:.12,bolt:false}];
-const FX6_MORGEN=[{type:'clouds',clip:[40,100,1000,640],speed:25,color:'255,225,180',alpha:.22},{type:'dust',clip:[100,200,900,900],n:24}];
+const FX6_MORGEN=[{type:'clouds',clip:[0,200,1086,500],speed:25,color:'255,225,180',alpha:.22},{type:'dust',clip:[100,200,900,900],n:24}];
 const R6={
  title:'Die Brücke', chapter:'Kapitel 6', introImg:A('nord6.jpg'),
  intro:['Hand in Hand rennt ihr durch den Kiel nach vorn, die Treppe hinunter in die Führergondel: die Brücke der Aurora.','Vorn nur Fenster – und dahinter eine schwarze Wand aus Wolken, in der es unaufhörlich blitzt. Die Gewitterfront. Die Aurora treibt direkt hinein.','Die Mannschaft schläft. Der Kapitän ist in seiner Kajüte eingeschlossen. Mama sieht dich an: „Wir zwei, Ada. Wir fliegen sie da durch.“'],
@@ -789,25 +789,25 @@ const R6={
  views:[
   {id:'west', name:'Das Höhenruder', imgFor:f=>A(f.durch?'west6_morgen.jpg':'west6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
    hot:[
-    {id:'hoehenrad',r:[110,480,520,640],act:()=>S.f.durch?'Das Höhenruderrad steht ruhig. Ihr seid hoch genug.':'Das Höhenruderrad. Mama dreht kurz daran und schüttelt den Kopf: „Das Schiff ist zu schwer, das Ruder allein hebt uns nicht über die Front. Wir müssen <b>Ballast</b> abwerfen.“'},
-    {id:'hoehe',r:[640,300,360,380],zoom:'hoehe',act:()=>''}
+    {id:'hoehenrad',r:[230,480,480,620],act:()=>S.f.durch?'Das Höhenruderrad steht ruhig. Ihr seid hoch genug.':'Das Höhenruderrad. Mama dreht kurz daran und schüttelt den Kopf: „Das Schiff ist zu schwer, das Ruder allein hebt uns nicht über die Front. Wir müssen <b>Ballast</b> abwerfen.“'},
+    {id:'hoehe',r:[570,180,280,390],zoom:'hoehe',act:()=>''}
    ]},
   {id:'nord', name:'Die Fensterfront', imgFor:f=>A(f.durch?'nord6_morgen.jpg':f.kette?'nord6_frei.jpg':'nord6.jpg'), fx:f=>f.durch?FX6_MORGEN:FX6_STURM,
    hot:[
-    {id:'front',r:[120,110,840,560],act:()=>S.f.durch?'Über den Wolken geht die Sonne auf. Unter euch liegt die Gewitterfront wie ein graues Meer.':'Hinter den Fenstern: die <b>Gewitterfront</b>. Eine schwarze Wolkenwand, so hoch, dass du ihr Ende nicht siehst. Blitze zucken darin, Regen peitscht gegen das Glas.'},
-    {id:'rad',r:[270,700,500,600],no:{stablampe:'Am Steuerrad gibt es nichts abzulesen. Ablesen musst du am Kompass.'},
+    {id:'front',r:[90,190,900,260],act:()=>S.f.durch?'Über den Wolken geht die Sonne auf. Unter euch liegt die Gewitterfront wie ein graues Meer.':'Hinter den Fenstern: die <b>Gewitterfront</b>. Eine schwarze Wolkenwand, so hoch, dass du ihr Ende nicht siehst. Blitze zucken darin, Regen peitscht gegen das Glas.'},
+    {id:'rad',r:[470,450,430,880],no:{stablampe:'Am Steuerrad gibt es nichts abzulesen. Ablesen musst du am Kompass.'},
      act(){ if(!S.f.kette) return 'Das Steuerrad – mit einer schweren <b>Kette</b> am Boden festgemacht! Ein <b>Schäkel</b> hält sie zusammen, festgedreht. So kann niemand steuern. Das war der Baron.'; steuerstand(); return ''; },
      use:{englaender(){ if(S.f.kette) return 'Die Kette ist schon ab.'; S.f.kette=1; sfx('slide'); render(); return 'Du setzt Mamas Engländer am Schäkel an. Er sitzt fest … dann gibt er nach. Klirrend fällt die Kette zu Boden. <b>Das Steuerrad ist frei!</b>'; }}},
-    {id:'kompass',r:[790,760,240,420],zoom:'kompass',act:()=>''}
+    {id:'kompass',r:[810,610,260,600],zoom:'kompass',act:()=>''}
    ]},
   {id:'ost', name:'Ballast und Telegraf', imgFor:f=>A(f.durch?'ost6_morgen.jpg':'ost6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
    hot:[
-    {id:'ballast',r:[90,240,560,660],zoom:'ballast',act:()=>''},
-    {id:'tele',r:[690,560,320,640],zoom:'tele',act:()=>''}
+    {id:'ballast',r:[30,120,640,760],zoom:'ballast',act:()=>''},
+    {id:'tele',r:[690,520,290,820],zoom:'tele',act:()=>''}
    ]},
   {id:'sued', name:'Die Kapitänskajüte', imgFor:f=>A(f.durch?'sued6_morgen.jpg':'sued6.jpg'), fx:f=>f.durch?null:FX6_INNEN,
    hot:[
-    {id:'kajuete',r:[300,280,480,1020],no:{mappe:'Der Kapitän liest. „Eine Police und ein Telegramm. Das zeigt, dass der Baron Geld braucht – nicht, dass er uns betäubt hat.“ Es fehlt noch etwas.',telegramm:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',police:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',schlafpulver:'Ein Briefchen mit Pulver – allein beweist das nichts. Leg alle Beweise zusammen.'},
+    {id:'kajuete',r:[620,190,290,1090],no:{mappe:'Der Kapitän liest. „Eine Police und ein Telegramm. Das zeigt, dass der Baron Geld braucht – nicht, dass er uns betäubt hat.“ Es fehlt noch etwas.',telegramm:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',police:'Ein einzelnes Papier überzeugt ihn nicht. Leg alle Beweise zusammen.',schlafpulver:'Ein Briefchen mit Pulver – allein beweist das nichts. Leg alle Beweise zusammen.'},
      act:()=>S.f.durch?'Von innen hämmert jemand gegen die Tür. <b>„Wer ist da draußen?!“</b>, brüllt der Kapitän. „Der Baron hat mich gewarnt – Johanna Falk will mein Schiff zerstören! Ich mache nicht auf!“':'Die Tür der Kapitänskajüte ist verschlossen. Von drinnen hörst du lautes <b>Schnarchen</b>. Der Kapitän schläft tief – das Schlafpulver wirkt noch.',
      use:{mappeVoll(){ if(!S.f.durch) return 'Hinter der Tür schnarcht es nur. Der Kapitän schläft tief.'; take('mappeVoll'); S.f.kapitaen=1; sfx('slide'); render(); setTimeout(win,2600); return 'Du schiebst die Mappe unter der Tür durch. Stille. Papier raschelt. Dann ein langes, tiefes Brummen. Ein Schlüssel dreht sich im Schloss – und der Kapitän steht in der Tür, die Mappe in der Hand. „Frau Falk. Ada.“ Er schluckt. „Ich glaube, ich muss mich entschuldigen.“'; }}}
    ]}

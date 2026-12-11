@@ -287,5 +287,9 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Steuerstand-UI (Kurs ±10, Tanks A–F, Telegraf 4 Kreis-Zeichen), Prüfung erst bei „Los!“ → Film durchbruch6.mp4.
   Beweismappe (Telegramm+Police, +Schlafpulver) unter der Kajütentür durch → Sieg, Endfilm landung6.mp4,
   endImg landung_end.jpg. Playtest Kap. 1–6 fehlerfrei. Prompts im Chat geliefert.
+  Panoramen eingebaut (west6/nord6, ost6/sued6), Klickflächen gemessen. *_morgen der Innenwände per Skript
+  (warmes Licht, Bullauge/Fensterrand mit Morgenhimmel übermalt). nord6_frei/nord6_morgen vorläufig Kopie von nord6 –
+  Nutzer erstellt sie mit nord6.jpg als Referenz. Es fehlen noch: Nahbilder kompass/hoehe/ballast/tele, mappe.png,
+  4 Video-Standbilder, 2 Videos.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
