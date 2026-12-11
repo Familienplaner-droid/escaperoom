@@ -278,6 +278,7 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   Fenster dort). Schrank: `schrank_leer.jpg` (retuschiert) nach dem Herausnehmen, `kiel5_offen.jpg` (Kiel mit offenem,
   leerem Schrank, zusammengesetzt) sobald offen. Neues `tuer_offen.jpg` vom Nutzer: Angeln links leer, Tür schwenkt
   auf der Schlossseite nach rechts auf (passt zum Rätsel). Kammer-Fläche angepasst.
+  `mitte_offen.jpg` (Laufgang mit offener Tür) ab Mamas Befreiung; Türfläche dann 'tuer5b'.
   Nächstes: Kapitel 6 (Brücke, Finale, 2 Videos).
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.

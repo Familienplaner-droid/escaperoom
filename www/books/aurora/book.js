@@ -620,9 +620,10 @@ const R5={
      act:()=>S.f.flick?'Der Flicken hält. Die Hülle ist wieder dicht.':'Oben in der Außenhülle klafft ein <b>Riss</b>. Wind und Regen peitschen herein. Wenn der Sturm ihn weiter aufreißt …',
      use:{flicken(){ if(!S.f.frei) return 'Allein kommst du nicht an den Riss heran – die Leiter schwankt zu sehr. Du brauchst jemanden, der sie hält.'; take('flicken'); S.f.flick=1; sfx('slide'); render(); setTimeout(fertig5,100); return 'Mama hält die Leiter, du kletterst hinauf und drückst den Flicken auf den Riss. Fest, fester … er hält! <b>Die Hülle ist dicht.</b>'; }}}
    ]},
-  {id:'mitte', name:'Der Laufgang', img:A('mitte.jpg'), fx:[{type:'lightning',clip:[0,0,1086,500],every:[6,11],room:.12,bolt:false},{type:'dust',clip:[100,200,900,900],n:24}],
+  {id:'mitte', name:'Der Laufgang', imgFor:f=>A(f.frei?'mitte_offen.jpg':'mitte.jpg'), fx:[{type:'lightning',clip:[0,0,1086,500],every:[6,11],room:.12,bolt:false},{type:'dust',clip:[100,200,900,900],n:24}],
    hot:[
-    {id:'tuer5',r:[30,290,260,980],zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
+    {id:'tuer5b',r:[35,350,370,900],vis:()=>S.f.frei,zoom:'tuer',act:()=>''},
+    {id:'tuer5',r:[30,290,260,980],vis:()=>!S.f.frei,zoom:'tuer',act(){ if(S.f.mama||S.f.frei) return ''; S.f.mama=1; return 'Du klopfst. Stille. Dann, gedämpft durch das Holz: <b>„Wer ist da?“</b> – „Mama! Ich bin es, Ada!“ – <b>„ADA?!</b> Was machst du … egal. Hör zu, Schatz. Der Baron hat mich hier eingesperrt. Vorher hat er an der <b>Ventiltafel</b> gezogen – Gaszellen verlieren Gas! Schau auf die <b>Gasanzeige</b>: Welche Säulen sinken? Der <b>Wartungsplan</b> unten im Kiel zeigt dir, welcher Griff zu welcher Zelle gehört. Und die Tür: Die <b>Angeln</b> sind auf deiner Seite!“'; }},
     {id:'tafel',r:[660,290,340,460],zoom:'tafel',act:()=>''},
     {id:'anzeige',r:[660,830,380,250],zoom:'tafel',act:()=>''}
    ]},
