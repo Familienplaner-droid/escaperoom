@@ -770,7 +770,7 @@ function sym6(k){
   tele:'<path d="M5 28a15 15 0 0 1 30 0"/><path d="M20 28L28 15"/><circle cx="20" cy="28" r="3" fill="#f2d58b"/>'}[k];
  return `<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="#f2d58b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 }
-const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,2.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[2.6,7,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
+const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,3.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[3.6,8,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
 const FX6_STURM=[{type:'lightning',clip:[0,200,1086,500],every:[4,8],room:.18},{type:'rain',clip:[0,200,1086,500],n:60,angle:20,speed:1600},{type:'clouds',clip:[0,200,1086,500],speed:60,color:'90,100,130',alpha:.3},{type:'gust',every:[8,14],sound:'wind'}];
 const FX6_INNEN=[{type:'lightning',clip:[0,0,1086,1448],every:[6,11],room:.12,bolt:false}];
 const FX6_MORGEN=[{type:'clouds',clip:[0,200,1086,500],speed:25,color:'255,225,180',alpha:.22},{type:'dust',clip:[100,200,900,900],n:24}];

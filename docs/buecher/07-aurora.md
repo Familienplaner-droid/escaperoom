@@ -293,7 +293,8 @@ Intro Kap. 1, Propeller Kap. 4, Durchbruch Kap. 6, Landung Kap. 6. Werkzeug: Bil
   4 Video-Standbilder, 2 Videos.
 - 15.12.: Alle Kap.-6-Bilder echt (nord6_frei/_morgen, 4 Nahansichten, mappe.png, durch_start/_end, landung_end).
   SVG-Lagen an die Nahbilder angepasst. landung6.mp4 echt (10 s, nur aus Bild 13, Untertitel angepasst).
-  durchbruch6.mp4 ist **vorläufig** eine Überblendung durch_start → durch_end; echtes Veo-Video steht noch aus.
+  durchbruch6.mp4: endgültig selbst erzeugt (ffmpeg, 8 s): Kamerafahrt, Blitze, Überblendung durch_start → durch_end,
+  Ton aus Rauschen (Regen, Donner, Brummen). Nutzer wollte kein Veo-Video mehr.
   Danach: Buch komplett – Endkontrolle auf dem Handy.
 - Hinweis für spätere Videos: im Werkzeug ausdrücklich Hochformat 9:16 einstellen.
 - Bekannt: Pfeile sitzen mittig am linken/rechten Rand – in den Bildern dort nichts Wichtiges platzieren.
