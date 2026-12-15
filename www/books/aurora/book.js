@@ -714,22 +714,22 @@ function kompassSVG(cx,cy,r){
 }
 // Höhenmesser: 0–1500 m, Zeiger auf 500 (nach dem Durchbruch auf 1000)
 function hoeheSVG(cx,cy,r){
- const ang=m=>(-135+m/1500*270)*Math.PI/180; let g='';
+ const ang=m=>(-135+m/1500*270)*Math.PI/180; let g='', lab='';
  for(let m=0;m<=1500;m+=100){ const a=ang(m), s=Math.sin(a), c=-Math.cos(a), l=m%500?r*.08:r*.16;
   g+=`<line x1="${cx+s*r}" y1="${cy+c*r}" x2="${cx+s*(r-l)}" y2="${cy+c*(r-l)}" stroke="#2a1d10" stroke-width="${m%500?3:6}"/>`;
-  if(m%500===0) g+=G6(m,cx+s*r*.68,cy+c*r*.68,r*.15); }
+  if(m%500===0) lab+=G6(m,cx+s*r*.66,cy+c*r*.66,r*.15).replace('<text ','<text stroke="#f1e3c6" stroke-width="10" paint-order="stroke" '); }
  g+=G6('m',cx,cy+r*.45,r*.16);
  const a=ang(S.f.durch?1000:500);
  g+=`<line x1="${cx-Math.sin(a)*r*.15}" y1="${cy+Math.cos(a)*r*.15}" x2="${cx+Math.sin(a)*r*.82}" y2="${cy-Math.cos(a)*r*.82}" stroke="#1a1208" stroke-width="10" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${r*.07}" fill="#b8893c" stroke="#1a1208" stroke-width="4"/>`;
- return g;
+ return g+lab;
 }
-// Ballast-Tafel: 6 Glasröhren, Buchstabe oben, kg unten
-function ballastSVG(x0,y0,w,h){
- const cw=w/6; let g='';
- TANKS.forEach(([k,kg,voll],i)=>{ const cx=x0+i*cw+cw/2, tw=cw*.42, ab=S.f.durch&&['B','E','F'].includes(k);
-  const lv=voll&&!ab?h*.86:h*.03;
-  g+=`<rect x="${cx-tw/2}" y="${y0+h-lv}" width="${tw}" height="${lv}" fill="#7fb2c9" opacity=".8"/><rect x="${cx-tw/2}" y="${y0}" width="${tw}" height="${h}" rx="${tw/2}" fill="none" stroke="#e9f0f6" stroke-width="2" opacity=".55"/>`;
-  g+=G6(k,cx,y0-cw*.42,cw*.4,'#f2d58b')+G6(kg,cx,y0+h+cw*.36,cw*.32,'#f2d58b')+G6('kg',cx,y0+h+cw*.7,cw*.22,'#f2d58b'); });
+// Ballast-Tafel: 6 Glasröhren (Mitten x0 + i*dx), Buchstabe aufs obere Schild, kg aufs untere, Wasser in die Röhre
+function ballastSVG(x0,dx,top,bot,yl,yk){
+ let g='';
+ TANKS.forEach(([k,kg,voll],i)=>{ const cx=x0+i*dx, ab=S.f.durch&&['B','E','F'].includes(k), h=bot-top;
+  const lv=voll&&!ab?h*.88:h*.04;
+  g+=`<rect x="${cx-40}" y="${bot-lv}" width="80" height="${lv}" rx="6" fill="#8fc3d8" opacity=".55"/><rect x="${cx-40}" y="${bot-lv}" width="80" height="5" fill="#e6f6ff" opacity=".7"/>`;
+  g+=G6(k,cx,yl,46)+G6(kg,cx,yk,44); });
  return g;
 }
 // Maschinentelegraf: vier Felder im oberen Halbkreis, Zeiger auf dem gewählten Feld
@@ -770,7 +770,7 @@ function sym6(k){
   tele:'<path d="M5 28a15 15 0 0 1 30 0"/><path d="M20 28L28 15"/><circle cx="20" cy="28" r="3" fill="#f2d58b"/>'}[k];
  return `<svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="#f2d58b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 }
-const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,2.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[2.6,5.2,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
+const FILM_DURCH={src:V('durchbruch6.mp4'),fit:'cover',subs:[[0,2.6,'Die Motoren dröhnen. Die Aurora steigt – mitten hinein in die Wolken.'],[2.6,7,'Und dann, ganz plötzlich: Stille. Und Sonnenlicht.']]};
 const FX6_STURM=[{type:'lightning',clip:[0,200,1086,500],every:[4,8],room:.18},{type:'rain',clip:[0,200,1086,500],n:60,angle:20,speed:1600},{type:'clouds',clip:[0,200,1086,500],speed:60,color:'90,100,130',alpha:.3},{type:'gust',every:[8,14],sound:'wind'}];
 const FX6_INNEN=[{type:'lightning',clip:[0,0,1086,1448],every:[6,11],room:.12,bolt:false}];
 const FX6_MORGEN=[{type:'clouds',clip:[0,200,1086,500],speed:25,color:'255,225,180',alpha:.22},{type:'dust',clip:[100,200,900,900],n:24}];
@@ -813,16 +813,16 @@ const R6={
    ]}
  ],
  scenes:{
-  kompass:{img:A('kompass_nah.jpg'), ov:f=>[kompassSVG(543,640,300),''],
-   hot:[{id:'kompass2',r:[220,320,650,650],no:{englaender:'Am Kompass gibt es nichts zu schrauben.'},
+  kompass:{img:A('kompass_nah.jpg'), ov:f=>[kompassSVG(535,642,330),''],
+   hot:[{id:'kompass2',r:[185,290,700,700],no:{englaender:'Am Kompass gibt es nichts zu schrauben.'},
     act:()=>S.f.licht?(S.f.durch?'Der Kompass zeigt <b>70</b>. Genau auf Kurs.':'Im Lichtkegel siehst du die Kompassrose. Der rote Strich zeigt, wohin die Aurora gerade fliegt: <b>210</b>. Sie treibt mit dem Sturm.'):'Der Kompass ist <b>dunkel</b>. Die Lampe darin ist ausgefallen. Du erkennst keine einzige Zahl.',
     use:{stablampe(){ if(S.f.licht) return 'Der Kompass ist schon hell.'; S.f.licht=1; sfx('click'); render(); return 'Du klemmst Mamas Stablampe an das Kompassgehäuse. Jetzt ist die Rose hell erleuchtet. Der rote Strich zeigt, wohin die Aurora gerade fliegt: <b>210</b>.'; }}}]},
-  hoehe:{img:A('hoehe_nah.jpg'), ov:f=>[hoeheSVG(543,660,320),''],
-   hot:[{id:'hoehe2',r:[200,320,690,690],act(){ S.f.hoehe=1; return S.f.durch?'Der Höhenmesser zeigt <b>1000 m</b>.':'Der Höhenmesser zeigt <b>500 m</b>. Mama tippt aufs Glas: „Über eine Gewitterfront fliegt man nur mit <b>100 m Abstand</b>. Und merk dir: <b>100 kg</b> Ballast weniger – <b>50 m</b> höher.“'; }}]},
-  ballast:{img:A('ballast_nah.jpg'), ov:f=>[ballastSVG(140,430,806,560),''],
-   hot:[{id:'ballast2',r:[110,300,866,800],act(){ S.f.bal=1; return 'Die Ballast-Tafel: sechs Wassertanks, jeder mit Buchstabe, Gewicht und Füllanzeige. Am Steuerstand legt man fest, welche Tanks sich öffnen.'; }}]},
-  tele:{img:A('tele_nah.jpg'), ov:f=>[teleSVG(543,700,330),''],
-   hot:[{id:'tele2',r:[190,330,700,560],act(){ S.f.tele=1; return 'Der Maschinentelegraf: Mit ihm bekommen die Motorgondeln ihre Befehle. Vier Felder, vier Kräfte. Mama legt die Hand darauf: „Durch die Front nur mit <b>halber Kraft</b>. Sonst reißt uns der Sturm die Hülle wieder auf.“'; }}]}
+  hoehe:{img:A('hoehe_nah.jpg'), ov:f=>[hoeheSVG(537,642,330),''],
+   hot:[{id:'hoehe2',r:[172,277,730,730],act(){ S.f.hoehe=1; return S.f.durch?'Der Höhenmesser zeigt <b>1000 m</b>.':'Der Höhenmesser zeigt <b>500 m</b>. Mama tippt aufs Glas: „Über eine Gewitterfront fliegt man nur mit <b>100 m Abstand</b>. Und merk dir: <b>100 kg</b> Ballast weniger – <b>50 m</b> höher.“'; }}]},
+  ballast:{img:A('ballast_nah.jpg'), ov:f=>[ballastSVG(183,144.5,445,800,323,935),''],
+   hot:[{id:'ballast2',r:[90,270,900,720],act(){ S.f.bal=1; return 'Die Ballast-Tafel: sechs Wassertanks. Oben steht der Buchstabe, unten das Gewicht in kg, dazwischen die Füllanzeige. Am Steuerstand legt man fest, welche Tanks sich öffnen.'; }}]},
+  tele:{img:A('tele_nah.jpg'), ov:f=>[teleSVG(537,666,330),''],
+   hot:[{id:'tele2',r:[190,310,700,700],act(){ S.f.tele=1; return 'Der Maschinentelegraf: Mit ihm bekommen die Motorgondeln ihre Befehle. Vier Felder, vier Kräfte. Mama legt die Hand darauf: „Durch die Front nur mit <b>halber Kraft</b>. Sonst reißt uns der Sturm die Hülle wieder auf.“'; }}]}
  },
  hint(){ const f=S.f;
   if(!f.durch){
@@ -835,7 +835,7 @@ const R6={
   }
   if(!has('mappeVoll')&&!f.kapitaen) return ['Der Kapitän glaubt dem Baron. Du brauchst Beweise.','Leg deine Beweise zusammen.','Kombiniere Telegramm und Police, dann das Schlafpulver dazu.'];
   return ['Der Kapitän ist wach.','Schieb die vollständige Beweismappe unter der Kajütentür durch.']; },
- endVideo:{src:V('landung6.mp4'),fit:'cover',subs:[[0,2.6,'Am Morgen sinkt die Aurora sanft auf das Landefeld.'],[2.6,5.2,'Tausende Menschen jubeln. Und ganz vorn auf der Gangway: Johanna und Ada.']]},
+ endVideo:{src:V('landung6.mp4'),fit:'cover',subs:[[0,4.8,'Am Morgen landet die Aurora sicher auf dem Landefeld. Tausende Menschen jubeln.'],[4.8,10,'Und ganz vorn auf der Gangway: Johanna und Ada.']]},
  endImg:A('landung_end.jpg'),
  end:['Geschafft!','Den Baron findet die Mannschaft im Postraum, versteckt zwischen den Postsäcken. Er hatte die Hutschachtel schon ausgeleert – er wollte sich darin davonschleichen. Der Kapitän übergibt ihn der Polizei.<br><br>Am nächsten Morgen steht es in allen Zeitungen: <b>„Johanna Falk landet die Aurora“</b>. Und ganz klein darunter, wenn man genau hinschaut: <i>„… mit ihrer Tochter Ada.“</i>'],
  soon:'Ende. Danke fürs Spielen!', last:true
